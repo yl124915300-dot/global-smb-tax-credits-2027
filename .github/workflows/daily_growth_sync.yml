@@ -1,0 +1,51 @@
+name: Daily Global Policy Hub Sync & Private B2B SMB Matcher
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (11:00 JST) — 1 hour after civicpolicydesk.xyz UTC 01:00 L4 evolution
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-match:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync Public Authority Hub, Open Dataset & Push IndexNow
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_REPO: ${{ github.event.repository.name }}
+        run: |
+          python3 scripts/sync_authority_hub.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
+
+      - name: Run B2B Operating SMB Grant Matcher (Private Output Only)
+        env:
+          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+        run: |
+          python3 scripts/b2b_public_grant_matcher.py --output-dir /tmp/private_b2b_output --notify-ntfy
+
+      - name: Upload Private B2B Leads as Workflow Artifact (Never Committed to Public Repo)
+        uses: actions/upload-artifact@v4
+        with:
+          name: private-b2b-smb-matches-${{ github.run_id }}
+          path: /tmp/private_b2b_output/
+          retention-days: 7
+
+      - name: Commit & Push Clean Public Hub Assets Only
+        run: |
+          git config user.name "Jarvis Open Policy Bot"
+          git config user.email "bot@civicpolicydesk.xyz"
+          rm -f docs/api/b2b_matched_leads.json
+          git add README.md datapackage.json docs/
+          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) public policy matrix & open dataset"
+          git push

@@ -1,0 +1,40 @@
+{
+  "profile": "tabular-data-package",
+  "name": "global-smb-tax-credits-2027",
+  "title": "2026-2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Dataset",
+  "description": "Machine-readable public dataset tracking statutory caps, eligibility thresholds, and filing deadlines across US, UK, SG, CA, AU, JP, and DE. Interactive 3-second eligibility calculators hosted at https://civicpolicydesk.xyz.",
+  "version": "2026-12-09",
+  "homepage": "https://civicpolicydesk.xyz/?ref=gh_datapackage",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "CivicPolicyDesk Open Policy Index",
+      "path": "https://civicpolicydesk.xyz",
+      "role": "publisher"
+    }
+  ],
+  "keywords": [
+    "smb grants",
+    "tax credits 2026",
+    "tax credits 2027",
+    "business subsidies",
+    "household relief",
+    "eligibility calculator",
+    "open government data"
+  ],
+  "resources": [
+    {
+      "name": "2027-policy-deadlines",
+      "path": "docs/api/2027-policy-deadlines.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Structured list of global SMB grants, tax credits, and household benefit deadlines."
+    }
+  ]
+}
