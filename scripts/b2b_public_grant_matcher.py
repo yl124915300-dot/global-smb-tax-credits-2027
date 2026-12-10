@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Engine 3: 100% Legal Public Operating-SMB Filing Crawler -> High-ARPU Grant & Tax Credit Matcher.
+Engine 3 (Upgraded): 100% Legal Public Operating-SMB Filing Crawler + Zero-Cost Contact Enricher.
 - STRICTLY EXCLUDES financial shells, SPVs, investment funds, Series LLC crowdfunding vehicles & REITs.
-- Targets real operating businesses (Technology, Healthcare, Manufacturing, Construction, Energy, Retail, Services).
-- Extracts real industry, city/state, and public contact/website from SEC Form D XML & UK OCDS JSON.
+- STRICTLY EXCLUDES DE/EU cold-email targets (US & UK operating SMBs only).
+- Auto-enriches real public corporate website, contact URL, and MX-verified business email.
 - Writes leads ONLY to private output directory (NEVER inside public GitHub Pages docs/).
 """
 
@@ -13,18 +13,18 @@ import json
 import os
 import re
 import subprocess
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
 MAIN_ORIGIN = "https://civicpolicydesk.xyz"
 
-# Strict Financial / SPV / Investment Shell Blacklist
 SHELL_SPV_BLACKLIST_RE = re.compile(
     r"(series of|\bfund\b|\bfunds\b|\bventures?\b|\bcapital\b|\bpartners?\b|\bl\.?p\.?\b|\bholdings?\b|"
     r"\btrust\b|\binvestments?\b|\binvestors?\b|\bacquisition\b|\bspv\b|\bfeeder\b|\boffshore\b|\bmaster\b|"
     r"\bcredit\b|\basset management\b|\bequity\b|\bwealth\b|\bportfolio\b|\bfinancial\b|\bsyndicate\b|"
     r"\breit\b|\bmortgage\b|\badvisors?\b|\bopportunit(?:y|ies)\b|\bsecurities\b|\bbancorp\b|\bco-invest\b|"
-    r"\bfeeder\b|\bpooled\b|\bvehicle\b|\bangel\b|\bspecial purpose\b|\bcgf20\d\d\b)",
+    r"\bpooled\b|\bvehicle\b|\bangel\b|\bspecial purpose\b|\bcgf20\d\d\b|\bmanagement co\b)",
     re.I,
 )
 
@@ -39,18 +39,36 @@ EXCLUDED_SEC_INDUSTRIES = {
     "reits and finance",
 }
 
-US_WORKBENCH_URL = f"{MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?metadata[source]=b2b_public_match_us"
-UK_WORKBENCH_URL = f"{MAIN_ORIGIN}/p/uk-shop-small-grant-2027/ukshop2027?metadata[source]=b2b_public_match_uk"
+PERSONAL_OR_BAD_EMAIL_DOMAINS = {
+    "gmail.com", "googlemail.com", "yahoo.com", "hotmail.com", "outlook.com", "live.com", "icloud.com",
+    "me.com", "aol.com", "proton.me", "protonmail.com", "tutanota.com", "tuta.io", "posteo.de", "posteo.net",
+    "gmx.de", "gmx.net", "web.de", "example.com", "domain.com", "sentry.io", "wixpress.com", "w3.org",
+    "schema.org", "sec.gov", "gov.uk", "contractsfinder.service.gov.uk", "cloudflare.com", "github.com",
+}
+
+DIRECTORY_DOMAINS_RE = re.compile(
+    r"(linkedin\.com|bloomberg\.com|crunchbase\.com|sec\.gov|wikipedia\.org|facebook\.com|twitter\.com|"
+    r"x\.com|instagram\.com|youtube\.com|pitchbook\.com|dnb\.com|zoominfo\.com|opencorporates\.com|"
+    r"gov\.uk|companieshouse|yelp\.com|glassdoor\.com|indeed\.com|reuters\.com|yahoo\.com|marketwatch\.com|"
+    r"duckduckgo\.com|google\.com|bing\.com|amazon\.com|apple\.com)",
+    re.I,
+)
+
+US_WORKBENCH_URL = f"{MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?ref=b2b_direct&metadata[source]=b2b_direct_us"
+UK_WORKBENCH_URL = f"{MAIN_ORIGIN}/p/uk-shop-small-grant-2027/ukshop2027?ref=b2b_direct&metadata[source]=b2b_direct_uk"
 
 
-def http_get(url: str, ua: str, timeout: int = 10) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json, application/atom+xml, application/xml, text/xml, */*"})
+def http_get(url: str, ua: str, timeout: int = 8) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "text/html, application/json, application/atom+xml, application/xml, */*"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read().decode("utf-8", "replace")
+            return resp.read(220000).decode("utf-8", "replace")
     except Exception:
-        cp = subprocess.run(["/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout), "-A", ua, url], capture_output=True, text=True)
-        return cp.stdout
+        try:
+            cp = subprocess.run(["/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout), "-A", ua, url], capture_output=True, text=True, timeout=timeout + 2)
+            return cp.stdout[:220000]
+        except Exception:
+            return ""
 
 
 def xml_tag(xml: str, tag: str) -> str:
@@ -66,8 +84,123 @@ def is_operating_company_name(name: str) -> bool:
     return True
 
 
+def clean_company_for_search(name: str) -> str:
+    s = re.sub(r"^(?:DFAN14A|DEFA14A|D(?:/A)?)\s*-\s*", "", name, flags=re.I)
+    s = re.sub(r"\(\d{6,}\).*$", "", s)
+    s = re.sub(r"/\s*[A-Z]{2}\s*/", "", s)
+    s = re.sub(r"\s+", " ", s).strip(" ,.-")
+    return s
+
+
+def is_valid_business_email(email: str) -> bool:
+    e = email.strip().lower().strip(".,;:\"'<>()")
+    if not re.match(r"^[a-z0-9._%+-]{2,64}@[a-z0-9.-]+\.[a-z]{2,12}$", e):
+        return False
+    local, dom = e.split("@", 1)
+    if dom in PERSONAL_OR_BAD_EMAIL_DOMAINS or dom.endswith(".de") or dom.endswith(".gov") or dom.endswith(".edu"):
+        return False
+    if any(bad in local for bad in ["noreply", "no-reply", "donotreply", "privacy", "abuse", "postmaster", "mailer-daemon", "webmaster", "example"]):
+        return False
+    if any(dom.endswith(ext) for ext in [".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".css", ".js"]):
+        return False
+    return True
+
+
+def verify_mx_doh(domain: str) -> bool:
+    url = f"https://cloudflare-dns.com/dns-query?name={urllib.parse.quote(domain)}&type=MX"
+    req = urllib.request.Request(url, headers={"Accept": "application/dns-json", "User-Agent": "CivicPolicyDesk-MX/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=4) as resp:
+            data = json.loads(resp.read().decode("utf-8", "replace"))
+            return bool(data.get("Status") == 0 and data.get("Answer"))
+    except Exception:
+        return False
+
+
+def discover_company_website(company_name: str, country: str) -> str:
+    q = f"{clean_company_for_search(company_name)} {country} official website"
+    html_txt = http_get(
+        f"https://html.duckduckgo.com/html/?q={urllib.parse.quote_plus(q)}",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        timeout=6,
+    )
+    # Extract uddg= redirect URLs or direct hrefs
+    urls = []
+    for m in re.findall(r"uddg=(https?%3A%2F%2F[^&\"']+)", html_txt):
+        urls.append(urllib.parse.unquote(m))
+    if not urls:
+        for m in re.findall(r'href="(https?://[^"]+)"', html_txt):
+            urls.append(m)
+    for u in urls[:12]:
+        try:
+            parsed = urllib.parse.urlparse(u)
+            host = (parsed.hostname or "").lower()
+            if not host or DIRECTORY_DOMAINS_RE.search(host) or host.endswith(".gov") or host.endswith(".de"):
+                continue
+            return f"{parsed.scheme}://{parsed.netloc}"
+        except Exception:
+            continue
+    return ""
+
+
+def enrich_contact_info(ent: dict) -> dict:
+    """Zero-cost enricher: discovers official website, scrapes homepage + /contact for public business email, verifies MX."""
+    existing_email = str(ent.get("public_email") or "").strip().lower()
+    website = str(ent.get("website") or "").strip()
+
+    if existing_email and is_valid_business_email(existing_email):
+        dom = existing_email.split("@", 1)[1]
+        ent["public_email"] = existing_email
+        ent["mx_valid"] = verify_mx_doh(dom)
+        if not website:
+            ent["website"] = f"https://{dom}"
+        return ent
+
+    if not website or DIRECTORY_DOMAINS_RE.search(website):
+        website = discover_company_website(ent["entity_name"], ent["country"])
+    ent["website"] = website
+    ent["public_email"] = ""
+    ent["contact_url"] = ""
+    ent["mx_valid"] = False
+    if not website:
+        return ent
+
+    ua = "Mozilla/5.0 (compatible; CivicPolicyDesk-Research/1.0)"
+    pages_to_scan = [website, f"{website.rstrip('/')}/contact", f"{website.rstrip('/')}/contact-us"]
+    found_emails = []
+    contact_link = ""
+
+    for idx, page_url in enumerate(pages_to_scan):
+        body = http_get(page_url, ua, timeout=5)
+        if not body:
+            continue
+        if idx == 0 and not contact_link:
+            cm = re.search(r'href=["\']([^"\']*contact[^"\']*)["\']', body, re.I)
+            if cm:
+                cl = urllib.parse.urljoin(website, cm.group(1))
+                if cl.startswith("http"):
+                    contact_link = cl
+                    if cl not in pages_to_scan:
+                        pages_to_scan.append(cl)
+        for em in re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,12}", body):
+            if is_valid_business_email(em) and em.lower() not in found_emails:
+                found_emails.append(em.lower())
+        if found_emails:
+            break
+
+    ent["contact_url"] = contact_link or (f"{website.rstrip('/')}/contact" if website else "")
+    # Prefer role/business addresses (info@, contact@, hello@, finance@, sales@, enquiries@)
+    found_emails.sort(key=lambda e: (0 if re.match(r"^(info|contact|hello|finance|tax|enquiries|inquiries|sales|admin|office)@", e) else 1, len(e)))
+    for em in found_emails[:3]:
+        dom = em.split("@", 1)[1]
+        if verify_mx_doh(dom):
+            ent["public_email"] = em
+            ent["mx_valid"] = True
+            break
+    return ent
+
+
 def enrich_sec_form_d(index_url: str, ua: str) -> dict:
-    """Fetch SEC Form D filing index -> primary_doc.xml to extract real operating industry, location & contact."""
     if not index_url or "sec.gov/Archives/edgar/data/" not in index_url:
         return {}
     base_dir = index_url.rsplit("/", 1)[0]
@@ -93,7 +226,7 @@ def enrich_sec_form_d(index_url: str, ua: str) -> dict:
     }
 
 
-def fetch_us_operating_smbs(limit: int = 8) -> list:
+def fetch_us_operating_smbs(limit: int = 6) -> list:
     ua = "CivicPolicyDesk-PublicResearch/1.0 (support@civicpolicydesk.xyz)"
     url = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=D&count=100&output=atom"
     atom = http_get(url, ua, timeout=12)
@@ -107,7 +240,7 @@ def fetch_us_operating_smbs(limit: int = 8) -> list:
             continue
         raw_t = tm.group(1).strip()
         m = re.match(r"^D(?:/A)?\s*-\s*(.+?)\s*\((\d+)\)", raw_t)
-        name = m.group(1).strip() if m else raw_t
+        name = m.group(1).strip() if m else clean_company_for_search(raw_t)
         if not is_operating_company_name(name) or name.lower() in seen:
             continue
         seen.add(name.lower())
@@ -118,7 +251,7 @@ def fetch_us_operating_smbs(limit: int = 8) -> list:
         meta = enrich_sec_form_d(idx_url, ua)
         if meta.get("rejected_industry"):
             continue
-        entities.append({
+        ent = {
             "country": "US",
             "entity_name": name,
             "industry": meta.get("industry") or "Operating SMB",
@@ -126,15 +259,17 @@ def fetch_us_operating_smbs(limit: int = 8) -> list:
             "contact": meta.get("contact") or "Operations / Finance Lead",
             "phone": meta.get("phone") or "",
             "website": "",
+            "public_email": "",
             "source": "US SEC EDGAR Form D (Operating Entity)",
             "source_url": idx_url,
-        })
+        }
+        entities.append(enrich_contact_info(ent))
         if len(entities) >= limit:
             break
     return entities
 
 
-def fetch_uk_operating_smbs(limit: int = 8) -> list:
+def fetch_uk_operating_smbs(limit: int = 6) -> list:
     url = "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?size=30"
     raw = http_get(url, "CivicPolicyDesk-PublicResearch/1.0", timeout=12)
     entities = []
@@ -155,17 +290,19 @@ def fetch_uk_operating_smbs(limit: int = 8) -> list:
                 addr = party.get("address") or {}
                 cp = party.get("contactPoint") or {}
                 loc = ", ".join(x for x in [str(addr.get("locality") or "").strip(), str(addr.get("region") or "").strip(), "UK"] if x)
-                entities.append({
+                ent = {
                     "country": "UK",
                     "entity_name": sname,
                     "industry": title[:70] if title else "UK SME Supplier",
                     "location": loc or "United Kingdom",
-                    "contact": str(cp.get("name") or cp.get("email") or "Commercial Director").strip(),
+                    "contact": str(cp.get("name") or "Commercial Director").strip(),
                     "phone": str(cp.get("telephone") or "").strip(),
                     "website": str(cp.get("url") or "").strip(),
+                    "public_email": str(cp.get("email") or "").strip().lower(),
                     "source": "UK Contracts Finder OCDS (SME Supplier)",
                     "source_url": f"https://www.contractsfinder.service.gov.uk/Notice/{rel.get('id', '')}",
-                })
+                }
+                entities.append(enrich_contact_info(ent))
                 if len(entities) >= limit:
                     return entities
     except Exception:
@@ -178,23 +315,29 @@ def build_matched_record(ent: dict) -> dict:
     if cc == "UK":
         policy = "UK 2027 £10,000 Shop Small & SME Grant Self-Drafting Workbench (£29)"
         target_url = UK_WORKBENCH_URL
+        deadline_note = "21 Feb 2027"
     else:
         policy = "US 2026 IRS Section 179 ($2.56M Cap) & 100% Bonus Depreciation Audit Kit ($39)"
         target_url = US_WORKBENCH_URL
+        deadline_note = "Dec 31, 2026"
 
+    subj = f"2026-2027 Filing Checklist for {ent['entity_name']} ({deadline_note} Cutoff)"
     draft = (
-        f"Subject: 2026-2027 Policy Filing Checklist for {ent['entity_name']}: {policy}\n\n"
-        f"Hello {ent.get('contact') or ent['entity_name']} Team ({ent.get('location')}),\n\n"
-        f"Based on your public operating business profile in {ent['industry']} ({ent['source']}), "
-        f"we compiled an instant self-check eligibility & printable filing workbench for {policy}:\n"
-        f"-> {target_url}\n\n"
-        f"Disclaimer: CivicPolicyDesk is an independent third-party policy self-check & documentation tool — "
-        f"not a government agency, law firm, or CPA. Reply STOP to opt out."
+        f"Hello {ent.get('contact') or ent['entity_name']} Team,\n\n"
+        f"Ahead of the {deadline_note} statutory window, we prepared a 3-second self-check estimator & printable "
+        f"filing workbench for {policy}, tailored for operating businesses in {ent['industry']} ({ent.get('location')}):\n"
+        f"{target_url}\n\n"
+        f"It includes an instant eligibility check, Form/compliance pitfall checklist, and printable PDF toolkit (one-time access, no subscription).\n\n"
+        f"---\n"
+        f"Disclaimer: CivicPolicyDesk (https://civicpolicydesk.xyz) is an independent third-party policy self-check & documentation tool — "
+        f"not a government agency, law firm, or CPA. All official filings must be submitted directly to the relevant government portal.\n"
+        f"To opt out of any future policy notices, simply reply STOP."
     )
     return {
         **ent,
         "matched_policy": policy,
         "target_url": target_url,
+        "email_subject": subj,
         "compliant_draft": draft,
     }
 
@@ -205,19 +348,25 @@ def notify_ntfy(topic_url: str, matches: list) -> tuple:
         return 0, "missing_or_invalid_topic_url"
     if not matches:
         return 0, "no_matches"
+    with_email = sum(1 for m in matches if m.get("public_email"))
+    with_web = sum(1 for m in matches if m.get("website"))
     lines = [
-        f"🎯【GitHub 外部引擎 · B2B 实体企业补贴匹配日报】共筛出 {len(matches)} 家真实经营实体（已剔除SPV/基金空壳）:",
+        f"🎯【GitHub B2B 实体企业补贴匹配日报】共 {len(matches)} 家实体 | 公开邮箱 {with_email} 个 | 官网 {with_web} 个:",
     ]
-    for idx, m in enumerate(matches[:5], 1):
-        lines.append(f"{idx}. [{m['country']}] {m['entity_name']} | 行业: {m['industry'][:26]} | 地区: {m['location'][:22]}")
-        lines.append(f"   → 匹配: {m['matched_policy'][:54]}")
+    # Prioritize entities with verified public email or website in Top 5
+    ordered = sorted(matches, key=lambda x: (0 if x.get("public_email") else 1, 0 if x.get("website") else 1))
+    for idx, m in enumerate(ordered[:5], 1):
+        reach = m.get("public_email") or m.get("contact_url") or m.get("website") or "待官网检索"
+        lines.append(f"{idx}. [{m['country']}] {m['entity_name']} ({m['industry'][:22]})")
+        lines.append(f"   • 触达: {reach}")
+        lines.append(f"   • 匹配: {m['matched_policy'][:46]}")
     body_bytes = "\n".join(lines).encode("utf-8")
     last_err = ""
-    for attempt in range(2):
+    for _ in range(2):
         req = urllib.request.Request(
             clean_url,
             data=body_bytes,
-            headers={"Title": f"GitHub B2B SMB Matches Top 5 ({len(matches)} Total)", "Priority": "default", "Tags": "dart,briefcase"},
+            headers={"Title": f"GitHub B2B SMB Leads ({with_email} Emails / {len(matches)} Total)", "Priority": "default", "Tags": "dart,briefcase,envelope"},
             method="POST",
         )
         try:
@@ -242,23 +391,28 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     now_iso = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    emails_found = sum(1 for m in matched if m.get("public_email"))
+    websites_found = sum(1 for m in matched if m.get("website"))
+
     payload = {
         "updated_at": now_iso,
         "privacy_notice": "PRIVATE_INTERNAL_ONLY — NEVER COMMIT TO PUBLIC REPO",
         "spv_shell_filter": "ACTIVE",
         "total_matched": len(matched),
+        "emails_enriched": emails_found,
+        "websites_enriched": websites_found,
         "sources": {"US_SEC_OPERATING_SMBS": len(us_ents), "UK_OCDS_SME_SUPPLIERS": len(uk_ents)},
-        "matches": [{k: v for k, v in m.items() if k != "compliant_draft"} for m in matched],
+        "matches": matched,
     }
     (out_dir / "b2b_matched_leads.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
     md_drafts = [f"# Private 1-to-1 B2B Operating SMB Policy Drafts ({now_iso})\n"]
-    for idx, m in enumerate(matched[:10], 1):
+    for idx, m in enumerate(matched, 1):
         md_drafts.append(
             f"## {idx}. [{m['country']}] {m['entity_name']} — {m['industry']} ({m['location']})\n"
-            f"- Contact: {m['contact']} {m['phone']} {m['website']}\n"
-            f"- Source: {m['source']}\n"
-            f"- Target Workbench: {m['target_url']}\n\n```text\n{m['compliant_draft']}\n```\n"
+            f"- Public Email: `{m.get('public_email') or 'N/A'}` (MX Valid: `{m.get('mx_valid')}`)\n"
+            f"- Website: {m.get('website') or 'N/A'} | Contact Page: {m.get('contact_url') or 'N/A'}\n"
+            f"- Target Workbench: {m['target_url']}\n\n```text\nSubject: {m['email_subject']}\n\n{m['compliant_draft']}\n```\n"
         )
     (out_dir / "b2b_outreach_drafts.md").write_text("\n".join(md_drafts), encoding="utf-8")
 
@@ -270,17 +424,19 @@ def main():
         "ok": True,
         "private_output_dir": str(out_dir),
         "total_matched": len(matched),
+        "emails_enriched": emails_found,
+        "websites_enriched": websites_found,
         "sources": payload["sources"],
-        "sample_matches": [
+        "enriched_samples": [
             {
                 "country": m["country"],
                 "entity": m["entity_name"],
-                "industry": m["industry"],
-                "location": m["location"],
-                "contact": m["contact"],
-                "policy": m["matched_policy"],
+                "website": m.get("website"),
+                "public_email": m.get("public_email"),
+                "mx_valid": m.get("mx_valid"),
+                "contact_url": m.get("contact_url"),
             }
-            for m in matched[:6]
+            for m in matched
         ],
         "ntfy_status": ntfy_status,
         "ntfy_error": ntfy_err,
