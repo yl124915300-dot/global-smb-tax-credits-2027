@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-10",
-  "updated_at": "2026-12-10T03:19:58Z",
+  "updated_at": "2026-12-10T04:32:18Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 122,
+  "total_policies": 125,
   "countries": [
     "AU",
     "CA",
@@ -160,6 +160,18 @@
       "category": "SMB Grants & Tax Credits"
     },
     {
+      "id": "de-baden-wuerttemberg-e-auto-wohngeld-2026-2026",
+      "country": "DE",
+      "title": "Baden-Württemberg — 2026 E-Auto-Prämie (bis 6.000 €), Wohngeld Plus & Kinderzuschlag",
+      "url": "https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-e-auto-wohngeld-2026-2026",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-e-auto-wohngeld-2026-2026?ref=gh_authority",
+      "cap": "Regional 2026 Program Cap",
+      "eligibility": "Income & residency verified in 3s",
+      "deadline": "31.12.2026",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
       "id": "de-baden-wuerttemberg-kfw-458-heizung-70-2026",
       "country": "DE",
       "title": "Baden-Württemberg — KfW 458 Heizungsförderung (bis 70 %) & Länder-Bonus 2026",
@@ -189,6 +201,30 @@
       "title": "Bayern — KfW 458 Heizungsförderung (bis 70 %) & Länder-Bonus 2026",
       "url": "https://civicpolicydesk.xyz/guides/de-bayern-kfw-458-heizung-70-2026",
       "url_with_ref": "https://civicpolicydesk.xyz/guides/de-bayern-kfw-458-heizung-70-2026?ref=gh_authority",
+      "cap": "Regional 2026 Program Cap",
+      "eligibility": "Income & residency verified in 3s",
+      "deadline": "31.12.2026",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "de-berlin-e-auto-wohngeld-2026-2026",
+      "country": "DE",
+      "title": "Berlin — 2026 E-Auto-Prämie (bis 6.000 €), Wohngeld Plus & Kinderzuschlag",
+      "url": "https://civicpolicydesk.xyz/guides/de-berlin-e-auto-wohngeld-2026-2026",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/de-berlin-e-auto-wohngeld-2026-2026?ref=gh_authority",
+      "cap": "Regional 2026 Program Cap",
+      "eligibility": "Income & residency verified in 3s",
+      "deadline": "31.12.2026",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "de-berlin-kfw-458-heizung-70-2026",
+      "country": "DE",
+      "title": "Berlin — KfW 458 Heizungsförderung (bis 70 %) & Länder-Bonus 2026",
+      "url": "https://civicpolicydesk.xyz/guides/de-berlin-kfw-458-heizung-70-2026",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/de-berlin-kfw-458-heizung-70-2026?ref=gh_authority",
       "cap": "Regional 2026 Program Cap",
       "eligibility": "Income & residency verified in 3s",
       "deadline": "31.12.2026",
@@ -808,7 +844,7 @@
       "category": "Household Benefits & Tax Credits"
     },
     {
-      "id": "uk-2026-urgent-benefits-20261208-20",
+      "id": "uk-2026-urgent-benefits-20261209-01",
       "country": "UK",
       "title": "Uk 2026 Urgent Benefits 20261209 01",
       "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-01",
@@ -1017,18 +1053,6 @@
       "title": "Pennsylvania — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions",
       "url": "https://civicpolicydesk.xyz/guides/us-pennsylvania-savers-credit-year-end-2026",
       "url_with_ref": "https://civicpolicydesk.xyz/guides/us-pennsylvania-savers-credit-year-end-2026?ref=gh_authority",
-      "cap": "Regional 2026 Program Cap",
-      "eligibility": "Income & residency verified in 3s",
-      "deadline": "Dec 31, 2026",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
-      "category": "SMB Grants & Tax Credits"
-    },
-    {
-      "id": "us-texas-savers-credit-year-end-2026",
-      "country": "US",
-      "title": "Texas — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions",
-      "url": "https://civicpolicydesk.xyz/guides/us-texas-savers-credit-year-end-2026",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-texas-savers-credit-year-end-2026?ref=gh_authority",
       "cap": "Regional 2026 Program Cap",
       "eligibility": "Income & residency verified in 3s",
       "deadline": "Dec 31, 2026",
@@ -1288,30 +1312,6 @@
       "category": "Household Benefits & Tax Credits"
     },
     {
-      "id": "us-texas-heat-pump-solar-form5695-2026",
-      "country": "US",
-      "title": "Texas — 2026 Form 5695 Heat Pump ($2,000) & 30% Solar Energy Tax Credit",
-      "url": "https://civicpolicydesk.xyz/guides/us-texas-heat-pump-solar-form5695-2026",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-texas-heat-pump-solar-form5695-2026?ref=gh_authority",
-      "cap": "Regional 2026 Program Cap",
-      "eligibility": "Income & residency verified in 3s",
-      "deadline": "Dec 31, 2026",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
-      "category": "Household Benefits & Tax Credits"
-    },
-    {
-      "id": "us-texas-child-tax-credit-dec31-2026",
-      "country": "US",
-      "title": "Texas — 2026 IRS $2,200 Child Tax Credit & Family Refund Deadline (Dec 31)",
-      "url": "https://civicpolicydesk.xyz/guides/us-texas-child-tax-credit-dec31-2026",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-texas-child-tax-credit-dec31-2026?ref=gh_authority",
-      "cap": "Regional 2026 Program Cap",
-      "eligibility": "Income & residency verified in 3s",
-      "deadline": "Dec 31, 2026",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
-      "category": "Household Benefits & Tax Credits"
-    },
-    {
       "id": "us",
       "country": "US",
       "title": "US 2026 Family Tax Credits & Clean Energy Rebates",
@@ -1449,6 +1449,42 @@
       "title": "Us California Savers Credit Year End 2026",
       "url": "https://civicpolicydesk.xyz/guides/us-california-savers-credit-year-end-2026",
       "url_with_ref": "https://civicpolicydesk.xyz/guides/us-california-savers-credit-year-end-2026?ref=gh_authority",
+      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
+      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
+      "deadline": "2026-12-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "us-texas-child-tax-credit-dec31-2026",
+      "country": "US",
+      "title": "Us Texas Child Tax Credit Dec31 2026",
+      "url": "https://civicpolicydesk.xyz/guides/us-texas-child-tax-credit-dec31-2026",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-texas-child-tax-credit-dec31-2026?ref=gh_authority",
+      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
+      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
+      "deadline": "2026-12-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "us-texas-heat-pump-solar-form5695-2026",
+      "country": "US",
+      "title": "Us Texas Heat Pump Solar Form5695 2026",
+      "url": "https://civicpolicydesk.xyz/guides/us-texas-heat-pump-solar-form5695-2026",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-texas-heat-pump-solar-form5695-2026?ref=gh_authority",
+      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
+      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
+      "deadline": "2026-12-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "us-texas-savers-credit-year-end-2026",
+      "country": "US",
+      "title": "Us Texas Savers Credit Year End 2026",
+      "url": "https://civicpolicydesk.xyz/guides/us-texas-savers-credit-year-end-2026",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-texas-savers-credit-year-end-2026?ref=gh_authority",
       "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
       "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
       "deadline": "2026-12-31",

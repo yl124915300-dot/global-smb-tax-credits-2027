@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-10`)** · **122 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-10`)** · **125 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)
@@ -38,7 +38,6 @@
 | **North Carolina — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-north-carolina-savers-credit-year-end-2026?ref=gh_authority) |
 | **Ohio — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-ohio-savers-credit-year-end-2026?ref=gh_authority) |
 | **Pennsylvania — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-pennsylvania-savers-credit-year-end-2026?ref=gh_authority) |
-| **Texas — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-texas-savers-credit-year-end-2026?ref=gh_authority) |
 | **US 2026 IRS Section 179 & 100% Bonus Depreciation** | $2.56M Equipment Deduction Cap | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority) |
 | **Washington — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-washington-savers-credit-year-end-2026?ref=gh_authority) |
 | **Florida — 2026 Form 5695 Heat Pump ($2,000) & 30% Solar Energy Tax Credit** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-florida-heat-pump-solar-form5695-2026?ref=gh_authority) |
@@ -54,6 +53,7 @@
 | **New York — 2026 Form 5695 Heat Pump ($2,000) & 30% Solar Energy Tax Credit** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-new-york-heat-pump-solar-form5695-2026?ref=gh_authority) |
 | **New York — 2026 IRS $2,200 Child Tax Credit & Family Refund Deadline (Dec 31)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-new-york-child-tax-credit-dec31-2026?ref=gh_authority) |
 | **North Carolina — 2026 Form 5695 Heat Pump ($2,000) & 30% Solar Energy Tax Credit** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-north-carolina-heat-pump-solar-form5695-2026?ref=gh_authority) |
+| **North Carolina — 2026 IRS $2,200 Child Tax Credit & Family Refund Deadline (Dec 31)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-north-carolina-child-tax-credit-dec31-2026?ref=gh_authority) |
 
 ## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (25 Programs)
 
@@ -140,14 +140,17 @@
 | **神奈川県 — 2026年12月31日締切 ふるさと納税上限＆住宅贈与非課税チェック** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-furusato-tax-dec31-2026?ref=gh_authority) |
 | **神奈川県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-mirai-eco-housing-2026-2026?ref=gh_authority) |
 
-## 🌐 DE — Active 2026–2027 Deadlines (15 Programs)
+## 🌐 DE — Active 2026–2027 Deadlines (18 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
 | **Germany BAFA KMU Digitalisierung & KI 2027** | 50%–80% Advisory Subsidy | `Effective 2027-01-01` | [Check Eligibility →](https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority) |
+| **Baden-Württemberg — 2026 E-Auto-Prämie (bis 6.000 €), Wohngeld Plus & Kinderzuschlag** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-e-auto-wohngeld-2026-2026?ref=gh_authority) |
 | **Baden-Württemberg — KfW 458 Heizungsförderung (bis 70 %) & Länder-Bonus 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-kfw-458-heizung-70-2026?ref=gh_authority) |
 | **Bayern — 2026 E-Auto-Prämie (bis 6.000 €), Wohngeld Plus & Kinderzuschlag** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-e-auto-wohngeld-2026-2026?ref=gh_authority) |
 | **Bayern — KfW 458 Heizungsförderung (bis 70 %) & Länder-Bonus 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-kfw-458-heizung-70-2026?ref=gh_authority) |
+| **Berlin — 2026 E-Auto-Prämie (bis 6.000 €), Wohngeld Plus & Kinderzuschlag** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-berlin-e-auto-wohngeld-2026-2026?ref=gh_authority) |
+| **Berlin — KfW 458 Heizungsförderung (bis 70 %) & Länder-Bonus 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-berlin-kfw-458-heizung-70-2026?ref=gh_authority) |
 | **De 2026 Benachteiligt Die Heizungsf Rder 20261206 10** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-2026-benachteiligt-die-heizungsf-rder-20261206-10?ref=gh_authority) |
 | **De 2026 Benachteiligt Die Heizungsf Rder 20261206 11** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-2026-benachteiligt-die-heizungsf-rder-20261206-11?ref=gh_authority) |
 | **De 20261206 09 Benachteiligt Die Heizun** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-20261206-09-benachteiligt-die-heizun?ref=gh_authority) |
