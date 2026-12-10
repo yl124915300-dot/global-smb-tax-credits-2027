@@ -189,7 +189,20 @@ def parse_main_site_policies(llms_txt: str, sitemap_xml: str):
         if extra["country"] not in existing_ccs:
             policies_by_url[f"{MAIN_ORIGIN}/#seed-{extra['id']}"] = extra
 
-    return sorted(policies_by_url.values(), key=lambda x: (x["country"], 0 if "SMB" in x["category"] else 1, x["title"]))
+    # Deduplicate identical policy titles (collapse legacy timestamped duplicates like "... (20261208)")
+    deduped = []
+    seen_titles = set()
+    for p in sorted(policies_by_url.values(), key=lambda x: (x["country"], 0 if "SMB" in x["category"] else 1, len(x["title"]), x["title"])):
+        norm_title = re.sub(r"\s*\(?\b202\d{5}\b\)?", "", p["title"]).strip().lower()
+        norm_title = re.sub(r"\s+", " ", norm_title)
+        dedupe_key = f"{p['country']}|{norm_title}"
+        if dedupe_key in seen_titles:
+            continue
+        seen_titles.add(dedupe_key)
+        p["title"] = re.sub(r"\s*\(\b202\d{5}\b\)", "", p["title"]).strip()
+        deduped.append(p)
+
+    return sorted(deduped, key=lambda x: (x["country"], 0 if "SMB" in x["category"] else 1, x["title"]))
 
 
 def render_page_shell(title: str, desc: str, canonical: str, json_ld: dict, body_html: str) -> str:

@@ -2,8 +2,8 @@ name: Daily Global Policy Hub Sync & Private B2B SMB Matcher
 
 on:
   schedule:
-    # Runs daily at 02:00 UTC (11:00 JST) — 1 hour after civicpolicydesk.xyz UTC 01:00 L4 evolution
-    - cron: "0 2 * * *"
+    # Runs daily at 02:17 UTC (10:17 UTC+8 / 11:17 JST) — off-peak minute avoids GitHub :00 cron drops!
+    - cron: "17 2 * * *"
   workflow_dispatch:
 
 permissions:

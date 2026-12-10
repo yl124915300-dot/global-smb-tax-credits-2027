@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-10",
-  "updated_at": "2026-12-10T03:20:23Z",
+  "updated_at": "2026-12-10T03:19:58Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 126,
+  "total_policies": 122,
   "countries": [
     "AU",
     "CA",
@@ -736,18 +736,6 @@
       "category": "Household Benefits & Tax Credits"
     },
     {
-      "id": "uk-2026-urgent-benefits-20261208-16",
-      "country": "UK",
-      "title": "Uk 2026 Urgent Benefits 20261208 16",
-      "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-16",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-16?ref=gh_authority",
-      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
-      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
-      "deadline": "2026-12-31",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority",
-      "category": "Household Benefits & Tax Credits"
-    },
-    {
       "id": "uk-2026-urgent-benefits-20261208-17",
       "country": "UK",
       "title": "Uk 2026 Urgent Benefits 20261208 17",
@@ -777,18 +765,6 @@
       "title": "Uk 2026 Urgent Benefits 20261208 19",
       "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-19",
       "url_with_ref": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-19?ref=gh_authority",
-      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
-      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
-      "deadline": "2026-12-31",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority",
-      "category": "Household Benefits & Tax Credits"
-    },
-    {
-      "id": "uk-2026-urgent-benefits-20261208-20",
-      "country": "UK",
-      "title": "Uk 2026 Urgent Benefits 20261208 20",
-      "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-20",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-20?ref=gh_authority",
       "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
       "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
       "deadline": "2026-12-31",
@@ -832,19 +808,7 @@
       "category": "Household Benefits & Tax Credits"
     },
     {
-      "id": "uk-2026-urgent-benefits-20261209-00",
-      "country": "UK",
-      "title": "Uk 2026 Urgent Benefits 20261209 00",
-      "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-00",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-00?ref=gh_authority",
-      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
-      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
-      "deadline": "2026-12-31",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority",
-      "category": "Household Benefits & Tax Credits"
-    },
-    {
-      "id": "uk-2026-urgent-benefits-20261209-01",
+      "id": "uk-2026-urgent-benefits-20261208-20",
       "country": "UK",
       "title": "Uk 2026 Urgent Benefits 20261209 01",
       "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-01",
@@ -873,18 +837,6 @@
       "title": "Uk 2026 Urgent Benefits 20261209 03",
       "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-03",
       "url_with_ref": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-03?ref=gh_authority",
-      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
-      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
-      "deadline": "2026-12-31",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority",
-      "category": "Household Benefits & Tax Credits"
-    },
-    {
-      "id": "uk-2026-urgent-benefits-20261209-04",
-      "country": "UK",
-      "title": "Uk 2026 Urgent Benefits 20261209 04",
-      "url": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-04",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-04?ref=gh_authority",
       "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
       "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
       "deadline": "2026-12-31",

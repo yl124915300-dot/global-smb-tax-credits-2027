@@ -199,23 +199,33 @@ def build_matched_record(ent: dict) -> dict:
     }
 
 
-def notify_ntfy(topic_url: str, matches: list) -> int:
-    if not topic_url or not matches:
-        return 0
-    lines = [f"🎯【B2B 实体经营企业补贴匹配 Top 5】共筛出 {len(matches)} 家真实经营实体（已剔除SPV/基金空壳）:"]
-    for m in matches[:5]:
-        lines.append(f"• [{m['country']}] {m['entity_name']} | 行业: {m['industry'][:28]} | 地区: {m['location'][:24]}")
-    req = urllib.request.Request(
-        topic_url,
-        data="\n".join(lines).encode("utf-8"),
-        headers={"Title": f"B2B Operating SMB Matches ({len(matches)})", "Priority": "default", "Tags": "dart,briefcase"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            return resp.status
-    except Exception:
-        return 0
+def notify_ntfy(topic_url: str, matches: list) -> tuple:
+    clean_url = str(topic_url or "").strip().strip('"').strip("'")
+    if not clean_url or not clean_url.startswith("http"):
+        return 0, "missing_or_invalid_topic_url"
+    if not matches:
+        return 0, "no_matches"
+    lines = [
+        f"🎯【GitHub 外部引擎 · B2B 实体企业补贴匹配日报】共筛出 {len(matches)} 家真实经营实体（已剔除SPV/基金空壳）:",
+    ]
+    for idx, m in enumerate(matches[:5], 1):
+        lines.append(f"{idx}. [{m['country']}] {m['entity_name']} | 行业: {m['industry'][:26]} | 地区: {m['location'][:22]}")
+        lines.append(f"   → 匹配: {m['matched_policy'][:54]}")
+    body_bytes = "\n".join(lines).encode("utf-8")
+    last_err = ""
+    for attempt in range(2):
+        req = urllib.request.Request(
+            clean_url,
+            data=body_bytes,
+            headers={"Title": f"GitHub B2B SMB Matches Top 5 ({len(matches)} Total)", "Priority": "default", "Tags": "dart,briefcase"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                return resp.status, ""
+        except Exception as e:
+            last_err = str(e)[:120]
+    return 0, last_err
 
 
 def main():
@@ -252,9 +262,9 @@ def main():
         )
     (out_dir / "b2b_outreach_drafts.md").write_text("\n".join(md_drafts), encoding="utf-8")
 
-    ntfy_status = 0
-    if args.notify_ntfy and os.environ.get("NTFY_TOPIC_URL"):
-        ntfy_status = notify_ntfy(os.environ["NTFY_TOPIC_URL"], matched)
+    ntfy_status, ntfy_err = (0, "")
+    if args.notify_ntfy:
+        ntfy_status, ntfy_err = notify_ntfy(os.environ.get("NTFY_TOPIC_URL", ""), matched)
 
     print(json.dumps({
         "ok": True,
@@ -273,6 +283,7 @@ def main():
             for m in matched[:6]
         ],
         "ntfy_status": ntfy_status,
+        "ntfy_error": ntfy_err,
     }, indent=2, ensure_ascii=False))
 
 

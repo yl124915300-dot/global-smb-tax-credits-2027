@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-10`)** · **126 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-10`)** · **122 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)
@@ -20,7 +20,7 @@
 | Country | Key 2026–2027 Programs | Hard Window | GitHub Pages Index | Live 3s Calculator |
 | :--- | :--- | :---: | :---: | :---: |
 | 🇺🇸 **United States** (47) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
-| 🇬🇧 **United Kingdom** (29) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
+| 🇬🇧 **United Kingdom** (25) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
 | 🇸🇬 **Singapore** (2) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
 | 🇨🇦 **Canada** (1) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
 | 🇦🇺 **Australia** (10) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
@@ -55,7 +55,7 @@
 | **New York — 2026 IRS $2,200 Child Tax Credit & Family Refund Deadline (Dec 31)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-new-york-child-tax-credit-dec31-2026?ref=gh_authority) |
 | **North Carolina — 2026 Form 5695 Heat Pump ($2,000) & 30% Solar Energy Tax Credit** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-north-carolina-heat-pump-solar-form5695-2026?ref=gh_authority) |
 
-## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (29 Programs)
+## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (25 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
@@ -69,21 +69,21 @@
 | **Uk 2026 Urgent Benefits 20261206 20** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261206-20?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261207 00** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261207-00?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261207 04** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261207-04?ref=gh_authority) |
-| **Uk 2026 Urgent Benefits 20261208 16** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-16?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261208 17** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-17?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261208 18** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-18?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261208 19** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-19?ref=gh_authority) |
-| **Uk 2026 Urgent Benefits 20261208 20** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-20?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261208 21** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-21?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261208 22** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-22?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261208 23** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261208-23?ref=gh_authority) |
-| **Uk 2026 Urgent Benefits 20261209 00** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-00?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261209 01** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-01?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261209 02** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-02?ref=gh_authority) |
 | **Uk 2026 Urgent Benefits 20261209 03** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-03?ref=gh_authority) |
-| **Uk 2026 Urgent Benefits 20261209 04** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2026-urgent-benefits-20261209-04?ref=gh_authority) |
 | **Uk 20261206 09 150 Warm Home Discount T** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-20261206-09-150-warm-home-discount-t?ref=gh_authority) |
 | **Uk 20261206 10 150 Warm Home Discount T** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-20261206-10-150-warm-home-discount-t?ref=gh_authority) |
+| **Uk Attendance Allowance 114 Week Eligibility** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-attendance-allowance-114-week-eligibility?ref=gh_authority) |
+| **Uk Child Benefit Marriage Allowance Tax Rebate** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-child-benefit-marriage-allowance-tax-rebate?ref=gh_authority) |
+| **Uk Cost Of Living Energy Council Tax Support 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-cost-of-living-energy-council-tax-support-2026?ref=gh_authority) |
+| **Uk Pension Credit Winter Fuel Payment 300 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-pension-credit-winter-fuel-payment-300-2026?ref=gh_authority) |
 
 ## 🇸🇬 Singapore — Active 2026–2027 Deadlines (2 Programs)
 
