@@ -1,8 +1,8 @@
-name: Daily Global Policy Hub Sync & Cloud B2B Precision Outreach
+name: Daily Global Citizen Policy Index & Open Dataset Sync
 
 on:
   schedule:
-    # Runs daily at 02:17 UTC (10:17 UTC+8 / 11:17 JST) — off-peak minute avoids GitHub :00 cron drops!
+    # Runs daily at 02:17 UTC (10:17 UTC+8 / 11:17 JST)
     - cron: "17 2 * * *"
   workflow_dispatch:
 
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  sync-and-match:
+  sync-policy-hub:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,39 +21,17 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Sync Public Authority Hub, Open Dataset & Push IndexNow
+      - name: Sync Public Citizen Policy Matrix, Open Dataset & Push IndexNow
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
         run: |
           python3 scripts/sync_authority_hub.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
-      - name: Scan 60-80 Public Operating SMBs & Enrich MX-Valid Emails (Private Output)
-        run: |
-          python3 scripts/b2b_public_grant_matcher.py --output-dir /tmp/private_b2b_output --hashes-file scripts/sent_hashes.json --target-emails 6
-
-      - name: Cloud-Autonomous Precision B2B Send (Max 6/Day + SHA-256 Dedupe + ntfy Digest)
-        env:
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
-        run: |
-          python3 scripts/send_b2b_precision_check.py --output-dir /tmp/private_b2b_output --hashes-file scripts/sent_hashes.json --notify-ntfy
-
-      - name: Upload Private B2B Leads as Workflow Artifact (Never Committed to Public Repo)
-        uses: actions/upload-artifact@v4
-        with:
-          name: private-b2b-smb-matches-${{ github.run_id }}
-          path: /tmp/private_b2b_output/
-          retention-days: 7
-
-      - name: Commit & Push Clean Public Hub + Irreversible SHA-256 Dedupe Hashes Only
+      - name: Commit & Push Updated Public Policy Hub Assets
         run: |
           git config user.name "Jarvis Open Policy Bot"
           git config user.email "bot@civicpolicydesk.xyz"
-          rm -f docs/api/b2b_matched_leads.json
-          git add README.md datapackage.json docs/ scripts/sent_hashes.json
-          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) public hub & SHA-256 dedupe hashes"
+          git add README.md datapackage.json docs/
+          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy matrix & open dataset"
           git push
