@@ -1,4 +1,4 @@
-name: Daily Global Citizen Policy Index & Open Dataset Sync
+name: Daily Global Citizen Policy Hub & 5-Agent Micro-Swarm
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  sync-policy-hub:
+  policy-swarm-and-sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,17 +21,26 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Sync Public Citizen Policy Matrix, Open Dataset & Push IndexNow
+      - name: Sync Public Citizen Policy Matrix & Open Dataset
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
         run: |
           python3 scripts/sync_authority_hub.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
-      - name: Commit & Push Updated Public Policy Hub Assets
+      - name: Run 5-Agent Controlled Policy Micro-Swarm (Red-Team >=85 + Compliance Veto + GEO)
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_REPO: ${{ github.event.repository.name }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+        run: |
+          python3 scripts/jarvis_policy_swarm.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow --notify-ntfy
+
+      - name: Commit & Push Updated Citizen Policy Hub & Swarm Guides
         run: |
           git config user.name "Jarvis Open Policy Bot"
           git config user.email "bot@civicpolicydesk.xyz"
           git add README.md datapackage.json docs/
-          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy matrix & open dataset"
+          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy hub & 5-agent swarm guides"
           git push
