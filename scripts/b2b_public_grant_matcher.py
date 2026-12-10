@@ -59,16 +59,14 @@ UK_WORKBENCH_URL = f"{MAIN_ORIGIN}/p/uk-shop-small-grant-2027/ukshop2027?ref=b2b
 
 
 def http_get(url: str, ua: str, timeout: int = 8) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "text/html, application/json, application/atom+xml, application/xml, */*"})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read(220000).decode("utf-8", "replace")
+        cp = subprocess.run(
+            ["/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout), "-A", ua, url],
+            capture_output=True, text=True, timeout=timeout + 2,
+        )
+        return cp.stdout[:220000]
     except Exception:
-        try:
-            cp = subprocess.run(["/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout), "-A", ua, url], capture_output=True, text=True, timeout=timeout + 2)
-            return cp.stdout[:220000]
-        except Exception:
-            return ""
+        return ""
 
 
 def xml_tag(xml: str, tag: str) -> str:
@@ -108,38 +106,55 @@ def is_valid_business_email(email: str) -> bool:
 
 def verify_mx_doh(domain: str) -> bool:
     url = f"https://cloudflare-dns.com/dns-query?name={urllib.parse.quote(domain)}&type=MX"
-    req = urllib.request.Request(url, headers={"Accept": "application/dns-json", "User-Agent": "CivicPolicyDesk-MX/1.0"})
     try:
-        with urllib.request.urlopen(req, timeout=4) as resp:
-            data = json.loads(resp.read().decode("utf-8", "replace"))
-            return bool(data.get("Status") == 0 and data.get("Answer"))
+        cp = subprocess.run(
+            ["/usr/bin/curl", "-4", "-sS", "--max-time", "5", "-H", "Accept: application/dns-json", url],
+            capture_output=True, text=True, timeout=7,
+        )
+        data = json.loads(cp.stdout)
+        return bool(data.get("Status") == 0 and data.get("Answer"))
     except Exception:
         return False
 
 
 def discover_company_website(company_name: str, country: str) -> str:
-    q = f"{clean_company_for_search(company_name)} {country} official website"
-    html_txt = http_get(
-        f"https://html.duckduckgo.com/html/?q={urllib.parse.quote_plus(q)}",
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
-        timeout=6,
+    """Zero-CAPTCHA deterministic corporate domain discovery + Clearbit Autocomplete public lookup."""
+    clean = clean_company_for_search(company_name)
+    # 1. Try Clearbit public zero-auth company domain autocomplete API
+    cb_raw = http_get(
+        f"https://autocomplete.clearbit.com/v1/companies/suggest?query={urllib.parse.quote(clean)}",
+        "CivicPolicyDesk-Research/1.0",
+        timeout=5,
     )
-    # Extract uddg= redirect URLs or direct hrefs
-    urls = []
-    for m in re.findall(r"uddg=(https?%3A%2F%2F[^&\"']+)", html_txt):
-        urls.append(urllib.parse.unquote(m))
-    if not urls:
-        for m in re.findall(r'href="(https?://[^"]+)"', html_txt):
-            urls.append(m)
-    for u in urls[:12]:
-        try:
-            parsed = urllib.parse.urlparse(u)
-            host = (parsed.hostname or "").lower()
-            if not host or DIRECTORY_DOMAINS_RE.search(host) or host.endswith(".gov") or host.endswith(".de"):
-                continue
-            return f"{parsed.scheme}://{parsed.netloc}"
-        except Exception:
+    try:
+        arr = json.loads(cb_raw)
+        if isinstance(arr, list) and arr:
+            for item in arr[:3]:
+                dom = str(item.get("domain") or "").strip().lower()
+                if dom and not DIRECTORY_DOMAINS_RE.search(dom) and not dom.endswith(".gov") and not dom.endswith(".de"):
+                    return f"https://{dom}"
+    except Exception:
+        pass
+
+    # 2. Fallback: deterministic corporate domain probe (company.com / company.io / company.co.uk)
+    base = re.sub(r"\b(inc|incorporated|llc|ltd|limited|corp|corporation|co|plc|group|services|consulting|systems|enterprises|therapeutics)\b", "", clean, flags=re.I)
+    tokens = [t.lower() for t in re.findall(r"[A-Za-z0-9]+", base) if len(t) >= 2]
+    if not tokens:
+        return ""
+    slug_full = "".join(tokens[:2])
+    slug_first = tokens[0]
+    tlds = [".co.uk", ".com", ".uk"] if country.upper() == "UK" else [".com", ".io"]
+    candidates = []
+    for s in ([slug_full, slug_first] if slug_full != slug_first else [slug_full]):
+        if len(s) < 4:
             continue
+        for tld in tlds:
+            candidates.append(f"{s}{tld}")
+    for dom in candidates[:4]:
+        if verify_mx_doh(dom):
+            probe = http_get(f"https://{dom}", "Mozilla/5.0 (compatible; CivicPolicyDesk-Research/1.0)", timeout=5)
+            if probe and slug_first in probe.lower():
+                return f"https://{dom}"
     return ""
 
 
