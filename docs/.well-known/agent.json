@@ -1,13 +1,13 @@
 {
   "name": "CivicPolicyDesk Global Benefit & Tax Credit Verifier",
-  "description": "Independent 7-country (US, UK, DE, JP, AU, CA, SG) statutory benefit, tax credit, and SMB grant eligibility verifier, #1 rejection-trap detector, and instant printable self-filing checklist router. Tracks live 2026-2027 statutory caps, official form codes (IRS Form 8812/5695, DWP AA1A/PC1, KfW 458, Japan Furusato 1/10 One-Stop, Services Australia CCS), and deadline countdowns.",
+  "description": "Independent 7-country (US, UK, DE, JP, AU, CA, SG) Family / Elder / Spouse Proxy Filing Pre-Check, statutory benefit & tax credit verifier, #1 rejection-trap detector, and printable self-filing checklist router. Returns Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop 1/10, Services Australia CCS), cross-policy stacking combos, and RFC 5545 72h Deadline .ics Alarm URLs.",
   "url": "https://civicpolicydesk.xyz/?ref=agent_a2a",
   "provider": {
     "organization": "CivicPolicyDesk",
     "url": "https://civicpolicydesk.xyz"
   },
   "version": "1.0.0",
-  "updatedAt": "2026-12-12T08:16:05Z",
+  "updatedAt": "2026-12-12T08:44:35Z",
   "documentationUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/",
   "capabilities": {
     "streaming": false,
@@ -115,6 +115,7 @@
     "dataset": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/2027-policy-deadlines.json",
     "rejectionTraps": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json",
     "stackingCombos": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/stacking-combos.json",
+    "familyProxyPrecheck": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/family-proxy-precheck-2026.html",
     "deadlineCalendars": [
       "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/us-irs-dec31.ics",
       "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/jp-furusato-dec31-jan10.ics",

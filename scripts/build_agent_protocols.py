@@ -529,14 +529,155 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         json.dumps(stacking_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
-    # 3. Build docs/.well-known/agent.json (Standard A2A Agent Card)
+    # 3. Build docs/guides/family-proxy-precheck-2026.html (Family / Elder / Spouse Proxy Pre-Check)
+    today_date = datetime.datetime.utcnow().date()
+    d_dec31 = max(0, (datetime.date(2026, 12, 31) - today_date).days)
+    d_jan10 = max(0, (datetime.date(2027, 1, 10) - today_date).days)
+    guides_dir = docs_dir / "guides"
+    guides_dir.mkdir(parents=True, exist_ok=True)
+    family_proxy_url = f"{pages_origin}/guides/family-proxy-precheck-2026.html"
+    family_proxy_ld = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "name": "Family / Elder / Spouse Proxy Pre-Check (2026-2027)",
+        "url": family_proxy_url,
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What documents do I need to help my parents claim UK DWP Attendance Allowance (AA1A) or Pension Credit (PC1)?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Bring a 7-day day/night care frequency log (not just medical diagnoses), State & private pension letters, savings summary, and a written 3-month backdating note. Even £1/wk Pension Credit unlocks £3,800+/yr in passported benefits."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the biggest trap when helping family file Japan Furusato Nozei One-Stop (1/10) or Germany KfW 458?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "In Japan, filing Kakutei Shinkoku (e.g., medical expense or first-year mortgage deduction) invalidates all submitted 1/10 One-Stop applications unless every donation is re-entered. In Germany, signing a contractor agreement before obtaining a KfW 458 BzA-ID permanently forfeits up to €21,000."
+                }
+            }
+        ]
+    }, ensure_ascii=False)
+    family_proxy_html = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Family / Elder / Spouse Proxy Pre-Check (2026–2027) — 1-Minute Printable Checklist</title>
+  <meta name="description" content="Helping parents or your spouse file before Dec 31 ({d_dec31}d left) or Japan Jan 10 ({d_jan10}d left)? Offline-printable 1-trip document checklist & 72h .ics deadline calendar for UK DWP AA1A/PC1, DE KfW 458, JP 1/10 One-Stop & US IRS Form 5695/8812.">
+  <link rel="canonical" href="{family_proxy_url}">
+  <script type="application/ld+json">{family_proxy_ld}</script>
+  <style>
+    body{{font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif;background:#0b1120;color:#f8fafc;margin:0;padding:24px 16px 64px;line-height:1.6}}
+    .wrap{{max-width:920px;margin:0 auto}}
+    .hero{{background:#0f172a;border:1px solid #38bdf8;border-radius:16px;padding:22px;margin-bottom:18px}}
+    .card{{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:18px;margin-bottom:14px}}
+    h1{{margin:8px 0;font-size:24px;line-height:1.3}}
+    h2{{margin:0 0 8px;font-size:17px;color:#38bdf8}}
+    .cta{{display:inline-block;padding:11px 16px;border-radius:10px;background:linear-gradient(135deg,#10b981,#059669);color:#022c22;font-weight:900;text-decoration:none;font-size:13.5px}}
+    .pill{{display:inline-block;padding:9px 14px;border-radius:10px;background:#1e293b;color:#38bdf8;text-decoration:none;font-size:12.5px;font-weight:700;border:1px solid #334155;cursor:pointer}}
+    ul{{margin:6px 0 12px;padding-left:20px;color:#cbd5e1;font-size:13.5px}}
+    .trap{{background:#1c1917;border-left:4px solid #f59e0b;padding:10px 12px;border-radius:8px;color:#fde68a;font-size:13px;margin:8px 0 12px}}
+    .actions{{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}}
+    @media print{{body{{background:#fff;color:#000;padding:0}}.hero,.card{{background:#fff;border:1px solid #ccc;color:#000}}ul,.trap{{color:#111;background:#f8f8f8}}.no-print{{display:none}}}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span style="color:#fde68a;font-weight:800;font-size:12px">⏳ COUNTDOWN: {d_dec31} DAYS TO DEC 31 HARD CUTOFF · {d_jan10} DAYS TO JAPAN JAN 10 ONE-STOP</span>
+    <h1>👨‍👩‍👧 Family / Elder / Spouse Proxy Pre-Check (1-Minute Offline-Printable Checklist)</h1>
+    <p style="color:#cbd5e1;font-size:14px">Over 45% of statutory benefit &amp; tax credit claims are prepared by adult children or spouses helping parents. Use this 1-trip document pre-check so you never miss a required paper or lose eligibility over a filing-order mistake.</p>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/?ref=family_proxy_static" rel="dofollow">⚡ Run Free 3-Second Family Eligibility Check →</a>
+      <button class="pill" onclick="window.print()">🖨️ Print / Save Offline Checklist PDF</button>
+      <a class="pill" href="../index.html">← Full Policy Matrix</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🇬🇧 UK Elder Care Proxy — DWP Form AA1A (Attendance Allowance) &amp; Form PC1 (Pension Credit)</h2>
+    <div class="trap">🚨 #1 Proxy Pitfall: Listing medical diagnoses instead of day/night care frequency causes 40%+ AA1A refusals. Even £1/wk Pension Credit unlocks £3,800+/yr (Winter Fuel £300 + Council Tax + Free TV Licence 75+ + NHS).</div>
+    <ul>
+      <li>☐ 7-day daytime &amp; night-time care/supervision frequency log (concrete times &amp; durations)</li>
+      <li>☐ Latest State Pension award letter, private pension statements &amp; bank/savings balances</li>
+      <li>☐ Written 3-month Pension Credit backdating request note + linked Council Tax box checked</li>
+    </ul>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/?ref=family_proxy_static" rel="dofollow">Unlock UK Safe-Wording &amp; Checklist PDF →</a>
+      <a class="pill" href="../calendars/uk-backdating-window.ics" download>📅 Add UK 72h Calendar Alert (.ics)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🇩🇪 DE Eltern- &amp; Familien-Check — KfW 458 (bis 70% / 21.000 €) &amp; Pflege / Familienförderung</h2>
+    <div class="trap">🚨 #1 Proxy Pitfall: Unterschreiben Eltern den Handwerkervertrag vor der BzA-ID oder ohne aufschiebende Bedingung, verfällt der komplette 70%-Zuschuss unwiderruflich.</div>
+    <ul>
+      <li>☐ Bestätigung zum Antrag (BzA-ID) durch zertifizierten Energie-Effizienz-Experten (EEE)</li>
+      <li>☐ Handwerkervertrag inkl. aufschiebender Bedingung (KfW-458-Förderzusage)</li>
+      <li>☐ Einkommensteuerbescheide der letzten 2 Jahre (für 30%-Einkommensbonus) + schriftliche Vollmacht</li>
+    </ul>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/?ref=family_proxy_static" rel="dofollow">DE KfW 458 Checkliste &amp; Vertragsklausel →</a>
+      <a class="pill" href="../calendars/de-kfw-dec31.ics" download>📅 DE 12/31 72h Kalender-Alarm (.ics)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🇯🇵 JP 親・配偶者の代理確認 — ふるさと納税ワンストップ特例（1/10必着）× 確定申告切替</h2>
+    <div class="trap">🚨 #1 Proxy Pitfall: 医療費控除や住宅ローン初年度で確定申告を行うと、提出済みの1/10ワンストップ特例が全件無効化されます。全自治体分の寄附金を確定申告書へ再転記必須！</div>
+    <ul>
+      <li>☐ 各自治体ごとの寄附金税額控除に係る申告特例申請書（2027年1月10日必着）</li>
+      <li>☐ マイナンバーカード両面コピー（または通知カード＋運転免許証写し）</li>
+      <li>☐ 寄附先自治体数の最終確認（5自治体以内か／6自治体以上なら確定申告へ切替）</li>
+    </ul>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/?ref=family_proxy_static" rel="dofollow">日本 3秒無料診断＆不備ゼロPDFガイド →</a>
+      <a class="pill" href="../calendars/jp-furusato-dec31-jan10.ics" download>📅 日本 12/31 &amp; 1/10 カレンダー通知 (.ics)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🇺🇸 US Family &amp; Elder Tax Proxy — Schedule 8812 ($2,200) · Form 5695 · Form 3800/8829</h2>
+    <div class="trap">🚨 #1 Proxy Pitfall: Missing the 4-character Qualified Manufacturer (QM) PIN on Form 5695 or misordering non-refundable credits (Form 2441/5695) triggers 60–120 day IRS CP05 refund freezes.</div>
+    <ul>
+      <li>☐ Itemized contractor invoice with physical Placed-in-Service date &lt;= 2026-12-31 + 4-char QM PIN</li>
+      <li>☐ Signed IRS Form 2848 or Form 8821 (if assisting parents with IRS records) + SSNs / prior-year AGI</li>
+      <li>☐ Small business / home-office backup if applicable (IRS Form 3800 General Business Credit / Form 8829)</li>
+    </ul>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/?ref=family_proxy_static" rel="dofollow">Unlock US Audit-Proof Form Checklist PDF →</a>
+      <a class="pill" href="../calendars/us-irs-dec31.ics" download>📅 Add US Dec 31 72h Calendar Alert (.ics)</a>
+    </div>
+  </div>
+
+  <footer style="margin-top:20px;padding-top:12px;border-top:1px solid #1e293b;font-size:12px;color:#94a3b8">
+    {COMPLIANCE_DISCLAIMER}
+  </footer>
+</div>
+</body>
+</html>
+"""
+    (guides_dir / "family-proxy-precheck-2026.html").write_text(family_proxy_html, encoding="utf-8")
+
+    # Ensure family-proxy-precheck-2026.html is in docs/sitemap.xml
+    sm_path = docs_dir / "sitemap.xml"
+    if sm_path.exists():
+        sm_txt = sm_path.read_text(encoding="utf-8")
+        if family_proxy_url not in sm_txt and "</urlset>" in sm_txt:
+            sm_txt = sm_txt.replace("</urlset>", f"  <url><loc>{family_proxy_url}</loc><lastmod>{today_str}</lastmod></url>\n</urlset>")
+            sm_path.write_text(sm_txt, encoding="utf-8")
+
+    # 3b. Build docs/.well-known/agent.json (Standard A2A Agent Card)
     agent_card = {
         "name": "CivicPolicyDesk Global Benefit & Tax Credit Verifier",
         "description": (
-            "Independent 7-country (US, UK, DE, JP, AU, CA, SG) statutory benefit, tax credit, and SMB grant "
-            "eligibility verifier, #1 rejection-trap detector, and instant printable self-filing checklist router. "
-            "Tracks live 2026-2027 statutory caps, official form codes (IRS Form 8812/5695, DWP AA1A/PC1, KfW 458, "
-            "Japan Furusato 1/10 One-Stop, Services Australia CCS), and deadline countdowns."
+            "Independent 7-country (US, UK, DE, JP, AU, CA, SG) Family / Elder / Spouse Proxy Filing Pre-Check, "
+            "statutory benefit & tax credit verifier, #1 rejection-trap detector, and printable self-filing checklist router. "
+            "Returns Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, "
+            "Furusato One-Stop 1/10, Services Australia CCS), cross-policy stacking combos, and RFC 5545 72h Deadline .ics Alarm URLs."
         ),
         "url": f"{MAIN_ORIGIN}/?ref=agent_a2a",
         "provider": {
@@ -628,6 +769,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
             "dataset": f"{pages_origin}/api/2027-policy-deadlines.json",
             "rejectionTraps": f"{pages_origin}/api/rejection-traps.json",
             "stackingCombos": f"{pages_origin}/api/stacking-combos.json",
+            "familyProxyPrecheck": family_proxy_url,
             "deadlineCalendars": calendar_urls,
             "llmsTxt": f"{MAIN_ORIGIN}/llms.txt",
         },
@@ -643,7 +785,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         "info": {
             "title": "CivicPolicyDesk Global Benefit, Tax Credit & Rejection-Trap Open API",
             "version": f"1.0.{today_str.replace('-', '')}",
-            "summary": "Zero-auth, CORS-enabled open API for AI Agents (Custom GPTs, Dify, Coze, LangChain, AutoGen) to check 7-country 2026-2027 tax credits, government benefits, official form codes, and top rejection traps.",
+            "summary": "Zero-auth, CORS-enabled open API for AI Agents (Custom GPTs, Dify, Coze, LangChain, AutoGen) supporting Family / Elder / Spouse Proxy Filing Pre-Check, Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop), cross-policy stacking combos, and RFC 5545 72h Deadline .ics Alarm URLs.",
             "description": (
                 f"Daily-synced open policy dataset ({len(policies)} active programs across US, UK, DE, JP, AU, CA, SG). "
                 "Designed for zero-code import into Custom GPT Actions and Agent toolchains. "
@@ -809,6 +951,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
     indexnow_res = None
     if do_indexnow:
         indexnow_res = push_indexnow([
+            family_proxy_url,
             f"{pages_origin}/.well-known/agent.json",
             f"{pages_origin}/api/openapi.json",
             f"{pages_origin}/api/rejection-traps.json",
@@ -823,6 +966,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         "swarm_guides": len(swarm_guides),
         "calendars_generated": len(calendar_urls),
         "endpoints": {
+            "family_proxy_precheck": family_proxy_url,
             "a2a_agent_card": f"{pages_origin}/.well-known/agent.json",
             "openapi_spec": f"{pages_origin}/api/openapi.json",
             "rejection_traps": f"{pages_origin}/api/rejection-traps.json",

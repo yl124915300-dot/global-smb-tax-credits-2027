@@ -87,7 +87,7 @@ function withAgentRef(url) {
 const TOOLS = [
   {
     name: "check_citizen_benefit_eligibility",
-    description: "Check 2026-2027 government benefit, tax credit, and SMB grant eligibility caps, exact official government form codes, and hard deadline countdowns across US, UK, DE, JP, AU, CA, and SG.",
+    description: "Family / Elder / Spouse Proxy Filing Pre-Check & 2026-2027 government benefit, tax credit, and SMB grant eligibility checker across US, UK, DE, JP, AU, CA, and SG. Returns Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop) and hard-deadline countdowns.",
     inputSchema: {
       type: "object",
       properties: {
@@ -123,7 +123,7 @@ const TOOLS = [
   },
   {
     name: "get_benefit_stacking_combos",
-    description: "Retrieve statutory cross-policy stacking multiplier formulas, mutual-exclusion conflict traps, and 1-tap .ics 72h calendar alert links for UK, JP, US, DE, or AU.",
+    description: "Retrieve Family / Elder / Spouse Proxy Filing Pre-Check cross-policy stacking formulas, conflict traps, Exact Official Form Numbers (DWP AA1A/PC1, IRS Form 3800/8829/5695, KfW 458, Furusato One-Stop), and RFC 5545 72h Deadline .ics Alarm URLs for UK, JP, US, DE, or AU.",
     inputSchema: {
       type: "object",
       properties: {

@@ -3,7 +3,7 @@
   "info": {
     "title": "CivicPolicyDesk Global Benefit, Tax Credit & Rejection-Trap Open API",
     "version": "1.0.20261212",
-    "summary": "Zero-auth, CORS-enabled open API for AI Agents (Custom GPTs, Dify, Coze, LangChain, AutoGen) to check 7-country 2026-2027 tax credits, government benefits, official form codes, and top rejection traps.",
+    "summary": "Zero-auth, CORS-enabled open API for AI Agents (Custom GPTs, Dify, Coze, LangChain, AutoGen) supporting Family / Elder / Spouse Proxy Filing Pre-Check, Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop), cross-policy stacking combos, and RFC 5545 72h Deadline .ics Alarm URLs.",
     "description": "Daily-synced open policy dataset (128 active programs across US, UK, DE, JP, AU, CA, SG). Designed for zero-code import into Custom GPT Actions and Agent toolchains. Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
     "contact": {
       "name": "CivicPolicyDesk Open Policy Index",

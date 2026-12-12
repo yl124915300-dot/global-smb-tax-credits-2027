@@ -6,7 +6,7 @@ startCommand:
       pagesOrigin:
         type: string
         default: "https://yl124915300-dot.github.io/global-smb-tax-credits-2027"
-        description: "Base URL for daily-synced open policy deadlines and rejection traps JSON."
+        description: "Base URL for daily-synced open policy deadlines, Family Proxy checklists, stacking combos, and .ics calendar JSON feeds."
   commandFunction: |-
     (config) => ({
       command: "python3",
@@ -16,5 +16,5 @@ startCommand:
       }
     })
 build:
-  dockerfile: mcp-server/Dockerfile
+  dockerfile: Dockerfile
   dockerBuildPath: .

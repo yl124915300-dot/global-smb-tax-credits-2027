@@ -300,9 +300,10 @@ TOOLS_SCHEMA = [
     {
         "name": "check_citizen_benefit_eligibility",
         "description": (
-            "Check 2026-2027 government benefit, tax credit, and SMB grant eligibility caps, exact official "
-            "government form codes (IRS Form 8812/5695, DWP AA1A/PC1, KfW 458, Japan 1/10 One-Stop, Services Australia CCS), "
-            "and hard deadline countdowns across US, UK, DE, JP, AU, CA, and SG."
+            "Family / Elder / Spouse Proxy Filing Pre-Check & 2026-2027 statutory benefit, tax credit, and SMB grant "
+            "eligibility checker across US, UK, DE, JP, AU, CA, and SG. Returns Exact Official Form Numbers "
+            "(DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop 1/10, Services Australia CCS) "
+            "and live hard-deadline countdowns."
         ),
         "inputSchema": {
             "type": "object",
@@ -365,10 +366,9 @@ TOOLS_SCHEMA = [
     {
         "name": "get_benefit_stacking_combos",
         "description": (
-            "Retrieve statutory cross-policy stacking multiplier formulas and mutual-exclusion traps for UK, JP, US, "
-            "DE, or AU (e.g., UK £1/wk Pension Credit domino unlocking £3,800+ passported benefits, JP Furusato x "
-            "Housing Loan One-Stop invalidation trap, US Form 8812/2441/5695 credit ordering, DE KfW 458 70% triple "
-            "bonus, AU CCS+Medicare family threshold), plus 1-tap .ics 72h calendar alert link."
+            "Retrieve Family / Elder / Spouse Proxy Filing Pre-Check stacking formulas, cross-policy conflict traps, "
+            "Exact Official Form Numbers (DWP AA1A/PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop), "
+            "and RFC 5545 72h Deadline .ics Alarm URLs for UK, JP, US, DE, or AU."
         ),
         "inputSchema": {
             "type": "object",
