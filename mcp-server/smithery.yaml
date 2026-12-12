@@ -1,0 +1,20 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      pagesOrigin:
+        type: string
+        default: "https://yl124915300-dot.github.io/global-smb-tax-credits-2027"
+        description: "Base URL for daily-synced open policy deadlines, stacking combos, and .ics calendar JSON feeds."
+  commandFunction: |-
+    (config) => ({
+      command: "python3",
+      args: ["server.py"],
+      env: {
+        CIVIC_POLICY_PAGES_ORIGIN: config.pagesOrigin || "https://yl124915300-dot.github.io/global-smb-tax-credits-2027"
+      }
+    })
+build:
+  dockerfile: Dockerfile
+  dockerBuildPath: ..

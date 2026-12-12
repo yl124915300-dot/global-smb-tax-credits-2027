@@ -2,7 +2,7 @@
   "name": "civic-policy-benefit-checker-mcp",
   "displayName": "CivicPolicyDesk Global Benefit & Tax Credit Verifier (MCP + A2A)",
   "version": "1.0.0",
-  "description": "Real-time 7-country (US, UK, DE, JP, AU, CA, SG) 2026-2027 government benefit, tax credit & SMB grant eligibility checker, #1 rejection-trap previewer, and instant printable PDF checklist router.",
+  "description": "Zero-dependency MCP & A2A server for US/JP/DE/UK/AU (+CA/SG) 2026-2027 hard-deadline tax credits & government benefits: exact official form codes (Form 5695, KfW 458, AA1A, 1/10 One-Stop, CCS), cross-policy conflict-free stacking combos, #1 rejection traps, and RFC 5545 .ics 72h/24h phone calendar alerts.",
   "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
   "homepage": "https://civicpolicydesk.xyz",
   "license": "MIT",
