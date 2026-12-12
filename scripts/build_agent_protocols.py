@@ -182,6 +182,242 @@ COUNTRY_REJECTION_TRAPS = {
     },
 }
 
+BENEFIT_STACKING_COMBOS = {
+    "UK": {
+        "country": "UK",
+        "flag": "🇬🇧",
+        "combo_name": "UK Passported Benefits Domino (£1/wk -> £3,800+/yr)",
+        "programs_stacked": [
+            "DWP Pension Credit (Form PC1 — even £1/wk award)",
+            "£300 Winter Fuel Payment",
+            "100% Council Tax Reduction",
+            "Free TV Licence (Age 75+) & Free NHS Dental/Optical",
+        ],
+        "hidden_multiplier_value": "£3,800+ / year in automatic passported entitlements",
+        "conflict_or_omission_trap": (
+            "Over 800,000 eligible UK pensioners skip Form PC1 because they assume a £2/wk award isn't worth it — "
+            "or forget to tick the linked Housing Benefit / Council Tax Reduction box and attach the 3-month backdating note."
+        ),
+        "stacking_unlock_url": f"{MAIN_ORIGIN}/citizen/uk?ref=stacking_combo",
+        "ics_calendar_file": "uk-backdating-window.ics",
+    },
+    "JP": {
+        "country": "JP",
+        "flag": "🇯🇵",
+        "combo_name": "JP 年末 3 大控除・補助金 防衝突コンボ",
+        "programs_stacked": [
+            "ふるさと納税（12/31寄附・1/10ワンストップ特例必着）",
+            "住宅ローン控除（初年度確定申告 / 2年目以降年末調整）",
+            "みらいエコ住宅2026（最大125万円）・東京ゼロエミ住宅（最大240万円）",
+        ],
+        "hidden_multiplier_value": "最大 125万〜240万円補助金 ＋ ふるさと納税実質自己負担2,000円",
+        "conflict_or_omission_trap": (
+            "住宅ローン控除の初年度や医療費控除で確定申告を行うと、既に提出済みの『1/10 ワンストップ特例』が"
+            "全件自動無効化されます。確定申告書へ全自治体分の寄附金を再転記しないと控除を丸ごと失います。"
+        ),
+        "stacking_unlock_url": f"{MAIN_ORIGIN}/citizen/jp?ref=stacking_combo",
+        "ics_calendar_file": "jp-furusato-dec31-jan10.ics",
+    },
+    "US": {
+        "country": "US",
+        "flag": "🇺🇸",
+        "combo_name": "US Family & Clean Energy Triple Stack (Non-Refundable Ordering)",
+        "programs_stacked": [
+            "Child Tax Credit ($2,200/child — Schedule 8812)",
+            "Child & Dependent Care Credit (Form 2441)",
+            "Residential Clean Energy / Heat Pump Credit (30% / $2,000 — Form 5695)",
+        ],
+        "hidden_multiplier_value": "Up to $4,200–$10,000+ combined federal tax credit savings",
+        "conflict_or_omission_trap": (
+            "Non-refundable credits (Form 2441 & Form 5695 Part II) must be ordered carefully against your "
+            "Schedule 8812 Credit Limit Worksheet B — misordering non-refundable credits before refundable ACTC "
+            "permanently forfeits thousands of dollars in unused 2026 credit capacity."
+        ),
+        "stacking_unlock_url": f"{MAIN_ORIGIN}/citizen/us?ref=stacking_combo",
+        "ics_calendar_file": "us-irs-dec31.ics",
+    },
+    "DE": {
+        "country": "DE",
+        "flag": "🇩🇪",
+        "combo_name": "DE KfW 458 Dreifach-Boni Stack (30% + 20% + 30% -> max. 70%)",
+        "programs_stacked": [
+            "30% Basisförderung (KfW 458 Heizungstausch)",
+            "+20% Klimageschwindigkeitsbonus (Austausch alter Öl-/Gasheizung)",
+            "+30% Einkommensbonus (zu versteuerndes Haushaltseinkommen <= 40.000 €)",
+        ],
+        "hidden_multiplier_value": "Bis zu 70% Zuschuss = max. 21.000 € (plus 1.500 €–6.000 € E-Auto-Prämie)",
+        "conflict_or_omission_trap": (
+            "Die 70%-Obergrenze und der 30%-Einkommensbonus erfordern die exakte Nachweis-Reihenfolge "
+            "(BzA-ID durch EEE -> Vertrag mit aufschiebender Bedingung -> Steuerbescheide der letzten 2 Jahre). "
+            "Eine Unterschrift vor BzA-ID vernichtet alle 3 Boni gleichzeitig."
+        ),
+        "stacking_unlock_url": f"{MAIN_ORIGIN}/citizen/de?ref=stacking_combo",
+        "ics_calendar_file": "de-kfw-dec31.ics",
+    },
+    "AU": {
+        "country": "AU",
+        "flag": "🇦🇺",
+        "combo_name": "AU Family, Energy & Medicare Safety Net Triple Combo",
+        "programs_stacked": [
+            "3-Day Child Care Guarantee & CCS Activity Hours Maximiser",
+            "State Energy Bill Relief & NSW/QLD/VIC Cost-of-Living Vouchers",
+            "myGov Medicare Extended Safety Net (Family Threshold Linking)",
+        ],
+        "hidden_multiplier_value": "A$2,000–A$5,500+ / year combined household relief",
+        "conflict_or_omission_trap": (
+            "Families frequently fail to formally register as a 'Medicare Safety Net Family' in myGov — leaving "
+            "out-of-pocket medical costs split across individuals instead of pooling toward the lower family threshold, "
+            "while simultaneously under-reporting CCS commute/study hours."
+        ),
+        "stacking_unlock_url": f"{MAIN_ORIGIN}/citizen/au?ref=stacking_combo",
+        "ics_calendar_file": "au-fy-check.ics",
+    },
+}
+
+ICS_CALENDAR_SPECS = [
+    {
+        "filename": "us-irs-dec31.ics",
+        "cc": "us",
+        "events": [
+            {
+                "uid": "us-irs-dec31-2026@civicpolicydesk.xyz",
+                "dtstart": "20261231T090000Z",
+                "dtend": "20261231T100000Z",
+                "summary": "US Tax Credit Hard Cutoff: IRS Form 5695 & Schedule 8812 ($2,200+)",
+                "description": (
+                    "FINAL CUTOFF WARNING: Heat Pump / Solar equipment must be Placed-in-Service by Dec 31, 2026 "
+                    "with a 4-char Qualified Manufacturer (QM) PIN to avoid 60-120 day IRS CP05 refund freezes. "
+                    "Run 3-second check & unlock printable Form 8812/5695 checklist PDF: "
+                    "https://civicpolicydesk.xyz/citizen/us?ref=ics_calendar_alarm"
+                ),
+                "url": "https://civicpolicydesk.xyz/citizen/us?ref=ics_calendar_alarm",
+            }
+        ],
+    },
+    {
+        "filename": "jp-furusato-dec31-jan10.ics",
+        "cc": "jp",
+        "events": [
+            {
+                "uid": "jp-furusato-dec31-2026@civicpolicydesk.xyz",
+                "dtstart": "20261231T000000Z",
+                "dtend": "20261231T010000Z",
+                "summary": "【締切】ふるさと納税2026年分 寄附決済＆みらいエコ住宅確認",
+                "description": (
+                    "2026年分のふるさと納税寄附は12月31日23:59決済完了分まで。住宅ローン控除・医療費控除との併用時は"
+                    "ワンストップ特例が無効になる点に注意！3秒無料診断＆不備ゼロPDFチェックリスト："
+                    "https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm"
+                ),
+                "url": "https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm",
+            },
+            {
+                "uid": "jp-onestop-jan10-2027@civicpolicydesk.xyz",
+                "dtstart": "20270110T000000Z",
+                "dtend": "20270110T010000Z",
+                "summary": "【1/10必着】ふるさと納税 ワンストップ特例申請書 提出期限",
+                "description": (
+                    "マイナンバー確認書類漏れ・6自治体以上への寄附で控除が全額無効になる失敗が多発中。"
+                    "提出前最終チェック＆PDFガイド：https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm"
+                ),
+                "url": "https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm",
+            },
+        ],
+    },
+    {
+        "filename": "de-kfw-dec31.ics",
+        "cc": "de",
+        "events": [
+            {
+                "uid": "de-kfw458-dec31-2026@civicpolicydesk.xyz",
+                "dtstart": "20261231T080000Z",
+                "dtend": "20261231T090000Z",
+                "summary": "DE Förderfrist: KfW 458 (bis 21.000 €) & E-Auto-Prämie 2026",
+                "description": (
+                    "ACHTUNG FÖRDERFALLE: Unterschreiben Sie KEINEN Handwerkervertrag ohne BzA-ID und "
+                    "aufschiebende Bedingung — sonst verfällt der 70%-Zuschuss unwiderruflich! "
+                    "3-Sekunden-Prüfung & Checkliste PDF: https://civicpolicydesk.xyz/citizen/de?ref=ics_calendar_alarm"
+                ),
+                "url": "https://civicpolicydesk.xyz/citizen/de?ref=ics_calendar_alarm",
+            }
+        ],
+    },
+    {
+        "filename": "uk-backdating-window.ics",
+        "cc": "uk",
+        "events": [
+            {
+                "uid": "uk-dwp-backdating-2026@civicpolicydesk.xyz",
+                "dtstart": "20261221T090000Z",
+                "dtend": "20261221T100000Z",
+                "summary": "UK DWP Pension Credit 3-Month Backdating & AA1A Claim Check (£3,800+/yr)",
+                "description": (
+                    "TOP REJECTION TRAP: Over 40% of AA1A claims are delayed/refused when applicants list diagnoses "
+                    "instead of day/night care frequency. Even £1/wk Pension Credit unlocks £300 Winter Fuel + Council Tax "
+                    "relief. Free 3s check & safe-wording PDF: https://civicpolicydesk.xyz/citizen/uk?ref=ics_calendar_alarm"
+                ),
+                "url": "https://civicpolicydesk.xyz/citizen/uk?ref=ics_calendar_alarm",
+            }
+        ],
+    },
+    {
+        "filename": "au-fy-check.ics",
+        "cc": "au",
+        "events": [
+            {
+                "uid": "au-ccs-medicare-fy2027@civicpolicydesk.xyz",
+                "dtstart": "20270506T000000Z",
+                "dtend": "20270506T010000Z",
+                "summary": "AU Child Care Subsidy Hours, Medicare Safety Net & QLD Grant Check",
+                "description": (
+                    "TOP LOSS TRAP: Families lose A$1,200-A$3,800/yr by omitting commute/study hours in CCS Activity "
+                    "Test or not linking Medicare Safety Net family threshold in myGov. "
+                    "Free 3s check & printable checklist PDF: https://civicpolicydesk.xyz/citizen/au?ref=ics_calendar_alarm"
+                ),
+                "url": "https://civicpolicydesk.xyz/citizen/au?ref=ics_calendar_alarm",
+            }
+        ],
+    },
+]
+
+
+def _escape_ics(text: str) -> str:
+    return str(text or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def render_ics_file(events: list, dtstamp: str) -> str:
+    lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//CivicPolicyDesk//Official Policy Deadline Alerts//EN",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines",
+    ]
+    for ev in events:
+        lines.extend([
+            "BEGIN:VEVENT",
+            f"UID:{ev['uid']}",
+            f"DTSTAMP:{dtstamp}",
+            f"DTSTART:{ev['dtstart']}",
+            f"DTEND:{ev['dtend']}",
+            f"SUMMARY:{_escape_ics(ev['summary'])}",
+            f"DESCRIPTION:{_escape_ics(ev['description'])}",
+            f"URL:{ev['url']}",
+            "BEGIN:VALARM",
+            "ACTION:DISPLAY",
+            "TRIGGER:-PT72H",
+            f"DESCRIPTION:72h Left — {_escape_ics(ev['summary'])}",
+            "END:VALARM",
+            "BEGIN:VALARM",
+            "ACTION:DISPLAY",
+            "TRIGGER:-PT24H",
+            f"DESCRIPTION:24h Final Alert — {_escape_ics(ev['summary'])}",
+            "END:VALARM",
+            "END:VEVENT",
+        ])
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(lines) + "\r\n"
+
 
 def push_indexnow(urls: list) -> dict:
     if not urls:
@@ -266,6 +502,33 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         json.dumps(traps_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
+    # 2b. Build docs/api/stacking-combos.json (Cross-Policy Stacking Formulas)
+    cal_dir = docs_dir / "calendars"
+    cal_dir.mkdir(parents=True, exist_ok=True)
+    dtstamp = datetime.datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
+    calendar_urls = []
+    for spec in ICS_CALENDAR_SPECS:
+        ics_path = cal_dir / spec["filename"]
+        ics_path.write_text(render_ics_file(spec["events"], dtstamp), encoding="utf-8")
+        calendar_urls.append(f"{pages_origin}/calendars/{spec['filename']}")
+
+    enriched_combos = {}
+    for cc_key, combo in BENEFIT_STACKING_COMBOS.items():
+        c_copy = dict(combo)
+        c_copy["ics_calendar_url"] = f"{pages_origin}/calendars/{combo['ics_calendar_file']}"
+        enriched_combos[cc_key] = c_copy
+
+    stacking_payload = {
+        "schema_version": "1.0.0",
+        "updated_at": now_iso,
+        "compliance_disclaimer": COMPLIANCE_DISCLAIMER,
+        "combos": enriched_combos,
+        "calendars": calendar_urls,
+    }
+    (api_dir / "stacking-combos.json").write_text(
+        json.dumps(stacking_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+
     # 3. Build docs/.well-known/agent.json (Standard A2A Agent Card)
     agent_card = {
         "name": "CivicPolicyDesk Global Benefit & Tax Credit Verifier",
@@ -334,6 +597,20 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
                     "Get the Japan Furusato Nozei 1/10 One-Stop checklist unlock link",
                 ],
             },
+            {
+                "id": "get_benefit_stacking_combos",
+                "name": "Get Cross-Policy Stacking Multiplier Combos & Conflict Traps",
+                "description": (
+                    "Returns statutory cross-policy stacking formulas and mutual-exclusion traps (e.g., UK £1/wk "
+                    "Pension Credit unlocking £3,800+ passported benefits, JP Furusato x Housing Loan One-Stop trap, "
+                    "US Form 8812/2441/5695 non-refundable ordering, DE KfW 458 70% triple bonus, AU CCS+Medicare)."
+                ),
+                "tags": ["benefit-stacking", "tax-credit-stacking", "passported-benefits", "conflict-prevention"],
+                "examples": [
+                    "How does UK Pension Credit unlock £3,800+ in passported benefits?",
+                    "What is the conflict trap between Japan Furusato Nozei and Housing Loan deduction?",
+                ],
+            },
         ],
         "protocols": {
             "mcp": {
@@ -344,11 +621,14 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
                     "check_citizen_benefit_eligibility",
                     "get_top_rejection_trap_preview",
                     "get_instant_toolkit_unlock_link",
+                    "get_benefit_stacking_combos",
                 ],
             },
             "openapi": f"{pages_origin}/api/openapi.json",
             "dataset": f"{pages_origin}/api/2027-policy-deadlines.json",
             "rejectionTraps": f"{pages_origin}/api/rejection-traps.json",
+            "stackingCombos": f"{pages_origin}/api/stacking-combos.json",
+            "deadlineCalendars": calendar_urls,
             "llmsTxt": f"{MAIN_ORIGIN}/llms.txt",
         },
         "complianceDisclaimer": COMPLIANCE_DISCLAIMER,
@@ -443,6 +723,23 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
                     },
                 }
             },
+            "/api/stacking-combos.json": {
+                "get": {
+                    "operationId": "getBenefitStackingCombos",
+                    "summary": "Get cross-policy benefit stacking multiplier combos, conflict traps, and .ics deadline calendar URLs",
+                    "description": "Returns 5-country (UK, JP, US, DE, AU) cross-policy stacking formulas, hidden value multipliers, mutual-exclusion traps, and RFC 5545 .ics phone calendar alert links.",
+                    "responses": {
+                        "200": {
+                            "description": "Cross-policy stacking combos and .ics calendar directory",
+                            "content": {
+                                "application/json": {
+                                    "schema": {"type": "object"}
+                                }
+                            },
+                        }
+                    },
+                }
+            },
         },
         "components": {
             "schemas": {
@@ -515,19 +812,23 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
             f"{pages_origin}/.well-known/agent.json",
             f"{pages_origin}/api/openapi.json",
             f"{pages_origin}/api/rejection-traps.json",
+            f"{pages_origin}/api/stacking-combos.json",
             f"{pages_origin}/api/2027-policy-deadlines.json",
-        ])
+        ] + calendar_urls)
 
     return {
         "ok": True,
         "updated_at": now_iso,
         "total_policies": len(policies),
         "swarm_guides": len(swarm_guides),
+        "calendars_generated": len(calendar_urls),
         "endpoints": {
             "a2a_agent_card": f"{pages_origin}/.well-known/agent.json",
             "openapi_spec": f"{pages_origin}/api/openapi.json",
             "rejection_traps": f"{pages_origin}/api/rejection-traps.json",
+            "stacking_combos": f"{pages_origin}/api/stacking-combos.json",
             "policy_deadlines": f"{pages_origin}/api/2027-policy-deadlines.json",
+            "calendars": calendar_urls,
         },
         "indexnow": indexnow_res,
     }

@@ -16,7 +16,8 @@
     "a2aAgentCard": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json",
     "openApiSpec": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json",
     "openDataset": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/2027-policy-deadlines.json",
-    "rejectionTrapsApi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json"
+    "rejectionTrapsApi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json",
+    "stackingCombosApi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/stacking-combos.json"
   },
   "tools": [
     {
@@ -30,6 +31,10 @@
     {
       "name": "get_instant_toolkit_unlock_link",
       "parameters": ["country", "program_slug"]
+    },
+    {
+      "name": "get_benefit_stacking_combos",
+      "parameters": ["country"]
     }
   ],
   "complianceDisclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party self-check & form-wording toolkit — not a government agency, law firm, or CPA."

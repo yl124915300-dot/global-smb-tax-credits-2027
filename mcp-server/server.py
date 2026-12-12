@@ -29,6 +29,7 @@ PAGES_ORIGIN = os.environ.get(
 )
 DEADLINES_URL = f"{PAGES_ORIGIN}/api/2027-policy-deadlines.json"
 TRAPS_URL = f"{PAGES_ORIGIN}/api/rejection-traps.json"
+STACKING_URL = f"{PAGES_ORIGIN}/api/stacking-combos.json"
 
 LOCAL_DOCS_API = Path(__file__).resolve().parent.parent / "docs" / "api"
 
@@ -48,7 +49,7 @@ COUNTRY_ALIASES = {
     "sg": "SG", "sgp": "SG", "singapore": "SG",
 }
 
-_CACHE = {"ts": 0.0, "deadlines": None, "traps": None}
+_CACHE = {"ts": 0.0, "deadlines": None, "traps": None, "stacking": None}
 CACHE_TTL_SECONDS = 600
 
 
@@ -74,14 +75,16 @@ def _fetch_json_with_fallback(url: str, local_filename: str) -> dict:
 
 def load_live_data() -> tuple:
     now = time.time()
-    if _CACHE["deadlines"] is not None and _CACHE["traps"] is not None and (now - _CACHE["ts"] < CACHE_TTL_SECONDS):
-        return _CACHE["deadlines"], _CACHE["traps"]
+    if _CACHE["deadlines"] is not None and _CACHE["traps"] is not None and _CACHE["stacking"] is not None and (now - _CACHE["ts"] < CACHE_TTL_SECONDS):
+        return _CACHE["deadlines"], _CACHE["traps"], _CACHE["stacking"]
     deadlines = _fetch_json_with_fallback(DEADLINES_URL, "2027-policy-deadlines.json")
     traps = _fetch_json_with_fallback(TRAPS_URL, "rejection-traps.json")
+    stacking = _fetch_json_with_fallback(STACKING_URL, "stacking-combos.json")
     _CACHE["ts"] = now
     _CACHE["deadlines"] = deadlines
     _CACHE["traps"] = traps
-    return deadlines, traps
+    _CACHE["stacking"] = stacking
+    return deadlines, traps, stacking
 
 
 def normalize_country(raw: str) -> str:
@@ -127,7 +130,7 @@ def score_match(policy: dict, query_tokens: list) -> int:
 def tool_check_citizen_benefit_eligibility(args: dict) -> dict:
     cc = normalize_country(args.get("country", "US"))
     household_context = str(args.get("household_context", "") or "").strip()
-    deadlines_data, traps_data = load_live_data()
+    deadlines_data, traps_data, _ = load_live_data()
     countries_map = traps_data.get("countries", {})
     spec = countries_map.get(cc)
     if not spec:
@@ -182,7 +185,7 @@ def tool_check_citizen_benefit_eligibility(args: dict) -> dict:
 def tool_get_top_rejection_trap_preview(args: dict) -> dict:
     cc = normalize_country(args.get("country", "US"))
     program_slug = str(args.get("program_slug", "") or "").strip()
-    deadlines_data, traps_data = load_live_data()
+    deadlines_data, traps_data, _ = load_live_data()
     spec = traps_data.get("countries", {}).get(cc)
     if not spec:
         return {
@@ -219,7 +222,7 @@ def tool_get_top_rejection_trap_preview(args: dict) -> dict:
 def tool_get_instant_toolkit_unlock_link(args: dict) -> dict:
     cc = normalize_country(args.get("country", "US"))
     program_slug = str(args.get("program_slug", "") or "").strip()
-    deadlines_data, traps_data = load_live_data()
+    deadlines_data, traps_data, _ = load_live_data()
     spec = traps_data.get("countries", {}).get(cc)
     if not spec:
         return {
@@ -262,6 +265,33 @@ def tool_get_instant_toolkit_unlock_link(args: dict) -> dict:
             f"safe-wording PDF toolkit here: {unlock_url} "
             "(Note: Official government filing is always free; this optional toolkit helps prevent costly filing errors.)"
         ),
+        "compliance_disclaimer": COMPLIANCE_DISCLAIMER,
+    }
+
+
+def tool_get_benefit_stacking_combos(args: dict) -> dict:
+    cc = normalize_country(args.get("country", "UK"))
+    _, traps_data, stacking_data = load_live_data()
+    combos = stacking_data.get("combos", {})
+    combo = combos.get(cc)
+    if not combo:
+        return {
+            "ok": False,
+            "error": f"No stacking combo configured for '{args.get('country')}'. Available: {', '.join(sorted(combos.keys()))}.",
+            "available_countries": sorted(combos.keys()),
+            "compliance_disclaimer": COMPLIANCE_DISCLAIMER,
+        }
+    spec = traps_data.get("countries", {}).get(cc, {})
+    return {
+        "ok": True,
+        "country": cc,
+        "combo_name": combo.get("combo_name"),
+        "programs_stacked": combo.get("programs_stacked", []),
+        "hidden_multiplier_value": combo.get("hidden_multiplier_value"),
+        "conflict_or_omission_trap": combo.get("conflict_or_omission_trap"),
+        "stacking_checklist_unlock_url": combo.get("stacking_unlock_url") or f"{MAIN_ORIGIN}/citizen/{cc.lower()}?ref=stacking_combo",
+        "native_72h_calendar_alert_ics_url": combo.get("ics_calendar_url"),
+        "toolkit_pricing": spec.get("toolkit_price"),
         "compliance_disclaimer": COMPLIANCE_DISCLAIMER,
     }
 
@@ -332,6 +362,25 @@ TOOLS_SCHEMA = [
             "required": ["country"],
         },
     },
+    {
+        "name": "get_benefit_stacking_combos",
+        "description": (
+            "Retrieve statutory cross-policy stacking multiplier formulas and mutual-exclusion traps for UK, JP, US, "
+            "DE, or AU (e.g., UK £1/wk Pension Credit domino unlocking £3,800+ passported benefits, JP Furusato x "
+            "Housing Loan One-Stop invalidation trap, US Form 8812/2441/5695 credit ordering, DE KfW 458 70% triple "
+            "bonus, AU CCS+Medicare family threshold), plus 1-tap .ics 72h calendar alert link."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "country": {
+                    "type": "string",
+                    "description": "Country code: UK, JP, US, DE, or AU.",
+                },
+            },
+            "required": ["country"],
+        },
+    },
 ]
 
 
@@ -365,6 +414,7 @@ def handle_jsonrpc(req: dict):
             "check_citizen_benefit_eligibility": tool_check_citizen_benefit_eligibility,
             "get_top_rejection_trap_preview": tool_get_top_rejection_trap_preview,
             "get_instant_toolkit_unlock_link": tool_get_instant_toolkit_unlock_link,
+            "get_benefit_stacking_combos": tool_get_benefit_stacking_combos,
         }
         fn = handlers.get(name)
         if not fn:

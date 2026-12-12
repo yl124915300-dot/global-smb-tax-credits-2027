@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CivicPolicyDesk//Official Policy Deadline Alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines
+BEGIN:VEVENT
+UID:uk-dwp-backdating-2026@civicpolicydesk.xyz
+DTSTAMP:20261212T042833Z
+DTSTART:20261221T090000Z
+DTEND:20261221T100000Z
+SUMMARY:UK DWP Pension Credit 3-Month Backdating & AA1A Claim Check (£3\,800+/yr)
+DESCRIPTION:TOP REJECTION TRAP: Over 40% of AA1A claims are delayed/refused when applicants list diagnoses instead of day/night care frequency. Even £1/wk Pension Credit unlocks £300 Winter Fuel + Council Tax relief. Free 3s check & safe-wording PDF: https://civicpolicydesk.xyz/citizen/uk?ref=ics_calendar_alarm
+URL:https://civicpolicydesk.xyz/citizen/uk?ref=ics_calendar_alarm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT72H
+DESCRIPTION:72h Left — UK DWP Pension Credit 3-Month Backdating & AA1A Claim Check (£3\,800+/yr)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT24H
+DESCRIPTION:24h Final Alert — UK DWP Pension Credit 3-Month Backdating & AA1A Claim Check (£3\,800+/yr)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

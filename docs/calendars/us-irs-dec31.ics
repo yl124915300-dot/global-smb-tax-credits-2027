@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CivicPolicyDesk//Official Policy Deadline Alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines
+BEGIN:VEVENT
+UID:us-irs-dec31-2026@civicpolicydesk.xyz
+DTSTAMP:20261212T042833Z
+DTSTART:20261231T090000Z
+DTEND:20261231T100000Z
+SUMMARY:US Tax Credit Hard Cutoff: IRS Form 5695 & Schedule 8812 ($2\,200+)
+DESCRIPTION:FINAL CUTOFF WARNING: Heat Pump / Solar equipment must be Placed-in-Service by Dec 31\, 2026 with a 4-char Qualified Manufacturer (QM) PIN to avoid 60-120 day IRS CP05 refund freezes. Run 3-second check & unlock printable Form 8812/5695 checklist PDF: https://civicpolicydesk.xyz/citizen/us?ref=ics_calendar_alarm
+URL:https://civicpolicydesk.xyz/citizen/us?ref=ics_calendar_alarm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT72H
+DESCRIPTION:72h Left — US Tax Credit Hard Cutoff: IRS Form 5695 & Schedule 8812 ($2\,200+)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT24H
+DESCRIPTION:24h Final Alert — US Tax Credit Hard Cutoff: IRS Form 5695 & Schedule 8812 ($2\,200+)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -30,7 +30,7 @@ const ALIASES = {
   sg: "SG", sgp: "SG", singapore: "SG",
 };
 
-let cache = { ts: 0, deadlines: null, traps: null };
+let cache = { ts: 0, deadlines: null, traps: null, stacking: null };
 
 async function fetchJsonWithFallback(url, localFile) {
   try {
@@ -52,12 +52,13 @@ async function fetchJsonWithFallback(url, localFile) {
 
 async function loadData() {
   const now = Date.now();
-  if (cache.deadlines && cache.traps && now - cache.ts < 600000) return cache;
-  const [deadlines, traps] = await Promise.all([
+  if (cache.deadlines && cache.traps && cache.stacking && now - cache.ts < 600000) return cache;
+  const [deadlines, traps, stacking] = await Promise.all([
     fetchJsonWithFallback(`${PAGES_ORIGIN}/api/2027-policy-deadlines.json`, "2027-policy-deadlines.json"),
     fetchJsonWithFallback(`${PAGES_ORIGIN}/api/rejection-traps.json`, "rejection-traps.json"),
+    fetchJsonWithFallback(`${PAGES_ORIGIN}/api/stacking-combos.json`, "stacking-combos.json"),
   ]);
-  cache = { ts: now, deadlines, traps };
+  cache = { ts: now, deadlines, traps, stacking };
   return cache;
 }
 
@@ -120,10 +121,21 @@ const TOOLS = [
       required: ["country"],
     },
   },
+  {
+    name: "get_benefit_stacking_combos",
+    description: "Retrieve statutory cross-policy stacking multiplier formulas, mutual-exclusion conflict traps, and 1-tap .ics 72h calendar alert links for UK, JP, US, DE, or AU.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        country: { type: "string", description: "Country code: UK, JP, US, DE, or AU." },
+      },
+      required: ["country"],
+    },
+  },
 ];
 
 async function runTool(name, args = {}) {
-  const { deadlines, traps } = await loadData();
+  const { deadlines, traps, stacking } = await loadData();
   const cc = normCountry(args.country);
   const spec = (traps.countries || {})[cc];
   if (!spec) {
@@ -204,6 +216,24 @@ async function runTool(name, args = {}) {
       included_deliverables: spec.toolkit_deliverables,
       hard_deadline: spec.hard_deadline,
       days_remaining_countdown: daysRemaining(spec.hard_deadline),
+      compliance_disclaimer: COMPLIANCE_DISCLAIMER,
+    };
+  }
+  if (name === "get_benefit_stacking_combos") {
+    const combo = (stacking.combos || {})[cc];
+    if (!combo) {
+      return { ok: false, error: `No stacking combo configured for '${args.country}'. Available: UK, JP, US, DE, AU.`, compliance_disclaimer: COMPLIANCE_DISCLAIMER };
+    }
+    return {
+      ok: true,
+      country: cc,
+      combo_name: combo.combo_name,
+      programs_stacked: combo.programs_stacked,
+      hidden_multiplier_value: combo.hidden_multiplier_value,
+      conflict_or_omission_trap: combo.conflict_or_omission_trap,
+      stacking_checklist_unlock_url: combo.stacking_unlock_url || `${MAIN_ORIGIN}/citizen/${cc.toLowerCase()}?ref=stacking_combo`,
+      native_72h_calendar_alert_ics_url: combo.ics_calendar_url,
+      toolkit_pricing: spec.toolkit_price,
       compliance_disclaimer: COMPLIANCE_DISCLAIMER,
     };
   }

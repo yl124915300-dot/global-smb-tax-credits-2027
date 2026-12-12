@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CivicPolicyDesk//Official Policy Deadline Alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines
+BEGIN:VEVENT
+UID:de-kfw458-dec31-2026@civicpolicydesk.xyz
+DTSTAMP:20261212T042833Z
+DTSTART:20261231T080000Z
+DTEND:20261231T090000Z
+SUMMARY:DE Förderfrist: KfW 458 (bis 21.000 €) & E-Auto-Prämie 2026
+DESCRIPTION:ACHTUNG FÖRDERFALLE: Unterschreiben Sie KEINEN Handwerkervertrag ohne BzA-ID und aufschiebende Bedingung — sonst verfällt der 70%-Zuschuss unwiderruflich! 3-Sekunden-Prüfung & Checkliste PDF: https://civicpolicydesk.xyz/citizen/de?ref=ics_calendar_alarm
+URL:https://civicpolicydesk.xyz/citizen/de?ref=ics_calendar_alarm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT72H
+DESCRIPTION:72h Left — DE Förderfrist: KfW 458 (bis 21.000 €) & E-Auto-Prämie 2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT24H
+DESCRIPTION:24h Final Alert — DE Förderfrist: KfW 458 (bis 21.000 €) & E-Auto-Prämie 2026
+END:VALARM
+END:VEVENT
+END:VCALENDAR

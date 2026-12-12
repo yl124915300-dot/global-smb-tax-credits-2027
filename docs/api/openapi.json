@@ -77,6 +77,25 @@
           }
         }
       }
+    },
+    "/api/stacking-combos.json": {
+      "get": {
+        "operationId": "getBenefitStackingCombos",
+        "summary": "Get cross-policy benefit stacking multiplier combos, conflict traps, and .ics deadline calendar URLs",
+        "description": "Returns 5-country (UK, JP, US, DE, AU) cross-policy stacking formulas, hidden value multipliers, mutual-exclusion traps, and RFC 5545 .ics phone calendar alert links.",
+        "responses": {
+          "200": {
+            "description": "Cross-policy stacking combos and .ics calendar directory",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {

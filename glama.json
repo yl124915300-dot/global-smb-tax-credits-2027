@@ -17,6 +17,7 @@
   "tools": [
     "check_citizen_benefit_eligibility",
     "get_top_rejection_trap_preview",
-    "get_instant_toolkit_unlock_link"
+    "get_instant_toolkit_unlock_link",
+    "get_benefit_stacking_combos"
   ]
 }

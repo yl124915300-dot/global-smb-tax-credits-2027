@@ -329,7 +329,12 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         '}',
         "```",
         "",
-        "Exposed MCP tools: `check_citizen_benefit_eligibility(country, household_context)` · `get_top_rejection_trap_preview(country, program_slug)` · `get_instant_toolkit_unlock_link(country, program_slug)`.",
+        "Exposed MCP tools: `check_citizen_benefit_eligibility(country, household_context)` · `get_top_rejection_trap_preview(country, program_slug)` · `get_instant_toolkit_unlock_link(country, program_slug)` · `get_benefit_stacking_combos(country)`.",
+        "",
+        "## 📅 Zero-Spam 72h Native Phone Calendar Deadline Alerts (`.ics` — 1-Tap)",
+        "",
+        "Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, Android, or Outlook Calendar — zero email signup:",
+        f"- 🇺🇸 [US IRS Dec 31 Cutoff (`us-irs-dec31.ics`)]({pages_origin}/calendars/us-irs-dec31.ics) · 🇯🇵 [JP Furusato 12/31 & 1/10 (`jp-furusato-dec31-jan10.ics`)]({pages_origin}/calendars/jp-furusato-dec31-jan10.ics) · 🇩🇪 [DE KfW 458 Dec 31 (`de-kfw-dec31.ics`)]({pages_origin}/calendars/de-kfw-dec31.ics) · 🇬🇧 [UK DWP Backdating (`uk-backdating-window.ics`)]({pages_origin}/calendars/uk-backdating-window.ics) · 🇦🇺 [AU CCS & Medicare (`au-fy-check.ics`)]({pages_origin}/calendars/au-fy-check.ics)",
         "",
         "## 🏆 Featured 2026–2027 B2B SMB Grant & Tax Credit Self-Drafting Workbenches (5 Countries)",
         "",
@@ -431,14 +436,41 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     </table>
   </div>
 """
+    stacking_cards_data = [
+        ("uk", "🇬🇧 UK Passported Benefits Domino", "£1/wk Pension Credit → £3,800+/yr (Winter Fuel £300 + Council Tax + TV Licence 75+ + NHS)", "uk-backdating-window.ics"),
+        ("jp", "🇯🇵 JP 年末 3 大控除・補助金 防衝突コンボ", "ふるさと納税(12/31・1/10) × 住宅ローン控除 × みらいエコ住宅2026（確定申告切替の罠を回避）", "jp-furusato-dec31-jan10.ics"),
+        ("us", "🇺🇸 US Family & Clean Energy Triple Stack", "Schedule 8812 ($2,200) + Form 2441 + Form 5695 (30%) — Non-Refundable Credit Ordering Trap", "us-irs-dec31.ics"),
+        ("de", "🇩🇪 DE KfW 458 Dreifach-Boni Stack", "30% Basis + 20% Klima-Tempo + 30% Einkommensbonus = max. 70% (21.000 €) mit BzA-ID-Reihenfolge", "de-kfw-dec31.ics"),
+        ("au", "🇦🇺 AU Family, Energy & Medicare Combo", "3-Day CCS Activity Hours + State Energy Rebates + myGov Medicare Extended Safety Net Linking", "au-fy-check.ics"),
+    ]
+    stacking_rows = "".join([
+        f"<tr><td><strong>{html.escape(title)}</strong><br><small style='color:#cbd5e1'>{html.escape(desc)}</small></td>"
+        f"<td><a class='cta' style='padding:7px 11px;font-size:12px' href='{MAIN_ORIGIN}/citizen/{cc}?ref=stacking_combo' rel='dofollow'>Unlock Stacking PDF →</a></td>"
+        f"<td><a class='pill' style='font-size:11.5px;white-space:nowrap' href='./calendars/{ics}' download>📅 72h Calendar (.ics)</a></td></tr>"
+        for cc, title, desc, ics in stacking_cards_data
+    ])
+    stacking_html = f"""
+  <div class="hero" style="border-color:#38bdf8">
+    <span style="color:#38bdf8;font-weight:800;font-size:12px">⚡ CROSS-POLICY STACKING MULTIPLIER &amp; 1-TAP PHONE CALENDAR ALERTS (ZERO SPAM)</span>
+    <h2 style="margin:6px 0 10px;font-size:19px">Don't Leave Hidden Stacked Benefits Behind — Prevent Mutual-Exclusion Traps</h2>
+    <table>
+      <thead><tr><th>Country Stacking Formula &amp; Conflict Prevention</th><th>Printable PDF Checklist</th><th>Phone Calendar Alert</th></tr></thead>
+      <tbody>{stacking_rows}</tbody>
+    </table>
+  </div>
+"""
     index_body = f"""
   <div class="hero">
     <span style="color:#34d399;font-weight:800;font-size:12px">OPEN POLICY DEADLINES MATRIX · UPDATED {today_str}</span>
     <h1>2026–2027 Global SMB Tax Credits, Business Grants &amp; Household Relief</h1>
     <p style="color:#cbd5e1">Tracking <strong>{len(policies)}</strong> statutory deadlines across US, UK, SG, CA, AU, JP &amp; DE. Use our zero-login 3-second calculators to estimate caps and download printable self-filing checklists.</p>
     {nav_html}
-    <div style="margin-top:14px"><a class="cta" href="{MAIN_ORIGIN}/?ref=gh_authority" rel="dofollow">⚡ Launch Free 3-Second Policy Calculator Hub →</a></div>
+    <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="cta" href="{MAIN_ORIGIN}/?ref=gh_authority" rel="dofollow">⚡ Launch Free 3-Second Policy Calculator Hub →</a>
+      <a class="pill" style="padding:12px 16px" href="./calendars/us-irs-dec31.ics" download>📅 Add Official 72h Deadline Alert to Phone Calendar (.ics — Zero Spam, 1-Tap)</a>
+    </div>
   </div>
+  {stacking_html}
   {smb_spotlight_html}
   {make_table(policies)}
 """
@@ -467,6 +499,8 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
             "license": "https://creativecommons.org/licenses/by/4.0/",
             "creator": {"@type": "Organization", "name": "CivicPolicyDesk", "url": MAIN_ORIGIN},
         }
+        cal_map = {"us": "us-irs-dec31.ics", "uk": "uk-backdating-window.ics", "au": "au-fy-check.ics", "de": "de-kfw-dec31.ics", "jp": "jp-furusato-dec31-jan10.ics"}
+        cal_btn = f'<a class="pill" style="padding:12px 16px" href="./calendars/{cal_map[cc]}" download>📅 Add 72h Deadline Alert (.ics — 1-Tap)</a>' if cc in cal_map else ""
         cc_body = f"""
   <div class="hero">
     <span style="color:#34d399;font-weight:800;font-size:12px">{meta['flag']} {meta['name'].upper()} · DEADLINE WINDOW: {meta['deadline']}</span>
@@ -474,7 +508,8 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     {nav_html}
     <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
       <a class="cta" href="{meta['calc_url']}" rel="dofollow">⚡ Open Free {cc.upper()} 3-Second Calculator →</a>
-      <a class="pill" style="padding:12px 16px" href="{meta['smb_url']}" rel="dofollow">🏢 SMB Grant &amp; Tax Workbench →</a>
+      <a class="pill" style="padding:12px 16px" href="{MAIN_ORIGIN}/citizen/{cc if cc in cal_map else 'us'}?ref=stacking_combo" rel="dofollow">⚡ Stacking Combo PDF →</a>
+      {cal_btn}
     </div>
   </div>
   {make_table(cc_items)}

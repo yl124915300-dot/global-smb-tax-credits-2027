@@ -7,7 +7,7 @@
     "url": "https://civicpolicydesk.xyz"
   },
   "version": "1.0.0",
-  "updatedAt": "2026-12-12T03:49:53Z",
+  "updatedAt": "2026-12-12T04:28:33Z",
   "documentationUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/",
   "capabilities": {
     "streaming": false,
@@ -80,6 +80,21 @@
         "Get the instant 3-second calculator and printable PDF checklist link for AU Child Care Subsidy",
         "Get the Japan Furusato Nozei 1/10 One-Stop checklist unlock link"
       ]
+    },
+    {
+      "id": "get_benefit_stacking_combos",
+      "name": "Get Cross-Policy Stacking Multiplier Combos & Conflict Traps",
+      "description": "Returns statutory cross-policy stacking formulas and mutual-exclusion traps (e.g., UK £1/wk Pension Credit unlocking £3,800+ passported benefits, JP Furusato x Housing Loan One-Stop trap, US Form 8812/2441/5695 non-refundable ordering, DE KfW 458 70% triple bonus, AU CCS+Medicare).",
+      "tags": [
+        "benefit-stacking",
+        "tax-credit-stacking",
+        "passported-benefits",
+        "conflict-prevention"
+      ],
+      "examples": [
+        "How does UK Pension Credit unlock £3,800+ in passported benefits?",
+        "What is the conflict trap between Japan Furusato Nozei and Housing Loan deduction?"
+      ]
     }
   ],
   "protocols": {
@@ -92,12 +107,21 @@
       "tools": [
         "check_citizen_benefit_eligibility",
         "get_top_rejection_trap_preview",
-        "get_instant_toolkit_unlock_link"
+        "get_instant_toolkit_unlock_link",
+        "get_benefit_stacking_combos"
       ]
     },
     "openapi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json",
     "dataset": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/2027-policy-deadlines.json",
     "rejectionTraps": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json",
+    "stackingCombos": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/stacking-combos.json",
+    "deadlineCalendars": [
+      "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/us-irs-dec31.ics",
+      "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/jp-furusato-dec31-jan10.ics",
+      "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/de-kfw-dec31.ics",
+      "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/uk-backdating-window.ics",
+      "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/au-fy-check.ics"
+    ],
     "llmsTxt": "https://civicpolicydesk.xyz/llms.txt"
   },
   "complianceDisclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent."

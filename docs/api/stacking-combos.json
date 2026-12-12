@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-12T04:28:33Z",
+  "compliance_disclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
+  "combos": {
+    "UK": {
+      "country": "UK",
+      "flag": "🇬🇧",
+      "combo_name": "UK Passported Benefits Domino (£1/wk -> £3,800+/yr)",
+      "programs_stacked": [
+        "DWP Pension Credit (Form PC1 — even £1/wk award)",
+        "£300 Winter Fuel Payment",
+        "100% Council Tax Reduction",
+        "Free TV Licence (Age 75+) & Free NHS Dental/Optical"
+      ],
+      "hidden_multiplier_value": "£3,800+ / year in automatic passported entitlements",
+      "conflict_or_omission_trap": "Over 800,000 eligible UK pensioners skip Form PC1 because they assume a £2/wk award isn't worth it — or forget to tick the linked Housing Benefit / Council Tax Reduction box and attach the 3-month backdating note.",
+      "stacking_unlock_url": "https://civicpolicydesk.xyz/citizen/uk?ref=stacking_combo",
+      "ics_calendar_file": "uk-backdating-window.ics",
+      "ics_calendar_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/uk-backdating-window.ics"
+    },
+    "JP": {
+      "country": "JP",
+      "flag": "🇯🇵",
+      "combo_name": "JP 年末 3 大控除・補助金 防衝突コンボ",
+      "programs_stacked": [
+        "ふるさと納税（12/31寄附・1/10ワンストップ特例必着）",
+        "住宅ローン控除（初年度確定申告 / 2年目以降年末調整）",
+        "みらいエコ住宅2026（最大125万円）・東京ゼロエミ住宅（最大240万円）"
+      ],
+      "hidden_multiplier_value": "最大 125万〜240万円補助金 ＋ ふるさと納税実質自己負担2,000円",
+      "conflict_or_omission_trap": "住宅ローン控除の初年度や医療費控除で確定申告を行うと、既に提出済みの『1/10 ワンストップ特例』が全件自動無効化されます。確定申告書へ全自治体分の寄附金を再転記しないと控除を丸ごと失います。",
+      "stacking_unlock_url": "https://civicpolicydesk.xyz/citizen/jp?ref=stacking_combo",
+      "ics_calendar_file": "jp-furusato-dec31-jan10.ics",
+      "ics_calendar_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/jp-furusato-dec31-jan10.ics"
+    },
+    "US": {
+      "country": "US",
+      "flag": "🇺🇸",
+      "combo_name": "US Family & Clean Energy Triple Stack (Non-Refundable Ordering)",
+      "programs_stacked": [
+        "Child Tax Credit ($2,200/child — Schedule 8812)",
+        "Child & Dependent Care Credit (Form 2441)",
+        "Residential Clean Energy / Heat Pump Credit (30% / $2,000 — Form 5695)"
+      ],
+      "hidden_multiplier_value": "Up to $4,200–$10,000+ combined federal tax credit savings",
+      "conflict_or_omission_trap": "Non-refundable credits (Form 2441 & Form 5695 Part II) must be ordered carefully against your Schedule 8812 Credit Limit Worksheet B — misordering non-refundable credits before refundable ACTC permanently forfeits thousands of dollars in unused 2026 credit capacity.",
+      "stacking_unlock_url": "https://civicpolicydesk.xyz/citizen/us?ref=stacking_combo",
+      "ics_calendar_file": "us-irs-dec31.ics",
+      "ics_calendar_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/us-irs-dec31.ics"
+    },
+    "DE": {
+      "country": "DE",
+      "flag": "🇩🇪",
+      "combo_name": "DE KfW 458 Dreifach-Boni Stack (30% + 20% + 30% -> max. 70%)",
+      "programs_stacked": [
+        "30% Basisförderung (KfW 458 Heizungstausch)",
+        "+20% Klimageschwindigkeitsbonus (Austausch alter Öl-/Gasheizung)",
+        "+30% Einkommensbonus (zu versteuerndes Haushaltseinkommen <= 40.000 €)"
+      ],
+      "hidden_multiplier_value": "Bis zu 70% Zuschuss = max. 21.000 € (plus 1.500 €–6.000 € E-Auto-Prämie)",
+      "conflict_or_omission_trap": "Die 70%-Obergrenze und der 30%-Einkommensbonus erfordern die exakte Nachweis-Reihenfolge (BzA-ID durch EEE -> Vertrag mit aufschiebender Bedingung -> Steuerbescheide der letzten 2 Jahre). Eine Unterschrift vor BzA-ID vernichtet alle 3 Boni gleichzeitig.",
+      "stacking_unlock_url": "https://civicpolicydesk.xyz/citizen/de?ref=stacking_combo",
+      "ics_calendar_file": "de-kfw-dec31.ics",
+      "ics_calendar_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/de-kfw-dec31.ics"
+    },
+    "AU": {
+      "country": "AU",
+      "flag": "🇦🇺",
+      "combo_name": "AU Family, Energy & Medicare Safety Net Triple Combo",
+      "programs_stacked": [
+        "3-Day Child Care Guarantee & CCS Activity Hours Maximiser",
+        "State Energy Bill Relief & NSW/QLD/VIC Cost-of-Living Vouchers",
+        "myGov Medicare Extended Safety Net (Family Threshold Linking)"
+      ],
+      "hidden_multiplier_value": "A$2,000–A$5,500+ / year combined household relief",
+      "conflict_or_omission_trap": "Families frequently fail to formally register as a 'Medicare Safety Net Family' in myGov — leaving out-of-pocket medical costs split across individuals instead of pooling toward the lower family threshold, while simultaneously under-reporting CCS commute/study hours.",
+      "stacking_unlock_url": "https://civicpolicydesk.xyz/citizen/au?ref=stacking_combo",
+      "ics_calendar_file": "au-fy-check.ics",
+      "ics_calendar_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/au-fy-check.ics"
+    }
+  },
+  "calendars": [
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/us-irs-dec31.ics",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/jp-furusato-dec31-jan10.ics",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/de-kfw-dec31.ics",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/uk-backdating-window.ics",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/au-fy-check.ics"
+  ]
+}

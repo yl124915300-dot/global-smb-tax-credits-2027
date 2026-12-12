@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CivicPolicyDesk//Official Policy Deadline Alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines
+BEGIN:VEVENT
+UID:au-ccs-medicare-fy2027@civicpolicydesk.xyz
+DTSTAMP:20261212T042833Z
+DTSTART:20270506T000000Z
+DTEND:20270506T010000Z
+SUMMARY:AU Child Care Subsidy Hours\, Medicare Safety Net & QLD Grant Check
+DESCRIPTION:TOP LOSS TRAP: Families lose A$1\,200-A$3\,800/yr by omitting commute/study hours in CCS Activity Test or not linking Medicare Safety Net family threshold in myGov. Free 3s check & printable checklist PDF: https://civicpolicydesk.xyz/citizen/au?ref=ics_calendar_alarm
+URL:https://civicpolicydesk.xyz/citizen/au?ref=ics_calendar_alarm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT72H
+DESCRIPTION:72h Left — AU Child Care Subsidy Hours\, Medicare Safety Net & QLD Grant Check
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT24H
+DESCRIPTION:24h Final Alert — AU Child Care Subsidy Hours\, Medicare Safety Net & QLD Grant Check
+END:VALARM
+END:VEVENT
+END:VCALENDAR

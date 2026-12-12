@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CivicPolicyDesk//Official Policy Deadline Alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines
+BEGIN:VEVENT
+UID:jp-furusato-dec31-2026@civicpolicydesk.xyz
+DTSTAMP:20261212T042833Z
+DTSTART:20261231T000000Z
+DTEND:20261231T010000Z
+SUMMARY:【締切】ふるさと納税2026年分 寄附決済＆みらいエコ住宅確認
+DESCRIPTION:2026年分のふるさと納税寄附は12月31日23:59決済完了分まで。住宅ローン控除・医療費控除との併用時はワンストップ特例が無効になる点に注意！3秒無料診断＆不備ゼロPDFチェックリスト：https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm
+URL:https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT72H
+DESCRIPTION:72h Left — 【締切】ふるさと納税2026年分 寄附決済＆みらいエコ住宅確認
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT24H
+DESCRIPTION:24h Final Alert — 【締切】ふるさと納税2026年分 寄附決済＆みらいエコ住宅確認
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-onestop-jan10-2027@civicpolicydesk.xyz
+DTSTAMP:20261212T042833Z
+DTSTART:20270110T000000Z
+DTEND:20270110T010000Z
+SUMMARY:【1/10必着】ふるさと納税 ワンストップ特例申請書 提出期限
+DESCRIPTION:マイナンバー確認書類漏れ・6自治体以上への寄附で控除が全額無効になる失敗が多発中。提出前最終チェック＆PDFガイド：https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm
+URL:https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT72H
+DESCRIPTION:72h Left — 【1/10必着】ふるさと納税 ワンストップ特例申請書 提出期限
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT24H
+DESCRIPTION:24h Final Alert — 【1/10必着】ふるさと納税 ワンストップ特例申請書 提出期限
+END:VALARM
+END:VEVENT
+END:VCALENDAR
