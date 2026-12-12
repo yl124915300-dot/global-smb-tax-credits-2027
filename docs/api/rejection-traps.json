@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-12T03:46:48Z",
+  "source_hub": "https://civicpolicydesk.xyz/?ref=agent_mcp",
+  "total_tracked_policies": 127,
+  "swarm_verified_guides_count": 3,
+  "compliance_disclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
+  "countries": {
+    "US": {
+      "country": "US",
+      "country_name": "United States",
+      "currency": "USD",
+      "agency": "IRS / US Treasury",
+      "official_forms": [
+        "IRS Form 8812 (Child Tax Credit)",
+        "IRS Form 5695 (Energy Efficient Home Improvement)",
+        "IRS Form 4562 (Section 179)"
+      ],
+      "max_benefit_cap": "$2,200/child CTC + up to $2,000 Heat Pump / 30% Solar Credit; up to $2.56M SMB Section 179",
+      "hard_deadline": "2026-12-31",
+      "deadline_label": "December 31, 2026 (Placed-in-Service & Tax Year Cutoff)",
+      "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=agent_mcp",
+      "smb_workbench_url": "https://civicpolicydesk.xyz/p/us-irs-sec179-2026/us179dec2026?ref=agent_mcp",
+      "toolkit_price": "$12 (Citizen Checklist PDF) / $39 (SMB Section 179 Kit)",
+      "top_rejection_trap": "Omitting the 4-character IRS Qualified Manufacturer (QM) PIN code or 'Placed in Service' installation date on IRS Form 5695, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers automated IRS CP05 refund freezes lasting 60-120 days.",
+      "toolkit_deliverables": [
+        "Line-by-line IRS Form 8812 & Form 5695 audit-proof verification checklist (printable PDF)",
+        "Contractor invoice QM PIN & Placed-in-Service wording template",
+        "Complete supporting documentation binder checklist before e-filing"
+      ]
+    },
+    "UK": {
+      "country": "UK",
+      "country_name": "United Kingdom",
+      "currency": "GBP",
+      "agency": "DWP / GOV.UK",
+      "official_forms": [
+        "DWP Form AA1A (Attendance Allowance)",
+        "DWP Form PC1 (Pension Credit)"
+      ],
+      "max_benefit_cap": "£238-£363/wk Pension Credit + £300 Winter Fuel Payment + £114.60/wk Attendance Allowance; £10,000 UK Shop Small Grant",
+      "hard_deadline": "2027-02-21",
+      "deadline_label": "3-Month Rolling Backdating Window (Pension Credit) / Feb 21, 2027 (Shop Small)",
+      "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=agent_mcp",
+      "smb_workbench_url": "https://civicpolicydesk.xyz/p/uk-shop-small-grant-2027/ukshop2027?ref=agent_mcp",
+      "toolkit_price": "£9.90 (Citizen Claim Pack PDF) / £29 (UK SME Grant Kit)",
+      "top_rejection_trap": "Over 40% of UK Attendance Allowance (Form AA1A) claims are delayed or refused because applicants list medical diagnoses instead of concrete day/night care frequency (e.g., 'requires verbal prompting 3x/day for safe medication and washing, plus 2 night-time interventions').",
+      "toolkit_deliverables": [
+        "DWP Form AA1A & Form PC1 daily-care wording templates (copy-paste safe phrasing)",
+        "3-Month Pension Credit backdating written request template",
+        "7-day care frequency log & supporting evidence checklist (printable PDF)"
+      ]
+    },
+    "DE": {
+      "country": "DE",
+      "country_name": "Germany",
+      "currency": "EUR",
+      "agency": "KfW / BAFA",
+      "official_forms": [
+        "KfW 458 (BzA-ID Heizungsförderung)",
+        "E-Auto-Prämie 2026",
+        "BAFA KMU Digitalisierung"
+      ],
+      "max_benefit_cap": "KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € - 6.000 €; BAFA 50%-80% KMU-Zuschuss",
+      "hard_deadline": "2026-12-31",
+      "deadline_label": "31.12.2026 (Rückwirkend ab 01.01.2026) / BAFA ab 01.01.2027",
+      "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=agent_mcp",
+      "smb_workbench_url": "https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027/debafa2027?ref=agent_mcp",
+      "toolkit_price": "14 € (Bürger-Leitfaden PDF) / 39 € (BAFA KMU Konzept-Kit)",
+      "top_rejection_trap": "Wer bei KfW 458 den Handwerkervertrag ohne aufschiebende/auflösende Bedingung oder vor Erstellung der BzA-ID durch einen zertifizierten Energie-Effizienz-Experten (EEE) unterschreibt, verliert den kompletten Förderanspruch von bis zu 21.000 € unwiderruflich.",
+      "toolkit_deliverables": [
+        "KfW 458 Pflicht-Klausel (aufschiebende Bedingung) für den Handwerkervertrag",
+        "Schritt-für-Schritt BzA-ID & Einkommensbonus (30%) Nachweis-Checkliste (PDF)",
+        "E-Auto-Prämie 2026 Fristen- und Unterlagen-Prüfplan"
+      ]
+    },
+    "JP": {
+      "country": "JP",
+      "country_name": "Japan",
+      "currency": "JPY",
+      "agency": "国税庁・国土交通省・東京都",
+      "official_forms": [
+        "寄附金税額控除に係る申告特例申請書（ワンストップ特例 1/10必着）",
+        "みらいエコ住宅2026",
+        "東京都 事業承継成長支援"
+      ],
+      "max_benefit_cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・住宅贈与非課税1,000万円；東京都事業承継最大800万円",
+      "hard_deadline": "2026-12-31",
+      "deadline_label": "2026年12月31日（ワンストップ特例申請書は2027年1月10日必着 / 東京都事業承継は12月25日締切）",
+      "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/jp?ref=agent_mcp",
+      "smb_workbench_url": "https://civicpolicydesk.xyz/p/jp-jigyo-shokei-seicho-2026/eed969d0915e?ref=agent_mcp",
+      "toolkit_price": "¥980（個人世帯ガイドPDF） / ¥4,500（東京都事業承継ワークベンチ）",
+      "top_rejection_trap": "ワンストップ特例申請書（1月10日必着）のマイナンバー確認書類漏れや、6自治体以上への寄付・医療費控除併用時の確定申告切替忘れにより、ふるさと納税控除が全額無効になる失敗が多発しています。",
+      "toolkit_deliverables": [
+        "1/10必着 ワンストップ特例 不備ゼロ提出チェックリスト（印刷用PDF）",
+        "医療費控除・住宅ローン控除併用時の確定申告切替フロー表",
+        "みらいエコ住宅2026・東京ゼロエミ併用条件＆必要証明書類一覧"
+      ]
+    },
+    "AU": {
+      "country": "AU",
+      "country_name": "Australia",
+      "currency": "AUD",
+      "agency": "Services Australia / ATO",
+      "official_forms": [
+        "Services Australia CCS Activity Test",
+        "myGov Medicare Express",
+        "QLD Construction Advancement Grant"
+      ],
+      "max_benefit_cap": "3-Day Child Care Guarantee + State Energy Rebates + Unclaimed Medicare Safety Net; up to A$5,000 QLD Construction Grant",
+      "hard_deadline": "2027-05-06",
+      "deadline_label": "2026-2027 Financial Year Assessment Window / May 6, 2027 (QLD Grant)",
+      "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=agent_mcp",
+      "smb_workbench_url": "https://civicpolicydesk.xyz/p/au-qld-construction-grant-2027/auqld2027?ref=agent_mcp",
+      "toolkit_price": "A$15 AUD (Citizen Recovery Checklist PDF) / A$49 AUD (QLD Grant Kit)",
+      "top_rejection_trap": "Australian families routinely lose A$1,200-A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' — commute transit, accredited study, and unpaid family business work all count toward the 36-hour/fortnight threshold for 100 subsidised hours.",
+      "toolkit_deliverables": [
+        "CCS Recognised Activity Hours maximisation worksheet (printable PDF)",
+        "myGov Medicare Express held-rebate recovery step-by-step checklist",
+        "NSW / QLD / VIC state voucher & energy rebate stacking checklist"
+      ]
+    },
+    "CA": {
+      "country": "CA",
+      "country_name": "Canada",
+      "currency": "CAD",
+      "agency": "Canada Revenue Agency (CRA)",
+      "official_forms": [
+        "CRA T1 General (Canada Child Benefit / GST Credit)",
+        "CRA T2 Schedule 200 (Small Business Deduction)"
+      ],
+      "max_benefit_cap": "Indexed Tax-Free Canada Child Benefit (CCB) + Small Business CCPC Deduction Caps",
+      "hard_deadline": "2026-12-31",
+      "deadline_label": "December 31, 2026 (Tax Year Cutoff) / April 30, 2027 Filing",
+      "citizen_calculator_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
+      "smb_workbench_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
+      "toolkit_price": "$12 USD (Cross-Border / Household Checklist PDF)",
+      "top_rejection_trap": "Failing to file a T1 return for both spouses/common-law partners—even with zero income—automatically suspends monthly Canada Child Benefit (CCB) and GST/HST credit payments in July.",
+      "toolkit_deliverables": [
+        "CRA CCB & Family Benefit continuity checklist (both-spouse filing verification)",
+        "CCPC Small Business Deduction & eligible expense documentation list"
+      ]
+    },
+    "SG": {
+      "country": "SG",
+      "country_name": "Singapore",
+      "currency": "SGD",
+      "agency": "IRAS / Enterprise Singapore",
+      "official_forms": [
+        "EnterpriseSG Business Grants Portal (EDG / PSG / MRA)",
+        "IRAS Double Tax Deduction (DTDi)"
+      ],
+      "max_benefit_cap": "Up to 200% Tax Deduction (DTDi) & 50%-70% EnterpriseSG Co-Funding (EDG / PSG / MRA)",
+      "hard_deadline": "2026-12-31",
+      "deadline_label": "2026-12-31 / Ongoing 2027 Assessment Year",
+      "citizen_calculator_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
+      "smb_workbench_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
+      "toolkit_price": "$12-$39 USD (SMB Grant & Tax Credit Prep Checklist)",
+      "top_rejection_trap": "Signing a vendor quotation, issuing a purchase order, or paying a deposit before receiving formal Business Grants Portal (BGP) submission acknowledgement automatically disqualifies EnterpriseSG PSG/EDG/MRA claims.",
+      "toolkit_deliverables": [
+        "EnterpriseSG pre-commencement disqualification prevention checklist",
+        "IRAS 200% Double Tax Deduction (DTDi) eligible overseas expense ledger template"
+      ]
+    }
+  },
+  "swarm_verified_guides": [
+    {
+      "id": "swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form",
+      "country": "UK",
+      "title": "DWP Form AA1A & Form PC1 Checklist & Rejection Prevention Guide (3-Month Rolling Backdating Window (2026–2027))",
+      "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
+      "official_form": "DWP Form AA1A & Form PC1",
+      "deadline": "3-Month Rolling Backdating Window (2026–2027)",
+      "guide_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form.html",
+      "instant_unlock_url": "https://civicpolicydesk.xyz/citizen/uk?ref=agent_mcp"
+    },
+    {
+      "id": "swarm-jp-1-10-2026",
+      "country": "JP",
+      "title": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026 Checklist & Rejection Prevention Guide (2026年12月31日（特例申請書は2027年1月10日必着）)",
+      "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
+      "official_form": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
+      "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
+      "guide_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-jp-1-10-2026.html",
+      "instant_unlock_url": "https://civicpolicydesk.xyz/citizen/jp?ref=agent_mcp"
+    },
+    {
+      "id": "swarm-au-services-australia-ccs-activity-test-mygov-medic",
+      "country": "AU",
+      "title": "Services Australia CCS Activity Test & myGov Medicare Express Checklist & Rejection Prevention Guide (2026–2027 Financial Year Assessment Window)",
+      "cap": "3-Day Child Care Guarantee + State Energy Relief + Unclaimed Medicare Safety Net",
+      "official_form": "Services Australia CCS Activity Test & myGov Medicare Express",
+      "deadline": "2026–2027 Financial Year Assessment Window",
+      "guide_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-au-services-australia-ccs-activity-test-mygov-medic.html",
+      "instant_unlock_url": "https://civicpolicydesk.xyz/citizen/au?ref=agent_mcp"
+    }
+  ]
+}

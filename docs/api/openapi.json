@@ -1,0 +1,237 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "CivicPolicyDesk Global Benefit, Tax Credit & Rejection-Trap Open API",
+    "version": "1.0.20261212",
+    "summary": "Zero-auth, CORS-enabled open API for AI Agents (Custom GPTs, Dify, Coze, LangChain, AutoGen) to check 7-country 2026-2027 tax credits, government benefits, official form codes, and top rejection traps.",
+    "description": "Daily-synced open policy dataset (127 active programs across US, UK, DE, JP, AU, CA, SG). Designed for zero-code import into Custom GPT Actions and Agent toolchains. Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
+    "contact": {
+      "name": "CivicPolicyDesk Open Policy Index",
+      "url": "https://civicpolicydesk.xyz"
+    },
+    "license": {
+      "name": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027",
+      "description": "GitHub Pages Global CDN (CORS *, Zero-Auth, Updated Daily at 02:17 UTC)"
+    }
+  ],
+  "paths": {
+    "/api/2027-policy-deadlines.json": {
+      "get": {
+        "operationId": "listGlobalPolicyDeadlines",
+        "summary": "List all 2026-2027 tax credit, government benefit, and SMB grant deadlines across 7 countries",
+        "description": "Returns the complete daily-synced catalog of active statutory benefit caps, eligibility summaries, hard filing deadlines, and direct 3-second calculator links across US, UK, DE, JP, AU, CA, and SG.",
+        "responses": {
+          "200": {
+            "description": "Full JSON dataset of active 2026-2027 policy deadlines",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyDeadlinesDataset"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/rejection-traps.json": {
+      "get": {
+        "operationId": "getCountryRejectionTraps",
+        "summary": "Get #1 official rejection/freeze traps, official form codes, and instant PDF checklist unlock links by country",
+        "description": "Returns country-by-country official government form codes (IRS Form 8812/5695, DWP AA1A/PC1, KfW 458, Japan 1/10 One-Stop, Services Australia CCS), top fatal rejection pitfalls, and direct ?ref=agent_mcp 3-second calculator & printable PDF toolkit unlock URLs.",
+        "responses": {
+          "200": {
+            "description": "7-country rejection traps and Swarm-verified guide registry",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RejectionTrapsRegistry"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/agent.json": {
+      "get": {
+        "operationId": "getA2AAgentCard",
+        "summary": "Retrieve the standard A2A (Agent-to-Agent) Agent Card discovery document",
+        "description": "Returns agent identity, supported skills, MCP package metadata, and compliance declarations.",
+        "responses": {
+          "200": {
+            "description": "Standard A2A Agent Card JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "PolicyItem": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string",
+            "enum": [
+              "US",
+              "UK",
+              "DE",
+              "JP",
+              "AU",
+              "CA",
+              "SG"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "url_with_ref": {
+            "type": "string",
+            "format": "uri"
+          },
+          "cap": {
+            "type": "string"
+          },
+          "eligibility": {
+            "type": "string"
+          },
+          "deadline": {
+            "type": "string"
+          },
+          "calculator_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "category": {
+            "type": "string"
+          }
+        }
+      },
+      "PolicyDeadlinesDataset": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "license": {
+            "type": "string"
+          },
+          "authoritative_calculator_hub": {
+            "type": "string",
+            "format": "uri"
+          },
+          "total_policies": {
+            "type": "integer"
+          },
+          "countries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "policies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PolicyItem"
+            }
+          }
+        }
+      },
+      "CountryTrap": {
+        "type": "object",
+        "properties": {
+          "country": {
+            "type": "string"
+          },
+          "country_name": {
+            "type": "string"
+          },
+          "agency": {
+            "type": "string"
+          },
+          "official_forms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "max_benefit_cap": {
+            "type": "string"
+          },
+          "hard_deadline": {
+            "type": "string"
+          },
+          "top_rejection_trap": {
+            "type": "string"
+          },
+          "citizen_calculator_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "smb_workbench_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "toolkit_price": {
+            "type": "string"
+          },
+          "toolkit_deliverables": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "RejectionTrapsRegistry": {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "type": "string"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "compliance_disclaimer": {
+            "type": "string"
+          },
+          "countries": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/CountryTrap"
+            }
+          }
+        }
+      }
+    }
+  }
+}

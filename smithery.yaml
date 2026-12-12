@@ -1,0 +1,20 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      pagesOrigin:
+        type: string
+        default: "https://yl124915300-dot.github.io/global-smb-tax-credits-2027"
+        description: "Base URL for daily-synced open policy deadlines and rejection traps JSON."
+  commandFunction: |-
+    (config) => ({
+      command: "python3",
+      args: ["mcp-server/server.py"],
+      env: {
+        CIVIC_POLICY_PAGES_ORIGIN: config.pagesOrigin || "https://yl124915300-dot.github.io/global-smb-tax-credits-2027"
+      }
+    })
+build:
+  dockerfile: mcp-server/Dockerfile
+  dockerBuildPath: .

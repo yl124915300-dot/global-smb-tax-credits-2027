@@ -1,0 +1,33 @@
+{
+  "name": "civic-policy-benefit-checker-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for checking 7-country (US, UK, DE, JP, AU, CA, SG) 2026-2027 government benefit caps, official form codes, #1 rejection traps, and instant printable PDF checklist unlock links.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "civic-policy-benefit-checker-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "start:python": "python3 server.py"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "a2a",
+    "agent-tools",
+    "tax-credits",
+    "government-benefits",
+    "civicpolicydesk"
+  ],
+  "homepage": "https://civicpolicydesk.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027.git",
+    "directory": "mcp-server"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

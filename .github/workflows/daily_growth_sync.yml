@@ -37,10 +37,17 @@ jobs:
         run: |
           python3 scripts/jarvis_policy_swarm.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow --notify-ntfy
 
-      - name: Commit & Push Updated Citizen Policy Hub & Swarm Guides
+      - name: Refresh A2A Agent Card, OpenAPI 3.1 & MCP Rejection Traps Feed
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_REPO: ${{ github.event.repository.name }}
+        run: |
+          python3 scripts/build_agent_protocols.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
+
+      - name: Commit & Push Updated Citizen Policy Hub, Swarm Guides & Agent Protocols
         run: |
           git config user.name "Jarvis Open Policy Bot"
           git config user.email "bot@civicpolicydesk.xyz"
-          git add README.md datapackage.json docs/
-          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy hub & 5-agent swarm guides"
+          git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ smithery.yaml glama.json mcp-registry.json
+          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy hub, swarm guides & A2A/MCP protocols"
           git push

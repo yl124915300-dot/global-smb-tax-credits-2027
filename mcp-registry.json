@@ -1,0 +1,36 @@
+{
+  "name": "civic-policy-benefit-checker-mcp",
+  "displayName": "CivicPolicyDesk Global Benefit & Tax Credit Verifier (MCP + A2A)",
+  "version": "1.0.0",
+  "description": "Real-time 7-country (US, UK, DE, JP, AU, CA, SG) 2026-2027 government benefit, tax credit & SMB grant eligibility checker, #1 rejection-trap previewer, and instant printable PDF checklist router.",
+  "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
+  "homepage": "https://civicpolicydesk.xyz",
+  "license": "MIT",
+  "runtime": ["python>=3.9", "node>=18"],
+  "transport": ["stdio"],
+  "entrypoints": {
+    "python": "python3 mcp-server/server.py",
+    "node": "node mcp-server/index.mjs"
+  },
+  "discovery": {
+    "a2aAgentCard": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json",
+    "openApiSpec": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json",
+    "openDataset": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/2027-policy-deadlines.json",
+    "rejectionTrapsApi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json"
+  },
+  "tools": [
+    {
+      "name": "check_citizen_benefit_eligibility",
+      "parameters": ["country", "household_context"]
+    },
+    {
+      "name": "get_top_rejection_trap_preview",
+      "parameters": ["country", "program_slug"]
+    },
+    {
+      "name": "get_instant_toolkit_unlock_link",
+      "parameters": ["country", "program_slug"]
+    }
+  ],
+  "complianceDisclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party self-check & form-wording toolkit — not a government agency, law firm, or CPA."
+}

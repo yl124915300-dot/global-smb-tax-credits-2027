@@ -1,0 +1,22 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "yl124915300-dot"
+  ],
+  "name": "civic-policy-benefit-checker-mcp",
+  "description": "Zero-dependency MCP server for 7-country (US, UK, DE, JP, AU, CA, SG) 2026-2027 government benefit caps, official form codes, #1 rejection traps, and instant printable PDF checklist unlock links.",
+  "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
+  "homepage": "https://civicpolicydesk.xyz",
+  "dockerfile": "mcp-server/Dockerfile",
+  "categories": [
+    "finance",
+    "government-data",
+    "tax-and-benefits",
+    "developer-tools"
+  ],
+  "tools": [
+    "check_citizen_benefit_eligibility",
+    "get_top_rejection_trap_preview",
+    "get_instant_toolkit_unlock_link"
+  ]
+}

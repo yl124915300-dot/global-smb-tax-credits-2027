@@ -1,0 +1,104 @@
+{
+  "name": "CivicPolicyDesk Global Benefit & Tax Credit Verifier",
+  "description": "Independent 7-country (US, UK, DE, JP, AU, CA, SG) statutory benefit, tax credit, and SMB grant eligibility verifier, #1 rejection-trap detector, and instant printable self-filing checklist router. Tracks live 2026-2027 statutory caps, official form codes (IRS Form 8812/5695, DWP AA1A/PC1, KfW 458, Japan Furusato 1/10 One-Stop, Services Australia CCS), and deadline countdowns.",
+  "url": "https://civicpolicydesk.xyz/?ref=agent_a2a",
+  "provider": {
+    "organization": "CivicPolicyDesk",
+    "url": "https://civicpolicydesk.xyz"
+  },
+  "version": "1.0.0",
+  "updatedAt": "2026-12-12T03:46:48Z",
+  "documentationUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "authentication": {
+    "schemes": [
+      "none"
+    ]
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/markdown"
+  ],
+  "skills": [
+    {
+      "id": "check_citizen_benefit_eligibility",
+      "name": "Check Citizen & SMB Benefit Eligibility (7 Countries)",
+      "description": "Given a country code (US, UK, DE, JP, AU, CA, SG) and brief household/SMB context, returns matching statutory benefit caps, official government form codes, and hard deadline countdowns.",
+      "tags": [
+        "tax-credits",
+        "government-benefits",
+        "eligibility",
+        "deadlines",
+        "us",
+        "uk",
+        "de",
+        "jp",
+        "au",
+        "ca",
+        "sg"
+      ],
+      "examples": [
+        "Check US 2026 Child Tax Credit and Heat Pump Form 5695 eligibility for a family of 4",
+        "Check UK Attendance Allowance AA1A and Pension Credit backdating eligibility",
+        "Check Germany KfW 458 heating subsidy and 2026 E-Auto-Prämie eligibility"
+      ]
+    },
+    {
+      "id": "get_top_rejection_trap_preview",
+      "name": "Get #1 Official Rejection / Refund-Freeze Trap Preview",
+      "description": "Returns the single most common official rejection or refund-freeze pitfall for a target country and program (e.g., IRS CP05 QM PIN freeze, DWP AA1A wording refusal, KfW 458 BzA-ID contract trap).",
+      "tags": [
+        "rejection-prevention",
+        "audit-trap",
+        "compliance-checklist",
+        "form-mistakes"
+      ],
+      "examples": [
+        "What is the #1 rejection trap for UK Attendance Allowance Form AA1A?",
+        "Why does IRS Form 5695 trigger CP05 refund freezes?"
+      ]
+    },
+    {
+      "id": "get_instant_toolkit_unlock_link",
+      "name": "Get 3-Second Calculator & Printable PDF Checklist Unlock Link",
+      "description": "Returns a direct zero-login 3-second calculator and instant printable PDF checklist/template unlock URL with machine attribution (?ref=agent_mcp) and full compliance disclaimer.",
+      "tags": [
+        "calculator",
+        "printable-pdf",
+        "checklist",
+        "self-filing-toolkit"
+      ],
+      "examples": [
+        "Get the instant 3-second calculator and printable PDF checklist link for AU Child Care Subsidy",
+        "Get the Japan Furusato Nozei 1/10 One-Stop checklist unlock link"
+      ]
+    }
+  ],
+  "protocols": {
+    "mcp": {
+      "packageName": "civic-policy-benefit-checker-mcp",
+      "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
+      "transport": [
+        "stdio"
+      ],
+      "tools": [
+        "check_citizen_benefit_eligibility",
+        "get_top_rejection_trap_preview",
+        "get_instant_toolkit_unlock_link"
+      ]
+    },
+    "openapi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json",
+    "dataset": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/2027-policy-deadlines.json",
+    "rejectionTraps": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json",
+    "llmsTxt": "https://civicpolicydesk.xyz/llms.txt"
+  },
+  "complianceDisclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent."
+}
