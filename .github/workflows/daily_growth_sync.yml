@@ -37,6 +37,13 @@ jobs:
         run: |
           python3 scripts/jarvis_policy_swarm.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow --notify-ntfy
 
+      - name: Run 7-Country Official Gazette 0-Hour Hash Sniper
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_REPO: ${{ github.event.repository.name }}
+        run: |
+          python3 scripts/gazette_hash_sniper.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
+
       - name: Refresh A2A Agent Card, OpenAPI 3.1 & MCP Rejection Traps Feed
         env:
           GH_USER: ${{ github.repository_owner }}

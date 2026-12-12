@@ -662,13 +662,15 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
 """
     (guides_dir / "family-proxy-precheck-2026.html").write_text(family_proxy_html, encoding="utf-8")
 
-    # Ensure family-proxy-precheck-2026.html is in docs/sitemap.xml
+    # Ensure family-proxy-precheck-2026.html & partners/embed-calculator.html are in docs/sitemap.xml
+    partner_embed_url = f"{pages_origin}/partners/embed-calculator.html"
     sm_path = docs_dir / "sitemap.xml"
     if sm_path.exists():
         sm_txt = sm_path.read_text(encoding="utf-8")
-        if family_proxy_url not in sm_txt and "</urlset>" in sm_txt:
-            sm_txt = sm_txt.replace("</urlset>", f"  <url><loc>{family_proxy_url}</loc><lastmod>{today_str}</lastmod></url>\n</urlset>")
-            sm_path.write_text(sm_txt, encoding="utf-8")
+        for extra_u in (family_proxy_url, partner_embed_url):
+            if extra_u not in sm_txt and "</urlset>" in sm_txt:
+                sm_txt = sm_txt.replace("</urlset>", f"  <url><loc>{extra_u}</loc><lastmod>{today_str}</lastmod></url>\n</urlset>")
+        sm_path.write_text(sm_txt, encoding="utf-8")
 
     # 3b. Build docs/.well-known/agent.json & agent-card.json (Standard A2A Agent Card)
     a2a_rpc_origin = os.environ.get("A2A_RPC_ORIGIN", "https://a2a.civicpolicydesk.xyz").rstrip("/")
@@ -958,6 +960,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
     if do_indexnow:
         indexnow_res = push_indexnow([
             family_proxy_url,
+            partner_embed_url,
             f"{pages_origin}/.well-known/agent.json",
             f"{pages_origin}/api/openapi.json",
             f"{pages_origin}/api/rejection-traps.json",

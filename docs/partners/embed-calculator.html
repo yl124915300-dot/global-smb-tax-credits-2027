@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Embed Free 2026–2027 Tax Credit &amp; Subsidy Calculator Widget | 無料補助金シミュレーター埋め込み</title>
+  <meta name="description" content="1-line Shadow-DOM embeddable 3-second tax credit &amp; subsidy calculator widget for heat pump/solar installers, equipment dealers &amp; CPA blogs (DE KfW 458, US Form 5695 &amp; Section 179, JP みらいエコ住宅/東京都補助金, UK DWP, AU CCS). Zero dependencies, zero CSS conflicts.">
+  <link rel="canonical" href="https://yl124915300-dot.github.io/global-smb-tax-credits-2027/partners/embed-calculator.html">
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif;background:#0b1120;color:#f8fafc;margin:0;padding:28px 16px 64px;line-height:1.6}
+    .wrap{max-width:900px;margin:0 auto}
+    .hero{background:#0f172a;border:1px solid #1e3a5f;border-radius:16px;padding:24px;margin-bottom:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;align-items:start}
+    .box{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:18px}
+    h1{margin:8px 0 10px;font-size:25px;line-height:1.3}
+    h2{margin:0 0 10px;font-size:17px;color:#38bdf8}
+    select,button{padding:9px 13px;border-radius:10px;border:1px solid #334155;background:#1e293b;color:#f8fafc;font-size:13.5px;font-weight:700;cursor:pointer}
+    .btn{background:linear-gradient(135deg,#10b981,#059669);color:#022c22;border:none;font-weight:900}
+    pre{background:#020617;border:1px solid #1e293b;border-radius:10px;padding:12px;overflow-x:auto;font-size:12.5px;color:#34d399;white-space:pre-wrap;word-break:break-all}
+    a{color:#38bdf8}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span style="color:#34d399;font-weight:800;font-size:12px">FREE PARTNER WIDGET · ZERO CSS CONFLICTS (SHADOW DOM) · 無料埋め込みウィジェット</span>
+    <h1>Embed 3-Second Government Subsidy &amp; Tax Credit Calculator / 補助金シミュレーター 1行埋め込み</h1>
+    <p style="color:#cbd5e1;font-size:14px">
+      Built for <strong>Heat Pump &amp; Solar Installers</strong> (DE KfW 458 / US Form 5695), <strong>Commercial Equipment Dealers</strong> (US Section 179 / JP 東京都事業承継・みらいエコ住宅), and <strong>CPA / Advisory Blogs</strong>. Show visitors their maximum government subsidy in 3 seconds — zero signup, zero CSS pollution, 1 line of HTML.<br>
+      <span style="color:#94a3b8">住宅設備・太陽光・業務用機器販売サイトや税理士ブログに1行貼るだけで、最大補助額・節税額を3秒試算（Shadow DOM完全分離・無料）。</span>
+    </p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <select id="cc">
+        <option value="DE">🇩🇪 Germany (KfW 458 / BAFA)</option>
+        <option value="US">🇺🇸 United States (Form 5695 / Section 179)</option>
+        <option value="JP">🇯🇵 Japan (みらいエコ住宅 / 東京都事業承継)</option>
+        <option value="UK">🇬🇧 United Kingdom (DWP / Shop Small)</option>
+        <option value="AU">🇦🇺 Australia (CCS / QLD Grant)</option>
+      </select>
+      <select id="mode">
+        <option value="b2c">Household / Consumer (B2C)</option>
+        <option value="b2b">Small Business / Equipment (B2B)</option>
+      </select>
+      <button class="btn" id="copyBtn">📋 Copy 1-Line &lt;script&gt; Code / コードをコピー</button>
+      <a href="../index.html" style="align-self:center;font-size:13px;font-weight:700">← Back to Matrix</a>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="box">
+      <h2>1. Paste 1 Line into Your HTML / HTMLに1行貼り付け</h2>
+      <pre id="snippet">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="DE" data-mode="b2c"&gt;&lt;/script&gt;</pre>
+      <p style="font-size:12.5px;color:#94a3b8">
+        • Supported <code>data-country</code>: <code>DE</code>, <code>US</code>, <code>JP</code>, <code>UK</code>, <code>AU</code><br>
+        • Supported <code>data-mode</code>: <code>b2c</code> (household) or <code>b2b</code> (SMB equipment/grants)<br>
+        • Isolated inside Shadow DOM — will never affect your site's existing CSS or layout.
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>2. Live Interactive Preview / リアルタイム動作プレビュー</h2>
+      <div id="previewMount"></div>
+    </div>
+  </div>
+
+  <footer style="margin-top:24px;padding-top:12px;border-top:1px solid #1e293b;font-size:12px;color:#94a3b8">
+    Independent third-party calculator widget powered by <a href="https://civicpolicydesk.xyz/?ref=partner_widget" rel="dofollow">CivicPolicyDesk</a>. Official government benefit &amp; tax credit applications are always free on official government portals.
+  </footer>
+</div>
+<script>
+(function(){
+  var ccEl = document.getElementById('cc');
+  var modeEl = document.getElementById('mode');
+  var snipEl = document.getElementById('snippet');
+  var mountEl = document.getElementById('previewMount');
+  var copyBtn = document.getElementById('copyBtn');
+  function render(){
+    var cc = ccEl.value, mode = modeEl.value;
+    var code = '<script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="' + cc + '" data-mode="' + mode + '"><\/script>';
+    snipEl.textContent = code;
+    mountEl.innerHTML = '';
+    var sc = document.createElement('script');
+    sc.src = 'https://a2a.civicpolicydesk.xyz/widget.js';
+    sc.setAttribute('data-country', cc);
+    sc.setAttribute('data-mode', mode);
+    mountEl.appendChild(sc);
+  }
+  ccEl.addEventListener('change', render);
+  modeEl.addEventListener('change', render);
+  copyBtn.addEventListener('click', function(){
+    navigator.clipboard && navigator.clipboard.writeText(snipEl.textContent);
+    copyBtn.textContent = '✅ Copied! / コピーしました';
+    setTimeout(function(){ copyBtn.textContent = '📋 Copy 1-Line <script> Code / コードをコピー'; }, 1800);
+  });
+  render();
+})();
+</script>
+</body>
+</html>

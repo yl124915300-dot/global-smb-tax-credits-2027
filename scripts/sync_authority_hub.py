@@ -394,7 +394,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     nav_html = '<div class="nav">' + "".join([
         f'<a class="pill" href="./index.html">🌍 All ({len(policies)})</a>',
         *[f'<a class="pill" href="./{cc}.html">{m["flag"]} {cc.upper()} ({len(by_cc.get(cc, []))})</a>' for cc, m in COUNTRY_META.items()],
-        '<a class="pill" href="./embed-calculator.html">🧩 Free Embed Widget</a>',
+        '<a class="pill" href="./partners/embed-calculator.html">🧩 Partner Widget (1-Line JS)</a>',
         '<a class="pill" href="./guides/family-proxy-precheck-2026.html">👨‍👩‍👧 Family Proxy Pre-Check</a>',
         '<a class="pill" href="./api/2027-policy-deadlines.json">📊 Open JSON API</a>',
         '<a class="pill" href="./api/openapi.json">🤖 OpenAPI 3.1</a>',
