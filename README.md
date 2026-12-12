@@ -4,7 +4,8 @@
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
-> 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json) · [`openapi.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json) · [`mcp-server/`](mcp-server/)
+> 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json) · [`openapi.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json) · [`mcp-server/`](mcp-server/)  
+> 👨‍👩‍👧 **Family / Elder / Spouse Proxy Pre-Check (1-Min Printable Checklist)**: [`guides/family-proxy-precheck-2026.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/family-proxy-precheck-2026.html)
 
 ## 🤖 Connect Your AI Agent (MCP / A2A / Custom GPT OpenAPI)
 
