@@ -44,10 +44,17 @@ jobs:
         run: |
           python3 scripts/build_agent_protocols.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
+      - name: Check Glama Listing & Auto-Inject Badge for punkpeye 99k PR
+        env:
+          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+          GH_CROSS_REPO_TOKEN: ${{ secrets.GH_CROSS_REPO_TOKEN }}
+        run: |
+          python3 scripts/check_glama_and_submit_punkpeye.py
+
       - name: Commit & Push Updated Citizen Policy Hub, Swarm Guides & Agent Protocols
         run: |
           git config user.name "Jarvis Open Policy Bot"
           git config user.email "bot@civicpolicydesk.xyz"
-          git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ smithery.yaml glama.json mcp-registry.json
+          git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ scripts/ Dockerfile smithery.yaml glama.json mcp-registry.json
           git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy hub, swarm guides & A2A/MCP protocols"
           git push
