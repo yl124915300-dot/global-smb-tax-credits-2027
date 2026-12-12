@@ -1,4 +1,6 @@
 # `civic-policy-benefit-checker-mcp`
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yl124915300-dot-global-smb-tax-credits-2027-c8aaeec3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yl124915300-dot-global-smb-tax-credits-2027-c8aaeec3)
+
 
 Zero-dependency **Model Context Protocol (MCP)** server (Python 3.9+ stdlib & Node.js 18+ ESM) giving AI Agents (Claude Desktop, Cursor, Windsurf, LangChain, AutoGen) live access to **5 core countries (`US`, `JP`, `DE`, `UK`, `AU`) + `CA`/`SG`** 2026–2027 hard-deadline tax credits & government benefits, **exact official form codes** (`IRS Form 5695`, `Schedule 8812`, `KfW 458`, `DWP Form AA1A / PC1`, `日本 1/10 ワンストップ特例`, `Services Australia CCS`), **cross-policy conflict-free stacking combos**, and **RFC 5545 `.ics` 72h/24h native phone calendar alerts**.
 
