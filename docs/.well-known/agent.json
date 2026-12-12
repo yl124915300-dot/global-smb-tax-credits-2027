@@ -1,13 +1,30 @@
 {
   "name": "CivicPolicyDesk Global Benefit & Tax Credit Verifier",
   "description": "Independent 7-country (US, UK, DE, JP, AU, CA, SG) Family / Elder / Spouse Proxy Filing Pre-Check, statutory benefit & tax credit verifier, #1 rejection-trap detector, and printable self-filing checklist router. Returns Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop 1/10, Services Australia CCS), cross-policy stacking combos, and RFC 5545 72h Deadline .ics Alarm URLs.",
-  "url": "https://civicpolicydesk.xyz/?ref=agent_a2a",
+  "url": "https://a2a.civicpolicydesk.xyz/a2a",
+  "supportedInterfaces": [
+    {
+      "protocol": "a2a-jsonrpc",
+      "version": "1.0",
+      "url": "https://a2a.civicpolicydesk.xyz/a2a"
+    },
+    {
+      "protocol": "a2a-jsonrpc",
+      "version": "0.3",
+      "url": "https://a2a.civicpolicydesk.xyz/a2a"
+    },
+    {
+      "protocol": "mcp-streamable-http",
+      "version": "2024-11-05",
+      "url": "https://a2a.civicpolicydesk.xyz/mcp"
+    }
+  ],
   "provider": {
     "organization": "CivicPolicyDesk",
     "url": "https://civicpolicydesk.xyz"
   },
   "version": "1.0.0",
-  "updatedAt": "2026-12-12T08:46:10Z",
+  "updatedAt": "2026-12-12T09:53:16Z",
   "documentationUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/",
   "capabilities": {
     "streaming": false,

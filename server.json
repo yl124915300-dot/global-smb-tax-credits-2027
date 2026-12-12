@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yl124915300-dot/civic-policy-benefit-checker-mcp",
+  "description": "7-country (US/JP/DE/UK/AU/CA/SG) 2026-2027 tax credit & government benefit checker, Family Proxy pre-check, official form codes, stacking combos & 72h .ics alerts.",
+  "repository": {
+    "url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
+    "source": "github",
+    "subfolder": "mcp-server"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://a2a.civicpolicydesk.xyz/mcp"
+    }
+  ]
+}

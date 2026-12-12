@@ -670,7 +670,8 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
             sm_txt = sm_txt.replace("</urlset>", f"  <url><loc>{family_proxy_url}</loc><lastmod>{today_str}</lastmod></url>\n</urlset>")
             sm_path.write_text(sm_txt, encoding="utf-8")
 
-    # 3b. Build docs/.well-known/agent.json (Standard A2A Agent Card)
+    # 3b. Build docs/.well-known/agent.json & agent-card.json (Standard A2A Agent Card)
+    a2a_rpc_origin = os.environ.get("A2A_RPC_ORIGIN", "https://a2a.civicpolicydesk.xyz").rstrip("/")
     agent_card = {
         "name": "CivicPolicyDesk Global Benefit & Tax Credit Verifier",
         "description": (
@@ -679,7 +680,12 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
             "Returns Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, "
             "Furusato One-Stop 1/10, Services Australia CCS), cross-policy stacking combos, and RFC 5545 72h Deadline .ics Alarm URLs."
         ),
-        "url": f"{MAIN_ORIGIN}/?ref=agent_a2a",
+        "url": f"{a2a_rpc_origin}/a2a",
+        "supportedInterfaces": [
+            {"protocol": "a2a-jsonrpc", "version": "1.0", "url": f"{a2a_rpc_origin}/a2a"},
+            {"protocol": "a2a-jsonrpc", "version": "0.3", "url": f"{a2a_rpc_origin}/a2a"},
+            {"protocol": "mcp-streamable-http", "version": "2024-11-05", "url": f"{a2a_rpc_origin}/mcp"},
+        ],
         "provider": {
             "organization": "CivicPolicyDesk",
             "url": MAIN_ORIGIN,
@@ -775,9 +781,9 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         },
         "complianceDisclaimer": COMPLIANCE_DISCLAIMER,
     }
-    (wk_dir / "agent.json").write_text(
-        json.dumps(agent_card, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
+    agent_card_str = json.dumps(agent_card, indent=2, ensure_ascii=False) + "\n"
+    (wk_dir / "agent.json").write_text(agent_card_str, encoding="utf-8")
+    (wk_dir / "agent-card.json").write_text(agent_card_str, encoding="utf-8")
 
     # 4. Build docs/api/openapi.json (OpenAPI 3.1.0 for Custom GPTs / Dify / Coze / LangChain / AutoGen)
     openapi_spec = {

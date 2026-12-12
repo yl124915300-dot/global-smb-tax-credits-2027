@@ -316,7 +316,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         f"| **A2A Agent Card** (Auto-Discovery) | `{pages_origin}/.well-known/agent.json` |",
         f"| **OpenAPI 3.1 Spec** (Custom GPTs / Dify / Coze) | `{pages_origin}/api/openapi.json` |",
         f"| **Live Rejection Traps JSON API** (CORS `*`) | `{pages_origin}/api/rejection-traps.json` |",
-        "| **MCP Server** (`civic-policy-benefit-checker-mcp`) | Zero-dependency Python (`mcp-server/server.py`) & Node.js (`mcp-server/index.mjs`) · [`smithery.yaml`](smithery.yaml) · [`glama.json`](glama.json) |",
+        "| **MCP Server** (`civic-policy-benefit-checker-mcp`) | Zero-dependency Python (`mcp-server/server.py`) & Node.js (`mcp-server/index.mjs`) · [`server.json`](server.json) · [`glama.json`](glama.json) |",
         "",
         "**Claude Desktop / Cursor `mcpServers` snippet (zero `pip` or `npm` install required):**",
         "```json",

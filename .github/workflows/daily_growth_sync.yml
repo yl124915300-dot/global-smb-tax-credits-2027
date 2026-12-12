@@ -55,6 +55,6 @@ jobs:
         run: |
           git config user.name "Jarvis Open Policy Bot"
           git config user.email "bot@civicpolicydesk.xyz"
-          git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ scripts/ Dockerfile smithery.yaml glama.json mcp-registry.json
+          git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ scripts/ Dockerfile LICENSE server.json glama.json mcp-registry.json
           git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy hub, swarm guides & A2A/MCP protocols"
           git push
