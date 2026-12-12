@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "status": "DORMANT_READY_TO_MOUNT",
+  "protocol": "webcal://",
+  "refresh_interval": "P1D",
+  "countries": {
+    "US": {
+      "cal_name": "US 2026-2027 Tax Credits & Benefits Deadlines (CivicPolicyDesk)",
+      "attribution_url": "https://civicpolicydesk.xyz/citizen/us?ref=webcal_annual_sub",
+      "events": [
+        {"uid": "us-q4-placed-in-service-2026", "dtstart": "20261231T090000Z", "summary": "US Hard Cutoff: IRS Form 5695 Placed-in-Service & 2026 Tax Year", "desc": "Heat Pump / Solar QM PIN & Dec 31 installation cutoff. Avoid 60-120 day CP05 refund freezes."},
+        {"uid": "us-tax-filing-apr15-2027", "dtstart": "20270415T090000Z", "summary": "US IRS Federal Tax Filing Deadline (Form 8812 CTC + Form 5695)", "desc": "Final deadline to file 2026 federal return or Form 4868 extension without failure-to-file penalties."},
+        {"uid": "us-q2-estimated-jun15-2027", "dtstart": "20270615T090000Z", "summary": "US Mid-Year Tax Credit & Clean Energy Rebate Window Check", "desc": "Mid-year MAGI & Child Tax Credit / Home Energy Rebate planning checkpoint."}
+      ]
+    },
+    "JP": {
+      "cal_name": "日本 2026-2027 補助金・控除 締切カレンダー (CivicPolicyDesk)",
+      "attribution_url": "https://civicpolicydesk.xyz/citizen/jp?ref=webcal_annual_sub",
+      "events": [
+        {"uid": "jp-furusato-dec31-2026", "dtstart": "20261231T000000Z", "summary": "【締切】ふるさと納税 2026年分 寄附決済完了期限", "desc": "12/31 23:59決済分まで当年控除対象。住宅ローン控除併用時の罠に注意。"},
+        {"uid": "jp-onestop-jan10-2027", "dtstart": "20270110T000000Z", "summary": "【1/10必着】ワンストップ特例申請書 提出期限", "desc": "マイナンバー確認書類漏れ・6自治体以上寄附時の確定申告切替忘れを防止。"},
+        {"uid": "jp-kakutei-mar15-2027", "dtstart": "20270315T000000Z", "summary": "【3/15締切】確定申告（医療費控除・住宅ローン初年度・ふるさと納税）", "desc": "確定申告を行う年はワンストップ特例が全件無効化されるため全寄附金を再記載。"}
+      ]
+    },
+    "DE": {
+      "cal_name": "DE 2026-2027 Förderfristen KfW & E-Auto (CivicPolicyDesk)",
+      "attribution_url": "https://civicpolicydesk.xyz/citizen/de?ref=webcal_annual_sub",
+      "events": [
+        {"uid": "de-kfw458-dec31-2026", "dtstart": "20261231T080000Z", "summary": "DE Förderfrist: KfW 458 (bis 21.000 €) & E-Auto-Prämie 2026", "desc": "Keinen Handwerkervertrag vor BzA-ID und ohne aufschiebende Bedingung unterschreiben!"},
+        {"uid": "de-bafa-jan01-2027", "dtstart": "20270101T080000Z", "summary": "DE Start 2027: BAFA KMU Digitalisierung & KI Förderung (50%-80%)", "desc": "Neue 2027 Förderperiode für KMU-Beratungszuschüsse mit BundID-Checkliste."},
+        {"uid": "de-steuer-jul31-2027", "dtstart": "20270731T080000Z", "summary": "DE Einkommensteuererklärung 2026 Abgabefrist (ohne Steuerberater)", "desc": "Handwerkerleistungen (§ 35a EStG) & energetische Sanierung (§ 35c) steuerlich absetzen."}
+      ]
+    },
+    "UK": {
+      "cal_name": "UK 2026-2027 DWP Benefits & Tax Credit Deadlines (CivicPolicyDesk)",
+      "attribution_url": "https://civicpolicydesk.xyz/citizen/uk?ref=webcal_annual_sub",
+      "events": [
+        {"uid": "uk-self-assessment-jan31-2027", "dtstart": "20270131T090000Z", "summary": "UK HMRC Self Assessment Online Filing Cutoff", "desc": "Avoid automatic £100 late-filing penalty and verify allowable reliefs."},
+        {"uid": "uk-shop-small-feb21-2027", "dtstart": "20270221T090000Z", "summary": "UK £10,000 Shop Small Business Grants Application Cutoff", "desc": "Final window for UK SME community impact grant applications."},
+        {"uid": "uk-tax-year-apr05-2027", "dtstart": "20270405T090000Z", "summary": "UK Tax Year End: Pension Credit 3-Month Backdating & Marriage Allowance", "desc": "Even £1/wk Pension Credit unlocks £3,800+/yr in passported benefits."}
+      ]
+    },
+    "AU": {
+      "cal_name": "AU 2026-2027 Family & Tax Rebate Deadlines (CivicPolicyDesk)",
+      "attribution_url": "https://civicpolicydesk.xyz/citizen/au?ref=webcal_annual_sub",
+      "events": [
+        {"uid": "au-qld-grant-may06-2027", "dtstart": "20270506T000000Z", "summary": "AU QLD Construction Business Advancement Grant Cutoff (A$5,000)", "desc": "Pre-approval quote compliance and supplier verification cutoff."},
+        {"uid": "au-eofy-jun30-2027", "dtstart": "20270630T000000Z", "summary": "AU End of Financial Year (EOFY): CCS Activity Hours & Medicare Safety Net", "desc": "Reconcile fortnightly CCS activity hours & register Medicare Safety Net family in myGov."}
+      ]
+    }
+  }
+}

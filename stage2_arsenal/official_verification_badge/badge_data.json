@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "status": "DORMANT_READY_TO_MOUNT",
+  "trigger": "STAGE-2 READY: TRUST_AND_RETENTION",
+  "sources": {
+    "US": {
+      "authority": "IRS / U.S. Federal Register",
+      "source_url": "https://www.irs.gov/credits-deductions",
+      "badge_label": "Last Verified against IRS & Federal Register"
+    },
+    "JP": {
+      "authority": "国税庁 (NTA) / 国土交通省",
+      "source_url": "https://www.nta.go.jp/",
+      "badge_label": "国税庁・国土交通省 公表要領 最終照合日"
+    },
+    "DE": {
+      "authority": "BMF / KfW / BAFA",
+      "source_url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Heizungsf%C3%B6rderung-f%C3%BCr-Privatpersonen-Wohngeb%C3%A4ude-(458)/",
+      "badge_label": "Zuletzt abgeglichen mit BMF / KfW Merkblatt"
+    },
+    "UK": {
+      "authority": "GOV.UK / DWP",
+      "source_url": "https://www.gov.uk/pension-credit",
+      "badge_label": "Last Verified against GOV.UK / DWP Guidance"
+    },
+    "AU": {
+      "authority": "Services Australia / ATO",
+      "source_url": "https://www.servicesaustralia.gov.au/child-care-subsidy",
+      "badge_label": "Last Verified against Services Australia / ATO"
+    }
+  }
+}

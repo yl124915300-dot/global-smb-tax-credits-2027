@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "DORMANT_READY_TO_MOUNT",
+  "trigger": "STAGE-2 READY: LTV_EXPANSION",
+  "compliance_notice": "Official government filing portals listed below are 100% FREE. This fulfillment action pack is an independent third-party error-prevention checklist and family handoff guide.",
+  "packs": {
+    "US": {
+      "title": "US 2026 IRS Form 8812 & Form 5695 Box-by-Box Fulfillment Action Pack",
+      "official_portal_label": "IRS Free File & Direct Filing Portal (FREE)",
+      "official_portal_url": "https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free",
+      "box_by_box_checklist": [
+        {"box": "Form 5695 Part II Line 29a", "instruction": "Enter the exact 4-character Qualified Manufacturer (QM) PIN from your equipment invoice. Leaving blank triggers CP05 60-120 day refund freeze."},
+        {"box": "Form 5695 Part II Placed-in-Service Date", "instruction": "Verify contractor completion date is <= 2026-12-31 (invoice payment date alone is NOT sufficient)."},
+        {"box": "Schedule 8812 Credit Limit Worksheet B", "instruction": "Apply non-refundable Form 2441 & Form 5695 credits in statutory order before refundable ACTC to avoid forfeiting credit capacity."}
+      ],
+      "family_proxy_handoff": {
+        "enabled_on_stage2": true,
+        "role": "Helping Parents / Spouse File",
+        "required_docs": ["Signed IRS Form 2848 or Form 8821 (if representing parents)", "Contractor invoice with QM PIN", "Prior-year AGI & SSNs for all qualifying dependents"]
+      }
+    },
+    "JP": {
+      "title": "日本 2026 ふるさと納税(1/10必着)・みらいエコ住宅 逐項提出アクションパック",
+      "official_portal_label": "国税庁 e-Tax / 確定申告書等作成コーナー（公式・無料）",
+      "official_portal_url": "https://www.keisan.nta.go.jp/",
+      "box_by_box_checklist": [
+        {"box": "ワンストップ特例申請書（寄附先自治体数）", "instruction": "5自治体以内かつ確定申告不要の場合のみ有効。6自治体以上または医療費控除・住宅ローン初年度併用時は必ず確定申告へ全件転記。"},
+        {"box": "マイナンバー本人確認書類（1/10必着）", "instruction": "マイナンバーカード両面コピー（または通知カード＋運転免許証写し）を各自治体ごとに漏れなく同封。"},
+        {"box": "みらいエコ住宅2026・東京ゼロエミ併用確認", "instruction": "登録事業者経由の交付申請タイミングと着工順序を契約前に書面確認。"}
+      ],
+      "family_proxy_handoff": {
+        "enabled_on_stage2": true,
+        "role": "親・配偶者の代理確認＆郵送サポート",
+        "required_docs": ["寄附金受領証明書（全自治体分）", "マイナンバーカード両面コピー", "住宅取得資金贈与・ローン控除の登記事項証明書"]
+      }
+    },
+    "DE": {
+      "title": "DE KfW 458 (bis 70% / 21.000 €) & E-Auto-Prämie Schritt-für-Schritt Aktionspaket",
+      "official_portal_label": "KfW Kundenportal „Meine KfW“ (Offiziell & Kostenlos)",
+      "official_portal_url": "https://meine.kfw.de/",
+      "box_by_box_checklist": [
+        {"box": "Schritt 1: BzA-ID vor Vertragsunterschrift", "instruction": "Zertifizierten Energie-Effizienz-Experten (EEE) beauftragen und BzA-ID erstellen lassen, BEVOR ein bindender Handwerkervertrag unterschrieben wird."},
+        {"box": "Schritt 2: Aufschiebende Bedingung im Vertrag", "instruction": "Pflichtklausel im Liefer-/Leistungsvertrag prüfen: Vertrag gilt erst ab schriftlicher KfW-458-Förderzusage."},
+        {"box": "Schritt 3: 30%-Einkommensbonus Nachweis", "instruction": "Einkommensteuerbescheide der letzten 2 abgeschlossenen Kalenderjahre (zu versteuerndes Haushaltseinkommen <= 40.000 €) bereithalten."}
+      ],
+      "family_proxy_handoff": {
+        "enabled_on_stage2": true,
+        "role": "Unterstützung für Eltern / Ehepartner (Familien-Check)",
+        "required_docs": ["Schriftliche Vollmacht für das KfW-Portal (falls für Eltern eingereicht)", "BzA-ID des Energieberaters", "Steuerbescheide der letzten 2 Jahre & Grundbuchauszug"]
+      }
+    }
+  }
+}

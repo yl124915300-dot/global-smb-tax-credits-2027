@@ -710,6 +710,9 @@ def send_swarm_ntfy_brief(blackboard: dict) -> int:
             f"• 破局新招：{prop.get('breakthrough_play', '')}",
             f"• 转化拉升：{prop.get('conversion_lift_logic', '')}",
         ])
+    s2 = blackboard.get("stage2_state_machine") or {}
+    if s2.get("ntfy_block"):
+        lines.extend(["", s2["ntfy_block"]])
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,
@@ -757,6 +760,16 @@ def main():
     repo_dir = Path(args.repo_dir)
     run_agent5_publish(cleared, repo_dir, args.gh_user, args.gh_repo, args.push_indexnow, blackboard)
     run_l5_meta_strategist(blackboard, repo_dir)
+
+    # Evaluate Stage-2 Autonomous Evolution Trigger State Machine (read-only)
+    try:
+        import stage2_trigger_machine as s2m
+        funnel = s2m.fetch_readonly_cf_funnel()
+        blackboard["stage2_state_machine"] = s2m.evaluate_stage2_triggers(
+            funnel, drafts_dir=repo_dir / "stage2_arsenal" / "drafts"
+        )
+    except Exception as exc:
+        blackboard["stage2_state_machine"] = {"ok": False, "error": str(exc)[:120]}
 
     if args.notify_ntfy:
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
