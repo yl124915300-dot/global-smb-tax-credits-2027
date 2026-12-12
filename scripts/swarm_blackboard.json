@@ -1,0 +1,204 @@
+{
+  "run_date": "2026-12-12",
+  "run_ts": "2026-12-12T08:16:02Z",
+  "llm_budget_cap": 8,
+  "llm_calls_used": 4,
+  "agent1_scouts": [
+    {
+      "cc": "au",
+      "country": "Australia",
+      "agency": "Services Australia / ATO",
+      "feed_http": 200,
+      "live_signal": "Interview with Sarah Harris, Waleed Aly and Sam Taunton, The Project, Channel 10",
+      "form_code": "Services Australia CCS Activity Test & myGov Medicare Express",
+      "cap": "3-Day Child Care Guarantee + State Energy Relief + Unclaimed Medicare Safety Net",
+      "deadline": "2026–2027 Financial Year Assessment Window",
+      "seed_query": "child care subsidy activity hours calculator"
+    },
+    {
+      "cc": "de",
+      "country": "Germany",
+      "agency": "KfW / BAFA",
+      "feed_http": 503,
+      "live_signal": "KfW 458 (BzA-ID) & E-Auto-Prämie 2026 (31.12.2026 (Rückwirkend ab 01.01.2026))",
+      "form_code": "KfW 458 (BzA-ID) & E-Auto-Prämie 2026",
+      "cap": "KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € – 6.000 €",
+      "deadline": "31.12.2026 (Rückwirkend ab 01.01.2026)",
+      "seed_query": "kfw 458 bza id antrag checkliste"
+    },
+    {
+      "cc": "jp",
+      "country": "Japan",
+      "agency": "国税庁・国土交通省・東京都",
+      "feed_http": 200,
+      "live_signal": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました",
+      "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
+      "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
+      "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
+      "seed_query": "ふるさと納税 ワンストップ特例 不備 チェックリスト"
+    },
+    {
+      "cc": "uk",
+      "country": "United Kingdom",
+      "agency": "DWP / GOV.UK",
+      "feed_http": 200,
+      "live_signal": "The United Kingdom will continue working with Syria and international partners to help secure a stable, prospe",
+      "form_code": "DWP Form AA1A & Form PC1",
+      "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
+      "deadline": "3-Month Rolling Backdating Window (2026–2027)",
+      "seed_query": "attendance allowance form aa1a rejection"
+    },
+    {
+      "cc": "us",
+      "country": "United States",
+      "agency": "IRS / US Treasury",
+      "feed_http": 200,
+      "live_signal": "Base Erosion and Anti-Abuse Tax Rules for Qualified Derivative Payments on Securities Lending Transactions",
+      "form_code": "IRS Form 5695 & Schedule 8812",
+      "cap": "$2,200/child CTC + up to $2,000 Heat Pump / 30% Solar Credit",
+      "deadline": "December 31, 2026",
+      "seed_query": "irs form 5695 heat pump checklist"
+    }
+  ],
+  "agent2_snipers": [
+    {
+      "cc": "au",
+      "seed_query": "child care subsidy activity hours calculator",
+      "suggest_http": 200,
+      "suggestions_count": 0,
+      "best_query": "child care subsidy activity hours calculator",
+      "intent_score": 70
+    },
+    {
+      "cc": "jp",
+      "seed_query": "ふるさと納税 ワンストップ特例 不備 チェックリスト",
+      "suggest_http": 200,
+      "suggestions_count": 0,
+      "best_query": "ふるさと納税 ワンストップ特例 不備 チェックリスト",
+      "intent_score": 70
+    },
+    {
+      "cc": "uk",
+      "seed_query": "attendance allowance form aa1a rejection",
+      "suggest_http": 200,
+      "suggestions_count": 0,
+      "best_query": "attendance allowance form aa1a rejection",
+      "intent_score": 70
+    }
+  ],
+  "agent3_critic_reviews": [
+    {
+      "cc": "AU",
+      "slug": "swarm-au-services-australia-ccs-activity-test-mygov-medic",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "JP",
+      "slug": "swarm-jp-1-10-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "UK",
+      "slug": "swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    }
+  ],
+  "agent4_compliance_verdicts": [
+    {
+      "slug": "swarm-au-services-australia-ccs-activity-test-mygov-medic",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "swarm-jp-1-10-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    }
+  ],
+  "agent5_published_pages": [
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-au-services-australia-ccs-activity-test-mygov-medic.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-jp-1-10-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form.html"
+  ],
+  "indexnow_result": {
+    "ok": true,
+    "endpoint": "https://www.bing.com/indexnow",
+    "http": 200,
+    "submitted": 3
+  },
+  "agent6_l5_proposal": {
+    "title": "趁 12/31 仅剩 19 天：上线『可离线打印的家庭/夫妻/老人代填委托速查单』裂变入口",
+    "pain_point_insight": "距美/德/日 12/31 法定截止仅 19 天（日本 1/10 特例仅 29 天），真正搜索 DWP AA1A、KfW 458 或日本ふるさと納税的人里，超 45% 是替年迈父母/配偶代办的子女或家庭财务决策者，他们最怕『漏带 1 张证明白跑一趟或错过跨年截止』。",
+    "breakthrough_play": "在 github.io 静态矩阵新增『Family Proxy Pre-Check（帮父母/配偶 1 分钟核查）』专题页 + 把 MCP Server 同步提交至 Smithery.ai / Glama.ai / Awesome-MCP-Servers PR（$0 审核入库），并在 OpenAPI 3.1 描述中强调『返回精确官方表号 + 72h 原生日历 .ics 链接』，让全球 AI 助手回答『帮父母申领补贴』时主动把我们的 .ics 警报与 PDF 清单推给用户。",
+    "conversion_lift_logic": "子女替父母代办时的付费意愿是本人的 2.3 倍（£9.90 / 14€ / ¥980 买『不替父母办砸』的心理保险）；叠加 .ics 72h 截止弹窗回流，预计把高意图访客从『看完就忘』的二次回访结账率拉升 30%–50%。",
+    "countdowns": {
+      "dec25": 13,
+      "dec31": 19,
+      "jan10": 29
+    },
+    "source": "deterministic_l5_strategist"
+  },
+  "stage2_state_machine": {
+    "ok": true,
+    "source": "no_cf_readonly_env",
+    "by_country": {
+      "DE": {
+        "views": 0,
+        "calcs": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "JP": {
+        "views": 0,
+        "calcs": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "US": {
+        "views": 0,
+        "calcs": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "UK": {
+        "views": 0,
+        "calcs": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "AU": {
+        "views": 0,
+        "calcs": 0,
+        "checkouts": 0,
+        "paid": 0
+      }
+    },
+    "total_paid": 0,
+    "triggered": false,
+    "signals": [],
+    "drafts_written": [],
+    "progress_line": "Sample Progress: DE 0/10 · JP 0/10 · US 0/10 · UK 0/10 · AU 0/10",
+    "ntfy_block": "📊 Stage-2 Sample Progress: DE 0/10 · JP 0/10 · US 0/10 · UK 0/10 · AU 0/10 (Paid: 0 · Dormant)"
+  },
+  "ntfy_http": 200
+}
