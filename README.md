@@ -29,7 +29,12 @@ Give **Claude Desktop, Cursor, ChatGPT Custom GPTs, Dify, Coze, LangChain, or Au
 }
 ```
 
-Exposed MCP tools: `check_citizen_benefit_eligibility(country, household_context)` · `get_top_rejection_trap_preview(country, program_slug)` · `get_instant_toolkit_unlock_link(country, program_slug)`.
+Exposed MCP tools: `check_citizen_benefit_eligibility(country, household_context)` · `get_top_rejection_trap_preview(country, program_slug)` · `get_instant_toolkit_unlock_link(country, program_slug)` · `get_benefit_stacking_combos(country)`.
+
+## 📅 Zero-Spam 72h Native Phone Calendar Deadline Alerts (`.ics` — 1-Tap)
+
+Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, Android, or Outlook Calendar — zero email signup:
+- 🇺🇸 [US IRS Dec 31 Cutoff (`us-irs-dec31.ics`)](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/us-irs-dec31.ics) · 🇯🇵 [JP Furusato 12/31 & 1/10 (`jp-furusato-dec31-jan10.ics`)](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/jp-furusato-dec31-jan10.ics) · 🇩🇪 [DE KfW 458 Dec 31 (`de-kfw-dec31.ics`)](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/de-kfw-dec31.ics) · 🇬🇧 [UK DWP Backdating (`uk-backdating-window.ics`)](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/uk-backdating-window.ics) · 🇦🇺 [AU CCS & Medicare (`au-fy-check.ics`)](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/au-fy-check.ics)
 
 ## 🏆 Featured 2026–2027 B2B SMB Grant & Tax Credit Self-Drafting Workbenches (5 Countries)
 
