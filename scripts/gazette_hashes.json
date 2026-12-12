@@ -1,0 +1,20 @@
+{
+  "us-irs-form5695-dec31-alert": {
+    "sha256": "9fcb4c1e3347961c84834c4f",
+    "http": 200,
+    "title": "Energy Efficient Home Improvement Credit | Internal Revenue Service",
+    "checked_at": "2026-12-12"
+  },
+  "de-kfw458-bafa-dec31-alert": {
+    "sha256": "aabfe68c6f2d4b6ad40d7aac",
+    "http": 200,
+    "title": "Heizungsförderung für Privatpersonen (458) | KfW",
+    "checked_at": "2026-12-12"
+  },
+  "uk-dwp-aa1a-pc1-backdating-alert": {
+    "sha256": "26fee45551a5af59ea158a1e",
+    "http": 200,
+    "title": "Attendance Allowance: Overview - GOV.UK",
+    "checked_at": "2026-12-12"
+  }
+}

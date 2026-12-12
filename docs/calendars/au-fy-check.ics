@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines
 BEGIN:VEVENT
 UID:au-ccs-medicare-fy2027@civicpolicydesk.xyz
-DTSTAMP:20261212T095316Z
+DTSTAMP:20261212T130140Z
 DTSTART:20270506T000000Z
 DTEND:20270506T010000Z
 SUMMARY:AU Child Care Subsidy Hours\, Medicare Safety Net & QLD Grant Check

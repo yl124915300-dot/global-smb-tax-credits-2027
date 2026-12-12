@@ -16,7 +16,7 @@ Give **Claude Desktop, Cursor, ChatGPT Custom GPTs, Dify, Coze, LangChain, or Au
 | **A2A Agent Card** (Auto-Discovery) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json` |
 | **OpenAPI 3.1 Spec** (Custom GPTs / Dify / Coze) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json` |
 | **Live Rejection Traps JSON API** (CORS `*`) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json` |
-| **MCP Server** (`civic-policy-benefit-checker-mcp`) | Zero-dependency Python (`mcp-server/server.py`) & Node.js (`mcp-server/index.mjs`) · [`smithery.yaml`](smithery.yaml) · [`glama.json`](glama.json) |
+| **MCP Server** (`civic-policy-benefit-checker-mcp`) | Zero-dependency Python (`mcp-server/server.py`) & Node.js (`mcp-server/index.mjs`) · [`server.json`](server.json) · [`glama.json`](glama.json) |
 
 **Claude Desktop / Cursor `mcpServers` snippet (zero `pip` or `npm` install required):**
 ```json
