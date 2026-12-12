@@ -1,9 +1,35 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-11`)** · **124 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-12`)** · **125 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
-> 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)
+> 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
+> 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json) · [`openapi.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json) · [`mcp-server/`](mcp-server/)
+
+## 🤖 Connect Your AI Agent (MCP / A2A / Custom GPT OpenAPI)
+
+Give **Claude Desktop, Cursor, ChatGPT Custom GPTs, Dify, Coze, LangChain, or AutoGen** instant zero-auth access to 7-country (`US`, `UK`, `DE`, `JP`, `AU`, `CA`, `SG`) statutory caps, exact government form codes, #1 rejection-trap warnings, and instant 3-second calculator links:
+
+| Protocol / Platform | One-Click Endpoint / Config |
+| :--- | :--- |
+| **A2A Agent Card** (Auto-Discovery) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json` |
+| **OpenAPI 3.1 Spec** (Custom GPTs / Dify / Coze) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json` |
+| **Live Rejection Traps JSON API** (CORS `*`) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json` |
+| **MCP Server** (`civic-policy-benefit-checker-mcp`) | Zero-dependency Python (`mcp-server/server.py`) & Node.js (`mcp-server/index.mjs`) · [`smithery.yaml`](smithery.yaml) · [`glama.json`](glama.json) |
+
+**Claude Desktop / Cursor `mcpServers` snippet (zero `pip` or `npm` install required):**
+```json
+{
+  "mcpServers": {
+    "civic-policy-benefit-checker": {
+      "command": "python3",
+      "args": ["/path/to/global-smb-tax-credits-2027/mcp-server/server.py"]
+    }
+  }
+}
+```
+
+Exposed MCP tools: `check_citizen_benefit_eligibility(country, household_context)` · `get_top_rejection_trap_preview(country, program_slug)` · `get_instant_toolkit_unlock_link(country, program_slug)`.
 
 ## 🏆 Featured 2026–2027 B2B SMB Grant & Tax Credit Self-Drafting Workbenches (5 Countries)
 
@@ -21,7 +47,7 @@
 | :--- | :--- | :---: | :---: | :---: |
 | 🇺🇸 **United States** (44) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
 | 🇬🇧 **United Kingdom** (13) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
-| 🇸🇬 **Singapore** (3) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
+| 🇸🇬 **Singapore** (4) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
 | 🇨🇦 **Canada** (1) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
 | 🇦🇺 **Australia** (13) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
 
@@ -73,12 +99,13 @@
 | **West Midlands — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-west-midlands-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 | **Yorkshire — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-yorkshire-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 
-## 🇸🇬 Singapore — Active 2026–2027 Deadlines (3 Programs)
+## 🇸🇬 Singapore — Active 2026–2027 Deadlines (4 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
-| **Policy Radar: Singapore Business Adaptation Grant (2026–2027 Grant & Eligibility): Singapore Business Adaptation Grant** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-business-adaptation-grant?ref=gh_authority) |
+| **Policy Radar: Singapore Business Adaptation Grant (2026–2027 Grant & Eligibility): Singapore Business Adaptation Grant** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-business-adaptation-grant-2026-2027-gr?ref=gh_authority) |
 | **Policy Radar: Singapore Double Tax Deduction For Internationalisation (2026–2027 Grant & Eligibility): Singapore Income Tax Relief 2026** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-double-tax-deduction-for-international?ref=gh_authority) |
+| **Policy Radar: Singapore Enterprise Development Grant (2026–2027 Grant & Eligibility): Singapore Enterprise Development Grant** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-development-grant?ref=gh_authority) |
 | **Policy Radar: Singapore Financial Support (2026–2027 Grant & Eligibility): Singapore Financial Support 2026** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-financial-support-2026-2027-grant-elig?ref=gh_authority) |
 
 ## 🇨🇦 Canada — Active 2026–2027 Deadlines (1 Programs)

@@ -3,7 +3,7 @@
   "name": "global-smb-tax-credits-2027",
   "title": "2026-2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Dataset",
   "description": "Machine-readable public dataset tracking statutory caps, eligibility thresholds, and filing deadlines across US, UK, SG, CA, AU, JP, and DE. Interactive 3-second eligibility calculators hosted at https://civicpolicydesk.xyz.",
-  "version": "2026-12-11",
+  "version": "2026-12-12",
   "homepage": "https://civicpolicydesk.xyz/?ref=gh_datapackage",
   "licenses": [
     {

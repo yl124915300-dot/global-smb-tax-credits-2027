@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
-  "version": "2026-12-11",
-  "updated_at": "2026-12-11T18:13:50Z",
+  "version": "2026-12-12",
+  "updated_at": "2026-12-12T03:49:49Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 127,
+  "total_policies": 128,
   "countries": [
     "AU",
     "CA",
@@ -820,11 +820,11 @@
       "category": "Household Benefits & Tax Credits"
     },
     {
-      "id": "sg-singapore-business-adaptation-grant",
+      "id": "sg-singapore-business-adaptation-grant-2026-2027-gr",
       "country": "SG",
       "title": "Policy Radar: Singapore Business Adaptation Grant (2026–2027 Grant & Eligibility): Singapore Business Adaptation Grant",
-      "url": "https://civicpolicydesk.xyz/guides/sg-singapore-business-adaptation-grant",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/sg-singapore-business-adaptation-grant?ref=gh_authority",
+      "url": "https://civicpolicydesk.xyz/guides/sg-singapore-business-adaptation-grant-2026-2027-gr",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/sg-singapore-business-adaptation-grant-2026-2027-gr?ref=gh_authority",
       "cap": "Varies by income / business tier",
       "eligibility": "Small businesses, sole proprietors & eligible commercial applicants",
       "deadline": "2027",
@@ -837,6 +837,18 @@
       "title": "Policy Radar: Singapore Double Tax Deduction For Internationalisation (2026–2027 Grant & Eligibility): Singapore Income Tax Relief 2026",
       "url": "https://civicpolicydesk.xyz/guides/sg-singapore-double-tax-deduction-for-international",
       "url_with_ref": "https://civicpolicydesk.xyz/guides/sg-singapore-double-tax-deduction-for-international?ref=gh_authority",
+      "cap": "Varies by income / business tier",
+      "eligibility": "Small businesses, sole proprietors & eligible commercial applicants",
+      "deadline": "2027",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
+      "category": "SMB Grants & Tax Credits"
+    },
+    {
+      "id": "sg-singapore-enterprise-development-grant",
+      "country": "SG",
+      "title": "Policy Radar: Singapore Enterprise Development Grant (2026–2027 Grant & Eligibility): Singapore Enterprise Development Grant",
+      "url": "https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-development-grant",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-development-grant?ref=gh_authority",
       "cap": "Varies by income / business tier",
       "eligibility": "Small businesses, sole proprietors & eligible commercial applicants",
       "deadline": "2027",
