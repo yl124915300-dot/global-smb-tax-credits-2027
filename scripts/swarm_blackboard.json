@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-12",
-  "run_ts": "2026-12-12T16:55:41Z",
+  "run_date": "2026-12-13",
+  "run_ts": "2026-12-13T16:00:33Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "The United Kingdom will continue working with Syria and international partners to help secure a stable, prospe",
+      "live_signal": "Prime Minister putting British values back on the world stage as he heads to G20 in Miami",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -147,58 +147,71 @@
     "submitted": 3
   },
   "agent6_l5_proposal": {
-    "title": "趁 12/31 仅剩 19 天：上线『可离线打印的家庭/夫妻/老人代填委托速查单』裂变入口",
-    "pain_point_insight": "距美/德/日 12/31 法定截止仅 19 天（日本 1/10 特例仅 29 天），真正搜索 DWP AA1A、KfW 458 或日本ふるさと納税的人里，超 45% 是替年迈父母/配偶代办的子女或家庭财务决策者，他们最怕『漏带 1 张证明白跑一趟或错过跨年截止』。",
-    "breakthrough_play": "在 github.io 静态矩阵新增『Family Proxy Pre-Check（帮父母/配偶 1 分钟核查）』专题页 + 把 MCP Server 同步提交至 Smithery.ai / Glama.ai / Awesome-MCP-Servers PR（$0 审核入库），并在 OpenAPI 3.1 描述中强调『返回精确官方表号 + 72h 原生日历 .ics 链接』，让全球 AI 助手回答『帮父母申领补贴』时主动把我们的 .ics 警报与 PDF 清单推给用户。",
-    "conversion_lift_logic": "子女替父母代办时的付费意愿是本人的 2.3 倍（£9.90 / 14€ / ¥980 买『不替父母办砸』的心理保险）；叠加 .ics 72h 截止弹窗回流，预计把高意图访客从『看完就忘』的二次回访结账率拉升 30%–50%。",
+    "title": "抢占 AI 搜索『拒签申诉/冻结自救』高焦虑词：推出 CP05 & AA1A 拒签复核微工具页",
+    "pain_point_insight": "距 12/31 仅 18 天，已提交申请却遭遇 IRS CP05 退税冻结、DWP AA1A 被拒或 KfW BzA-ID 退回的人群痛点最深、支付决策时间不足 60 秒。",
+    "breakthrough_play": "用 6 角色蜂群在 github.io 增设『Rejection Recovery（拒签/冻结补救）』细分集群，并在 MCP 工具 `get_top_rejection_trap_preview` 中内置常见拒签代码映射（CP05 / AA1A-MR / BzA-Error），精准承接 ChatGPT/Perplexity 搜报错代码的救急流量。",
+    "conversion_lift_logic": "相较泛泛查『有没有补贴』，搜『为什么被拒/如何补救』的付费转化率通常高出 4–6 倍，可直接推动主站跨过首单与 10 人 A/B 样本门槛。",
     "countdowns": {
-      "dec25": 13,
-      "dec31": 19,
-      "jan10": 29
+      "dec25": 12,
+      "dec31": 18,
+      "jan10": 28
     },
     "source": "deterministic_l5_strategist"
   },
   "stage2_state_machine": {
     "ok": true,
-    "source": "no_cf_readonly_env",
+    "source": "cloudflare_kv_readonly",
     "by_country": {
       "DE": {
-        "views": 0,
-        "calcs": 0,
+        "views": 25,
+        "calcs": 2,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 0,
-        "calcs": 0,
+        "views": 23,
+        "calcs": 2,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 0,
-        "calcs": 0,
+        "views": 56,
+        "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 0,
-        "calcs": 0,
+        "views": 40,
+        "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 0,
-        "calcs": 0,
+        "views": 16,
+        "calcs": 2,
         "checkouts": 0,
         "paid": 0
       }
     },
     "total_paid": 0,
-    "triggered": false,
-    "signals": [],
+    "triggered": true,
+    "signals": [
+      {
+        "code": "STAGE-2 READY: TRUST_AND_RETENTION",
+        "emoji": "🚨",
+        "countries": [
+          "DE",
+          "JP",
+          "US",
+          "UK",
+          "AU"
+        ],
+        "message": "🚨 [STAGE-2 READY: TRUST_AND_RETENTION] DE(V=25/C=0/Paid=0), JP(V=23/C=0/Paid=0), US(V=56/C=0/Paid=0), UK(V=40/C=0/Paid=0), AU(V=16/C=0/Paid=0) -> 一键激活 stage2_arsenal/official_verification_badge（官方公报核验时间戳）+ 未付款到期提醒捕获框！"
+      }
+    ],
     "drafts_written": [],
-    "progress_line": "Sample Progress: DE 0/10 · JP 0/10 · US 0/10 · UK 0/10 · AU 0/10",
-    "ntfy_block": "📊 Stage-2 Sample Progress: DE 0/10 · JP 0/10 · US 0/10 · UK 0/10 · AU 0/10 (Paid: 0 · Dormant)"
+    "progress_line": "Sample Progress: DE 25/10 · JP 23/10 · US 56/10 · UK 40/10 · AU 16/10",
+    "ntfy_block": "🚨 [STAGE-2 READY: TRUST_AND_RETENTION] DE(V=25/C=0/Paid=0), JP(V=23/C=0/Paid=0), US(V=56/C=0/Paid=0), UK(V=40/C=0/Paid=0), AU(V=16/C=0/Paid=0) -> 一键激活 stage2_arsenal/official_verification_badge（官方公报核验时间戳）+ 未付款到期提醒捕获框！"
   },
   "ntfy_http": 200
 }
