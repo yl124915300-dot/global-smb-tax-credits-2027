@@ -4,7 +4,7 @@
     "title": "CivicPolicyDesk Global Benefit, Tax Credit & Rejection-Trap Open API",
     "version": "1.0.20261213",
     "summary": "Zero-auth, CORS-enabled open API for AI Agents (Custom GPTs, Dify, Coze, LangChain, AutoGen) supporting Family / Elder / Spouse Proxy Filing Pre-Check, Exact Official Form Numbers (DWP AA1A, PC1, IRS Form 3800/8829/5695/Schedule 8812, KfW 458, Furusato One-Stop), cross-policy stacking combos, and RFC 5545 72h Deadline .ics Alarm URLs.",
-    "description": "Daily-synced open policy dataset (129 active programs across US, UK, DE, JP, AU, CA, SG). Designed for zero-code import into Custom GPT Actions and Agent toolchains. Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
+    "description": "Daily-synced open policy dataset (126 active programs across US, UK, DE, JP, AU, CA, SG). Designed for zero-code import into Custom GPT Actions and Agent toolchains. Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
     "contact": {
       "name": "CivicPolicyDesk Open Policy Index",
       "url": "https://civicpolicydesk.xyz"
@@ -43,8 +43,8 @@
     "/api/rejection-traps.json": {
       "get": {
         "operationId": "getCountryRejectionTraps",
-        "summary": "Get #1 official rejection/freeze traps, official form codes, and instant PDF checklist unlock links by country",
-        "description": "Returns country-by-country official government form codes (IRS Form 8812/5695, DWP AA1A/PC1, KfW 458, Japan 1/10 One-Stop, Services Australia CCS), top fatal rejection pitfalls, and direct ?ref=agent_mcp 3-second calculator & printable PDF toolkit unlock URLs.",
+        "summary": "Get #1 official rejection/freeze traps, 60s error-code rescue (CP05/570-971, DWP CRMR1/AA1A-MR, KfW BzA-ID, JP 1/10 One-Stop), and instant PDF checklist unlock links",
+        "description": "Returns country-by-country official government form codes (IRS Form 8812/5695, DWP AA1A/CRMR1/PC1, KfW 458 BzA-ID, Japan 1/10 One-Stop, Services Australia CCS), top fatal rejection pitfalls, 60-second error-code rescue steps, and direct ?ref=mcp_rejection_recovery / ?ref=agent_mcp printable PDF toolkit unlock URLs.",
         "responses": {
           "200": {
             "description": "7-country rejection traps and Swarm-verified guide registry",

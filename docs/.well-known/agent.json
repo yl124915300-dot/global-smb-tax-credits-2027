@@ -24,7 +24,7 @@
     "url": "https://civicpolicydesk.xyz"
   },
   "version": "1.0.0",
-  "updatedAt": "2026-12-13T16:00:39Z",
+  "updatedAt": "2026-12-13T17:11:50Z",
   "documentationUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/",
   "capabilities": {
     "streaming": false,
@@ -70,17 +70,20 @@
     },
     {
       "id": "get_top_rejection_trap_preview",
-      "name": "Get #1 Official Rejection / Refund-Freeze Trap Preview",
-      "description": "Returns the single most common official rejection or refund-freeze pitfall for a target country and program (e.g., IRS CP05 QM PIN freeze, DWP AA1A wording refusal, KfW 458 BzA-ID contract trap).",
+      "name": "Get #1 Official Rejection / Refund-Freeze Trap & 60s Error-Code Rescue (CP05 / CRMR1 / BzA-ID / ワンストップ無効)",
+      "description": "Returns the single most common official rejection/refund-freeze pitfall OR exact 60-second error-code rescue steps for IRS Notice CP05 / 570-971, DWP AA1A-MR / CRMR1 Mandatory Reconsideration, KfW 458 BzA-ID / Aufschiebende Bedingung, and Japan 1/10 ワンストップ特例無効 with ?ref=mcp_rejection_recovery.",
       "tags": [
-        "rejection-prevention",
-        "audit-trap",
-        "compliance-checklist",
-        "form-mistakes"
+        "rejection-recovery",
+        "error-code-rescue",
+        "cp05",
+        "crmr1",
+        "bza-id",
+        "compliance-checklist"
       ],
       "examples": [
-        "What is the #1 rejection trap for UK Attendance Allowance Form AA1A?",
-        "Why does IRS Form 5695 trigger CP05 refund freezes?"
+        "How do I rescue an IRS Notice CP05 / Code 570-971 refund freeze on Form 5695?",
+        "How do I file DWP CRMR1 Mandatory Reconsideration after an AA1A refusal?",
+        "How do I recover Japan Furusato Nozei after missing the 1/10 One-Stop deadline?"
       ]
     },
     {
@@ -133,6 +136,7 @@
     "rejectionTraps": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json",
     "stackingCombos": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/stacking-combos.json",
     "familyProxyPrecheck": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/family-proxy-precheck-2026.html",
+    "rejectionRecoveryHub": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/rejection-recovery-cp05-aa1a-bza-2026.html",
     "deadlineCalendars": [
       "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/us-irs-dec31.ics",
       "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/calendars/jp-furusato-dec31-jan10.ics",

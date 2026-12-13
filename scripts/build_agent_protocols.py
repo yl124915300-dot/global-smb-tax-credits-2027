@@ -662,12 +662,172 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
 """
     (guides_dir / "family-proxy-precheck-2026.html").write_text(family_proxy_html, encoding="utf-8")
 
-    # Ensure family-proxy-precheck-2026.html & partners/embed-calculator.html are in docs/sitemap.xml
+    # 3a2. Generate High-Urgency Rejection Recovery (60-Second Error-Code Rescue) Page
+    rejection_recovery_url = f"{pages_origin}/guides/rejection-recovery-cp05-aa1a-bza-2026.html"
+    rejection_recovery_html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Benefit Rejection &amp; Refund Freeze 60-Second Rescue (IRS CP05, DWP CRMR1, KfW BzA-ID, JP 1/10) — CivicPolicyDesk</title>
+<meta name="description" content="Got an IRS Notice CP05 (570/971 freeze), DWP AA1A-MR / CRMR1 refusal, KfW 458 BzA-ID contract error, or missed Japan 1/10 Furusato One-Stop? 60-second statutory recovery checklists, 72h .ics appeal alarms, and 3-second estimator.">
+<link rel="canonical" href="{rejection_recovery_url}">
+<script type="application/ld+json">
+{{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {{
+      "@type": "Question",
+      "name": "How do I fix IRS Notice CP05 / Transcript Code 570-971 refund freeze on Form 5695 or Schedule 8812?",
+      "acceptedAnswer": {{
+        "@type": "Answer",
+        "text": "Verify Form 5695 Part II Line 29a includes the 4-character IRS Qualified Manufacturer (QM) PIN and a Placed-in-Service date on or before Dec 31, 2026, reconcile Schedule 8812 wages against W-2/1099 transcripts, and do not file a duplicate Form 1040 while CP05 is under review."
+      }}
+    }},
+    {{
+      "@type": "Question",
+      "name": "How long do I have to challenge a DWP AA1A / PC1 refusal with Form CRMR1 Mandatory Reconsideration?",
+      "acceptedAnswer": {{
+        "@type": "Answer",
+        "text": "You have 1 calendar month from the date on the DWP decision letter to request Mandatory Reconsideration (Form CRMR1). Rewrite Section 12 into concrete day and night care frequency rather than medical diagnoses alone."
+      }}
+    }},
+    {{
+      "@type": "Question",
+      "name": "Can I recover KfW 458 Heizungsfoerderung after a BzA-ID or Aufschiebende Bedingung contract error?",
+      "acceptedAnswer": {{
+        "@type": "Answer",
+        "text": "Before unconditional contract execution or installation start, obtain a valid BzA-ID from a certified EEE and insert the mandatory written aufschiebende Bedingung clause into the contractor agreement prior to submitting the KfW 458 portal application."
+      }}
+    }},
+    {{
+      "@type": "Question",
+      "name": "What if my Japan Furusato Nozei 1/10 One-Stop application was invalidated or missed the deadline?",
+      "acceptedAnswer": {{
+        "@type": "Answer",
+        "text": "You can recover 100% of your tax deduction by switching to Kakutei Shinkoku (Final Tax Return) between February 16 and March 15. Re-enter ALL donation receipts (including previously accepted One-Stop municipalities), because filing a final tax return invalidates all prior One-Stop filings."
+      }}
+    }}
+  ]
+}}
+</script>
+<style>
+  body{{font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;background:#0b1120;color:#e2e8f0;margin:0;padding:24px 16px;line-height:1.6}}
+  .wrap{{max-width:920px;margin:0 auto}}
+  .hero{{background:linear-gradient(135deg,#2a0a12,#0f172a);border:1px solid #f43f5e;border-radius:16px;padding:22px;margin-bottom:20px}}
+  h1{{margin:0 0 8px;font-size:25px;color:#f8fafc;line-height:1.25}}
+  .badge{{display:inline-block;background:#4c0519;color:#fda4af;border:1px solid #f43f5e;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;margin-bottom:10px}}
+  .card{{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:18px;margin-bottom:16px}}
+  .card h2{{margin:0 0 8px;font-size:18px;color:#38bdf8}}
+  .code-pill{{display:inline-block;background:#1e293b;color:#fbbf24;border:1px solid #f59e0b;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:800;font-family:ui-monospace,SFMono-Regular,monospace;margin-right:6px}}
+  .trap{{background:#450a0a;border-left:4px solid #ef4444;padding:10px 12px;border-radius:8px;font-size:13.5px;margin:10px 0;color:#fecaca}}
+  ol{{margin:8px 0 12px;padding-left:20px;font-size:14px;color:#cbd5e1}}
+  ol li{{margin:5px 0}}
+  .actions{{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}}
+  .cta{{display:inline-block;background:linear-gradient(135deg,#10b981,#059669);color:#022c22;font-weight:900;padding:11px 16px;border-radius:10px;text-decoration:none;font-size:14px}}
+  .pill{{display:inline-block;background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:9px 14px;border-radius:10px;text-decoration:none;font-size:13px;font-weight:700}}
+  .print-btn{{background:#38bdf8;color:#082f49;border:none;padding:9px 14px;border-radius:10px;font-weight:800;cursor:pointer;font-size:13px}}
+  @media print{{body{{background:#fff;color:#000}} .card,.hero{{background:#fff;border:1px solid #cbd5e1}} .no-print{{display:none}}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="badge">🚨 60-SECOND ERROR-CODE RESCUE · {d_dec31}d TO DEC 31 · {d_jan10}d TO JP JAN 10</span>
+    <h1>Rejection Recovery &amp; Refund-Freeze 60-Second Self-Rescue Hub (2026–2027)</h1>
+    <p style="margin:0 0 12px;color:#cbd5e1;font-size:14.5px">
+      Hit by an <strong>IRS Notice CP05 / 570-971</strong> freeze, <strong>DWP AA1A-MR / CRMR1</strong> refusal,
+      <strong>KfW 458 BzA-ID</strong> sequencing error, or <strong>Japan 1/10 ワンストップ特例無効</strong>?
+      Verify your recoverable payout in 3 seconds below, lock your 72h statutory appeal alarm (.ics), and unlock the printable evidence checklist.
+    </p>
+    <script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="US" data-mode="b2c" data-ref="rejection_recovery"></script>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/?ref=rejection_recovery" rel="dofollow">🚑 Open Full 5-Country Rejection Recovery Workbench →</a>
+      <button class="print-btn" onclick="window.print()">🖨️ Print 60s Rescue Checklist</button>
+      <a class="pill" href="../index.html">← Back to 7-Country Policy Hub</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="margin-bottom:6px"><span class="code-pill">IRS Notice CP05</span><span class="code-pill">Code 570 / 971</span></div>
+    <h2>🇺🇸 US IRS Notice CP05 &amp; 570-971 Refund Freeze Rescue (Form 5695 QM PIN &amp; Schedule 8812)</h2>
+    <div class="trap">🚨 Why It Freezes: Missing the 4-character IRS Qualified Manufacturer (QM) PIN on Form 5695 Part II Line 29a, an invalid Placed-in-Service date (&gt; Dec 31, 2026), or W-2 / Schedule 8812 earned-income mismatch triggers an automated 60–120 day CP05 hold.</div>
+    <ol>
+      <li>Download your IRS Account Transcript and verify whether Code <strong>570</strong> (Hold) is paired with Code <strong>971</strong> (Notice CP05 issued).</li>
+      <li>Audit Form 5695 Part II Line 29a: confirm the exact 4-char QM PIN and itemized contractor installation date (&lt;= 2026-12-31).</li>
+      <li>Reconcile Schedule 8812 wages &amp; dependents against W-2/1099 transcripts — <strong>never file a duplicate Form 1040</strong> while CP05 is active.</li>
+      <li>Pre-stage your single PDF evidence packet (QM PIN invoice + W-2/paystubs) for immediate upload via the IRS Document Upload Tool if CP05A arrives.</li>
+    </ol>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/citizen/us?ref=rejection_recovery" rel="dofollow">Unlock US Form 5695 &amp; Schedule 8812 Rescue Checklist PDF →</a>
+      <a class="pill" href="../calendars/us-irs-dec31.ics" download>📅 US Dec 31 72h Alarm (.ics)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="margin-bottom:6px"><span class="code-pill">DWP AA1A-MR</span><span class="code-pill">Form CRMR1</span></div>
+    <h2>🇬🇧 UK DWP AA1A-MR / CRMR1 Mandatory Reconsideration (1-Month Statutory Appeal Window)</h2>
+    <div class="trap">🚨 Why It Fails: Over 40% of Attendance Allowance (AA1A) claims are refused because applicants list medical diagnoses instead of day/night care frequency. You have strictly <strong>1 calendar month</strong> from the DWP decision letter date to submit CRMR1.</div>
+    <ol>
+      <li>Lock the exact 1-calendar-month deadline from the date printed on your DWP refusal letter.</li>
+      <li>Rewrite Section 12 care needs into concrete day/night frequency &amp; duration (e.g., <em>"requires physical supervision 3x/day and 2x/night for 20+ mins"</em>).</li>
+      <li>Attach a 7-day Care Diary + GP/carer corroboration mapped directly to DWP statutory "frequent attention / continual supervision" wording.</li>
+      <li>Include explicit 3-month Pension Credit (PC1) backdating wording to protect the £3,800+/yr passported benefits domino.</li>
+    </ol>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/citizen/uk?ref=rejection_recovery" rel="dofollow">Unlock UK AA1A-MR &amp; CRMR1 Wording Templates PDF →</a>
+      <a class="pill" href="../calendars/uk-backdating-window.ics" download>📅 UK Appeal &amp; Backdating 72h Alarm (.ics)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="margin-bottom:6px"><span class="code-pill">KfW 458 BzA-ID</span><span class="code-pill">Aufschiebende Bedingung</span></div>
+    <h2>🇩🇪 DE KfW 458 BzA-ID &amp; Aufschiebende Bedingung Fehler (bis 21.000 € Zuschuss retten)</h2>
+    <div class="trap">🚨 Kritische Förderfalle: Ein vorzeitiger unbedingter Handwerkervertrag ohne <strong>BzA-ID</strong> und ohne schriftliche <strong>aufschiebende Bedingung</strong> vernichtet bis zu 70% (21.000 €) Heizungsförderung unwiderruflich.</div>
+    <ol>
+      <li>Sofort prüfen, ob lediglich ein unverbindliches Angebot oder bereits ein unbedingter Vertrag unterschrieben wurde (Vorhabenbeginn-Sperre).</li>
+      <li>Zuerst die gültige <strong>BzA-ID</strong> (Bestätigung zum Antrag) über zertifizierten Energieeffizienz-Experten (EEE) oder Fachunternehmer ausstellen lassen.</li>
+      <li>Schriftliche KfW-Musterklausel (<em>aufschiebende/auflösende Bedingung</em> der Förderzusage) in den Lieferungs- und Leistungsvertrag aufnehmen, bevor der Antrag im Portal „Meine KfW“ gestellt wird.</li>
+      <li>Steuerbescheide der letzten 2 Jahre für den 30%-Einkommensbonus (&lt;= 40.000 € zvE) lückenlos beifügen.</li>
+    </ol>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/citizen/de?ref=rejection_recovery" rel="dofollow">DE KfW 458 Musterklausel &amp; Prüf-Checkliste PDF freischalten →</a>
+      <a class="pill" href="../calendars/de-kfw-dec31.ics" download>📅 DE 31.12. Förderfrist 72h Alarm (.ics)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="margin-bottom:6px"><span class="code-pill">ワンストップ特例無効</span><span class="code-pill">1/10必着漏れ</span></div>
+    <h2>🇯🇵 日本 ふるさと納税 ワンストップ特例無効・1/10必着漏れ 100%追回レスキュー</h2>
+    <div class="trap">🚨 落とし穴：1/10必着漏れ・マイナンバー写し不備・6自治体以上寄附・医療費控除や住宅ローン初年度確定申告の併用で特例は<strong>全件自動無効</strong>になりますが、2〜3月の「確定申告」へ切り替えれば全額取り戻せます！</div>
+    <ol>
+      <li>1/10に間に合わなくても控除権は消滅しません（翌年2月16日〜3月15日の確定申告、還付申告は5年間有効）。</li>
+      <li><strong>最重要注意：</strong>確定申告を行うと受理済みの他自治体分も含めてワンストップ特例が全件無効化されるため、<strong>1自治体も含め全寄附分の証明書を再合算</strong>してください。</li>
+      <li>マイナポータル連携またはポータル各社の「寄附金控除に関する証明書（XML/PDF）」を一括取得し、e-Taxの寄附金控除欄へ転記します。</li>
+      <li>翌年6月の住民税決定通知書で「寄附金税額控除」欄の反映額を最終照合します。</li>
+    </ol>
+    <div class="actions no-print">
+      <a class="cta" href="{MAIN_ORIGIN}/citizen/jp?ref=rejection_recovery" rel="dofollow">日本 ワンストップ無効→確定申告切替チェックリストPDF →</a>
+      <a class="pill" href="../calendars/jp-furusato-dec31-jan10.ics" download>📅 日本 12/31 &amp; 1/10 締切通知 (.ics)</a>
+    </div>
+  </div>
+
+  <footer style="margin-top:20px;padding-top:12px;border-top:1px solid #1e293b;font-size:12px;color:#94a3b8">
+    {COMPLIANCE_DISCLAIMER}
+  </footer>
+</div>
+</body>
+</html>
+"""
+    (guides_dir / "rejection-recovery-cp05-aa1a-bza-2026.html").write_text(rejection_recovery_html, encoding="utf-8")
+
+    # Ensure family-proxy-precheck-2026.html, rejection-recovery-cp05-aa1a-bza-2026.html & partners/embed-calculator.html are in docs/sitemap.xml
     partner_embed_url = f"{pages_origin}/partners/embed-calculator.html"
     sm_path = docs_dir / "sitemap.xml"
     if sm_path.exists():
         sm_txt = sm_path.read_text(encoding="utf-8")
-        for extra_u in (family_proxy_url, partner_embed_url):
+        for extra_u in (family_proxy_url, rejection_recovery_url, partner_embed_url):
             if extra_u not in sm_txt and "</urlset>" in sm_txt:
                 sm_txt = sm_txt.replace("</urlset>", f"  <url><loc>{extra_u}</loc><lastmod>{today_str}</lastmod></url>\n</urlset>")
         sm_path.write_text(sm_txt, encoding="utf-8")
@@ -722,15 +882,17 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
             },
             {
                 "id": "get_top_rejection_trap_preview",
-                "name": "Get #1 Official Rejection / Refund-Freeze Trap Preview",
+                "name": "Get #1 Official Rejection / Refund-Freeze Trap & 60s Error-Code Rescue (CP05 / CRMR1 / BzA-ID / ワンストップ無効)",
                 "description": (
-                    "Returns the single most common official rejection or refund-freeze pitfall for a target country "
-                    "and program (e.g., IRS CP05 QM PIN freeze, DWP AA1A wording refusal, KfW 458 BzA-ID contract trap)."
+                    "Returns the single most common official rejection/refund-freeze pitfall OR exact 60-second error-code "
+                    "rescue steps for IRS Notice CP05 / 570-971, DWP AA1A-MR / CRMR1 Mandatory Reconsideration, "
+                    "KfW 458 BzA-ID / Aufschiebende Bedingung, and Japan 1/10 ワンストップ特例無効 with ?ref=mcp_rejection_recovery."
                 ),
-                "tags": ["rejection-prevention", "audit-trap", "compliance-checklist", "form-mistakes"],
+                "tags": ["rejection-recovery", "error-code-rescue", "cp05", "crmr1", "bza-id", "compliance-checklist"],
                 "examples": [
-                    "What is the #1 rejection trap for UK Attendance Allowance Form AA1A?",
-                    "Why does IRS Form 5695 trigger CP05 refund freezes?",
+                    "How do I rescue an IRS Notice CP05 / Code 570-971 refund freeze on Form 5695?",
+                    "How do I file DWP CRMR1 Mandatory Reconsideration after an AA1A refusal?",
+                    "How do I recover Japan Furusato Nozei after missing the 1/10 One-Stop deadline?",
                 ],
             },
             {
@@ -778,6 +940,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
             "rejectionTraps": f"{pages_origin}/api/rejection-traps.json",
             "stackingCombos": f"{pages_origin}/api/stacking-combos.json",
             "familyProxyPrecheck": family_proxy_url,
+            "rejectionRecoveryHub": rejection_recovery_url,
             "deadlineCalendars": calendar_urls,
             "llmsTxt": f"{MAIN_ORIGIN}/llms.txt",
         },
@@ -838,11 +1001,11 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
             "/api/rejection-traps.json": {
                 "get": {
                     "operationId": "getCountryRejectionTraps",
-                    "summary": "Get #1 official rejection/freeze traps, official form codes, and instant PDF checklist unlock links by country",
+                    "summary": "Get #1 official rejection/freeze traps, 60s error-code rescue (CP05/570-971, DWP CRMR1/AA1A-MR, KfW BzA-ID, JP 1/10 One-Stop), and instant PDF checklist unlock links",
                     "description": (
-                        "Returns country-by-country official government form codes (IRS Form 8812/5695, DWP AA1A/PC1, "
-                        "KfW 458, Japan 1/10 One-Stop, Services Australia CCS), top fatal rejection pitfalls, and "
-                        "direct ?ref=agent_mcp 3-second calculator & printable PDF toolkit unlock URLs."
+                        "Returns country-by-country official government form codes (IRS Form 8812/5695, DWP AA1A/CRMR1/PC1, "
+                        "KfW 458 BzA-ID, Japan 1/10 One-Stop, Services Australia CCS), top fatal rejection pitfalls, "
+                        "60-second error-code rescue steps, and direct ?ref=mcp_rejection_recovery / ?ref=agent_mcp printable PDF toolkit unlock URLs."
                     ),
                     "responses": {
                         "200": {
@@ -960,6 +1123,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
     if do_indexnow:
         indexnow_res = push_indexnow([
             family_proxy_url,
+            rejection_recovery_url,
             partner_embed_url,
             f"{pages_origin}/.well-known/agent.json",
             f"{pages_origin}/api/openapi.json",
@@ -976,6 +1140,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         "calendars_generated": len(calendar_urls),
         "endpoints": {
             "family_proxy_precheck": family_proxy_url,
+            "rejection_recovery": rejection_recovery_url,
             "a2a_agent_card": f"{pages_origin}/.well-known/agent.json",
             "openapi_spec": f"{pages_origin}/api/openapi.json",
             "rejection_traps": f"{pages_origin}/api/rejection-traps.json",

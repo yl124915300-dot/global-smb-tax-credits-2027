@@ -6,6 +6,7 @@
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
 > 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json) · [`openapi.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json) · [`mcp-server/`](mcp-server/)  
 > 👨‍👩‍👧 **Family / Elder / Spouse Proxy Pre-Check (1-Min Printable Checklist)**: [`guides/family-proxy-precheck-2026.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/family-proxy-precheck-2026.html)
+> 🚨 **60-Second Error-Code Rescue (IRS CP05 · DWP CRMR1 · KfW BzA-ID · JP 1/10)**: [`guides/rejection-recovery-cp05-aa1a-bza-2026.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/rejection-recovery-cp05-aa1a-bza-2026.html)
 
 ## 🤖 Connect Your AI Agent (MCP / A2A / Custom GPT OpenAPI)
 
