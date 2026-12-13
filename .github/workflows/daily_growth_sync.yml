@@ -34,6 +34,10 @@ jobs:
           GH_REPO: ${{ github.event.repository.name }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_KV_NS_ID: ${{ secrets.CF_KV_NS_ID }}
+          CF_API_EMAIL: ${{ secrets.CF_API_EMAIL }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
         run: |
           python3 scripts/jarvis_policy_swarm.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow --notify-ntfy
 

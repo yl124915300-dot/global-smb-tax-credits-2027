@@ -56,9 +56,9 @@ def evaluate_stage2_triggers(funnel_data: dict, drafts_dir: Path = None) -> dict
         if not isinstance(stats, dict):
             continue
         parts = str(key).split("|")
-        cc = (parts[0] if parts else "").upper()
-        source = (parts[1] if len(parts) > 1 else "").lower()
-        path = (parts[2] if len(parts) > 2 else "").lower()
+        cc = str(stats.get("cc") or (parts[0] if parts else "")).strip().upper()
+        source = str(stats.get("source") or (parts[1] if len(parts) > 1 else "")).strip().lower()
+        path = str(stats.get("page") or (parts[2] if len(parts) > 2 else "")).strip().lower()
 
         views = int(stats.get("view", 0) or 0)
         calcs = int(stats.get("calc", 0) or 0)
