@@ -456,6 +456,8 @@ def render_swarm_guide_html(d: dict, pages_origin: str) -> str:
   <h1 style="font-size:22px;margin:10px 0 8px;line-height:1.35">{html.escape(d['h1'])}</h1>
   <p style="color:#cbd5e1;font-size:14px">{html.escape(d['desc'])}</p>
 
+  <div style="margin:14px 0"><script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="{html.escape(d['cc'].upper())}" data-mode="b2c" data-ref="guide_inline_widget"></script></div>
+
   <div class="box">
     <table><tbody>
       <tr><th>Official Form Code</th><td style="color:#38bdf8;font-weight:800">{html.escape(d['form_code'])}</td></tr>
