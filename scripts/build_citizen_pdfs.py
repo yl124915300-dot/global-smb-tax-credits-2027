@@ -131,6 +131,62 @@ PDF_SPECS = [
         "trap": "TOP TRAP: Filing Kakutei Shinkoku cancels prior One-Stop forms - re-enter EVERY municipality to recover 100%.",
         "cta_label": "CLICK HERE: Open Free 3-Second Japan Furusato & Household Benefit Calculator",
     },
+    {
+        "filename": "2027-us-eitc-schedule-eic-refund-checklist.pdf",
+        "cc": "us",
+        "title": "2027 US EITC Earned Income Tax Credit (Up to $7,830+) Checklist",
+        "subtitle": "IRS Schedule EIC PATH Act Mid-February Release & Income Limit Pre-Check",
+        "meta": "Agency: IRS | Cap: Up to $7,830+ Refundable EITC | PATH Act Hold: Mid-Feb 2027",
+        "steps": [
+            "Step 1: Verify investment income is below the 2026 statutory limit and all SSNs are valid before filing.",
+            "Step 2: Confirm qualifying children lived with you >6 months in the US (residency & relationship tests).",
+            "Step 3: Expect IRS PATH Act statutory release in mid-February 2027 - avoid filing duplicate returns.",
+        ],
+        "trap": "TOP TRAP: Missing Schedule EIC or mismatched child residency records triggers automated IRS CP75 audits.",
+        "cta_label": "CLICK HERE: Calculate Your 2026-2027 US EITC & Child Tax Credit Free in 3 Seconds",
+    },
+    {
+        "filename": "2027-us-form-2441-childcare-credit-checklist.pdf",
+        "cc": "us",
+        "title": "2027 US Form 2441 Child & Dependent Care Credit Checklist",
+        "subtitle": "Provider EIN Verification & Dependent Care FSA Stacking Worksheet",
+        "meta": "Agency: IRS | Base: Up to $3,000 (1 child) / $6,000 (2+) | Cutoff: Dec 31, 2026",
+        "steps": [
+            "Step 1: Collect your care provider's exact Legal Name, Address, and EIN/SSN before filing Form 2441.",
+            "Step 2: Subtract pre-tax Dependent Care FSA reimbursements (W-2 Box 10) from eligible expenses first.",
+            "Step 3: Order Form 2441 properly alongside Schedule 8812 Child Tax Credit to maximize refund value.",
+        ],
+        "trap": "TOP TRAP: Omitting provider EIN or double-counting W-2 Box 10 FSA dollars causes instant IRS adjustment.",
+        "cta_label": "CLICK HERE: Open Free 3-Second US Family Tax Credit Calculator",
+    },
+    {
+        "filename": "2027-uk-marriage-allowance-1260-backdate-sheet.pdf",
+        "cc": "uk",
+        "title": "2027 UK Marriage Allowance 4-Year Backdating (GBP 1,260+) Sheet",
+        "subtitle": "HMRC Personal Allowance Transfer Checklist for Married Couples & Civil Partners",
+        "meta": "Agency: HMRC | Cap: Up to GBP 252/yr (GBP 1,260+ across 4 backdated tax years)",
+        "steps": [
+            "Step 1: Confirm lower earner income is below GBP 12,570 and partner is a basic-rate (20%) taxpayer.",
+            "Step 2: Apply online via HMRC (lower earner initiates) and tick all eligible prior 4 tax years.",
+            "Step 3: Keep NI numbers and P60 summaries ready to speed up HMRC lump-sum cheque or tax code update.",
+        ],
+        "trap": "TOP TRAP: Having the higher earner apply instead of the lower earner stalls the HMRC Marriage Allowance claim.",
+        "cta_label": "CLICK HERE: Run Free 3-Second UK Household Tax & Benefit Check",
+    },
+    {
+        "filename": "2027-au-medicare-safety-net-family-checklist.pdf",
+        "cc": "au",
+        "title": "2027 AU Medicare Safety Net Family Linking & Held Rebate Sheet",
+        "subtitle": "Services Australia MS016 Family Pooling + myGov Bank Details Release Guide",
+        "meta": "Agency: Services Australia | Benefit: 80% Out-of-Pocket Rebate Once Family Threshold Met",
+        "steps": [
+            "Step 1: Register as a 'Medicare Safety Net Family' in myGov (Form MS016) to pool all family medical costs.",
+            "Step 2: Verify your bank account details inside myGov Medicare Express to release any held rebates.",
+            "Step 3: Combine Medicare Safety Net pooling with 3-Day Child Care Subsidy Activity Hours maximisation.",
+        ],
+        "trap": "TOP TRAP: Unlinked family members track out-of-pocket medical costs separately and miss the 80% rebate.",
+        "cta_label": "CLICK HERE: Run Free 3-Second AU Family Rebate & CCS Calculator",
+    },
 ]
 
 

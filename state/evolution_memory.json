@@ -73,6 +73,12 @@
       "name": "Google BreadcrumbList JSON-LD Rich-Snippet Schema across all Citizen Guides & Swarm Generator (PR #2 MERGED)",
       "shipped_at": "2026-12-14",
       "path": "docs/guides/"
+    },
+    {
+      "id": "expand-jan2027-tax-season-pdfs",
+      "name": "feat(agent8): Add 4 January 2027 Tax-Season Citizen Emergency PDFs (EITC Schedule EIC, Form 2441, UK Marriage Allowance, AU Medicare Safety Net)",
+      "shipped_at": "2026-12-14",
+      "path": "scripts/build_citizen_pdfs.py, docs/pdfs/, docs/sitemap.xml"
     }
   ],
   "deprecated_banlist": [
@@ -90,6 +96,14 @@
       "branch": "jarvis/auto-evolve-2026-12-14-inject-breadcrumb-jsonld",
       "title": "feat(agent8): Inject Google BreadcrumbList JSON-LD Rich-Snippet Schema across all Citizen Guides & Swarm Generator",
       "summary_zh": "Inject Google BreadcrumbList JSON-LD Rich-Snippet Schema across all Citizen Guides & Swarm Generator",
+      "llm_source": "gap_driven_engine"
+    },
+    {
+      "task_id": "expand-jan2027-tax-season-pdfs",
+      "date": "2026-12-14",
+      "branch": "jarvis/auto-evolve-2026-12-14-expand-jan2027-tax-season-pd",
+      "title": "feat(agent8): Add 4 January 2027 Tax-Season Citizen Emergency PDFs (EITC Schedule EIC, Form 2441, UK Marriage Allowance, AU Medicare Safety Net)",
+      "summary_zh": "Add 4 January 2027 Tax-Season Citizen Emergency PDFs (EITC Schedule EIC, Form 2441, UK Marriage Allowance, AU Medicare Safety Net)",
       "llm_source": "gap_driven_engine"
     }
   ]
