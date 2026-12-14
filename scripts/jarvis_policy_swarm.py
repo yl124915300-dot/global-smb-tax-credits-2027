@@ -715,12 +715,15 @@ def send_swarm_ntfy_brief(blackboard: dict) -> int:
     s2 = blackboard.get("stage2_state_machine") or {}
     if s2.get("ntfy_block"):
         lines.extend(["", s2["ntfy_block"]])
+    a7 = blackboard.get("agent7_lead_replenisher") or {}
+    if a7.get("ntfy_line"):
+        lines.append(a7["ntfy_line"])
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,
-            "-H", f"Title: Jarvis 6-Agent L5 Swarm ({len(urls)} Guides + L5 Proposal)",
+            "-H", f"Title: Jarvis 7-Agent L5 Swarm ({len(urls)} Guides + Agent7 Ammo)",
             "-H", "Priority: default",
-            "-H", "Tags: bee,bulb,chart_with_upwards_trend",
+            "-H", "Tags: bee,bulb,dart",
             "--data-binary", "\n".join(lines),
             "-w", "\n__CODE__:%{http_code}",
         ],
@@ -772,6 +775,13 @@ def main():
         )
     except Exception as exc:
         blackboard["stage2_state_machine"] = {"ok": False, "error": str(exc)[:120]}
+
+    # Agent 7: Sovereign Lead Replenisher (auto-refills KV cloud_queue:b2b_ready when < 60; DE/EU 100% blocked)
+    try:
+        import agent7_lead_hunter as a7
+        blackboard["agent7_lead_replenisher"] = a7.run_agent7_replenish(min_watermark=60, target_fill=75, dry_run=False)
+    except Exception as exc:
+        blackboard["agent7_lead_replenisher"] = {"ok": False, "error": str(exc)[:120]}
 
     if args.notify_ntfy:
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)

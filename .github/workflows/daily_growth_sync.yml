@@ -1,4 +1,4 @@
-name: Daily Global Citizen Policy Hub & 5-Agent Micro-Swarm
+name: Daily Global Citizen Policy Hub & 7-Agent L5 Acquisition Swarm
 
 on:
   schedule:
@@ -28,7 +28,7 @@ jobs:
         run: |
           python3 scripts/sync_authority_hub.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
-      - name: Run 5-Agent Controlled Policy Micro-Swarm (Red-Team >=85 + Compliance Veto + GEO)
+      - name: Run 7-Agent Controlled Policy & Sovereign Lead Replenisher Swarm (Red-Team >=85 + Agent-7 KV Ammo)
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
