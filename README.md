@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-14`)** · **127 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-14`)** · **136 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -52,13 +52,13 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 
 | Country | Key 2026–2027 Programs | Hard Window | GitHub Pages Index | Live 3s Calculator |
 | :--- | :--- | :---: | :---: | :---: |
-| 🇺🇸 **United States** (44) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
-| 🇬🇧 **United Kingdom** (13) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
+| 🇺🇸 **United States** (51) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
+| 🇬🇧 **United Kingdom** (15) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
 | 🇸🇬 **Singapore** (6) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
 | 🇨🇦 **Canada** (1) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
 | 🇦🇺 **Australia** (13) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
 
-## 🇺🇸 United States — Active 2026–2027 Deadlines (44 Programs)
+## 🇺🇸 United States — Active 2026–2027 Deadlines (51 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
@@ -68,6 +68,13 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **North Carolina — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-north-carolina-savers-credit-year-end-2026?ref=gh_authority) |
 | **US 2026 IRS Section 179 & 100% Bonus Depreciation** | $2.56M Equipment Deduction Cap | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority) |
 | **Washington — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-washington-savers-credit-year-end-2026?ref=gh_authority) |
+| **B2C Au 3Day Childcare Subsidy 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-au-3day-childcare-subsidy-2026?ref=gh_authority) |
+| **B2C Jp Furusato Iryouhi Heiyou 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-iryouhi-heiyou-2026?ref=gh_authority) |
+| **B2C Jp Furusato Onestop Maniawanai 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-onestop-maniawanai-2026?ref=gh_authority) |
+| **B2C Jp Teigaku Genzei Chousei Wasure 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-teigaku-genzei-chousei-wasure-2026?ref=gh_authority) |
+| **B2C Us Ctc 2200 Income Limit 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-ctc-2200-income-limit-2026?ref=gh_authority) |
+| **B2C Us Irs Code 570 971 Refund Delay** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-irs-code-570-971-refund-delay?ref=gh_authority) |
+| **B2C Us Savers Credit 401K Match Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-savers-credit-401k-match-refund?ref=gh_authority) |
 | **Georgia — 2026 Form 5695 Heat Pump ($2,000) & 30% Solar Energy Tax Credit** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-georgia-heat-pump-solar-form5695-2026?ref=gh_authority) |
 | **Massachusetts — 2026 Form 5695 Heat Pump ($2,000) & 30% Solar Energy Tax Credit** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-massachusetts-heat-pump-solar-form5695-2026?ref=gh_authority) |
 | **Massachusetts — 2026 IRS $2,200 Child Tax Credit & Family Refund Deadline (Dec 31)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-massachusetts-child-tax-credit-dec31-2026?ref=gh_authority) |
@@ -80,19 +87,14 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Us 2026 Child Dependent Care Credit Checklist** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-child-dependent-care-credit-checklist?ref=gh_authority) |
 | **Us 2026 Child Tax Credit 2200 Calculator** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-child-tax-credit-2200-calculator?ref=gh_authority) |
 | **Us 2026 Heat Pump Solar Clean Energy Tax Credit** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-heat-pump-solar-clean-energy-tax-credit?ref=gh_authority) |
-| **Us 2026 Savers Credit Low Income Tax Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-savers-credit-low-income-tax-refund?ref=gh_authority) |
-| **Us 20261206 10 Can I Claim Both The Cen** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-20261206-10-can-i-claim-both-the-cen?ref=gh_authority) |
-| **Us California Child Tax Credit Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-california-child-tax-credit-dec31-2026?ref=gh_authority) |
-| **Us California Heat Pump Solar Form5695 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-california-heat-pump-solar-form5695-2026?ref=gh_authority) |
-| **Us California Savers Credit Year End 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-california-savers-credit-year-end-2026?ref=gh_authority) |
-| **Us Florida Child Tax Credit Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-florida-child-tax-credit-dec31-2026?ref=gh_authority) |
-| **Us Florida Heat Pump Solar Form5695 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-florida-heat-pump-solar-form5695-2026?ref=gh_authority) |
 
-## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (13 Programs)
+## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (15 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
 | **UK Shop Small Business Grants Programme 2027** | £10,000 Grant | `2027-02-21` | [Check Eligibility →](https://civicpolicydesk.xyz/p/uk-shop-small-grant-2027/ukshop2027?ref=gh_authority) |
+| **B2C Uk Aa1A Example Phrases 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-uk-aa1a-example-phrases-2026?ref=gh_authority) |
+| **B2C Uk Pension Credit Backdating 3M** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-uk-pension-credit-backdating-3m?ref=gh_authority) |
 | **Greater Manchester — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-manchester-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 | **London — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-london-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 | **Scotland — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-scotland-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-14T05:48:57Z",
+  "updated_at": "2026-12-14T05:54:52Z",
   "source_hub": "https://civicpolicydesk.xyz/?ref=agent_mcp",
-  "total_tracked_policies": 134,
-  "swarm_verified_guides_count": 3,
+  "total_tracked_policies": 139,
+  "swarm_verified_guides_count": 0,
   "compliance_disclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
   "countries": {
     "US": {
@@ -163,36 +163,5 @@
       ]
     }
   },
-  "swarm_verified_guides": [
-    {
-      "id": "swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form",
-      "country": "UK",
-      "title": "DWP Form AA1A & Form PC1 Checklist & Rejection Prevention Guide (3-Month Rolling Backdating Window (2026–2027))",
-      "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
-      "official_form": "DWP Form AA1A & Form PC1",
-      "deadline": "3-Month Rolling Backdating Window (2026–2027)",
-      "guide_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form.html",
-      "instant_unlock_url": "https://civicpolicydesk.xyz/citizen/uk?ref=agent_mcp"
-    },
-    {
-      "id": "swarm-jp-1-10-2026",
-      "country": "JP",
-      "title": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026 Checklist & Rejection Prevention Guide (2026年12月31日（特例申請書は2027年1月10日必着）)",
-      "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
-      "official_form": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
-      "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
-      "guide_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-jp-1-10-2026.html",
-      "instant_unlock_url": "https://civicpolicydesk.xyz/citizen/jp?ref=agent_mcp"
-    },
-    {
-      "id": "swarm-au-services-australia-ccs-activity-test-mygov-medic",
-      "country": "AU",
-      "title": "Services Australia CCS Activity Test & myGov Medicare Express Checklist & Rejection Prevention Guide (2026–2027 Financial Year Assessment Window)",
-      "cap": "3-Day Child Care Guarantee + State Energy Relief + Unclaimed Medicare Safety Net",
-      "official_form": "Services Australia CCS Activity Test & myGov Medicare Express",
-      "deadline": "2026–2027 Financial Year Assessment Window",
-      "guide_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-au-services-australia-ccs-activity-test-mygov-medic.html",
-      "instant_unlock_url": "https://civicpolicydesk.xyz/citizen/au?ref=agent_mcp"
-    }
-  ]
+  "swarm_verified_guides": []
 }
