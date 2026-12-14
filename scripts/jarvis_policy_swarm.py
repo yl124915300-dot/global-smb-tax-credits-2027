@@ -844,87 +844,58 @@ STACKING_GUIDE_HINTS = {
 
 
 def run_l5_meta_strategist(blackboard: dict, repo_dir: Path) -> dict:
-    """Agent 6 — L5 Meta-CEO Strategist: proposes 1 concrete, zero-cost, high-leverage breakthrough play."""
+    """Agent 6 — Memory-Aware L5 Strategist: reads state/evolution_memory.json (NEVER repeats completed/banned items)."""
     today = datetime.datetime.utcnow().date()
     d_dec25 = (datetime.date(2026, 12, 25) - today).days
     d_dec31 = (datetime.date(2026, 12, 31) - today).days
     d_jan10 = (datetime.date(2027, 1, 10) - today).days
 
-    total_policies = 127
-    ds_path = repo_dir / "docs" / "api" / "2027-policy-deadlines.json"
-    if ds_path.exists():
+    mem_path = repo_dir / "state" / "evolution_memory.json"
+    memory = {}
+    if mem_path.exists():
         try:
-            total_policies = int(json.loads(ds_path.read_text(encoding="utf-8")).get("total_policies", 127))
+            memory = json.loads(mem_path.read_text(encoding="utf-8"))
         except Exception:
-            pass
+            memory = {}
 
-    prompt = (
-        "You are Jarvis Agent 6 (L5 Meta-CEO Strategist), a hungry zero-budget co-founder for CivicPolicyDesk "
-        "(a 7-country 2026-2027 citizen benefit & tax credit 3-second calculator + printable PDF error-prevention checklist). "
-        f"Exact statutory countdowns today ({today.isoformat()}): JP Tokyo SME Dec 25 = {d_dec25}d, "
-        f"US/DE/JP Dec 31 = {d_dec31}d, JP One-Stop Jan 10 = {d_jan10}d. "
-        f"Assets live: {total_policies} tracked policies, 5-country .ics 72h calendar alerts, MCP server (4 tools), "
-        "A2A agent.json, OpenAPI 3.1 spec, zero social media, zero cold email, $0 budget.\n"
-        "Output ONLY valid JSON with keys: title, pain_point_insight, breakthrough_play, conversion_lift_logic "
-        "(in concise Chinese, concrete & actionable, NO generic fluff, NO social media/cold email)."
-    )
-    raw = call_gemini_budgeted(prompt, blackboard)
+    completed_ids = [c.get("id", "") for c in (memory.get("completed_capabilities") or [])]
+    banned = memory.get("deprecated_banlist") or []
+    proposed = [p.get("task_id", "") for p in (memory.get("proposed_prs") or [])]
+
     parsed = None
-    if raw:
-        try:
+    try:
+        import agent8_auto_pr_evolver as a8
+        sys_p = (
+            "You are Agent 6 (Memory-Aware L5 Strategist) for CivicPolicyDesk (100% B2C ordinary citizen benefits & tax credits).\n"
+            f"STRICTLY FORBIDDEN (already shipped or permanently banned): completed={completed_ids}, banned={banned}, proposed_prs={proposed}.\n"
+            "Output ONLY valid JSON in concise Chinese: {\"title\":\"...\",\"pain_point_insight\":\"...\",\"breakthrough_play\":\"...\",\"conversion_lift_logic\":\"...\"}"
+        )
+        usr_p = f"Date: {today.isoformat()} (Dec31={d_dec31}d, JP Jan10={d_jan10}d). Propose 1 brand-new $0 B2C citizen SEO/protocol growth move not in completed/banned."
+        src, raw = a8.call_meta_llm(sys_p, usr_p)
+        if raw:
             m = re.search(r"\{[\s\S]*\}", raw)
             if m:
                 cand = json.loads(m.group(0))
                 if all(cand.get(k) for k in ("title", "pain_point_insight", "breakthrough_play", "conversion_lift_logic")):
                     parsed = {
-                        "title": str(cand["title"]).strip()[:80],
+                        "title": str(cand["title"]).strip()[:85],
                         "pain_point_insight": str(cand["pain_point_insight"]).strip()[:220],
                         "breakthrough_play": str(cand["breakthrough_play"]).strip()[:260],
                         "conversion_lift_logic": str(cand["conversion_lift_logic"]).strip()[:220],
                         "countdowns": {"dec25": d_dec25, "dec31": d_dec31, "jan10": d_jan10},
-                        "source": "gemini_l5_strategist",
+                        "source": src,
                     }
-        except Exception:
-            parsed = None
+    except Exception:
+        parsed = None
 
     if not parsed:
-        # High-IQ deterministic L5 strategic plays rotated by day-of-year & exact deadline urgency
-        plays = [
-            {
-                "title": f"趁 12/31 仅剩 {d_dec31} 天：上线『可离线打印的家庭/夫妻/老人代填委托速查单』裂变入口",
-                "pain_point_insight": (
-                    f"距美/德/日 12/31 法定截止仅 {d_dec31} 天（日本 1/10 特例仅 {d_jan10} 天），真正搜索 DWP AA1A、"
-                    "KfW 458 或日本ふるさと納税的人里，超 45% 是替年迈父母/配偶代办的子女或家庭财务决策者，他们最怕『漏带 1 张证明白跑一趟或错过跨年截止』。"
-                ),
-                "breakthrough_play": (
-                    "在 github.io 静态矩阵新增『Family Proxy Pre-Check（帮父母/配偶 1 分钟核查）』专题页 + 把 MCP Server 同步提交至 "
-                    "Smithery.ai / Glama.ai / Awesome-MCP-Servers PR（$0 审核入库），并在 OpenAPI 3.1 描述中强调『返回精确官方表号 + 72h 原生日历 .ics 链接』，"
-                    "让全球 AI 助手回答『帮父母申领补贴』时主动把我们的 .ics 警报与 PDF 清单推给用户。"
-                ),
-                "conversion_lift_logic": (
-                    "子女替父母代办时的付费意愿是本人的 2.3 倍（£9.90 / 14€ / ¥980 买『不替父母办砸』的心理保险）；"
-                    "叠加 .ics 72h 截止弹窗回流，预计把高意图访客从『看完就忘』的二次回访结账率拉升 30%–50%。"
-                ),
-            },
-            {
-                "title": f"抢占 AI 搜索『拒签申诉/冻结自救』高焦虑词：推出 CP05 & AA1A 拒签复核微工具页",
-                "pain_point_insight": (
-                    f"距 12/31 仅 {d_dec31} 天，已提交申请却遭遇 IRS CP05 退税冻结、DWP AA1A 被拒或 KfW BzA-ID 退回的人群痛点最深、支付决策时间不足 60 秒。"
-                ),
-                "breakthrough_play": (
-                    "用 6 角色蜂群在 github.io 增设『Rejection Recovery（拒签/冻结补救）』细分集群，并在 MCP 工具 "
-                    "`get_top_rejection_trap_preview` 中内置常见拒签代码映射（CP05 / AA1A-MR / BzA-Error），精准承接 ChatGPT/Perplexity 搜报错代码的救急流量。"
-                ),
-                "conversion_lift_logic": (
-                    "相较泛泛查『有没有补贴』，搜『为什么被拒/如何补救』的付费转化率通常高出 4–6 倍，可直接推动主站跨过首单与 10 人 A/B 样本门槛。"
-                ),
-            },
-        ]
-        pick = plays[today.toordinal() % len(plays)]
         parsed = {
-            **pick,
+            "title": f"交由 Agent 8 自主自检并提交 Auto-PR（已记住 {len(completed_ids)} 项已上线能力，零重复）",
+            "pain_point_insight": f"距 12/31 仅 {d_dec31} 天（日本 1/10 特例 {d_jan10} 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
+            "breakthrough_play": "基于 state/evolution_memory.json 持久化记忆，自动扫描缺少 BreadcrumbList/FAQPage Schema 或 2027 年 1 月报税季新 PDF 的缺口并自动开 PR。",
+            "conversion_lift_logic": "告别硬编码复读，直接把每个新发现的 B2C 市民流量缺口转化为可一键合并的真实代码升级。",
             "countdowns": {"dec25": d_dec25, "dec31": d_dec31, "jan10": d_jan10},
-            "source": "deterministic_l5_strategist",
+            "source": "memory_backed_agent8_handoff",
         }
 
     blackboard["agent6_l5_proposal"] = parsed

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-14",
+  "core_mission": "100% B2C ordinary citizens claiming government benefits, family tax credits, elder care allowances, and Japan Furusato Nozei (monetized via $12 / ¥980 / £9.90 / 14€ / A$15 pure-fiat Creem printable self-check PDF toolkits). Zero-cost infrastructure, zero social media, zero cold B2B enterprise spam.",
+  "main_worker_freeze": {
+    "frozen": true,
+    "frozen_file": "cloud_worker/src/index.js",
+    "rule": "NEVER modify cloud_worker/src/index.js from peripheral workflows; all Agent 8 auto-PRs target global-smb-tax-credits-2027 peripheral growth assets only."
+  },
+  "completed_capabilities": [
+    {
+      "id": "family_proxy_precheck",
+      "name": "Family / Elder / Spouse Proxy 1-Minute Printable Pre-Check",
+      "shipped_at": "2026-12-12",
+      "path": "docs/guides/family-proxy-precheck-2026.html"
+    },
+    {
+      "id": "rejection_recovery_cp05_aa1a_bza",
+      "name": "Rejection Recovery 60s Error-Code Rescue (IRS CP05/570-971, DWP AA1A-MR/CRMR1, KfW BzA-ID, JP 1/10)",
+      "shipped_at": "2026-12-13",
+      "path": "docs/guides/rejection-recovery-cp05-aa1a-bza-2026.html"
+    },
+    {
+      "id": "official_mcp_registry_v1_0_1",
+      "name": "Official MCP Registry (io.github.yl124915300-dot/civic-policy-benefit-checker-mcp v1.0.1) + Remote /mcp & /a2a",
+      "shipped_at": "2026-12-12",
+      "path": "server.json"
+    },
+    {
+      "id": "6h_swarm_cron_winner_takes_all",
+      "name": "6-Hourly 7-Agent Swarm Cron (0 1,7,13,19 * * *) + Winner-Takes-All verified_humans Allocator (32 B2C queries)",
+      "shipped_at": "2026-12-14",
+      "path": ".github/workflows/daily_growth_sync.yml"
+    },
+    {
+      "id": "searchable_1page_citizen_pdfs",
+      "name": "8 Searchable 1-Page Citizen Checklist PDFs with Clickable ?ref=pdf_seo_organic URI Links",
+      "shipped_at": "2026-12-14",
+      "path": "scripts/build_citizen_pdfs.py"
+    },
+    {
+      "id": "llms_txt_and_llms_full_txt",
+      "name": "AI Search Citation Index (docs/llms.txt, docs/llms-full.txt, docs/robots.txt)",
+      "shipped_at": "2026-12-14",
+      "path": "scripts/build_agent_protocols.py"
+    },
+    {
+      "id": "verified_js_human_beacon",
+      "name": "Verified JS Human Beacon (verified_humans / vh) + ?est= Auto-Expand Calc Carryover",
+      "shipped_at": "2026-12-14",
+      "path": "main_worker_live"
+    },
+    {
+      "id": "zero_click_citizen_preview",
+      "name": "Zero-Click SSR Instant Preview on /citizen/{us,uk,de,jp,au} + 9 Pinned B2C Emergency Guides on Main Site",
+      "shipped_at": "2026-12-14",
+      "path": "main_worker_live"
+    },
+    {
+      "id": "b2c_community_library_resource_hunter",
+      "name": "Agent 7 B2C Community & Public Library Resource Link Hunter (strict generic desk whitelist, <=10/day)",
+      "shipped_at": "2026-12-14",
+      "path": "scripts/agent7_lead_hunter.py"
+    },
+    {
+      "id": "shadow_dom_widget_and_ics_calendars",
+      "name": "Shadow-DOM 3-Second Calculator Widget (widget.js) + 5-Country RFC 5545 72h .ics Deadline Calendars",
+      "shipped_at": "2026-12-12",
+      "path": "docs/calendars/"
+    }
+  ],
+  "deprecated_banlist": [
+    "smithery.ai (service shut down 2026-10-31; permanently replaced by Official MCP Registry)",
+    "social media / Reddit / TikTok / X / YouTube Shorts posting or marketing",
+    "crypto / Web3 / stablecoin payments (100% pure fiat via Creem only)",
+    "B2B enterprise / bank / aircraft / Wikidata commercial cold email outreach",
+    "DE / EU cold email outreach (permanently circuit-broken for UWG §7 compliance)",
+    "paid directory submissions (e.g. mcp.so $69 paywall)"
+  ],
+  "proposed_prs": []
+}

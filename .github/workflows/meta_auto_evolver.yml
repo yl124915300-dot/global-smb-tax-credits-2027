@@ -1,0 +1,39 @@
+name: Agent 8 Sovereign Auto-PR Meta-Evolver & Canary Sentinel
+
+on:
+  schedule:
+    # Daily at 01:30 UTC (right after 01:00 UTC primary brief)
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  models: read
+
+jobs:
+  meta-auto-evolve:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Run Agent 8 Canary Sentinel & Sovereign Auto-PR Evolver
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_KV_NS_ID: ${{ secrets.CF_KV_NS_ID }}
+          CF_API_EMAIL: ${{ secrets.CF_API_EMAIL }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: |
+          python3 scripts/agent8_auto_pr_evolver.py --repo-dir .
