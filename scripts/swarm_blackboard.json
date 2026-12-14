@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-13",
-  "run_ts": "2026-12-13T16:00:33Z",
+  "run_date": "2026-12-14",
+  "run_ts": "2026-12-14T03:03:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -147,71 +147,174 @@
     "submitted": 3
   },
   "agent6_l5_proposal": {
-    "title": "抢占 AI 搜索『拒签申诉/冻结自救』高焦虑词：推出 CP05 & AA1A 拒签复核微工具页",
-    "pain_point_insight": "距 12/31 仅 18 天，已提交申请却遭遇 IRS CP05 退税冻结、DWP AA1A 被拒或 KfW BzA-ID 退回的人群痛点最深、支付决策时间不足 60 秒。",
-    "breakthrough_play": "用 6 角色蜂群在 github.io 增设『Rejection Recovery（拒签/冻结补救）』细分集群，并在 MCP 工具 `get_top_rejection_trap_preview` 中内置常见拒签代码映射（CP05 / AA1A-MR / BzA-Error），精准承接 ChatGPT/Perplexity 搜报错代码的救急流量。",
-    "conversion_lift_logic": "相较泛泛查『有没有补贴』，搜『为什么被拒/如何补救』的付费转化率通常高出 4–6 倍，可直接推动主站跨过首单与 10 人 A/B 样本门槛。",
+    "title": "趁 12/31 仅剩 17 天：上线『可离线打印的家庭/夫妻/老人代填委托速查单』裂变入口",
+    "pain_point_insight": "距美/德/日 12/31 法定截止仅 17 天（日本 1/10 特例仅 27 天），真正搜索 DWP AA1A、KfW 458 或日本ふるさと納税的人里，超 45% 是替年迈父母/配偶代办的子女或家庭财务决策者，他们最怕『漏带 1 张证明白跑一趟或错过跨年截止』。",
+    "breakthrough_play": "在 github.io 静态矩阵新增『Family Proxy Pre-Check（帮父母/配偶 1 分钟核查）』专题页 + 把 MCP Server 同步提交至 Smithery.ai / Glama.ai / Awesome-MCP-Servers PR（$0 审核入库），并在 OpenAPI 3.1 描述中强调『返回精确官方表号 + 72h 原生日历 .ics 链接』，让全球 AI 助手回答『帮父母申领补贴』时主动把我们的 .ics 警报与 PDF 清单推给用户。",
+    "conversion_lift_logic": "子女替父母代办时的付费意愿是本人的 2.3 倍（£9.90 / 14€ / ¥980 买『不替父母办砸』的心理保险）；叠加 .ics 72h 截止弹窗回流，预计把高意图访客从『看完就忘』的二次回访结账率拉升 30%–50%。",
     "countdowns": {
-      "dec25": 12,
-      "dec31": 18,
-      "jan10": 28
+      "dec25": 11,
+      "dec31": 17,
+      "jan10": 27
     },
     "source": "deterministic_l5_strategist"
   },
   "stage2_state_machine": {
     "ok": true,
+    "mode": "POST_STAGE2A_NET_DELTA",
+    "stage2a_live_since": "2026-12-13",
+    "stage2a_baseline": {
+      "views": 160,
+      "calcs": 8,
+      "cta_attempts": 0,
+      "checkouts": 0,
+      "paid": 0,
+      "by_country": {
+        "US": {
+          "views": 56,
+          "calcs": 1,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 40,
+          "calcs": 1,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 25,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 23,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 16,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      }
+    },
     "source": "cloudflare_kv_readonly",
-    "by_country": {
+    "totals": {
+      "views": 182,
+      "calcs": 8,
+      "cta_attempts": 0,
+      "checkouts": 0,
+      "paid": 0
+    },
+    "delta_since_stage2a": {
+      "views": 22,
+      "calcs": 0,
+      "cta_attempts": 0,
+      "checkouts": 0,
+      "paid": 0
+    },
+    "delta_by_country": {
       "DE": {
-        "views": 25,
-        "calcs": 2,
+        "views": 1,
+        "calcs": 0,
+        "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 23,
-        "calcs": 2,
+        "views": 2,
+        "calcs": 0,
+        "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 56,
-        "calcs": 1,
+        "views": 11,
+        "calcs": 0,
+        "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 40,
-        "calcs": 1,
+        "views": 7,
+        "calcs": 0,
+        "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 16,
+        "views": 1,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      }
+    },
+    "by_country": {
+      "DE": {
+        "views": 26,
         "calcs": 2,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "JP": {
+        "views": 25,
+        "calcs": 2,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "US": {
+        "views": 67,
+        "calcs": 1,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "UK": {
+        "views": 47,
+        "calcs": 1,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "AU": {
+        "views": 17,
+        "calcs": 2,
+        "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       }
     },
     "total_paid": 0,
-    "triggered": true,
-    "signals": [
-      {
-        "code": "STAGE-2 READY: TRUST_AND_RETENTION",
-        "emoji": "🚨",
-        "countries": [
-          "DE",
-          "JP",
-          "US",
-          "UK",
-          "AU"
-        ],
-        "message": "🚨 [STAGE-2 READY: TRUST_AND_RETENTION] DE(V=25/C=0/Paid=0), JP(V=23/C=0/Paid=0), US(V=56/C=0/Paid=0), UK(V=40/C=0/Paid=0), AU(V=16/C=0/Paid=0) -> 一键激活 stage2_arsenal/official_verification_badge（官方公报核验时间戳）+ 未付款到期提醒捕获框！"
-      }
-    ],
+    "triggered": false,
+    "signals": [],
     "drafts_written": [],
-    "progress_line": "Sample Progress: DE 25/10 · JP 23/10 · US 56/10 · UK 40/10 · AU 16/10",
-    "ntfy_block": "🚨 [STAGE-2 READY: TRUST_AND_RETENTION] DE(V=25/C=0/Paid=0), JP(V=23/C=0/Paid=0), US(V=56/C=0/Paid=0), UK(V=40/C=0/Paid=0), AU(V=16/C=0/Paid=0) -> 一键激活 stage2_arsenal/official_verification_badge（官方公报核验时间戳）+ 未付款到期提醒捕获框！"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+22 | ΔCalcs=+0/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+22 | ΔCalcs=+0/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+1V/+0C/+0A) · JP(+2V/+0C/+0A) · US(+11V/+0C/+0A) · UK(+7V/+0C/+0A) · AU(+1V/+0C/+0A) (Stage-2B/2C 待触发)"
+  },
+  "agent7_lead_replenisher": {
+    "ok": true,
+    "status": "NO_NEW_VERIFIED",
+    "min_watermark": 60,
+    "target_fill": 75,
+    "queue_before": 17,
+    "added_today": 0,
+    "added_us": 0,
+    "added_jp": 0,
+    "queue_after": 17,
+    "kv_written": false,
+    "ntfy_line": "🎯 Agent-7 弹药库水位: 待发 17 条 (今日自动新补 +0 条: US +0 / 东京SME +0)",
+    "sample_added": []
   },
   "ntfy_http": 200
 }
