@@ -67,6 +67,12 @@
       "name": "Shadow-DOM 3-Second Calculator Widget (widget.js) + 5-Country RFC 5545 72h .ics Deadline Calendars",
       "shipped_at": "2026-12-12",
       "path": "docs/calendars/"
+    },
+    {
+      "id": "inject-breadcrumb-jsonld",
+      "name": "Google BreadcrumbList JSON-LD Rich-Snippet Schema across all Citizen Guides & Swarm Generator (PR #2 MERGED)",
+      "shipped_at": "2026-12-14",
+      "path": "docs/guides/"
     }
   ],
   "deprecated_banlist": [

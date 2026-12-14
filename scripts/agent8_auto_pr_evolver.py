@@ -17,12 +17,16 @@ import json
 import os
 import re
 import subprocess
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import canary_health_scanner as canary
 
 MAIN_ORIGIN = "https://civicpolicydesk.xyz"
 PAGES_ORIGIN = "https://yl124915300-dot.github.io/global-smb-tax-credits-2027"
+INDEXNOW_KEY = "a7f9c3e1b4d820569a1f4c7e2b8d3065"
+ALLOWED_SCOPE_PREFIXES = ("docs/", "scripts/", "state/", "calendars/", "pdfs/")
+FORBIDDEN_SCOPE_SUBSTRS = (".github/", "cloud_worker/", "__pycache__/")
 
 
 def call_meta_llm(system_prompt: str, user_prompt: str) -> tuple:
@@ -310,40 +314,124 @@ def apply_pdfs_hub_index(repo_dir: Path) -> list:
     return ["docs/pdfs/index.html"]
 
 
+def check_gate1_scope(repo_dir: Path) -> tuple:
+    """Gate 1: Strict Scope Whitelist (only docs/, scripts/, state/, calendars/, pdfs/; NEVER .github/ or cloud_worker/)."""
+    cp = subprocess.run(["git", "diff", "--cached", "--name-only"], cwd=repo_dir, capture_output=True, text=True)
+    files = [f.strip() for f in cp.stdout.splitlines() if f.strip()]
+    if not files:
+        return False, "No staged files found"
+    violations = [
+        f for f in files
+        if not f.startswith(ALLOWED_SCOPE_PREFIXES) or any(b in f for b in FORBIDDEN_SCOPE_SUBSTRS)
+    ]
+    if violations:
+        return False, f"Gate1 scope violation: {violations[:5]}"
+    return True, f"GATE1_SCOPE_OK ({len(files)} whitelisted files)"
+
+
 def validate_changes(repo_dir: Path) -> tuple:
+    """Gate 2: 100% Python syntax, JSON / JSON-LD / XML validity, and non-empty rendered asset checks."""
     py_files = [str(p) for p in (repo_dir / "scripts").glob("*.py")]
     cp = subprocess.run(["python3", "-m", "py_compile"] + py_files, capture_output=True, text=True)
     if cp.returncode != 0:
         return False, f"py_compile failed: {cp.stderr[:250]}"
-    # Validate all JSON-LD blocks in docs/guides/*.html parse cleanly
+
+    # Validate all JSON files under state/, docs/api/, docs/.well-known/
+    for jdir in (repo_dir / "state", repo_dir / "docs" / "api", repo_dir / "docs" / ".well-known"):
+        if jdir.exists():
+            for jf in jdir.glob("*.json"):
+                try:
+                    json.loads(jf.read_text(encoding="utf-8"))
+                except Exception as e:
+                    return False, f"Invalid JSON in {jf.name}: {e}"
+
+    # Validate docs/sitemap.xml well-formedness
+    sm = repo_dir / "docs" / "sitemap.xml"
+    if sm.exists():
+        try:
+            ET.fromstring(sm.read_text(encoding="utf-8"))
+        except Exception as e:
+            return False, f"Invalid sitemap.xml: {e}"
+
+    # Validate all JSON-LD blocks & non-empty HTML in docs/guides/*.html
     for gf in (repo_dir / "docs" / "guides").glob("*.html"):
         txt = gf.read_text(encoding="utf-8", errors="ignore")
+        if len(txt) < 300:
+            return False, f"Empty/truncated guide HTML: {gf.name}"
         for m in re.finditer(r'<script type="application/ld\+json">([\s\S]*?)</script>', txt):
             try:
                 json.loads(m.group(1))
             except Exception as e:
                 return False, f"Invalid JSON-LD in {gf.name}: {e}"
-    return True, "ALL_SYNTAX_AND_JSONLD_OK"
+
+    # Validate all PDFs start with %PDF-1.4 and are non-empty
+    pdfs_dir = repo_dir / "docs" / "pdfs"
+    if pdfs_dir.exists():
+        for pf in pdfs_dir.glob("*.pdf"):
+            raw = pf.read_bytes()
+            if len(raw) < 400 or not raw.startswith(b"%PDF-1."):
+                return False, f"Corrupt/empty PDF: {pf.name}"
+
+    return True, "GATE2_SYNTAX_JSON_JSONLD_XML_PDF_OK"
 
 
-def notify_ntfy_pr(pr_url: str, one_line_zh: str, canary_ok: bool):
+def push_indexnow_urls(urls: list) -> dict:
+    if not urls:
+        return {"ok": True, "http": 200, "submitted": 0}
+    host = PAGES_ORIGIN.replace("https://", "").split("/")[0]
+    payload = json.dumps({
+        "host": host,
+        "key": INDEXNOW_KEY,
+        "keyLocation": f"{PAGES_ORIGIN}/{INDEXNOW_KEY}.txt",
+        "urlList": urls[:50],
+    })
+    cp = subprocess.run(
+        [
+            "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST",
+            "https://www.bing.com/indexnow",
+            "-H", "Content-Type: application/json",
+            "--data-binary", payload,
+            "-w", "\n__CODE__:%{http_code}",
+        ],
+        capture_output=True, text=True,
+    )
+    if "\n__CODE__:" in cp.stdout:
+        _, code = cp.stdout.rsplit("\n__CODE__:", 1)
+        http_c = int(code.strip()) if code.strip().isdigit() else 0
+        return {"ok": http_c in (200, 202), "http": http_c, "submitted": len(urls[:50])}
+    return {"ok": False, "http": 0, "submitted": 0}
+
+
+def notify_ntfy_auto_merge(pr_url: str, one_line_zh: str, merged: bool, idx_http: int, fail_reason: str = ""):
     topic = os.environ.get("NTFY_TOPIC_URL", "").strip()
     if not topic:
         return 0
     pr_num = pr_url.rstrip("/").split("/")[-1] if "/" in pr_url else "?"
-    status_tag = "5国Creem 302正常" if canary_ok else "⚠️收银哨兵有告警"
-    body = (
-        f"🧬 [贾维斯自主进化 PR #{pr_num} 已就绪]\n"
-        f"• 本次自编码升级：{one_line_zh}\n"
-        f"• 哨兵体检：{status_tag}（主站代码零触碰）\n"
-        f"• 手机点此一键审阅合并：{pr_url}"
-    )
+    if merged:
+        title = f"Jarvis Auto-Evolved & Merged PR #{pr_num}"
+        priority = "default"
+        tags = "dna,white_check_mark,rocket"
+        body = (
+            f"🧬✅ [贾维斯已完成自主进化并自动上线] {one_line_zh}\n"
+            f"• 已通过 3 道安全铁闸（白名单范围 + 语法/JSON-LD/XML校验 + 5国Creem 302全绿）并自动 Squash Merge PR #{pr_num}\n"
+            f"• IndexNow 推送: HTTP {idx_http} | 分支已自动清理 | 主站代码零触碰\n"
+            f"• 审计记录: {pr_url}"
+        )
+    else:
+        title = f"Jarvis Auto-Evolve Gate Blocked PR #{pr_num}"
+        priority = "high"
+        tags = "warning,dna"
+        body = (
+            f"⚠️ [贾维斯自主进化触发安全铁闸阻断] {one_line_zh}\n"
+            f"• 阻断原因: {fail_reason}\n"
+            f"• 已自动降级为 Draft PR（未合并，零影响线上）: {pr_url}"
+        )
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic,
-            "-H", f"Title: Jarvis Auto-Evolve PR #{pr_num} Ready",
-            "-H", "Priority: default",
-            "-H", "Tags: dna,sparkles,white_check_mark",
+            "-H", f"Title: {title}",
+            "-H", f"Priority: {priority}",
+            "-H", f"Tags: {tags}",
             "--data-binary", body,
             "-w", "\n__CODE__:%{http_code}",
         ],
@@ -376,14 +464,15 @@ def run_auto_evolver(repo_dir: Path, open_pr: bool = True) -> dict:
     if not changed:
         return {"ok": True, "status": "NO_FILES_CHANGED", "task_id": tid, "canary": scan["checkout_canary"]}
 
-    val_ok, val_msg = validate_changes(repo_dir)
-    if not val_ok:
-        return {"ok": False, "status": "VALIDATION_FAILED", "error": val_msg}
+    # Gate 2 & Gate 3 evaluation BEFORE committing
+    gate2_ok, gate2_msg = validate_changes(repo_dir)
+    gate3_ok = bool(scan["checkout_canary"]["all_healthy"])
+    gate3_msg = "GATE3_5COUNTRY_CREEM_302_OK" if gate3_ok else f"GATE3_CANARY_FAIL:{scan['checkout_canary']['failures']}"
 
     today = datetime.datetime.utcnow().strftime("%Y-%m-%d")
     branch = f"jarvis/auto-evolve-{today}-{tid[:28]}"
 
-    # Update evolution_memory.json proposed_prs BEFORE commit so tomorrow never repeats it
+    # Update evolution_memory.json (always add to proposed_prs; if Gates 2 & 3 green, also add to completed_capabilities)
     memory.setdefault("proposed_prs", []).append({
         "task_id": tid,
         "date": today,
@@ -392,15 +481,36 @@ def run_auto_evolver(repo_dir: Path, open_pr: bool = True) -> dict:
         "summary_zh": decision["one_line_summary_zh"],
         "llm_source": decision["llm_source"],
     })
+    if gate2_ok and gate3_ok:
+        completed_ids = {c.get("id") for c in (memory.get("completed_capabilities") or [])}
+        if tid not in completed_ids:
+            memory.setdefault("completed_capabilities", []).append({
+                "id": tid,
+                "name": decision["pr_title"],
+                "shipped_at": today,
+                "path": ", ".join(changed[:3]),
+            })
     memory["updated_at"] = today
     mem_path.write_text(json.dumps(memory, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     pr_url = ""
+    merged = False
+    gate1_ok, gate1_msg = True, "DRY_RUN"
+    idx_res = {"skipped": True, "http": 0}
+
     if open_pr:
         subprocess.run(["git", "config", "user.name", "Jarvis Meta-Evolver Bot"], cwd=repo_dir, check=True)
         subprocess.run(["git", "config", "user.email", "207807938+yl124915300-dot@users.noreply.github.com"], cwd=repo_dir, check=True)
         subprocess.run(["git", "checkout", "-B", branch], cwd=repo_dir, check=True)
-        subprocess.run(["git", "add", "docs/", "scripts/", "state/evolution_memory.json"], cwd=repo_dir, check=True)
+        # Stage ONLY whitelisted paths (never __pycache__ or .github/)
+        subprocess.run(["git", "add", "docs/", "state/evolution_memory.json"], cwd=repo_dir, check=True)
+        for pyf in (repo_dir / "scripts").glob("*.py"):
+            subprocess.run(["git", "add", str(pyf.relative_to(repo_dir))], cwd=repo_dir, check=True)
+
+        # Gate 1: Verify staged files strictly obey scope whitelist
+        gate1_ok, gate1_msg = check_gate1_scope(repo_dir)
+        all_gates_green = gate1_ok and gate2_ok and gate3_ok
+
         subprocess.run(["git", "commit", "-m", decision["pr_title"]], cwd=repo_dir, check=True)
         subprocess.run(["git", "push", "-u", "origin", branch, "--force"], cwd=repo_dir, check=True)
 
@@ -409,43 +519,66 @@ def run_auto_evolver(repo_dir: Path, open_pr: bool = True) -> dict:
             for cc, info in scan["checkout_canary"]["by_country"].items()
         )
         pr_body = (
-            f"## 🧬 Agent 8 Sovereign Auto-Evolve Proposal (`{tid}`)\n\n"
-            f"### 1. 发现的真实数据与结构缺口\n"
-            f"- **推理引擎**: `{decision['llm_source']}`（已读取 `state/evolution_memory.json`，零重复已上线能力、零触碰禁止清单）\n"
+            f"## 🧬 Agent 8 Sovereign Auto-Evolve (`{tid}`)\n\n"
+            f"### 1. 三道安全铁闸校验结果\n"
+            f"- **铁闸 1（范围白名单）**: `{'PASS' if gate1_ok else 'FAIL'}` — {gate1_msg}\n"
+            f"- **铁闸 2（代码/JSON-LD/XML/PDF校验）**: `{'PASS' if gate2_ok else 'FAIL'}` — {gate2_msg}\n"
+            f"- **铁闸 3（5国 Creem 302 收银哨兵）**: `{'PASS' if gate3_ok else 'FAIL'}` — {gate3_msg}\n\n"
+            f"### 2. 发现的真实缺口与升级内容\n"
+            f"- **推理引擎**: `{decision['llm_source']}`\n"
             f"- **扫描证据**: {decision['gap_evidence']}\n"
-            f"- **决策依据**: {decision['rationale_zh']}\n\n"
-            f"### 2. 本次自动编写的升级内容\n"
-            f"- 变更文件数: `{len(changed)}`（含 `state/evolution_memory.json` 防重记忆更新）\n"
-            f"- 自动校验状态: `{val_msg}`\n"
-            f"- 主站 72 小时冻结令: **100% 遵守**（零触碰 `cloud_worker/src/index.js`）\n\n"
-            f"### 3. 预期转化与流量提升\n"
-            f"- {decision['expected_lift']}\n\n"
-            f"### 4. 本轮 5 国收银哨兵体检快照\n"
+            f"- **预期提升**: {decision['expected_lift']}\n"
+            f"- **主站 72 小时冻结令**: **100% 遵守**（零触碰 `cloud_worker/src/index.js`）\n\n"
+            f"### 3. 5 国收银哨兵体检快照\n"
             f"{canary_lines}\n"
         )
-        cp_pr = subprocess.run(
-            ["gh", "pr", "create", "--base", "main", "--head", branch, "--title", decision["pr_title"], "--body", pr_body],
-            cwd=repo_dir, capture_output=True, text=True,
-        )
+        pr_cmd = ["gh", "pr", "create", "--base", "main", "--head", branch, "--title", decision["pr_title"], "--body", pr_body]
+        if not all_gates_green:
+            pr_cmd.append("--draft")
+        cp_pr = subprocess.run(pr_cmd, cwd=repo_dir, capture_output=True, text=True)
         if cp_pr.returncode == 0:
             pr_url = cp_pr.stdout.strip().splitlines()[-1].strip()
         else:
-            # If PR already exists for this branch, fetch its URL
             cp_v = subprocess.run(["gh", "pr", "view", branch, "--json", "url", "-q", ".url"], cwd=repo_dir, capture_output=True, text=True)
             pr_url = cp_v.stdout.strip() or f"pr_create_err:{cp_pr.stderr[:200]}"
 
-        if pr_url.startswith("https://"):
-            notify_ntfy_pr(pr_url, decision["one_line_summary_zh"], scan["checkout_canary"]["all_healthy"])
+        if all_gates_green and pr_url.startswith("https://"):
+            cp_m = subprocess.run(
+                ["gh", "pr", "merge", pr_url, "--squash", "--delete-branch"],
+                cwd=repo_dir, capture_output=True, text=True,
+            )
+            merged = (cp_m.returncode == 0)
+            if merged:
+                # Push newly added/updated docs URLs to Bing IndexNow
+                new_urls = []
+                if tid == "expand-jan2027-tax-season-pdfs":
+                    new_urls = [
+                        f"{PAGES_ORIGIN}/pdfs/2027-us-eitc-schedule-eic-refund-checklist.pdf",
+                        f"{PAGES_ORIGIN}/pdfs/2027-us-form-2441-childcare-credit-checklist.pdf",
+                        f"{PAGES_ORIGIN}/pdfs/2027-uk-marriage-allowance-1260-backdate-sheet.pdf",
+                        f"{PAGES_ORIGIN}/pdfs/2027-au-medicare-safety-net-family-checklist.pdf",
+                    ]
+                elif tid == "add-citizen-pdfs-hub-index":
+                    new_urls = [f"{PAGES_ORIGIN}/pdfs/index.html"]
+                else:
+                    new_urls = [f"{PAGES_ORIGIN}/sitemap.xml"]
+                idx_res = push_indexnow_urls(new_urls)
+                notify_ntfy_auto_merge(pr_url, decision["one_line_summary_zh"], True, idx_res.get("http", 0))
+            else:
+                notify_ntfy_auto_merge(pr_url, decision["one_line_summary_zh"], False, 0, f"gh pr merge failed: {cp_m.stderr[:160]}")
+        elif pr_url.startswith("https://"):
+            notify_ntfy_auto_merge(pr_url, decision["one_line_summary_zh"], False, 0, f"{gate1_msg} | {gate2_msg} | {gate3_msg}")
 
     return {
         "ok": True,
-        "status": "PR_OPENED" if pr_url.startswith("https://") else "LOCAL_VALIDATED",
+        "status": "AUTO_MERGED" if merged else ("DRAFT_PR_BLOCKED" if pr_url.startswith("https://") else "LOCAL_VALIDATED"),
         "task_id": tid,
         "llm_source": decision["llm_source"],
         "branch": branch,
         "pr_url": pr_url,
-        "changed_count": len(changed),
-        "validation": val_msg,
+        "merged": merged,
+        "gates": {"gate1": gate1_msg, "gate2": gate2_msg, "gate3": gate3_msg},
+        "indexnow": idx_res,
         "checkout_canary": scan["checkout_canary"],
     }
 
