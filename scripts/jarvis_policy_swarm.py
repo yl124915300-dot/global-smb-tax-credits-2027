@@ -644,10 +644,10 @@ def render_swarm_guide_html(d: dict, pages_origin: str) -> str:
 
   <div class="box">
     <table><tbody>
-      <tr><th>Official Form Code</th><td style="color:#38bdf8;font-weight:800">{html.escape(d['form_code'])}</td></tr>
-      <tr><th>Statutory Cap / Benefit</th><td style="color:#34d399;font-weight:800">{html.escape(d['cap'])}</td></tr>
-      <tr><th>Filing Window / Deadline</th><td style="color:#fde68a;font-weight:700">{html.escape(d['deadline'])}</td></tr>
-      <tr><th>Target Search Intent</th><td>{html.escape(d['target_query'])}</td></tr>
+      <tr><th>{'公式様式・制度名' if d['cc'] == 'jp' else 'Official Form Code'}</th><td style="color:#38bdf8;font-weight:800">{html.escape(d['form_code'])}</td></tr>
+      <tr><th>{'控除・給付上限目安' if d['cc'] == 'jp' else 'Statutory Cap / Benefit'}</th><td style="color:#34d399;font-weight:800">{html.escape(d['cap'])}</td></tr>
+      <tr><th>{'公式申請・必着期限' if d['cc'] == 'jp' else 'Filing Window / Deadline'}</th><td style="color:#fde68a;font-weight:700">{html.escape(d['deadline'])}</td></tr>
+      <tr><th>{'対象世帯・検索ニーズ' if d['cc'] == 'jp' else 'Target Search Intent'}</th><td>{html.escape(d['target_query'])}</td></tr>
     </tbody></table>
   </div>
 
