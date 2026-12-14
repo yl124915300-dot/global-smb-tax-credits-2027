@@ -123,6 +123,13 @@ def extract_domain(url_str: str) -> str:
     return ""
 
 
+ALLOWED_GENERIC_PREFIXES = {
+    "info", "contact", "reference", "ref", "ask", "help", "library", "director",
+    "community", "resources", "outreach", "services", "general", "enquiries",
+    "inquiries", "mail", "hello", "support", "circulation", "adultservices",
+}
+
+
 def is_safe_community_email(domain: str, email: str, country: str) -> bool:
     dom = (domain or "").strip().lower()
     em = (email or "").strip().lower()
@@ -131,7 +138,10 @@ def is_safe_community_email(domain: str, email: str, country: str) -> bool:
         return False
     if not dom or not em or "@" not in em:
         return False
-    em_dom = em.split("@", 1)[1]
+    local, em_dom = em.split("@", 1)
+    # Strict generic public reference desk whitelist (zero accessibility@, hr@, foundation@, friends@, zero firstname.lastname@)
+    if "." in local or "_" in local or local not in ALLOWED_GENERIC_PREFIXES:
+        return False
     if dom in PERSONAL_DOMAINS or em_dom in PERSONAL_DOMAINS:
         return False
     if any(dom.endswith(t) or em_dom.endswith(t) for t in EU_BLOCKED_TLDS):
