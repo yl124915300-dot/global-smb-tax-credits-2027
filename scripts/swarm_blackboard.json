@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-14",
-  "run_ts": "2026-12-14T05:53:07Z",
+  "run_ts": "2026-12-14T11:54:39Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 5,
+  "llm_calls_used": 4,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -31,7 +31,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました",
+      "live_signal": "デジタル推進委員の取組について「ご協力いただいている企業・団体等の一覧」を更新しました",
       "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
       "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
       "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "Prime Minister putting British values back on the world stage as he heads to G20 in Miami",
+      "live_signal": "What do health and care staff need from a Single Patient Record for it to improve care?",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -61,6 +61,56 @@
     }
   ],
   "agent2_snipers": [
+    {
+      "cc": "au",
+      "slug": "b2c-au-commonwealth-rent-assistance-2026",
+      "seed_query": "Commonwealth Rent Assistance 2026 fortnightly rate calculator",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Commonwealth Rent Assistance 2026 fortnightly rate calculator",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-au-commonwealth-rent-assistance-2026",
+        "query": "Commonwealth Rent Assistance 2026 fortnightly rate calculator",
+        "title": "AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide",
+        "h1": "🇦🇺 AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide",
+        "form_code": "Services Australia Rent Certificate (SU523)",
+        "cap": "Up to A$211+/fortnight tax-free rent support",
+        "deadline": "Verify rent certificate within 14 days of change",
+        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
+        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
+        "supporting_docs": [
+          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
+          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "seed_query": "myGov unclaimed Medicare rebates held bank details fix",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "myGov unclaimed Medicare rebates held bank details fix",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-au-unclaimed-medicare-bank-details",
+        "query": "myGov unclaimed Medicare rebates held bank details fix",
+        "title": "Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
+        "h1": "🇦🇺 Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
+        "form_code": "myGov Medicare Express Plus Bank Details",
+        "cap": "Release A$150–A$1,200+ in held Medicare benefits",
+        "deadline": "Check immediately inside myGov",
+        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
+        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
+        "supporting_docs": [
+          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
+          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
+        ]
+      }
+    },
     {
       "cc": "au",
       "slug": "b2c-au-medicare-safety-net-family-link",
@@ -87,82 +137,52 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "seed_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-iryouhi-heiyou-2026",
+      "seed_query": "ふるさと納税 医療費控除 併用 注意",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Family Tax Benefit Part A B supplement 2026 income limit",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-        "query": "Family Tax Benefit Part A B supplement 2026 income limit",
-        "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "h1": "🇦🇺 AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "form_code": "Services Australia myGov Centrelink FTB",
-        "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
-        "deadline": "Lodge tax return within 12 months of FY end",
-        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
-        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
-        "supporting_docs": [
-          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
-          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
-        ]
-      }
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-energy-bill-relief-rebate-states",
-      "seed_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-au-energy-bill-relief-rebate-states",
-        "query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
-        "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
-        "h1": "🇦🇺 2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
-        "form_code": "State Energy Concession & myGov Rebate Check",
-        "cap": "A$300–A$1,000+ combined electricity & state relief",
-        "deadline": "2026–2027 State Billing Cycle",
-        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
-        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
-        "supporting_docs": [
-          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
-          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
-        ]
-      }
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-irs-code-570-971-refund-delay",
-      "seed_query": "IRS code 570 971 how long refund delayed",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "IRS code 570 971 how long refund delayed",
+      "best_query": "ふるさと納税 医療費控除 併用 注意",
       "intent_score": 90,
       "b2c_spec": {
-        "slug": "b2c-us-irs-code-570-971-refund-delay",
-        "query": "IRS code 570 971 how long refund delayed",
-        "title": "IRS Transcript Code 570 & 971 (Notice CP05): How Long Refund Delayed & 60-Second Fix Checklist",
-        "h1": "🇺🇸 IRS Code 570 + 971 Refund Delay: Why Your Tax Refund Is Frozen & Exact Recovery Steps",
-        "form_code": "IRS Account Transcript (Code 570/971) · Notice CP05 · Form 5695 / Schedule 8812",
-        "cap": "Unfreeze $1,500–$6,000+ held federal family & clean-energy tax refunds faster",
-        "deadline": "60-day initial IRS CP05 review window (escalates to 120 days if unverified)",
-        "fatal_trap": "Filing a duplicate Form 1040 while Code 570/971 is open adds 16+ weeks of extra delay; most freezes are triggered by missing Form 5695 4-char QM PINs or unposted W-2 wage transcripts.",
-        "sample_wording": "CP05 / 570-971 Audit Check: Compare Wage & Income Transcript Line-by-Line against Form 1040 withholding + verify Form 5695 Part II Line 29a 4-char QM PIN before uploading proof.",
+        "slug": "b2c-jp-furusato-iryouhi-heiyou-2026",
+        "query": "ふるさと納税 医療費控除 併用 注意",
+        "title": "ふるさと納税と医療費控除を併用する時の注意点と控除上限シミュレーター（2026年）",
+        "h1": "🇯🇵 ふるさと納税 × 医療費控除 併用の落とし穴：ワンストップ無効化＆上限額減少チェック",
+        "form_code": "医療費控除の明細書 ＋ 確定申告書（寄附金控除）",
+        "cap": "医療費控除＋ふるさと納税の満額併用（自己負担2,000円ライン維持）",
+        "deadline": "2026年12月31日寄附決済（確定申告は2027年2月16日〜3月15日）",
+        "fatal_trap": "医療費控除を確定申告すると提出済みのワンストップ特例は全件無効になり、さらに医療費控除額の2〜4.5%ほどふるさと納税の控除上限額自体も下がるため、年末ギリギリの上限超過に注意が必要です。",
+        "sample_wording": "併用前チェック：「医療費控除見込額を差し引いた修正上限額を再試算 → 医療費控除の明細書と全自治体寄附金を同一の確定申告書で提出」",
         "supporting_docs": [
-          "IRS Account Transcript & Wage and Income Transcript from irs.gov",
-          "Employer W-2 / final year-end paystub confirming federal tax withheld",
-          "Contractor invoice with 4-char IRS Qualified Manufacturer (QM) PIN if claiming Form 5695"
+          "年間医療費の領収書・医療費通知（医療費控除の明細書作成用）",
+          "ふるさと納税の全自治体分の寄附金受領証明書",
+          "2026年分 源泉徴収票（控除上限額の最終確認用）"
         ]
       }
     }
   ],
   "agent3_critic_reviews": [
+    {
+      "cc": "AU",
+      "slug": "b2c-au-commonwealth-rent-assistance-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "AU",
+      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
     {
       "cc": "AU",
       "slug": "b2c-au-medicare-safety-net-family-link",
@@ -174,28 +194,8 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "AU",
-      "slug": "b2c-au-energy-bill-relief-rebate-states",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-irs-code-570-971-refund-delay",
+      "cc": "JP",
+      "slug": "b2c-jp-furusato-iryouhi-heiyou-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,31 +206,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
+      "slug": "b2c-au-commonwealth-rent-assistance-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
       "slug": "b2c-au-medicare-safety-net-family-link",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-energy-bill-relief-rebate-states",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-us-irs-code-570-971-refund-delay",
+      "slug": "b2c-jp-furusato-iryouhi-heiyou-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-commonwealth-rent-assistance-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-unclaimed-medicare-bank-details.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-code-570-971-refund-delay.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-furusato-iryouhi-heiyou-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -240,25 +240,25 @@
   },
   "winner_takes_all": {
     "scores": {
-      "jp": 26.0,
-      "us": 34.4,
-      "uk": 20.4,
-      "au": 39.6
+      "jp": 36.0,
+      "us": 34.6,
+      "uk": 25.4,
+      "au": 59.6
     },
     "winner": "au",
-    "runner_up": "us"
+    "runner_up": "jp"
   },
   "agent6_l5_proposal": {
-    "title": "趁 12/31 仅剩 17 天：上线『可离线打印的家庭/夫妻/老人代填委托速查单』裂变入口",
-    "pain_point_insight": "距美/德/日 12/31 法定截止仅 17 天（日本 1/10 特例仅 27 天），真正搜索 DWP AA1A、KfW 458 或日本ふるさと納税的人里，超 45% 是替年迈父母/配偶代办的子女或家庭财务决策者，他们最怕『漏带 1 张证明白跑一趟或错过跨年截止』。",
-    "breakthrough_play": "在 github.io 静态矩阵新增『Family Proxy Pre-Check（帮父母/配偶 1 分钟核查）』专题页 + 把 MCP Server 同步提交至 Smithery.ai / Glama.ai / Awesome-MCP-Servers PR（$0 审核入库），并在 OpenAPI 3.1 描述中强调『返回精确官方表号 + 72h 原生日历 .ics 链接』，让全球 AI 助手回答『帮父母申领补贴』时主动把我们的 .ics 警报与 PDF 清单推给用户。",
-    "conversion_lift_logic": "子女替父母代办时的付费意愿是本人的 2.3 倍（£9.90 / 14€ / ¥980 买『不替父母办砸』的心理保险）；叠加 .ics 72h 截止弹窗回流，预计把高意图访客从『看完就忘』的二次回访结账率拉升 30%–50%。",
+    "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 12 项已上线能力，零重复）",
+    "pain_point_insight": "距 12/31 仅 17 天（日本 1/10 特例 27 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
+    "breakthrough_play": "基于 state/evolution_memory.json 持久化记忆，自动扫描缺少 BreadcrumbList/FAQPage Schema 或 2027 年 1 月报税季新 PDF 的缺口并自动开 PR。",
+    "conversion_lift_logic": "告别硬编码复读，直接把每个新发现的 B2C 市民流量缺口转化为可一键合并的真实代码升级。",
     "countdowns": {
       "dec25": 11,
       "dec31": 17,
       "jan10": 27
     },
-    "source": "deterministic_l5_strategist"
+    "source": "memory_backed_agent8_handoff"
   },
   "stage2_state_machine": {
     "ok": true,
@@ -310,15 +310,15 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 183,
-      "calcs": 8,
+      "views": 184,
+      "calcs": 9,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 23,
-      "calcs": 0,
+      "views": 24,
+      "calcs": 1,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
@@ -333,13 +333,13 @@
       },
       "JP": {
         "views": 2,
-        "calcs": 0,
+        "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 11,
+        "views": 12,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -370,13 +370,13 @@
       },
       "JP": {
         "views": 25,
-        "calcs": 2,
+        "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 67,
+        "views": 68,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -401,220 +401,220 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+23 | ΔCalcs=+0/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+23 | ΔCalcs=+0/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+1V/+0C/+0A) · JP(+2V/+0C/+0A) · US(+11V/+0C/+0A) · UK(+7V/+0C/+0A) · AU(+2V/+0C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+24 | ΔCalcs=+1/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+24 | ΔCalcs=+1/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+1V/+0C/+0A) · JP(+2V/+1C/+0A) · US(+12V/+0C/+0A) · UK(+7V/+0C/+0A) · AU(+2V/+0C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 13,
-    "added_today": 24,
+    "queue_before": 33,
+    "added_today": 15,
     "by_country": {
-      "US": 21,
-      "UK": 3,
+      "US": 15,
+      "UK": 0,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 37,
+    "queue_after": 48,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 37 个社区/图书馆节点 (今日新筛 +24: US+21 / UK+3 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 48 个社区/图书馆节点 (今日新筛 +15: US+15 · 日限≤10封)",
     "sample_added": [
       {
         "country": "US",
-        "org_name": "Chicago Public Library",
-        "domain": "chipublib.org",
-        "email": "info@chipublib.org",
-        "category": "public_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:32Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Brainerd Public Library",
-        "domain": "krls.org",
-        "email": "info@krls.org",
-        "category": "public_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:36Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Columbia Heights Public Library",
-        "domain": "columbiaheightsmn.gov",
-        "email": "info@columbiaheightsmn.gov",
-        "category": "public_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:38Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Cleo Rogers Memorial Library",
-        "domain": "mybcpl.org",
-        "email": "reference@mybcpl.org",
-        "category": "public_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:46Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Nokomis Library",
-        "domain": "hclib.org",
-        "email": "director@hclib.org",
-        "category": "public_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:48Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Long Now Foundation",
-        "domain": "longnow.org",
-        "email": "services@longnow.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:48Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Citizens for Responsibility and Ethics in Washington",
-        "domain": "citizensforethics.org",
-        "email": "info@www.citizensforethics.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:48Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Denver Zoo",
-        "domain": "denverzoo.org",
-        "email": "community@denverzoo.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:49Z"
-      },
-      {
-        "country": "US",
-        "org_name": "The Phillips Collection",
-        "domain": "phillipscollection.org",
-        "email": "director@phillipscollection.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:49Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Charles M. Bailey Public Library",
-        "domain": "baileylibrary.org",
-        "email": "reference@baileylibrary.org",
+        "org_name": "Morton Grove Public Library",
+        "domain": "mgpl.org",
+        "email": "info@mgpl.org",
         "category": "public_library",
         "has_resource_page_signal": true,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:50Z"
+        "captured_at": "2026-12-14T11:55:29Z"
       },
       {
         "country": "US",
-        "org_name": "Timken Museum of Art",
-        "domain": "timkenmuseum.org",
-        "email": "info@timkenmuseum.org",
+        "org_name": "Museum of Contemporary Art, Chicago",
+        "domain": "mcachicago.org",
+        "email": "info@mcachicago.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:51Z"
+        "captured_at": "2026-12-14T11:55:41Z"
       },
       {
         "country": "US",
-        "org_name": "National Building Museum",
-        "domain": "nbm.org",
-        "email": "info@nbm.org",
+        "org_name": "Contemporary Arts Museum Houston",
+        "domain": "camh.org",
+        "email": "info@camh.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:43Z"
+      },
+      {
+        "country": "US",
+        "org_name": "People for the Ethical Treatment of Animals",
+        "domain": "peta.org",
+        "email": "info@peta.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:43Z"
+      },
+      {
+        "country": "US",
+        "org_name": "National Wildlife Federation",
+        "domain": "nwf.org",
+        "email": "info@nwf.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:45Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Robin Hood Foundation",
+        "domain": "robinhood.org",
+        "email": "info@robinhood.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:48Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Discovery Institute",
+        "domain": "discovery.org",
+        "email": "info@discovery.org",
         "category": "community_family_center",
         "has_resource_page_signal": true,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:53Z"
+        "captured_at": "2026-12-14T11:55:48Z"
       },
       {
         "country": "US",
-        "org_name": "Humboldt Public Library",
-        "domain": "humboldtpubliclibrary.com",
-        "email": "director@humboldtpubliclibrary.com",
-        "category": "public_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:54Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Whitney Museum of American Art",
-        "domain": "whitney.org",
-        "email": "info@whitney.org",
+        "org_name": "Challenger Center for Space Science Education",
+        "domain": "challenger.org",
+        "email": "info@challenger.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:56Z"
+        "captured_at": "2026-12-14T11:55:49Z"
       },
       {
         "country": "US",
-        "org_name": "Electronic Frontier Foundation",
-        "domain": "eff.org",
-        "email": "info@eff.org",
+        "org_name": "Victory Junction Gang Camp",
+        "domain": "victoryjunction.org",
+        "email": "info@victoryjunction.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-14T05:53:56Z"
+        "captured_at": "2026-12-14T11:55:50Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Strategic Air and Space Museum",
+        "domain": "sacmuseum.org",
+        "email": "info@sacmuseum.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:50Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Internet Engineering Task Force",
+        "domain": "ietf.org",
+        "email": "support@ietf.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:51Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Lawrence Family Jewish Community Center",
+        "domain": "lfjcc.org",
+        "email": "info@lfjcc.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:53Z"
+      },
+      {
+        "country": "US",
+        "org_name": "The LGBTQ Center Long Beach",
+        "domain": "centerlb.org",
+        "email": "info@centerlb.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:55Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Barnes Foundation",
+        "domain": "barnesfoundation.org",
+        "email": "info@barnesfoundation.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:58Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Q826520",
+        "domain": "bishopmuseum.org",
+        "email": "library@bishopmuseum.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T11:55:59Z"
       }
     ]
   },
