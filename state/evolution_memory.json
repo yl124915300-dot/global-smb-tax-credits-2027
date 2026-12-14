@@ -77,5 +77,14 @@
     "DE / EU cold email outreach (permanently circuit-broken for UWG §7 compliance)",
     "paid directory submissions (e.g. mcp.so $69 paywall)"
   ],
-  "proposed_prs": []
+  "proposed_prs": [
+    {
+      "task_id": "inject-breadcrumb-jsonld",
+      "date": "2026-12-14",
+      "branch": "jarvis/auto-evolve-2026-12-14-inject-breadcrumb-jsonld",
+      "title": "feat(agent8): Inject Google BreadcrumbList JSON-LD Rich-Snippet Schema across all Citizen Guides & Swarm Generator",
+      "summary_zh": "Inject Google BreadcrumbList JSON-LD Rich-Snippet Schema across all Citizen Guides & Swarm Generator",
+      "llm_source": "gap_driven_engine"
+    }
+  ]
 }
