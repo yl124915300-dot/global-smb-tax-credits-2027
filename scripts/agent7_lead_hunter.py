@@ -78,9 +78,9 @@ SSL_CTX.check_hostname = False
 SSL_CTX.verify_mode = ssl.CERT_NONE
 
 OVERPASS_ENDPOINTS = [
+    "https://overpass-api.de/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
-    "https://overpass.openstreetmap.ru/api/interpreter",
 ]
 
 # Diverse US metro bounding boxes for HVAC, solar, roofing, plumbing/electrical, bookkeepers
@@ -198,34 +198,42 @@ def extract_domain(url_str: str) -> str:
 
 def check_mx_doh(domain: str) -> bool:
     try:
-        req = urllib.request.Request(
-            f"https://cloudflare-dns.com/dns-query?name={urllib.parse.quote(domain)}&type=MX",
-            headers={"Accept": "application/dns-json"},
+        cp = subprocess.run(
+            [
+                "/usr/bin/curl", "-4", "-sS", "--max-time", "6",
+                "-H", "Accept: application/dns-json",
+                f"https://cloudflare-dns.com/dns-query?name={urllib.parse.quote(domain)}&type=MX",
+            ],
+            capture_output=True, text=True, timeout=8,
         )
-        with urllib.request.urlopen(req, timeout=5) as resp:
-            data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+        if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
+            data = json.loads(cp.stdout)
             return bool(data.get("Answer"))
     except Exception:
-        return False
+        pass
+    return False
 
 
-def fetch_html(url: str, timeout: int = 5) -> str:
+def fetch_html(url: str, timeout: int = 6) -> str:
     try:
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/121.0.0.0 Safari/537.36",
-                "Accept-Language": "en-US,en;q=0.9,ja;q=0.8",
-            },
+        cp = subprocess.run(
+            [
+                "/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout), "--max-filesize", "220000",
+                "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/121.0.0.0 Safari/537.36",
+                "-H", "Accept-Language: en-US,en;q=0.9,ja;q=0.8",
+                url,
+            ],
+            capture_output=True, timeout=timeout + 2,
         )
-        with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
-            raw = resp.read(200000)
-            for enc in ("utf-8", "cp932", "shift_jis", "euc-jp"):
-                try:
-                    return raw.decode(enc)
-                except Exception:
-                    continue
-            return raw.decode("utf-8", errors="ignore")
+        raw = cp.stdout or b""
+        if not raw:
+            return ""
+        for enc in ("utf-8", "cp932", "shift_jis", "euc-jp"):
+            try:
+                return raw.decode(enc)
+            except Exception:
+                continue
+        return raw.decode("utf-8", errors="ignore")
     except Exception:
         return ""
 
@@ -264,10 +272,13 @@ def harvest_us_candidates(sent_domains: set, max_cands: int = 320) -> list:
   way["craft"~"hvac|roofer|solar|electrician|plumber|carpenter|metal_construction"]["website"]({bbox});
   node["office"~"accountant|tax_advisor|construction|energy_supplier"]["website"]({bbox});
   way["office"~"accountant|tax_advisor|construction|energy_supplier"]["website"]({bbox});
-  node["craft"~"hvac|roofer|solar|electrician|plumber"]["email"]({bbox});
-  node["office"~"accountant|tax_advisor"]["email"]({bbox});
+  node["craft"~"hvac|roofer|solar|electrician|plumber|carpenter|metal_construction"]["email"]({bbox});
+  way["craft"~"hvac|roofer|solar|electrician|plumber|carpenter|metal_construction"]["email"]({bbox});
+  node["office"~"accountant|tax_advisor|construction|energy_supplier"]["email"]({bbox});
+  node["craft"]["contact:email"]({bbox});
+  node["office"~"accountant|tax_advisor|construction"]["contact:email"]({bbox});
 );
-out tags 70;"""
+out tags 90;"""
         elems = query_overpass(ql)
         for el in elems:
             tags = el.get("tags") or {}
