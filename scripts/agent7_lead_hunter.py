@@ -20,6 +20,7 @@ import os
 import re
 import ssl
 import subprocess
+import time
 import urllib.parse
 import urllib.request
 
@@ -243,12 +244,12 @@ def query_overpass(ql: str) -> list:
         try:
             cp = subprocess.run(
                 [
-                    "/usr/bin/curl", "-4", "-sS", "--max-time", "20",
+                    "/usr/bin/curl", "-4", "-sS", "--max-time", "16",
                     "-H", "User-Agent: CivicPolicyDesk-Agent7/1.0 (+https://civicpolicydesk.xyz)",
                     "--data-urlencode", "data=" + ql,
                     ep,
                 ],
-                capture_output=True, text=True, timeout=24,
+                capture_output=True, text=True, timeout=20,
             )
             if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
                 obj = json.loads(cp.stdout)
@@ -260,12 +261,55 @@ def query_overpass(ql: str) -> list:
     return []
 
 
+def harvest_uk_ocds_candidates(sent_domains: set, max_cands: int = 80) -> list:
+    """Datacenter-proof zero-auth UK Contracts Finder OCDS API (native contactPoint.email, never IP-banned on GitHub Actions)."""
+    cands = []
+    seen = set()
+    for page in (1, 2):
+        if len(cands) >= max_cands:
+            break
+        url = f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?size=50&page={page}&stages=award"
+        try:
+            cp = subprocess.run(["/usr/bin/curl", "-4", "-sS", "--max-time", "15", url], capture_output=True, text=True, timeout=18)
+            if cp.returncode != 0 or not cp.stdout.strip().startswith("{"):
+                continue
+            releases = (json.loads(cp.stdout).get("releases") or [])
+            for rel in releases:
+                for party in (rel.get("parties") or []):
+                    roles = [str(r).lower() for r in (party.get("roles") or [])]
+                    if "supplier" not in roles and "tenderer" not in roles:
+                        continue
+                    cp_obj = party.get("contactPoint") or {}
+                    em = str(cp_obj.get("email") or "").strip().lower()
+                    web = str(cp_obj.get("url") or (party.get("identifier") or {}).get("uri") or "").strip()
+                    dom = (em.split("@")[1] if "@" in em else "") or extract_domain(web)
+                    name = str(party.get("name") or dom).strip()
+                    if not dom or dom in sent_domains or dom in seen:
+                        continue
+                    if dom in PERSONAL_DOMAINS or any(dom.endswith(t) for t in EU_BLOCKED_TLDS) or any(b in dom for b in BAD_DOMAIN_SUBSTRS):
+                        continue
+                    seen.add(dom)
+                    cands.append({
+                        "locale": "en-GB",
+                        "company": name[:60],
+                        "domain": dom,
+                        "osm_email": em,
+                        "region": "UK",
+                        "category": "uk_sme_supplier",
+                        "website": web or f"https://{dom}",
+                    })
+        except Exception:
+            continue
+    return cands
+
+
 def harvest_us_candidates(sent_domains: set, max_cands: int = 320) -> list:
     cands = []
     seen = set()
     for metro, bbox in US_OVERPASS_BOXES:
         if len(cands) >= max_cands:
             break
+        time.sleep(0.8)
         ql = f"""[out:json][timeout:14];
 (
   node["craft"~"hvac|roofer|solar|electrician|plumber|carpenter|metal_construction"]["website"]({bbox});
@@ -346,9 +390,10 @@ out tags 220;"""
 
 def verify_us_candidate(cand: dict):
     dom = cand["domain"]
+    loc = cand.get("locale", "en-US")
     osm_em = cand.get("osm_email", "")
     found = []
-    if osm_em and is_safe_domain_and_email(dom, osm_em, "en-US"):
+    if osm_em and is_safe_domain_and_email(dom, osm_em, loc):
         ed = osm_em.split("@", 1)[1]
         if ed == dom or ed.endswith("." + dom):
             found.append(osm_em)
@@ -367,7 +412,7 @@ def verify_us_candidate(cand: dict):
                 all_h += "\n" + hp
         for em in EMAIL_RE.findall(all_h):
             e = em.lower()
-            if not is_safe_domain_and_email(dom, e, "en-US"):
+            if not is_safe_domain_and_email(dom, e, loc):
                 continue
             ed = e.split("@", 1)[1]
             if (ed == dom or ed.endswith("." + dom)) and e not in found:
@@ -381,13 +426,13 @@ def verify_us_candidate(cand: dict):
         return None
 
     return {
-        "locale": "en-US",
+        "locale": loc,
         "company": cand["company"],
         "domain": dom,
         "email": email,
         "region": cand["region"],
         "category": cand["category"],
-        "source": "agent7_osm_us_multiplier",
+        "source": "agent7_uk_ocds_sme" if loc == "en-GB" else "agent7_osm_us_multiplier",
         "mx_verified": True,
         "captured_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
@@ -503,23 +548,29 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
     exclude = sent_domains | q_domains
 
     us_cands = harvest_us_candidates(exclude, max_cands=min(360, needed * 5))
+    uk_cands = harvest_uk_ocds_candidates(exclude, max_cands=80)
     jp_cands = harvest_tokyo_candidates(exclude, max_cands=min(180, needed * 3))
+    en_cands = us_cands + uk_cands
 
     added = []
     us_added = 0
+    uk_added = 0
     jp_added = 0
-    us_cap = max(10, int(needed * 0.72))
-    jp_cap = max(8, needed - us_cap + 10)
+    en_cap = max(20, int(needed * 0.78))
+    jp_cap = max(8, needed - en_cap + 12)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
-        us_futs = [ex.submit(verify_us_candidate, c) for c in us_cands]
-        for fut in concurrent.futures.as_completed(us_futs):
+        en_futs = [ex.submit(verify_us_candidate, c) for c in en_cands]
+        for fut in concurrent.futures.as_completed(en_futs):
             res = fut.result()
             if res and res["domain"] not in q_domains:
                 q_domains.add(res["domain"])
                 added.append(res)
-                us_added += 1
-                if us_added >= us_cap and len(clean_queue) + len(added) >= target_fill:
+                if res["locale"] == "en-GB":
+                    uk_added += 1
+                else:
+                    us_added += 1
+                if (us_added + uk_added) >= en_cap and len(clean_queue) + len(added) >= target_fill:
                     break
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=14) as ex:
@@ -546,12 +597,13 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
         "queue_before": before_count,
         "added_today": len(added),
         "added_us": us_added,
+        "added_uk": uk_added,
         "added_jp": jp_added,
         "queue_after": len(final_queue),
         "kv_written": kv_written,
         "ntfy_line": (
             f"🎯 Agent-7 弹药库水位: 待发 {len(final_queue)} 条 "
-            f"(今日自动新补 +{len(added)} 条: US +{us_added} / 东京SME +{jp_added})"
+            f"(今日自动新补 +{len(added)} 条: US +{us_added} / UK +{uk_added} / 东京SME +{jp_added})"
         ),
         "sample_added": added[:15],
     }
