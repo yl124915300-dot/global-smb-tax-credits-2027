@@ -78,17 +78,21 @@ SSL_CTX.check_hostname = False
 SSL_CTX.verify_mode = ssl.CERT_NONE
 
 OVERPASS_ENDPOINTS = [
-    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.openstreetmap.ru/api/interpreter",
 ]
 
 # Diverse US metro bounding boxes for HVAC, solar, roofing, plumbing/electrical, bookkeepers
 US_OVERPASS_BOXES = [
     ("TX-DFW", "32.55,-97.45,33.15,-96.45"),
     ("TX-HOU", "29.55,-95.75,30.10,-95.05"),
+    ("TX-AUS", "30.10,-98.00,30.50,-97.55"),
     ("CA-LA", "33.75,-118.55,34.25,-117.75"),
     ("CA-BAY", "37.25,-122.45,37.88,-121.75"),
+    ("CA-SD", "32.65,-117.30,33.05,-116.95"),
     ("FL-MIA", "25.65,-80.45,26.35,-80.05"),
+    ("FL-TPA", "27.80,-82.75,28.15,-82.25"),
     ("IL-CHI", "41.65,-88.15,42.15,-87.55"),
     ("AZ-PHX", "33.25,-112.35,33.75,-111.75"),
     ("GA-ATL", "33.55,-84.65,34.10,-84.05"),
@@ -96,6 +100,9 @@ US_OVERPASS_BOXES = [
     ("CO-DEN", "39.55,-105.20,39.95,-104.70"),
     ("WA-SEA", "47.40,-122.45,47.85,-122.05"),
     ("OH-COL", "39.80,-83.20,40.20,-82.75"),
+    ("NY-NJ", "40.55,-74.35,40.95,-73.70"),
+    ("PA-PHL", "39.85,-75.40,40.15,-74.95"),
+    ("MA-BOS", "42.20,-71.30,42.50,-70.90"),
 ]
 
 TOKYO_23_BOX = "35.53,139.56,35.82,139.92"
@@ -224,16 +231,19 @@ def fetch_html(url: str, timeout: int = 5) -> str:
 
 
 def query_overpass(ql: str) -> list:
-    data = urllib.parse.urlencode({"data": ql}).encode("utf-8")
     for ep in OVERPASS_ENDPOINTS:
         try:
-            req = urllib.request.Request(
-                ep,
-                data=data,
-                headers={"User-Agent": "CivicPolicyDesk-Agent7/1.0 (+https://civicpolicydesk.xyz)"},
+            cp = subprocess.run(
+                [
+                    "/usr/bin/curl", "-4", "-sS", "--max-time", "20",
+                    "-H", "User-Agent: CivicPolicyDesk-Agent7/1.0 (+https://civicpolicydesk.xyz)",
+                    "--data-urlencode", "data=" + ql,
+                    ep,
+                ],
+                capture_output=True, text=True, timeout=24,
             )
-            with urllib.request.urlopen(req, timeout=22) as resp:
-                obj = json.loads(resp.read().decode("utf-8", errors="ignore"))
+            if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
+                obj = json.loads(cp.stdout)
                 elems = obj.get("elements") or []
                 if elems:
                     return elems
@@ -242,24 +252,26 @@ def query_overpass(ql: str) -> list:
     return []
 
 
-def harvest_us_candidates(sent_domains: set, max_cands: int = 160) -> list:
+def harvest_us_candidates(sent_domains: set, max_cands: int = 320) -> list:
     cands = []
     seen = set()
     for metro, bbox in US_OVERPASS_BOXES:
         if len(cands) >= max_cands:
             break
-        ql = f"""[out:json][timeout:18];
+        ql = f"""[out:json][timeout:14];
 (
-  nwr["craft"~"hvac|roofer|solar|electrician|plumber|carpenter|metal_construction"]["website"]({bbox});
-  nwr["office"~"accountant|tax_advisor|construction|energy_supplier"]["website"]({bbox});
-  nwr["craft"~"hvac|roofer|solar|electrician|plumber"]["email"]({bbox});
-  nwr["office"~"accountant|tax_advisor"]["email"]({bbox});
+  node["craft"~"hvac|roofer|solar|electrician|plumber|carpenter|metal_construction"]["website"]({bbox});
+  way["craft"~"hvac|roofer|solar|electrician|plumber|carpenter|metal_construction"]["website"]({bbox});
+  node["office"~"accountant|tax_advisor|construction|energy_supplier"]["website"]({bbox});
+  way["office"~"accountant|tax_advisor|construction|energy_supplier"]["website"]({bbox});
+  node["craft"~"hvac|roofer|solar|electrician|plumber"]["email"]({bbox});
+  node["office"~"accountant|tax_advisor"]["email"]({bbox});
 );
-out tags center 60;"""
+out tags 70;"""
         elems = query_overpass(ql)
         for el in elems:
             tags = el.get("tags") or {}
-            name = (tags.get("name") or "").strip()
+            name = (tags.get("name") or tags.get("addr:housename") or "").strip()
             web = (tags.get("website") or tags.get("contact:website") or "").strip()
             osm_em = (tags.get("email") or tags.get("contact:email") or "").strip().lower()
             dom = extract_domain(web) or (osm_em.split("@")[1] if "@" in osm_em else "")
@@ -281,17 +293,18 @@ out tags center 60;"""
     return cands
 
 
-def harvest_tokyo_candidates(sent_domains: set, max_cands: int = 120) -> list:
+def harvest_tokyo_candidates(sent_domains: set, max_cands: int = 160) -> list:
     cands = []
     seen = set()
-    ql = f"""[out:json][timeout:20];
+    ql = f"""[out:json][timeout:16];
 (
-  nwr["craft"]["website"]({TOKYO_23_BOX});
-  nwr["office"~"construction|architect|company|tax_advisor|accountant"]["website"]({TOKYO_23_BOX});
-  nwr["industrial"]["website"]({TOKYO_23_BOX});
-  nwr["shop"~"hardware|trade|copyshop"]["website"]({TOKYO_23_BOX});
+  node["craft"]["website"]({TOKYO_23_BOX});
+  way["craft"]["website"]({TOKYO_23_BOX});
+  node["office"~"construction|architect|company|tax_advisor|accountant"]["website"]({TOKYO_23_BOX});
+  way["office"~"construction|architect|company|tax_advisor|accountant"]["website"]({TOKYO_23_BOX});
+  node["shop"~"hardware|trade|copyshop"]["website"]({TOKYO_23_BOX});
 );
-out tags center 180;"""
+out tags 220;"""
     elems = query_overpass(ql)
     for el in elems:
         if len(cands) >= max_cands:
@@ -478,8 +491,8 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
     needed = max(1, target_fill - before_count)
     exclude = sent_domains | q_domains
 
-    us_cands = harvest_us_candidates(exclude, max_cands=min(220, needed * 4))
-    jp_cands = harvest_tokyo_candidates(exclude, max_cands=min(140, needed * 3))
+    us_cands = harvest_us_candidates(exclude, max_cands=min(360, needed * 5))
+    jp_cands = harvest_tokyo_candidates(exclude, max_cands=min(180, needed * 3))
 
     added = []
     us_added = 0
