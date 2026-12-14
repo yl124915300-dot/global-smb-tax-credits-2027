@@ -1,0 +1,26 @@
+# CivicPolicyDesk — Global 2026–2027 Citizen Benefit & Tax Credit Knowledge Base
+
+> Zero-signup 3-second household benefit & tax-credit calculators, exact statutory form codes, #1 rejection-trap previews, and printable 1-page checklists across 7 countries (US, UK, DE, JP, AU, CA, SG). Updated 2026-12-14.
+> Compliance Notice: Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.
+
+## Free 3-Second Citizen Calculators (Direct Links)
+- [United States — 2026 IRS Child Tax Credit ($2,200), Form 5695 Heat Pump/Solar & Saver's Credit](https://civicpolicydesk.xyz/citizen/us?ref=llms_txt)
+- [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A](https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt)
+- [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付](https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt)
+- [Germany — KfW 458 Heizungsförderung (70% / 21.000 €) & E-Auto-Prämie 2026](https://civicpolicydesk.xyz/citizen/de?ref=llms_txt)
+- [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net](https://civicpolicydesk.xyz/citizen/au?ref=llms_txt)
+
+## Printable 1-Page Citizen Checklist PDFs
+- [2026 IRS Notice CP05 & Code 570-971 Freeze Checklist PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)
+- [2026 US Child Tax Credit $2,200 Income Limit Worksheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-us-child-tax-credit-2200-worksheet.pdf)
+- [2026 UK Attendance Allowance Form AA1A Safe Phrases Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)
+- [2026 UK Pension Credit 3-Month Backdating Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-pension-credit-3month-backdating-sheet.pdf)
+- [2026 AU 3-Day Child Care Subsidy Activity Hours Checklist PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-au-3day-ccs-activity-hours-checklist.pdf)
+- [2026 Japan Furusato Nozei 1/10 One-Stop & Kakutei Shinkoku Rescue PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-jp-furusato-onestop-jan10-checklist.pdf)
+
+## Live Machine Protocols (Zero-Auth MCP & A2A)
+- Remote MCP (Streamable-HTTP, 6 Tools): https://a2a.civicpolicydesk.xyz/mcp
+- Live A2A JSON-RPC 2.0 (SendMessage / message/send): https://a2a.civicpolicydesk.xyz/a2a
+- A2A Agent Card: https://a2a.civicpolicydesk.xyz/.well-known/agent-card.json
+- OpenAPI 3.1 Spec: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json
+- Full Structured Knowledge Base (llms-full.txt): https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-full.txt

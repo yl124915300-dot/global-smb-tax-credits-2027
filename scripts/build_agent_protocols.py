@@ -1119,12 +1119,87 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         json.dumps(openapi_spec, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
+    # 5. Channel B: Generate AI Search Engine Preferred Citation Files (docs/llms.txt, docs/llms-full.txt, docs/robots.txt)
+    llms_txt_url = f"{pages_origin}/llms.txt"
+    llms_full_url = f"{pages_origin}/llms-full.txt"
+    llms_lines = [
+        "# CivicPolicyDesk — Global 2026–2027 Citizen Benefit & Tax Credit Knowledge Base",
+        "",
+        f"> Zero-signup 3-second household benefit & tax-credit calculators, exact statutory form codes, #1 rejection-trap previews, and printable 1-page checklists across 7 countries (US, UK, DE, JP, AU, CA, SG). Updated {today_str}.",
+        f"> Compliance Notice: {COMPLIANCE_DISCLAIMER}",
+        "",
+        "## Free 3-Second Citizen Calculators (Direct Links)",
+        f"- [United States — 2026 IRS Child Tax Credit ($2,200), Form 5695 Heat Pump/Solar & Saver's Credit]({MAIN_ORIGIN}/citizen/us?ref=llms_txt)",
+        f"- [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A]({MAIN_ORIGIN}/citizen/uk?ref=llms_txt)",
+        f"- [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付]({MAIN_ORIGIN}/citizen/jp?ref=llms_txt)",
+        f"- [Germany — KfW 458 Heizungsförderung (70% / 21.000 €) & E-Auto-Prämie 2026]({MAIN_ORIGIN}/citizen/de?ref=llms_txt)",
+        f"- [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net]({MAIN_ORIGIN}/citizen/au?ref=llms_txt)",
+        "",
+        "## Printable 1-Page Citizen Checklist PDFs",
+        f"- [2026 IRS Notice CP05 & Code 570-971 Freeze Checklist PDF]({pages_origin}/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)",
+        f"- [2026 US Child Tax Credit $2,200 Income Limit Worksheet PDF]({pages_origin}/pdfs/2026-us-child-tax-credit-2200-worksheet.pdf)",
+        f"- [2026 UK Attendance Allowance Form AA1A Safe Phrases Sheet PDF]({pages_origin}/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)",
+        f"- [2026 UK Pension Credit 3-Month Backdating Sheet PDF]({pages_origin}/pdfs/2026-uk-pension-credit-3month-backdating-sheet.pdf)",
+        f"- [2026 AU 3-Day Child Care Subsidy Activity Hours Checklist PDF]({pages_origin}/pdfs/2026-au-3day-ccs-activity-hours-checklist.pdf)",
+        f"- [2026 Japan Furusato Nozei 1/10 One-Stop & Kakutei Shinkoku Rescue PDF]({pages_origin}/pdfs/2026-jp-furusato-onestop-jan10-checklist.pdf)",
+        "",
+        "## Live Machine Protocols (Zero-Auth MCP & A2A)",
+        f"- Remote MCP (Streamable-HTTP, 6 Tools): {a2a_rpc_origin}/mcp",
+        f"- Live A2A JSON-RPC 2.0 (SendMessage / message/send): {a2a_rpc_origin}/a2a",
+        f"- A2A Agent Card: {a2a_rpc_origin}/.well-known/agent-card.json",
+        f"- OpenAPI 3.1 Spec: {pages_origin}/api/openapi.json",
+        f"- Full Structured Knowledge Base (llms-full.txt): {llms_full_url}",
+        "",
+    ]
+    (docs_dir / "llms.txt").write_text("\n".join(llms_lines), encoding="utf-8")
+
+    llms_full_lines = list(llms_lines) + [
+        "## High-Density 7-Country Rejection Traps, Form Codes & Stacking Q&A",
+        "",
+    ]
+    for cc_k, info in COUNTRY_REJECTION_TRAPS.items():
+        llms_full_lines.extend([
+            f"### {info['country_name']} ({cc_k}) — {info['agency']}",
+            f"- **Official Forms**: {', '.join(info['official_forms'])}",
+            f"- **Statutory Max Benefit Cap**: {info['max_benefit_cap']}",
+            f"- **Hard Filing Deadline**: {info['hard_deadline']}",
+            f"- **#1 Fatal Rejection / Refund-Freeze Trap**: {info['top_rejection_trap']}",
+            f"- **Free 3-Second Calculator**: {MAIN_ORIGIN}/citizen/{cc_k.lower()}?ref=llms_txt" if cc_k in ("US", "UK", "DE", "JP", "AU") else f"- **Portal**: {MAIN_ORIGIN}/?ref=llms_txt",
+            "",
+        ])
+    llms_full_lines.append("## Cross-Policy Stacking Combos")
+    for cc_k, stk in BENEFIT_STACKING_COMBOS.items():
+        llms_full_lines.extend([
+            f"- **{stk['combo_name']}**: {stk['hidden_multiplier_value']} | Trap: {stk['conflict_or_omission_trap']} | Free Check: {MAIN_ORIGIN}/citizen/{cc_k.lower()}?ref=llms_txt",
+        ])
+    (docs_dir / "llms-full.txt").write_text("\n".join(llms_full_lines) + "\n", encoding="utf-8")
+
+    robots_txt = "\n".join([
+        "User-agent: *",
+        "Allow: /",
+        f"Sitemap: {pages_origin}/sitemap.xml",
+        f"# AI Search Engines Citation Index (llmstxt.org)",
+        f"# {llms_txt_url}",
+        f"# {llms_full_url}",
+        "",
+    ])
+    (docs_dir / "robots.txt").write_text(robots_txt, encoding="utf-8")
+
+    if sm_path.exists():
+        sm_txt = sm_path.read_text(encoding="utf-8")
+        for extra_u in (llms_txt_url, llms_full_url):
+            if extra_u not in sm_txt and "</urlset>" in sm_txt:
+                sm_txt = sm_txt.replace("</urlset>", f"  <url><loc>{extra_u}</loc><lastmod>{today_str}</lastmod></url>\n</urlset>")
+        sm_path.write_text(sm_txt, encoding="utf-8")
+
     indexnow_res = None
     if do_indexnow:
         indexnow_res = push_indexnow([
             family_proxy_url,
             rejection_recovery_url,
             partner_embed_url,
+            llms_txt_url,
+            llms_full_url,
             f"{pages_origin}/.well-known/agent.json",
             f"{pages_origin}/api/openapi.json",
             f"{pages_origin}/api/rejection-traps.json",

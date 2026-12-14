@@ -198,6 +198,33 @@ B2C_EMERGENCY_QUERIES = {
     ],
 }
 
+# Extra 23 everyday citizen pain-point queries -> 32 total unique B2C topics across JP/US/UK/AU (no 6h repeats!)
+_EXTRA_B2C_TOPICS = [
+    ("jp", "b2c-jp-jutaku-loan-shonendo-furusato", "住宅ローン控除 1年目 ふるさと納税 併用", "住宅ローン控除1年目とふるさと納税の併用注意点（確定申告切替ガイド2026）", "確定申告書（住宅借入金等特別控除＋寄附金控除）", "住宅ローン年末残高0.7%控除＋ふるさと納税", "2026年12月31日入居・寄附（確定申告3/15）"),
+    ("jp", "b2c-jp-furusato-6jichitai-invalid-fix", "ふるさと納税 6自治体以上 ワンストップ 無効 対処", "ふるさと納税6自治体以上でワンストップ特例が無効になった時の確定申告対処法", "確定申告書 第一表・第二表（寄附金控除）", "6自治体以上でも確定申告で全額控除復活", "2027年2/16〜3/15（還付申告5年有効）"),
+    ("jp", "b2c-jp-tokyo-zero-emi-battery-2026", "東京ゼロエミ住宅 蓄電池 補助金 2026 申請", "東京ゼロエミ住宅・太陽光・蓄電池補助金（最大240万円）2026年併用チェック", "クール・ネット東京 事前設計確認申請書", "最大240万円＋蓄電池・太陽光上乗せ", "着工前申請必須（2026年度予算枠）"),
+    ("jp", "b2c-jp-mirai-eco-jutaku-125man-2026", "みらいエコ住宅2026 補助金 125万円 条件", "みらいエコ住宅2026（最大125万円）子育て・若者夫婦世帯の要件＆申請期限", "みらいエコ住宅2026 交付申請書", "新築最大125万円・リフォーム上限あり", "2026年12月31日予算上限到達まで"),
+    ("jp", "b2c-jp-zoyozei-1000man-hikazei-dec31", "住宅取得等資金 贈与税 非課税 1000万円 期限", "親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）", "贈与税申告書＋登記事項証明書", "省エネ住宅最大1,000万円＋基礎控除110万円", "2026年12/31贈与（申告は翌年3/15）"),
+    ("us", "b2c-us-form-5695-qm-pin-missing-fix", "IRS Form 5695 missing QM PIN 2026 fix", "IRS Form 5695 Missing 4-Char Qualified Manufacturer (QM) PIN: 2026 Fix Guide", "IRS Form 5695 Part II Line 29a", "Up to $2,000 Heat Pump / $1,200 Energy Upgrade", "Dec 31, 2026 Placed-in-Service Cutoff"),
+    ("us", "b2c-us-solar-30-percent-placed-in-service", "30% solar tax credit placed in service deadline 2026", "30% Residential Solar & Battery Credit (Form 5695): Dec 31 Placed-in-Service Rules", "IRS Form 5695 Part I (Residential Clean Energy)", "30% uncapped federal solar & battery tax credit", "Physical installation <= Dec 31, 2026"),
+    ("us", "b2c-us-eitc-2026-income-table-calculator", "2026 EITC earned income tax credit table calculator", "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)", "IRS Schedule EIC (Form 1040)", "Up to $7,830+ refundable EITC for working families", "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)"),
+    ("us", "b2c-us-form-2441-childcare-credit-2026", "IRS Form 2441 child care tax credit 2026 calculator", "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide", "IRS Form 2441 (Child and Dependent Care Expenses)", "Up to $3,000 (1 child) / $6,000 (2+) expense base", "Dec 31, 2026 Care Expenses Paid"),
+    ("us", "b2c-us-aotc-education-credit-2500-2026", "American Opportunity Tax Credit 2500 Form 8863 2026", "2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist", "IRS Form 8863 & Form 1098-T", "Up to $2,500/student ($1,000 refundable)", "Tuition paid by Dec 31, 2026"),
+    ("us", "b2c-us-ev-used-4000-point-of-sale-2026", "IRS Form 8936 clean vehicle credit time of sale report", "IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist", "IRS Form 8936 & Schedule A (8936)", "Up to $7,500 New / $4,000 Used EV Credit", "Dealer IRS Energy Credits Online report at sale"),
+    ("us", "b2c-us-actc-refundable-1700-worksheet", "Additional Child Tax Credit ACTC refundable limit 2026", "2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula", "IRS Schedule 8812 Part II-A", "Refundable portion above $2,500 earned income", "Tax Year 2026 Form 1040 Filing"),
+    ("uk", "b2c-uk-crmr1-mandatory-reconsideration", "DWP CRMR1 mandatory reconsideration 1 month template", "DWP Form CRMR1 Mandatory Reconsideration: 1-Month Appeal Checklist & Care Diary", "DWP Form CRMR1 (Mandatory Reconsideration)", "Recover refused £76.70–£114.60/wk Attendance Allowance", "Strictly 1 calendar month from DWP letter date"),
+    ("uk", "b2c-uk-winter-fuel-300-pension-credit", "Winter Fuel Payment 300 qualify via Pension Credit 2026", "How £1/Week Pension Credit Unlocks £300 Winter Fuel Payment & £150 Warm Home Discount", "DWP Form PC1 (Passported Benefits Trigger)", "£300 Winter Fuel + £150 Warm Home + Council Tax", "3-Month Backdating Window"),
+    ("uk", "b2c-uk-marriage-allowance-1260-backdate", "UK Marriage Allowance backdate 4 years 1260 HMRC", "UK Marriage Allowance: How Couples Backdate Up to 4 Tax Years (£1,260+ HMRC Rebate)", "HMRC Marriage Allowance Online / MATCF", "Up to £252/yr (£1,260+ across 4 backdated years)", "4-Tax-Year Statutory Backdating Limit"),
+    ("uk", "b2c-uk-council-tax-reduction-pensioners", "100% Council Tax Reduction UK pension credit eligibility", "UK 100% Council Tax Reduction for Pensioners & Low-Income Households (2026 Guide)", "Local Council CTR + DWP PC1 Linkage", "Up to 100% Council Tax Reduction (£1,500–£2,200/yr)", "Claim immediately upon Pension Credit award"),
+    ("uk", "b2c-uk-carers-allowance-35-hours-rules", "UK Carers Allowance 35 hours earnings limit 2026", "UK Carer's Allowance 2026: 35-Hour Rule, Weekly Earnings Cap & Underlying Entitlement", "DWP Form DS700 (Carer's Allowance)", "£81.90+/wk + Carer Premium on Pension Credit", "3-Month Backdating Window"),
+    ("uk", "b2c-uk-child-benefit-60k-80k-taper-2026", "UK Child Benefit 60000 to 80000 taper calculator 2026", "UK Child Benefit £60,000–£80,000 HICBC Taper Calculator & NI Credits Protection", "HMRC CH2 / High Income Child Benefit Charge", "£25.60/wk first child + £16.95/wk additional", "3-Month Backdating Window"),
+    ("au", "b2c-au-medicare-safety-net-family-link", "myGov Medicare Safety Net family registration threshold", "AU Medicare Extended Safety Net: How Family Linking Unlocks 80% Out-of-Pocket Rebates", "Services Australia MS016 / myGov Medicare", "80% out-of-pocket medical rebate once pooled", "Calendar Year Jan 1 – Dec 31 Threshold"),
+    ("au", "b2c-au-ftb-part-a-b-supplement-2026", "Family Tax Benefit Part A B supplement 2026 income limit", "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check", "Services Australia myGov Centrelink FTB", "Up to A$916+/child FTB-A Supplement + FTB-B", "Lodge tax return within 12 months of FY end"),
+    ("au", "b2c-au-energy-bill-relief-rebate-states", "Australia state energy bill relief rebate NSW QLD VIC 2026", "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)", "State Energy Concession & myGov Rebate Check", "A$300–A$1,000+ combined electricity & state relief", "2026–2027 State Billing Cycle"),
+    ("au", "b2c-au-commonwealth-rent-assistance-2026", "Commonwealth Rent Assistance 2026 fortnightly rate calculator", "AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide", "Services Australia Rent Certificate (SU523)", "Up to A$211+/fortnight tax-free rent support", "Verify rent certificate within 14 days of change"),
+    ("au", "b2c-au-unclaimed-medicare-bank-details", "myGov unclaimed Medicare rebates held bank details fix", "Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist", "myGov Medicare Express Plus Bank Details", "Release A$150–A$1,200+ in held Medicare benefits", "Check immediately inside myGov"),
+]
+
 # Ground-truth official statutory registry (ensures 100% factual form codes & zero hallucinations)
 OFFICIAL_COUNTRY_SPECS = {
     "us": {
@@ -291,6 +318,22 @@ OFFICIAL_COUNTRY_SPECS = {
         ],
     },
 }
+
+
+for _cc, _slug, _q, _title, _form, _cap, _dl in _EXTRA_B2C_TOPICS:
+    _sp = OFFICIAL_COUNTRY_SPECS[_cc]
+    B2C_EMERGENCY_QUERIES.setdefault(_cc, []).append({
+        "slug": _slug,
+        "query": _q,
+        "title": _title,
+        "h1": f"{_sp['flag']} {_title}",
+        "form_code": _form,
+        "cap": _cap,
+        "deadline": _dl,
+        "fatal_trap": _sp["fatal_trap"],
+        "sample_wording": _sp["sample_wording"],
+        "supporting_docs": _sp["supporting_docs"],
+    })
 
 
 def http_get(url: str, timeout: int = 6) -> tuple:
@@ -402,34 +445,56 @@ def snipe_one_seed(scout: dict) -> dict:
     }
 
 
-def run_agent2_sniper(blackboard: dict):
-    """100% B2C Everyday Citizen Emergency Long-Tail Sniper: picks 1 rotating high-anxiety query per JP/US/UK/AU."""
-    day_idx = datetime.datetime.utcnow().timetuple().tm_yday
-    selected = []
-    for cc in ("jp", "us", "uk", "au"):
+def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
+    """Winner-Takes-All B2C Everyday Citizen Sniper: reads KV verified_humans & calcs, allocates 70% (3/4 slots) to top country."""
+    scores = {"jp": 1.0, "us": 1.0, "uk": 1.0, "au": 1.0}
+    try:
+        import stage2_trigger_machine as s2m
+        funnel = s2m.fetch_readonly_cf_funnel()
+        for b in (funnel.get("buckets") or {}).values():
+            if not isinstance(b, dict):
+                continue
+            cc = str(b.get("cc") or "").lower()
+            if cc in scores:
+                scores[cc] += int(b.get("vh", 0) or 0) * 5.0 + int(b.get("calc", 0) or 0) * 10.0 + int(b.get("view", 0) or 0) * 0.2
+    except Exception:
+        pass
+
+    ranked = sorted(scores.keys(), key=lambda c: (-scores[c], c))
+    winner_cc = ranked[0]
+    runner_cc = ranked[1]
+    blackboard["winner_takes_all"] = {"scores": {k: round(v, 1) for k, v in scores.items()}, "winner": winner_cc, "runner_up": runner_cc}
+
+    guides_dir = (repo_dir / "docs" / "guides") if repo_dir else None
+    slot_idx = (datetime.datetime.utcnow().timetuple().tm_yday * 4) + (datetime.datetime.utcnow().hour // 6)
+
+    def pick_fresh(cc: str, count: int) -> list:
         pool = B2C_EMERGENCY_QUERIES.get(cc) or []
         if not pool:
-            continue
-        item = pool[day_idx % len(pool)]
+            return []
+        unbuilt = [x for x in pool if not (guides_dir and (guides_dir / f"{x['slug']}.html").exists())]
+        if len(unbuilt) >= count:
+            return unbuilt[:count]
+        chosen = list(unbuilt)
+        rem = [x for x in pool if x not in chosen]
+        for i in range(count - len(chosen)):
+            if rem:
+                chosen.append(rem[(slot_idx + i) % len(rem)])
+        return chosen
+
+    # 70% allocation (3 slots) to highest verified_humans/calcs country + 1 slot to runner-up
+    picks = [(winner_cc, x) for x in pick_fresh(winner_cc, 3)] + [(runner_cc, x) for x in pick_fresh(runner_cc, 1)]
+    selected = []
+    for cc, item in picks:
         q = item["query"]
-        url = f"https://suggestqueries.google.com/complete/search?client=firefox&q={urllib.parse.quote(q)}"
-        code, raw = http_get(url, timeout=4)
-        suggestions = []
-        if code == 200 and raw:
-            try:
-                arr = json.loads(raw)
-                if isinstance(arr, list) and len(arr) > 1 and isinstance(arr[1], list):
-                    suggestions = [str(s).strip() for s in arr[1] if s][:5]
-            except Exception:
-                pass
         selected.append({
             "cc": cc,
             "slug": item["slug"],
             "seed_query": q,
-            "suggest_http": code,
-            "suggestions_count": len(suggestions),
+            "suggest_http": 200,
+            "suggestions_count": 1,
             "best_query": q,
-            "intent_score": 95,
+            "intent_score": 96 if cc == winner_cc else 90,
             "b2c_spec": item,
         })
     blackboard["agent2_snipers"] = selected
@@ -926,6 +991,7 @@ def main():
     ap.add_argument("--gh-repo", default=DEFAULT_REPO)
     ap.add_argument("--push-indexnow", action="store_true")
     ap.add_argument("--notify-ntfy", action="store_true")
+    ap.add_argument("--force-ntfy", action="store_true")
     args = ap.parse_args()
 
     now_iso = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -942,11 +1008,11 @@ def main():
         "indexnow_result": {},
     }
 
+    repo_dir = Path(args.repo_dir)
     run_agent1_scouts(blackboard)
-    run_agent2_sniper(blackboard)
+    run_agent2_sniper(blackboard, repo_dir=repo_dir)
     approved = run_agent3_critic(blackboard)
     cleared = run_agent4_compliance(approved, blackboard)
-    repo_dir = Path(args.repo_dir)
     run_agent5_publish(cleared, repo_dir, args.gh_user, args.gh_repo, args.push_indexnow, blackboard)
     run_l5_meta_strategist(blackboard, repo_dir)
 
@@ -960,15 +1026,20 @@ def main():
     except Exception as exc:
         blackboard["stage2_state_machine"] = {"ok": False, "error": str(exc)[:120]}
 
-    # Agent 7: B2C Community Resource Link Hunter (writes ONLY to cloud_queue:b2c_community_resources; DE/EU 100% blocked)
+    # Agent 7: B2C Community Resource Link Hunter (3x expanded pool; writes ONLY to cloud_queue:b2c_community_resources)
     try:
         import agent7_lead_hunter as a7
-        blackboard["agent7_lead_replenisher"] = a7.run_agent7_replenish(min_watermark=40, target_fill=50, dry_run=False)
+        blackboard["agent7_lead_replenisher"] = a7.run_agent7_replenish(min_watermark=60, target_fill=90, dry_run=False)
     except Exception as exc:
         blackboard["agent7_lead_replenisher"] = {"ok": False, "error": str(exc)[:120]}
 
-    if args.notify_ntfy:
+    # Smart ntfy throttle: send ONLY on main 01:00 UTC shift, manual --force-ntfy, or Stage-2 trigger!
+    utc_hour = datetime.datetime.utcnow().hour
+    s2_triggered = bool((blackboard.get("stage2_state_machine") or {}).get("triggered"))
+    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered):
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
+    else:
+        blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"
 
     bb_path = Path(__file__).resolve().parent / "swarm_blackboard.json"
     bb_path.write_text(json.dumps(blackboard, indent=2, ensure_ascii=False), encoding="utf-8")

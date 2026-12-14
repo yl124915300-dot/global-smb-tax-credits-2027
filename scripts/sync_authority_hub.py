@@ -215,6 +215,7 @@ def render_page_shell(title: str, desc: str, canonical: str, json_ld: dict, body
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(desc)}">
   <link rel="canonical" href="{html.escape(canonical)}">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms.txt">
   <script type="application/ld+json">{schema_str}</script>
   <style>
     body{{font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif;background:#0b1120;color:#f8fafc;margin:0;padding:28px 16px 64px;line-height:1.6}}

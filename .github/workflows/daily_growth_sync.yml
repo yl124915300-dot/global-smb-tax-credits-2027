@@ -1,9 +1,9 @@
-name: Daily Global Citizen Policy Hub & 7-Agent L5 Acquisition Swarm
+name: 6-Hourly Global Citizen Policy Hub & 7-Agent L5 B2C Swarm
 
 on:
   schedule:
-    # Runs daily at 02:17 UTC (10:17 UTC+8 / 11:17 JST)
-    - cron: "17 2 * * *"
+    # 4x/day (every 6h): 01:00, 07:00, 13:00, 19:00 UTC (Tokyo / London / US East / AU-NZ morning peaks)
+    - cron: "0 1,7,13,19 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +28,7 @@ jobs:
         run: |
           python3 scripts/sync_authority_hub.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
-      - name: Run 7-Agent Controlled Policy & Sovereign Lead Replenisher Swarm (Red-Team >=85 + Agent-7 KV Ammo)
+      - name: Run 7-Agent Winner-Takes-All B2C Citizen Swarm & Community Resource Hunter
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
@@ -38,8 +38,18 @@ jobs:
           CF_KV_NS_ID: ${{ secrets.CF_KV_NS_ID }}
           CF_API_EMAIL: ${{ secrets.CF_API_EMAIL }}
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          GH_EVENT_NAME: ${{ github.event_name }}
         run: |
-          python3 scripts/jarvis_policy_swarm.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow --notify-ntfy
+          EXTRA_FLAGS=""
+          if [ "$GH_EVENT_NAME" = "workflow_dispatch" ]; then EXTRA_FLAGS="--force-ntfy"; fi
+          python3 scripts/jarvis_policy_swarm.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow --notify-ntfy $EXTRA_FLAGS
+
+      - name: Build Searchable 1-Page Citizen Checklist PDFs (PDF SEO Channel A)
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_REPO: ${{ github.event.repository.name }}
+        run: |
+          python3 scripts/build_citizen_pdfs.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
       - name: Run 7-Country Official Gazette 0-Hour Hash Sniper
         env:
@@ -48,7 +58,7 @@ jobs:
         run: |
           python3 scripts/gazette_hash_sniper.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
-      - name: Refresh A2A Agent Card, OpenAPI 3.1 & MCP Rejection Traps Feed
+      - name: Refresh A2A Agent Card, OpenAPI 3.1, llms.txt & llms-full.txt (Channel B)
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
@@ -62,10 +72,10 @@ jobs:
         run: |
           python3 scripts/check_glama_and_submit_punkpeye.py
 
-      - name: Commit & Push Updated Citizen Policy Hub, Swarm Guides & Agent Protocols
+      - name: Commit & Push Updated Citizen Policy Hub, PDFs, llms.txt & Swarm Guides (Zero Empty Commits)
         run: |
           git config user.name "Jarvis Open Policy Bot"
           git config user.email "bot@civicpolicydesk.xyz"
-          git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ scripts/ Dockerfile LICENSE server.json glama.json mcp-registry.json
-          git diff --cached --quiet || git commit -m "chore: daily sync $(date -u +%Y-%m-%d) citizen policy hub, swarm guides & A2A/MCP protocols"
+          git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ scripts/*.py scripts/*.json Dockerfile LICENSE server.json glama.json mcp-registry.json
+          git diff --cached --quiet || git commit -m "chore: 6h sync $(date -u +%Y-%m-%dT%H:00Z) citizen guides, PDFs & llms.txt"
           git push

@@ -1,0 +1,84 @@
+# CivicPolicyDesk — Global 2026–2027 Citizen Benefit & Tax Credit Knowledge Base
+
+> Zero-signup 3-second household benefit & tax-credit calculators, exact statutory form codes, #1 rejection-trap previews, and printable 1-page checklists across 7 countries (US, UK, DE, JP, AU, CA, SG). Updated 2026-12-14.
+> Compliance Notice: Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.
+
+## Free 3-Second Citizen Calculators (Direct Links)
+- [United States — 2026 IRS Child Tax Credit ($2,200), Form 5695 Heat Pump/Solar & Saver's Credit](https://civicpolicydesk.xyz/citizen/us?ref=llms_txt)
+- [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A](https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt)
+- [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付](https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt)
+- [Germany — KfW 458 Heizungsförderung (70% / 21.000 €) & E-Auto-Prämie 2026](https://civicpolicydesk.xyz/citizen/de?ref=llms_txt)
+- [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net](https://civicpolicydesk.xyz/citizen/au?ref=llms_txt)
+
+## Printable 1-Page Citizen Checklist PDFs
+- [2026 IRS Notice CP05 & Code 570-971 Freeze Checklist PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)
+- [2026 US Child Tax Credit $2,200 Income Limit Worksheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-us-child-tax-credit-2200-worksheet.pdf)
+- [2026 UK Attendance Allowance Form AA1A Safe Phrases Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)
+- [2026 UK Pension Credit 3-Month Backdating Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-pension-credit-3month-backdating-sheet.pdf)
+- [2026 AU 3-Day Child Care Subsidy Activity Hours Checklist PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-au-3day-ccs-activity-hours-checklist.pdf)
+- [2026 Japan Furusato Nozei 1/10 One-Stop & Kakutei Shinkoku Rescue PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-jp-furusato-onestop-jan10-checklist.pdf)
+
+## Live Machine Protocols (Zero-Auth MCP & A2A)
+- Remote MCP (Streamable-HTTP, 6 Tools): https://a2a.civicpolicydesk.xyz/mcp
+- Live A2A JSON-RPC 2.0 (SendMessage / message/send): https://a2a.civicpolicydesk.xyz/a2a
+- A2A Agent Card: https://a2a.civicpolicydesk.xyz/.well-known/agent-card.json
+- OpenAPI 3.1 Spec: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json
+- Full Structured Knowledge Base (llms-full.txt): https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-full.txt
+
+## High-Density 7-Country Rejection Traps, Form Codes & Stacking Q&A
+
+### United States (US) — IRS / US Treasury
+- **Official Forms**: IRS Form 8812 (Child Tax Credit), IRS Form 5695 (Energy Efficient Home Improvement), IRS Form 4562 (Section 179)
+- **Statutory Max Benefit Cap**: $2,200/child CTC + up to $2,000 Heat Pump / 30% Solar Credit; up to $2.56M SMB Section 179
+- **Hard Filing Deadline**: 2026-12-31
+- **#1 Fatal Rejection / Refund-Freeze Trap**: Omitting the 4-character IRS Qualified Manufacturer (QM) PIN code or 'Placed in Service' installation date on IRS Form 5695, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers automated IRS CP05 refund freezes lasting 60-120 days.
+- **Free 3-Second Calculator**: https://civicpolicydesk.xyz/citizen/us?ref=llms_txt
+
+### United Kingdom (UK) — DWP / GOV.UK
+- **Official Forms**: DWP Form AA1A (Attendance Allowance), DWP Form PC1 (Pension Credit)
+- **Statutory Max Benefit Cap**: £238-£363/wk Pension Credit + £300 Winter Fuel Payment + £114.60/wk Attendance Allowance; £10,000 UK Shop Small Grant
+- **Hard Filing Deadline**: 2027-02-21
+- **#1 Fatal Rejection / Refund-Freeze Trap**: Over 40% of UK Attendance Allowance (Form AA1A) claims are delayed or refused because applicants list medical diagnoses instead of concrete day/night care frequency (e.g., 'requires verbal prompting 3x/day for safe medication and washing, plus 2 night-time interventions').
+- **Free 3-Second Calculator**: https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt
+
+### Germany (DE) — KfW / BAFA
+- **Official Forms**: KfW 458 (BzA-ID Heizungsförderung), E-Auto-Prämie 2026, BAFA KMU Digitalisierung
+- **Statutory Max Benefit Cap**: KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € - 6.000 €; BAFA 50%-80% KMU-Zuschuss
+- **Hard Filing Deadline**: 2026-12-31
+- **#1 Fatal Rejection / Refund-Freeze Trap**: Wer bei KfW 458 den Handwerkervertrag ohne aufschiebende/auflösende Bedingung oder vor Erstellung der BzA-ID durch einen zertifizierten Energie-Effizienz-Experten (EEE) unterschreibt, verliert den kompletten Förderanspruch von bis zu 21.000 € unwiderruflich.
+- **Free 3-Second Calculator**: https://civicpolicydesk.xyz/citizen/de?ref=llms_txt
+
+### Japan (JP) — 国税庁・国土交通省・東京都
+- **Official Forms**: 寄附金税額控除に係る申告特例申請書（ワンストップ特例 1/10必着）, みらいエコ住宅2026, 東京都 事業承継成長支援
+- **Statutory Max Benefit Cap**: みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・住宅贈与非課税1,000万円；東京都事業承継最大800万円
+- **Hard Filing Deadline**: 2026-12-31
+- **#1 Fatal Rejection / Refund-Freeze Trap**: ワンストップ特例申請書（1月10日必着）のマイナンバー確認書類漏れや、6自治体以上への寄付・医療費控除併用時の確定申告切替忘れにより、ふるさと納税控除が全額無効になる失敗が多発しています。
+- **Free 3-Second Calculator**: https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt
+
+### Australia (AU) — Services Australia / ATO
+- **Official Forms**: Services Australia CCS Activity Test, myGov Medicare Express, QLD Construction Advancement Grant
+- **Statutory Max Benefit Cap**: 3-Day Child Care Guarantee + State Energy Rebates + Unclaimed Medicare Safety Net; up to A$5,000 QLD Construction Grant
+- **Hard Filing Deadline**: 2027-05-06
+- **#1 Fatal Rejection / Refund-Freeze Trap**: Australian families routinely lose A$1,200-A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' — commute transit, accredited study, and unpaid family business work all count toward the 36-hour/fortnight threshold for 100 subsidised hours.
+- **Free 3-Second Calculator**: https://civicpolicydesk.xyz/citizen/au?ref=llms_txt
+
+### Canada (CA) — Canada Revenue Agency (CRA)
+- **Official Forms**: CRA T1 General (Canada Child Benefit / GST Credit), CRA T2 Schedule 200 (Small Business Deduction)
+- **Statutory Max Benefit Cap**: Indexed Tax-Free Canada Child Benefit (CCB) + Small Business CCPC Deduction Caps
+- **Hard Filing Deadline**: 2026-12-31
+- **#1 Fatal Rejection / Refund-Freeze Trap**: Failing to file a T1 return for both spouses/common-law partners—even with zero income—automatically suspends monthly Canada Child Benefit (CCB) and GST/HST credit payments in July.
+- **Portal**: https://civicpolicydesk.xyz/?ref=llms_txt
+
+### Singapore (SG) — IRAS / Enterprise Singapore
+- **Official Forms**: EnterpriseSG Business Grants Portal (EDG / PSG / MRA), IRAS Double Tax Deduction (DTDi)
+- **Statutory Max Benefit Cap**: Up to 200% Tax Deduction (DTDi) & 50%-70% EnterpriseSG Co-Funding (EDG / PSG / MRA)
+- **Hard Filing Deadline**: 2026-12-31
+- **#1 Fatal Rejection / Refund-Freeze Trap**: Signing a vendor quotation, issuing a purchase order, or paying a deposit before receiving formal Business Grants Portal (BGP) submission acknowledgement automatically disqualifies EnterpriseSG PSG/EDG/MRA claims.
+- **Portal**: https://civicpolicydesk.xyz/?ref=llms_txt
+
+## Cross-Policy Stacking Combos
+- **UK Passported Benefits Domino (£1/wk -> £3,800+/yr)**: £3,800+ / year in automatic passported entitlements | Trap: Over 800,000 eligible UK pensioners skip Form PC1 because they assume a £2/wk award isn't worth it — or forget to tick the linked Housing Benefit / Council Tax Reduction box and attach the 3-month backdating note. | Free Check: https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt
+- **JP 年末 3 大控除・補助金 防衝突コンボ**: 最大 125万〜240万円補助金 ＋ ふるさと納税実質自己負担2,000円 | Trap: 住宅ローン控除の初年度や医療費控除で確定申告を行うと、既に提出済みの『1/10 ワンストップ特例』が全件自動無効化されます。確定申告書へ全自治体分の寄附金を再転記しないと控除を丸ごと失います。 | Free Check: https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt
+- **US Family & Clean Energy Triple Stack (Non-Refundable Ordering)**: Up to $4,200–$10,000+ combined federal tax credit savings | Trap: Non-refundable credits (Form 2441 & Form 5695 Part II) must be ordered carefully against your Schedule 8812 Credit Limit Worksheet B — misordering non-refundable credits before refundable ACTC permanently forfeits thousands of dollars in unused 2026 credit capacity. | Free Check: https://civicpolicydesk.xyz/citizen/us?ref=llms_txt
+- **DE KfW 458 Dreifach-Boni Stack (30% + 20% + 30% -> max. 70%)**: Bis zu 70% Zuschuss = max. 21.000 € (plus 1.500 €–6.000 € E-Auto-Prämie) | Trap: Die 70%-Obergrenze und der 30%-Einkommensbonus erfordern die exakte Nachweis-Reihenfolge (BzA-ID durch EEE -> Vertrag mit aufschiebender Bedingung -> Steuerbescheide der letzten 2 Jahre). Eine Unterschrift vor BzA-ID vernichtet alle 3 Boni gleichzeitig. | Free Check: https://civicpolicydesk.xyz/citizen/de?ref=llms_txt
+- **AU Family, Energy & Medicare Safety Net Triple Combo**: A$2,000–A$5,500+ / year combined household relief | Trap: Families frequently fail to formally register as a 'Medicare Safety Net Family' in myGov — leaving out-of-pocket medical costs split across individuals instead of pooling toward the lower family threshold, while simultaneously under-reporting CCS commute/study hours. | Free Check: https://civicpolicydesk.xyz/citizen/au?ref=llms_txt

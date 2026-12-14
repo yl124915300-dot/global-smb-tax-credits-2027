@@ -22,8 +22,8 @@ import re
 import subprocess
 import urllib.parse
 
-MIN_WATERMARK = 40
-TARGET_FILL = 50
+MIN_WATERMARK = 60
+TARGET_FILL = 90
 DAILY_OUTREACH_CAP = 10
 
 PERSONAL_DOMAINS = {
@@ -51,9 +51,11 @@ BAD_DOMAIN_SUBSTRS = (
 )
 COMMUNITY_SIGNAL_RE = re.compile(
     r"\b(library|libraries|community center|community centre|senior center|senior services|"
-    r"citizens advice|tax help|free tax|vita|benefit|useful links|community resources|"
-    r"family support|family services|aging|elder|older adults|nonprofit|non-profit|charity|"
-    r"public service|resident resources|food bank|housing assistance|childcare)\b",
+    r"citizens advice|carers centre|carers support|senior advice|neighbourhood centre|"
+    r"neighborhood center|community action|family resource|tax help|free tax|vita|benefit|"
+    r"useful links|community resources|family support|family services|aging|elder|"
+    r"older adults|nonprofit|non-profit|charity|public service|resident resources|"
+    r"food bank|housing assistance|childcare)\b",
     re.I,
 )
 EMAIL_RE = re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}")
@@ -213,29 +215,35 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
     cands = []
     seen = set()
     queries = [
-        # US Public Libraries & Community Centers (Tax Help / Useful Links hosts)
+        # 1. US Public Libraries (Tax Help / Useful Links hosts)
         ("US", "public_library", """SELECT ?itemLabel ?web WHERE {
   ?item wdt:P17 wd:Q30; wdt:P31 wd:Q28564; wdt:P856 ?web.
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 } LIMIT 120"""),
-        # UK Public Libraries, Citizens Advice & Senior/Family Charities
-        ("UK", "community_charity", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q145; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q708676 }
+        # 2. US Community Action, Family Resource & Senior Centers (VITA / Benefit Navigation)
+        ("US", "community_family_center", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q30; wdt:P856 ?web; wdt:P31 ?t.
+  VALUES ?t { wd:Q77115 wd:Q163740 wd:Q7450686 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 90"""),
-        # AU Public Libraries & Community Centres
-        ("AU", "community_library", """SELECT ?itemLabel ?web WHERE {
+} LIMIT 120"""),
+        # 3. UK Public Libraries, Carers Centres, Senior Advice & Citizens Advice Charities
+        ("UK", "uk_carers_senior_advice", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q145; wdt:P856 ?web; wdt:P31 ?t.
+  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q708676 wd:Q163740 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 140"""),
+        # 4. AU Neighbourhood Centres, Public Libraries & Community Advice Charities
+        ("AU", "au_neighbourhood_centre", """SELECT ?itemLabel ?web WHERE {
   ?item wdt:P17 wd:Q408; wdt:P856 ?web; wdt:P31 ?t.
+  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q163740 wd:Q708676 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 110"""),
+        # 5. CA Public Libraries & Community Centres
+        ("CA", "ca_community_library", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
   VALUES ?t { wd:Q28564 wd:Q77115 wd:Q163740 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 70"""),
-        # CA Public Libraries & Community Centres
-        ("CA", "community_library", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 70"""),
+} LIMIT 90"""),
     ]
     for cc, cat, q in queries:
         if len(cands) >= max_cands:
