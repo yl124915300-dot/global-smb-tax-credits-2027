@@ -239,6 +239,105 @@ def fetch_html(url: str, timeout: int = 6) -> str:
         return ""
 
 
+def query_wikidata_sparql(sparql: str) -> list:
+    try:
+        cp = subprocess.run(
+            [
+                "/usr/bin/curl", "-4", "-sS", "--max-time", "18",
+                "-H", "Accept: application/sparql-results+json",
+                "-H", "User-Agent: CivicPolicyDesk-Agent7/1.0 (mailto:support@civicpolicydesk.xyz)",
+                "--data-urlencode", "query=" + sparql,
+                "https://query.wikidata.org/sparql",
+            ],
+            capture_output=True, text=True, timeout=22,
+        )
+        if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
+            return json.loads(cp.stdout).get("results", {}).get("bindings") or []
+    except Exception:
+        pass
+    return []
+
+
+def harvest_wikidata_us(sent_domains: set, max_cands: int = 320) -> list:
+    """Datacenter-proof zero-auth Wikidata SPARQL query for non-listed US construction/HVAC/solar/engineering/accounting companies."""
+    cands = []
+    seen = set()
+    # Non-listed US companies (P17=Q30, no stock exchange P414) in construction, solar, HVAC, roofing, architecture, accounting, manufacturing
+    queries = [
+        """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q30; wdt:P856 ?web; wdt:P452 ?ind.
+  VALUES ?ind { wd:Q385378 wd:Q192042 wd:Q1798773 wd:Q12271 wd:Q43015 wd:Q187939 wd:Q178706 }
+  FILTER NOT EXISTS { ?item wdt:P414 ?exch. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 250""",
+        """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q30; wdt:P856 ?web; wdt:P31 wd:Q4830453; wdt:P452 ?ind.
+  VALUES ?ind { wd:Q11661 wd:Q11023 wd:Q190117 wd:Q131569 wd:Q2151621 }
+  FILTER NOT EXISTS { ?item wdt:P414 ?exch. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 250""",
+    ]
+    for q in queries:
+        if len(cands) >= max_cands:
+            break
+        for row in query_wikidata_sparql(q):
+            if len(cands) >= max_cands:
+                break
+            name = str((row.get("itemLabel") or {}).get("value") or "").strip()
+            web = str((row.get("web") or {}).get("value") or "").strip()
+            dom = extract_domain(web)
+            if not dom or dom in sent_domains or dom in seen:
+                continue
+            if dom in PERSONAL_DOMAINS or any(dom.endswith(t) for t in EU_BLOCKED_TLDS) or any(b in dom for b in BAD_DOMAIN_SUBSTRS):
+                continue
+            seen.add(dom)
+            cands.append({
+                "locale": "en-US",
+                "company": name[:60] or dom,
+                "domain": dom,
+                "osm_email": "",
+                "region": "US",
+                "category": "us_smb_multiplier",
+                "website": web,
+            })
+    return cands
+
+
+def harvest_wikidata_tokyo(sent_domains: set, max_cands: int = 220) -> list:
+    """Datacenter-proof zero-auth Wikidata SPARQL query for non-listed Tokyo HQ companies (then verified by 4-Gate Tokyo SME filter)."""
+    cands = []
+    seen = set()
+    q = """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q17; wdt:P856 ?web; wdt:P159 ?hq; wdt:P31/wdt:P279* wd:Q4830453.
+  ?hq wdt:P131* wd:Q1490.
+  FILTER NOT EXISTS { ?item wdt:P414 ?exch. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "ja,en". }
+} LIMIT 260"""
+    for row in query_wikidata_sparql(q):
+        if len(cands) >= max_cands:
+            break
+        name = str((row.get("itemLabel") or {}).get("value") or "").strip()
+        web = str((row.get("web") or {}).get("value") or "").strip()
+        dom = extract_domain(web)
+        if not dom or dom in sent_domains or dom in seen or dom in JP_HARD_BLACKLIST:
+            continue
+        if not (dom.endswith(".jp") or dom.endswith(".com") or dom.endswith(".net")):
+            continue
+        if dom in PERSONAL_DOMAINS or any(dom.endswith(t) for t in EU_BLOCKED_TLDS) or any(b in dom for b in BAD_DOMAIN_SUBSTRS):
+            continue
+        seen.add(dom)
+        cands.append({
+            "locale": "ja-JP",
+            "company": name[:60] or dom,
+            "domain": dom,
+            "osm_email": "",
+            "region": "東京都",
+            "category": "tokyo_sme",
+            "website": web,
+        })
+    return cands
+
+
 def query_overpass(ql: str) -> list:
     for ep in OVERPASS_ENDPOINTS:
         try:
@@ -547,17 +646,22 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
     needed = max(1, target_fill - before_count)
     exclude = sent_domains | q_domains
 
-    us_cands = harvest_us_candidates(exclude, max_cands=min(360, needed * 5))
-    uk_cands = harvest_uk_ocds_candidates(exclude, max_cands=80)
-    jp_cands = harvest_tokyo_candidates(exclude, max_cands=min(180, needed * 3))
-    en_cands = us_cands + uk_cands
+    # Primary: Datacenter-proof zero-auth Wikidata SPARQL (fast, never IP-banned on GitHub Actions!)
+    us_cands = harvest_wikidata_us(exclude, max_cands=min(360, needed * 6))
+    jp_cands = harvest_wikidata_tokyo(exclude, max_cands=min(220, needed * 4))
+    # Secondary fallback if Wikidata returns few
+    if len(us_cands) < 40:
+        us_cands.extend(harvest_us_candidates(exclude, max_cands=80))
+    if len(jp_cands) < 30:
+        jp_cands.extend(harvest_tokyo_candidates(exclude, max_cands=80))
+    en_cands = us_cands
 
     added = []
     us_added = 0
     uk_added = 0
     jp_added = 0
-    en_cap = max(20, int(needed * 0.78))
-    jp_cap = max(8, needed - en_cap + 12)
+    en_cap = max(35, int(needed * 0.72))
+    jp_cap = max(15, needed - en_cap + 15)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
         en_futs = [ex.submit(verify_us_candidate, c) for c in en_cands]
