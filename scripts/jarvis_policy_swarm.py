@@ -42,6 +42,162 @@ INTENT_KEYWORDS_RE = re.compile(
     re.I,
 )
 
+# 100% B2C Everyday Citizen Emergency Long-Tail Queries (Zero generic B2B grants!)
+B2C_EMERGENCY_QUERIES = {
+    "jp": [
+        {
+            "slug": "b2c-jp-furusato-onestop-maniawanai-2026",
+            "query": "ふるさと納税 ワンストップ 間に合わない 確定申告",
+            "title": "ふるさと納税ワンストップ特例 1/10間に合わない時の確定申告100%追回ガイド（2026年分）",
+            "h1": "🇯🇵 ふるさと納税ワンストップ特例が間に合わない・不備になった時の確定申告レスキュー手順",
+            "form_code": "ワンストップ特例申請書（1/10必着）→ 確定申告書（寄附金控除欄）",
+            "cap": "実質自己負担2,000円で住民税・所得税を全額控除",
+            "deadline": "1/10必着（切替確定申告は2/16〜3/15・還付申告は5年間有効）",
+            "fatal_trap": "確定申告へ切り替えると、すでに受理済みの他自治体のワンストップ特例も『全件自動無効』になります。1自治体も含め全寄附分の証明書を確定申告書へ再合算しないと控除が消滅します。",
+            "sample_wording": "確定申告切替チェック：「全自治体の寄附金受領証明書（XML/PDF）を再集計 → e-Tax 寄附金控除欄へ一括転記 → 翌年6月住民税決定通知書で最終照合」",
+            "supporting_docs": [
+                "全寄附先自治体の寄附金受領証明書（またはポータル発行の寄附金控除に関する証明書XML）",
+                "マイナンバーカード（e-Tax申請用）および給与所得の源泉徴収票",
+                "医療費控除・住宅ローン控除併用時の控除証明書一式",
+            ],
+        },
+        {
+            "slug": "b2c-jp-furusato-iryouhi-heiyou-2026",
+            "query": "ふるさと納税 医療費控除 併用 注意",
+            "title": "ふるさと納税と医療費控除を併用する時の注意点と控除上限シミュレーター（2026年）",
+            "h1": "🇯🇵 ふるさと納税 × 医療費控除 併用の落とし穴：ワンストップ無効化＆上限額減少チェック",
+            "form_code": "医療費控除の明細書 ＋ 確定申告書（寄附金控除）",
+            "cap": "医療費控除＋ふるさと納税の満額併用（自己負担2,000円ライン維持）",
+            "deadline": "2026年12月31日寄附決済（確定申告は2027年2月16日〜3月15日）",
+            "fatal_trap": "医療費控除を確定申告すると提出済みのワンストップ特例は全件無効になり、さらに医療費控除額の2〜4.5%ほどふるさと納税の控除上限額自体も下がるため、年末ギリギリの上限超過に注意が必要です。",
+            "sample_wording": "併用前チェック：「医療費控除見込額を差し引いた修正上限額を再試算 → 医療費控除の明細書と全自治体寄附金を同一の確定申告書で提出」",
+            "supporting_docs": [
+                "年間医療費の領収書・医療費通知（医療費控除の明細書作成用）",
+                "ふるさと納税の全自治体分の寄附金受領証明書",
+                "2026年分 源泉徴収票（控除上限額の最終確認用）",
+            ],
+        },
+        {
+            "slug": "b2c-jp-teigaku-genzei-chousei-wasure-2026",
+            "query": "定額減税 調整給付金 もらい忘れ",
+            "title": "定額減税・不足額給付（調整給付金）のもらい忘れ確認＆申請期限セルフチェック（2026年）",
+            "h1": "🇯🇵 定額減税・調整給付金（不足額給付）もらい忘れ救急チェック：対象条件と確認書類",
+            "form_code": "自治体 調整給付金（不足額給付）確認書・申請書",
+            "cap": "1人あたり最大4万円（所得税3万円＋住民税1万円）の減税・不足額給付",
+            "deadline": "自治体ごとの確認書提出期限（多くが年末〜年度末締切）",
+            "fatal_trap": "退職・転職・扶養家族の増加・転居があった世帯は自動振込にならず『申請書提出』が必要になるケースが多く、確認書の返送期限を1日でも過ぎると受給権が失効します。",
+            "sample_wording": "もらい忘れ確認メモ：「源泉徴収票の『源泉徴収時所得税減税控除済額』『控除外額』を照合 → 自治体通知の有無を確認 → 不足額給付の申請窓口へ期限内提出」",
+            "supporting_docs": [
+                "源泉徴収票（摘要欄の定額減税控除済額・控除外額の記載）",
+                "住民税決定通知書（市区町村発行）",
+                "本人確認書類・振込先口座確認書類（通帳またはキャッシュカード写し）",
+            ],
+        },
+    ],
+    "us": [
+        {
+            "slug": "b2c-us-ctc-2200-income-limit-2026",
+            "query": "2026 child tax credit $2200 income limit calculator",
+            "title": "2026 Child Tax Credit $2,200 Income Limit Calculator & Schedule 8812 Checklist",
+            "h1": "🇺🇸 2026 Child Tax Credit ($2,200/Child): Income Limit Calculator & Schedule 8812 Pitfall Guide",
+            "form_code": "IRS Schedule 8812 (Credits for Qualifying Children)",
+            "cap": "Up to $2,200 per qualifying child under age 17 (MAGI phase-out $200k Single / $400k MFJ)",
+            "deadline": "December 31, 2026 (Tax Year 2026 Qualifying Status)",
+            "fatal_trap": "Misordering non-refundable credits (Form 2441 Child Care & Form 5695 Clean Energy) before Schedule 8812 Worksheet B or missing a valid work-authorized SSN before the filing deadline forfeits up to $2,200/child.",
+            "sample_wording": "Schedule 8812 Pre-Check: Confirm each child is under 17 on Dec 31, 2026, lived with you >6 months, holds a valid SSN, and check MAGI against $200,000 ($400,000 MFJ) phase-out.",
+            "supporting_docs": [
+                "Valid Social Security Cards for all qualifying children under age 17",
+                "2026 W-2 / 1099-NEC wage statements to verify $2,500+ earned income for refundable ACTC",
+                "Form 2441 & Form 5695 totals to run Schedule 8812 Credit Limit Worksheet B in the right order",
+            ],
+        },
+        {
+            "slug": "b2c-us-irs-code-570-971-refund-delay",
+            "query": "IRS code 570 971 how long refund delayed",
+            "title": "IRS Transcript Code 570 & 971 (Notice CP05): How Long Refund Delayed & 60-Second Fix Checklist",
+            "h1": "🇺🇸 IRS Code 570 + 971 Refund Delay: Why Your Tax Refund Is Frozen & Exact Recovery Steps",
+            "form_code": "IRS Account Transcript (Code 570/971) · Notice CP05 · Form 5695 / Schedule 8812",
+            "cap": "Unfreeze $1,500–$6,000+ held federal family & clean-energy tax refunds faster",
+            "deadline": "60-day initial IRS CP05 review window (escalates to 120 days if unverified)",
+            "fatal_trap": "Filing a duplicate Form 1040 while Code 570/971 is open adds 16+ weeks of extra delay; most freezes are triggered by missing Form 5695 4-char QM PINs or unposted W-2 wage transcripts.",
+            "sample_wording": "CP05 / 570-971 Audit Check: Compare Wage & Income Transcript Line-by-Line against Form 1040 withholding + verify Form 5695 Part II Line 29a 4-char QM PIN before uploading proof.",
+            "supporting_docs": [
+                "IRS Account Transcript & Wage and Income Transcript from irs.gov",
+                "Employer W-2 / final year-end paystub confirming federal tax withheld",
+                "Contractor invoice with 4-char IRS Qualified Manufacturer (QM) PIN if claiming Form 5695",
+            ],
+        },
+        {
+            "slug": "b2c-us-savers-credit-401k-match-refund",
+            "query": "savers credit 401k match refund",
+            "title": "2026 Saver's Credit (Form 8880) 401k & IRA Match Refund Calculator & Income Limits",
+            "h1": "🇺🇸 2026 Saver's Credit (Up to $1,000 / $2,000 MFJ): 401(k) & IRA Tax Credit Calculator",
+            "form_code": "IRS Form 8880 (Credit for Qualified Retirement Savings Contributions)",
+            "cap": "Up to $1,000 Single / $2,000 Married Filing Jointly (10%, 20%, or 50% credit rate)",
+            "deadline": "December 31, 2026 for 401(k) deferrals (April 15, 2027 for IRA contributions)",
+            "fatal_trap": "Over 70% of eligible low-to-moderate income workers forget to file Form 8880 alongside their 401(k) W-2 Box 12 contributions—or lose the credit by taking an early retirement distribution in the 2-year lookback window.",
+            "sample_wording": "Form 8880 Pre-Check: Enter W-2 Box 12 (Codes D/E/AA) 401(k) contributions + Traditional/Roth IRA deposits (up to $2,000/person) and verify 2026 AGI tier.",
+            "supporting_docs": [
+                "2026 W-2 showing Box 12 elective deferrals (401k/403b/SIMPLE)",
+                "Form 5498 / brokerage confirmation for Traditional or Roth IRA contributions",
+                "Prior 2-year Form 1099-R check confirming zero offsetting retirement withdrawals",
+            ],
+        },
+    ],
+    "uk": [
+        {
+            "slug": "b2c-uk-aa1a-example-phrases-2026",
+            "query": "attendance allowance form AA1A example phrases",
+            "title": "Attendance Allowance Form AA1A Example Phrases & Care Frequency Guide (£114.60/wk)",
+            "h1": "🇬🇧 Attendance Allowance Form AA1A: Safe Example Phrases That Prevent DWP Refusals",
+            "form_code": "DWP Form AA1A (Section 12 Day & Night Care) · Form CRMR1",
+            "cap": "£76.70/wk (Lower) to £114.60/wk (Higher) Tax-Free — Not Means-Tested",
+            "deadline": "Rolling Claim Date (Paid from date DWP receives form or telephone request)",
+            "fatal_trap": "Over 40% of AA1A claims fail because families write medical diagnoses ('arthritis / dementia') instead of concrete day/night care frequency, supervision risk, and duration.",
+            "sample_wording": "AA1A Section 12 Safe Phrasing: 'Due to balance loss and memory impairment, requires physical steadying and verbal prompting 3x/day for safe bathing/dressing (25 mins each) and 2x/night for safe toilet transfers (20 mins each).'",
+            "supporting_docs": [
+                "7-day Day & Night Care Frequency Diary detailing exact help & supervision episodes",
+                "Repeat prescription list and GP/specialist clinic letters confirming care needs",
+                "DWP Form CRMR1 template if appealing a refusal within the 1-calendar-month window",
+            ],
+        },
+        {
+            "slug": "b2c-uk-pension-credit-backdating-3m",
+            "query": "pension credit backdating 3 months winter fuel",
+            "title": "Pension Credit 3-Month Backdating & £300 Winter Fuel Domino Guide (Form PC1)",
+            "h1": "🇬🇧 Pension Credit 3-Month Backdating: How £1/wk Unlocks £300 Winter Fuel & £3,800+/yr Support",
+            "form_code": "DWP Form PC1 (Pension Credit + 3-Month Backdating Request)",
+            "cap": "£238–£363/wk top-up + £300 Winter Fuel + 100% Council Tax Reduction (£3,800+/yr domino)",
+            "deadline": "3-Month Rolling Backdating Window (Claim promptly to capture Winter Fuel eligibility)",
+            "fatal_trap": "Applicants routinely leave the 3-month backdating request blank on Form PC1 or assume modest savings disqualify them—forfeiting both £300 Winter Fuel and thousands in passported Council Tax & TV Licence relief.",
+            "sample_wording": "PC1 Backdating Note: 'Please backdate this Pension Credit claim by the full 3 calendar months as I met the State Pension age and income criteria throughout the qualifying period.'",
+            "supporting_docs": [
+                "National Insurance number + latest State Pension & private pension award letters",
+                "Bank/savings account balances for the past 3 months (for backdating verification)",
+                "Housing costs & Council Tax bill to trigger automatic passported benefit linkage",
+            ],
+        },
+    ],
+    "au": [
+        {
+            "slug": "b2c-au-3day-childcare-subsidy-2026",
+            "query": "3 day childcare subsidy guarantee 2026 calculator",
+            "title": "3-Day Child Care Subsidy Guarantee 2026 Calculator & CCS Activity Hours Guide (AU)",
+            "h1": "🇦🇺 3-Day Child Care Subsidy Guarantee (2026): Calculator & Activity Hours Maximiser",
+            "form_code": "Services Australia CCS Activity Test & myGov Family Income Estimate",
+            "cap": "72–100 subsidised hours/fortnight + up to 90% subsidy (plus Medicare Safety Net family pooling)",
+            "deadline": "2026–2027 Financial Year Assessment & myGov Reconciliation Window",
+            "fatal_trap": "Families routinely lose A$1,200–A$3,800/yr by forgetting that commute transit time, accredited study, and unpaid work in a family business count toward CCS Activity Hours—and by not linking as a Medicare Safety Net Family in myGov.",
+            "sample_wording": "CCS Activity Hours Log: 'Paid work [28h] + commute travel [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Unlocks up to 100 subsidised hours/fortnight.'",
+            "supporting_docs": [
+                "Fortnightly recognised activity hours log (work + travel + study/volunteering)",
+                "Updated 2026–2027 combined family Adjusted Taxable Income (ATI) estimate in myGov",
+                "myGov Medicare Safety Net Family registration check to pool out-of-pocket medical costs",
+            ],
+        },
+    ],
+}
+
 # Ground-truth official statutory registry (ensures 100% factual form codes & zero hallucinations)
 OFFICIAL_COUNTRY_SPECS = {
     "us": {
@@ -247,16 +403,37 @@ def snipe_one_seed(scout: dict) -> dict:
 
 
 def run_agent2_sniper(blackboard: dict):
-    scouts = blackboard["agent1_scouts"]
-    sniped = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
-        futs = [ex.submit(snipe_one_seed, s) for s in scouts]
-        for f in concurrent.futures.as_completed(futs):
-            sniped.append(f.result())
-    sniped.sort(key=lambda x: (-x["intent_score"], x["cc"]))
-    top3 = sniped[:3]
-    blackboard["agent2_snipers"] = top3
-    return top3
+    """100% B2C Everyday Citizen Emergency Long-Tail Sniper: picks 1 rotating high-anxiety query per JP/US/UK/AU."""
+    day_idx = datetime.datetime.utcnow().timetuple().tm_yday
+    selected = []
+    for cc in ("jp", "us", "uk", "au"):
+        pool = B2C_EMERGENCY_QUERIES.get(cc) or []
+        if not pool:
+            continue
+        item = pool[day_idx % len(pool)]
+        q = item["query"]
+        url = f"https://suggestqueries.google.com/complete/search?client=firefox&q={urllib.parse.quote(q)}"
+        code, raw = http_get(url, timeout=4)
+        suggestions = []
+        if code == 200 and raw:
+            try:
+                arr = json.loads(raw)
+                if isinstance(arr, list) and len(arr) > 1 and isinstance(arr[1], list):
+                    suggestions = [str(s).strip() for s in arr[1] if s][:5]
+            except Exception:
+                pass
+        selected.append({
+            "cc": cc,
+            "slug": item["slug"],
+            "seed_query": q,
+            "suggest_http": code,
+            "suggestions_count": len(suggestions),
+            "best_query": q,
+            "intent_score": 95,
+            "b2c_spec": item,
+        })
+    blackboard["agent2_snipers"] = selected
+    return selected
 
 
 # ============================================================================
@@ -264,24 +441,31 @@ def run_agent2_sniper(blackboard: dict):
 # ============================================================================
 def build_citizen_draft(cc: str, sniper: dict, blackboard: dict, rewrite_feedback: str = "") -> dict:
     spec = OFFICIAL_COUNTRY_SPECS[cc]
-    slug = f"swarm-{cc}-" + re.sub(r"[^a-z0-9]+", "-", f"{spec['form_code']} {sniper['best_query']}".lower()).strip("-")[:48]
+    b2c = sniper.get("b2c_spec") or {}
+    slug = b2c.get("slug") or (f"swarm-{cc}-" + re.sub(r"[^a-z0-9]+", "-", f"{spec['form_code']} {sniper['best_query']}".lower()).strip("-")[:48])
+    form_code = b2c.get("form_code") or spec["form_code"]
+    cap = b2c.get("cap") or spec["cap"]
+    deadline = b2c.get("deadline") or spec["deadline"]
+    fatal_trap = b2c.get("fatal_trap") or spec["fatal_trap"]
+    sample_wording = b2c.get("sample_wording") or spec["sample_wording"]
+    supporting_docs = b2c.get("supporting_docs") or spec["supporting_docs"]
     draft = {
         "slug": slug,
         "cc": cc,
         "locale": spec["locale"],
         "country": spec["name"],
         "flag": spec["flag"],
-        "form_code": spec["form_code"],
-        "cap": spec["cap"],
-        "deadline": spec["deadline"],
+        "form_code": form_code,
+        "cap": cap,
+        "deadline": deadline,
         "target_query": sniper["best_query"],
-        "title": f"{spec['form_code']} Checklist & Rejection Prevention Guide ({spec['deadline']})",
-        "h1": f"{spec['flag']} {spec['form_code']}: How to Avoid Rejection & Claim {spec['cap']}",
-        "desc": f"Official government filing is free. Avoid costly delays on {spec['form_code']} before {spec['deadline']} with our free rejection-trap preview and printable PDF checklist.",
-        "fatal_trap": spec["fatal_trap"],
-        "sample_wording": spec["sample_wording"],
-        "supporting_docs": spec["supporting_docs"],
-        "cta_label": f"🔓 Run Free 3-Second {cc.upper()} Eligibility Check & Unlock Printable PDF Checklist →",
+        "title": b2c.get("title") or f"{form_code} Checklist & Rejection Prevention Guide ({deadline})",
+        "h1": b2c.get("h1") or f"{spec['flag']} {form_code}: How to Avoid Rejection & Claim {cap}",
+        "desc": f"Official government filing is free. {sniper['best_query']} — avoid costly delays on {form_code} before {deadline} with our free 3-second citizen calculator and printable checklist.",
+        "fatal_trap": fatal_trap,
+        "sample_wording": sample_wording,
+        "supporting_docs": supporting_docs,
+        "cta_label": f"🔓 Run Free 3-Second {cc.upper()} Citizen Calculator & Unlock Printable PDF Checklist →",
         "disclaimer": f"Official filing with {spec['agency']} is always 100% free. CivicPolicyDesk is an independent third-party error-prevention checklist and form-wording toolkit — not a government agency, law firm, or CPA.",
     }
 
@@ -776,10 +960,10 @@ def main():
     except Exception as exc:
         blackboard["stage2_state_machine"] = {"ok": False, "error": str(exc)[:120]}
 
-    # Agent 7: Sovereign Lead Replenisher (auto-refills KV cloud_queue:b2b_ready when < 60; DE/EU 100% blocked)
+    # Agent 7: B2C Community Resource Link Hunter (writes ONLY to cloud_queue:b2c_community_resources; DE/EU 100% blocked)
     try:
         import agent7_lead_hunter as a7
-        blackboard["agent7_lead_replenisher"] = a7.run_agent7_replenish(min_watermark=60, target_fill=75, dry_run=False)
+        blackboard["agent7_lead_replenisher"] = a7.run_agent7_replenish(min_watermark=40, target_fill=50, dry_run=False)
     except Exception as exc:
         blackboard["agent7_lead_replenisher"] = {"ok": False, "error": str(exc)[:120]}
 

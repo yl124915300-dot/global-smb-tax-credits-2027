@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-14",
-  "run_ts": "2026-12-14T03:03:50Z",
+  "run_ts": "2026-12-14T03:58:16Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 4,
+  "llm_calls_used": 5,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -19,7 +19,7 @@
       "cc": "de",
       "country": "Germany",
       "agency": "KfW / BAFA",
-      "feed_http": 503,
+      "feed_http": 0,
       "live_signal": "KfW 458 (BzA-ID) & E-Auto-Prämie 2026 (31.12.2026 (Rückwirkend ab 01.01.2026))",
       "form_code": "KfW 458 (BzA-ID) & E-Auto-Prämie 2026",
       "cap": "KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € – 6.000 €",
@@ -30,8 +30,8 @@
       "cc": "jp",
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
-      "feed_http": 200,
-      "live_signal": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました",
+      "feed_http": 0,
+      "live_signal": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026 (2026年12月31日（特例申請書は2027年1月10日必着）)",
       "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
       "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
       "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
@@ -62,34 +62,110 @@
   ],
   "agent2_snipers": [
     {
-      "cc": "au",
-      "seed_query": "child care subsidy activity hours calculator",
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-onestop-maniawanai-2026",
+      "seed_query": "ふるさと納税 ワンストップ 間に合わない 確定申告",
       "suggest_http": 200,
-      "suggestions_count": 0,
-      "best_query": "child care subsidy activity hours calculator",
-      "intent_score": 70
+      "suggestions_count": 1,
+      "best_query": "ふるさと納税 ワンストップ 間に合わない 確定申告",
+      "intent_score": 95,
+      "b2c_spec": {
+        "slug": "b2c-jp-furusato-onestop-maniawanai-2026",
+        "query": "ふるさと納税 ワンストップ 間に合わない 確定申告",
+        "title": "ふるさと納税ワンストップ特例 1/10間に合わない時の確定申告100%追回ガイド（2026年分）",
+        "h1": "🇯🇵 ふるさと納税ワンストップ特例が間に合わない・不備になった時の確定申告レスキュー手順",
+        "form_code": "ワンストップ特例申請書（1/10必着）→ 確定申告書（寄附金控除欄）",
+        "cap": "実質自己負担2,000円で住民税・所得税を全額控除",
+        "deadline": "1/10必着（切替確定申告は2/16〜3/15・還付申告は5年間有効）",
+        "fatal_trap": "確定申告へ切り替えると、すでに受理済みの他自治体のワンストップ特例も『全件自動無効』になります。1自治体も含め全寄附分の証明書を確定申告書へ再合算しないと控除が消滅します。",
+        "sample_wording": "確定申告切替チェック：「全自治体の寄附金受領証明書（XML/PDF）を再集計 → e-Tax 寄附金控除欄へ一括転記 → 翌年6月住民税決定通知書で最終照合」",
+        "supporting_docs": [
+          "全寄附先自治体の寄附金受領証明書（またはポータル発行の寄附金控除に関する証明書XML）",
+          "マイナンバーカード（e-Tax申請用）および給与所得の源泉徴収票",
+          "医療費控除・住宅ローン控除併用時の控除証明書一式"
+        ]
+      }
     },
     {
-      "cc": "jp",
-      "seed_query": "ふるさと納税 ワンストップ特例 不備 チェックリスト",
+      "cc": "us",
+      "slug": "b2c-us-ctc-2200-income-limit-2026",
+      "seed_query": "2026 child tax credit $2200 income limit calculator",
       "suggest_http": 200,
       "suggestions_count": 0,
-      "best_query": "ふるさと納税 ワンストップ特例 不備 チェックリスト",
-      "intent_score": 70
+      "best_query": "2026 child tax credit $2200 income limit calculator",
+      "intent_score": 95,
+      "b2c_spec": {
+        "slug": "b2c-us-ctc-2200-income-limit-2026",
+        "query": "2026 child tax credit $2200 income limit calculator",
+        "title": "2026 Child Tax Credit $2,200 Income Limit Calculator & Schedule 8812 Checklist",
+        "h1": "🇺🇸 2026 Child Tax Credit ($2,200/Child): Income Limit Calculator & Schedule 8812 Pitfall Guide",
+        "form_code": "IRS Schedule 8812 (Credits for Qualifying Children)",
+        "cap": "Up to $2,200 per qualifying child under age 17 (MAGI phase-out $200k Single / $400k MFJ)",
+        "deadline": "December 31, 2026 (Tax Year 2026 Qualifying Status)",
+        "fatal_trap": "Misordering non-refundable credits (Form 2441 Child Care & Form 5695 Clean Energy) before Schedule 8812 Worksheet B or missing a valid work-authorized SSN before the filing deadline forfeits up to $2,200/child.",
+        "sample_wording": "Schedule 8812 Pre-Check: Confirm each child is under 17 on Dec 31, 2026, lived with you >6 months, holds a valid SSN, and check MAGI against $200,000 ($400,000 MFJ) phase-out.",
+        "supporting_docs": [
+          "Valid Social Security Cards for all qualifying children under age 17",
+          "2026 W-2 / 1099-NEC wage statements to verify $2,500+ earned income for refundable ACTC",
+          "Form 2441 & Form 5695 totals to run Schedule 8812 Credit Limit Worksheet B in the right order"
+        ]
+      }
     },
     {
       "cc": "uk",
-      "seed_query": "attendance allowance form aa1a rejection",
+      "slug": "b2c-uk-aa1a-example-phrases-2026",
+      "seed_query": "attendance allowance form AA1A example phrases",
       "suggest_http": 200,
       "suggestions_count": 0,
-      "best_query": "attendance allowance form aa1a rejection",
-      "intent_score": 70
+      "best_query": "attendance allowance form AA1A example phrases",
+      "intent_score": 95,
+      "b2c_spec": {
+        "slug": "b2c-uk-aa1a-example-phrases-2026",
+        "query": "attendance allowance form AA1A example phrases",
+        "title": "Attendance Allowance Form AA1A Example Phrases & Care Frequency Guide (£114.60/wk)",
+        "h1": "🇬🇧 Attendance Allowance Form AA1A: Safe Example Phrases That Prevent DWP Refusals",
+        "form_code": "DWP Form AA1A (Section 12 Day & Night Care) · Form CRMR1",
+        "cap": "£76.70/wk (Lower) to £114.60/wk (Higher) Tax-Free — Not Means-Tested",
+        "deadline": "Rolling Claim Date (Paid from date DWP receives form or telephone request)",
+        "fatal_trap": "Over 40% of AA1A claims fail because families write medical diagnoses ('arthritis / dementia') instead of concrete day/night care frequency, supervision risk, and duration.",
+        "sample_wording": "AA1A Section 12 Safe Phrasing: 'Due to balance loss and memory impairment, requires physical steadying and verbal prompting 3x/day for safe bathing/dressing (25 mins each) and 2x/night for safe toilet transfers (20 mins each).'",
+        "supporting_docs": [
+          "7-day Day & Night Care Frequency Diary detailing exact help & supervision episodes",
+          "Repeat prescription list and GP/specialist clinic letters confirming care needs",
+          "DWP Form CRMR1 template if appealing a refusal within the 1-calendar-month window"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
+      "seed_query": "3 day childcare subsidy guarantee 2026 calculator",
+      "suggest_http": 200,
+      "suggestions_count": 0,
+      "best_query": "3 day childcare subsidy guarantee 2026 calculator",
+      "intent_score": 95,
+      "b2c_spec": {
+        "slug": "b2c-au-3day-childcare-subsidy-2026",
+        "query": "3 day childcare subsidy guarantee 2026 calculator",
+        "title": "3-Day Child Care Subsidy Guarantee 2026 Calculator & CCS Activity Hours Guide (AU)",
+        "h1": "🇦🇺 3-Day Child Care Subsidy Guarantee (2026): Calculator & Activity Hours Maximiser",
+        "form_code": "Services Australia CCS Activity Test & myGov Family Income Estimate",
+        "cap": "72–100 subsidised hours/fortnight + up to 90% subsidy (plus Medicare Safety Net family pooling)",
+        "deadline": "2026–2027 Financial Year Assessment & myGov Reconciliation Window",
+        "fatal_trap": "Families routinely lose A$1,200–A$3,800/yr by forgetting that commute transit time, accredited study, and unpaid work in a family business count toward CCS Activity Hours—and by not linking as a Medicare Safety Net Family in myGov.",
+        "sample_wording": "CCS Activity Hours Log: 'Paid work [28h] + commute travel [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Unlocks up to 100 subsidised hours/fortnight.'",
+        "supporting_docs": [
+          "Fortnightly recognised activity hours log (work + travel + study/volunteering)",
+          "Updated 2026–2027 combined family Adjusted Taxable Income (ATI) estimate in myGov",
+          "myGov Medicare Safety Net Family registration check to pool out-of-pocket medical costs"
+        ]
+      }
     }
   ],
   "agent3_critic_reviews": [
     {
-      "cc": "AU",
-      "slug": "swarm-au-services-australia-ccs-activity-test-mygov-medic",
+      "cc": "JP",
+      "slug": "b2c-jp-furusato-onestop-maniawanai-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -98,8 +174,8 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "swarm-jp-1-10-2026",
+      "cc": "US",
+      "slug": "b2c-us-ctc-2200-income-limit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -109,7 +185,17 @@
     },
     {
       "cc": "UK",
-      "slug": "swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form",
+      "slug": "b2c-uk-aa1a-example-phrases-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "AU",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -120,31 +206,37 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "swarm-au-services-australia-ccs-activity-test-mygov-medic",
+      "slug": "b2c-jp-furusato-onestop-maniawanai-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "swarm-jp-1-10-2026",
+      "slug": "b2c-us-ctc-2200-income-limit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form",
+      "slug": "b2c-uk-aa1a-example-phrases-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-au-services-australia-ccs-activity-test-mygov-medic.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-jp-1-10-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-furusato-onestop-maniawanai-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ctc-2200-income-limit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-aa1a-example-phrases-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-3day-childcare-subsidy-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 4
   },
   "agent6_l5_proposal": {
     "title": "趁 12/31 仅剩 17 天：上线『可离线打印的家庭/夫妻/老人代填委托速查单』裂变入口",
@@ -304,17 +396,216 @@
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "NO_NEW_VERIFIED",
-    "min_watermark": 60,
-    "target_fill": 75,
-    "queue_before": 17,
-    "added_today": 0,
-    "added_us": 0,
-    "added_jp": 0,
-    "queue_after": 17,
-    "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 弹药库水位: 待发 17 条 (今日自动新补 +0 条: US +0 / 东京SME +0)",
-    "sample_added": []
-  },
-  "ntfy_http": 200
+    "status": "REPLENISHED",
+    "kv_key": "cloud_queue:b2c_community_resources",
+    "daily_cap_policy": 10,
+    "queue_before": 0,
+    "added_today": 44,
+    "by_country": {
+      "US": 15,
+      "UK": 7,
+      "AU": 20,
+      "CA": 2
+    },
+    "queue_after": 44,
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 44 个社区/图书馆节点 (今日新筛 +44: US+15 / UK+7 / AU+20 / CA+2 · 日限≤10封)",
+    "sample_added": [
+      {
+        "country": "US",
+        "org_name": "San Francisco Public Library",
+        "domain": "sfpl.org",
+        "email": "accessibility@sfpl.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T03:59:24Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Joliet Public Library",
+        "domain": "jolietlibrary.org",
+        "email": "mhewlett@jolietlibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T03:59:25Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Northland Public Library",
+        "domain": "northlandlibrary.org",
+        "email": "yonn@northlandlibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T03:59:37Z"
+      },
+      {
+        "country": "US",
+        "org_name": "California Area Public Library",
+        "domain": "calpublib.org",
+        "email": "director@calpublib.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:08Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Calumet Public Library",
+        "domain": "clkschools.org",
+        "email": "joasiala@clkschools.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:12Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Dr. Martin Luther King, Jr. Library",
+        "domain": "sjlibrary.org",
+        "email": "nancy.macias@sjlibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:37Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Dyer Library",
+        "domain": "dyerlibrarysacomuseum.org",
+        "email": "info@dyerlibrarysacomuseum.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:41Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Dwight Foster Public Library",
+        "domain": "fortlibrary.org",
+        "email": "contact@fortlibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:47Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Fayetteville Public Library",
+        "domain": "faylib.org",
+        "email": "djohnson@faylib.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:53Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Des Plaines Public Library",
+        "domain": "dppl.org",
+        "email": "help@dppl.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:57Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Farmington Public Library",
+        "domain": "infoway.org",
+        "email": "bldecker2@infoway.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:00:58Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Falmouth Memorial Library",
+        "domain": "falmouthmemoriallibrary.org",
+        "email": "reference@falmouthmemoriallibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:01:14Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Adriance Memorial Library",
+        "domain": "poklib.org",
+        "email": "info@poklib.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:01:19Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Akin Free Library",
+        "domain": "akinfreelibrary.org",
+        "email": "director@akinfreelibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:01:33Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Camden Public Library",
+        "domain": "librarycamden.org",
+        "email": "info@librarycamden.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-14T04:01:39Z"
+      }
+    ]
+  }
 }

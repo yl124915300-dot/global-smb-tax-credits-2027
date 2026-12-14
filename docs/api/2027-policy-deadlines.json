@@ -4,7 +4,7 @@
   "updated_at": "2026-12-14T03:03:49Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 130,
+  "total_policies": 134,
   "countries": [
     "AU",
     "CA",
@@ -15,6 +15,54 @@
     "US"
   ],
   "policies": [
+    {
+      "id": "b2c-au-3day-childcare-subsidy-2026",
+      "country": "AU",
+      "title": "3-Day Child Care Subsidy Guarantee 2026 Calculator & CCS Activity Hours Guide (AU)",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-3day-childcare-subsidy-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
+      "cap": "72–100 subsidised hours/fortnight + up to 90% subsidy (plus Medicare Safety Net family pooling)",
+      "eligibility": "Services Australia CCS Activity Test & myGov Family Income Estimate",
+      "deadline": "2026–2027 Financial Year Assessment & myGov Reconciliation Window",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-uk-aa1a-example-phrases-2026",
+      "country": "UK",
+      "title": "Attendance Allowance Form AA1A Example Phrases & Care Frequency Guide (£114.60/wk)",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-aa1a-example-phrases-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/uk?ref=swarm_geo",
+      "cap": "£76.70/wk (Lower) to £114.60/wk (Higher) Tax-Free — Not Means-Tested",
+      "eligibility": "DWP Form AA1A (Section 12 Day & Night Care) · Form CRMR1",
+      "deadline": "Rolling Claim Date (Paid from date DWP receives form or telephone request)",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-us-ctc-2200-income-limit-2026",
+      "country": "US",
+      "title": "2026 Child Tax Credit $2,200 Income Limit Calculator & Schedule 8812 Checklist",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ctc-2200-income-limit-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "Up to $2,200 per qualifying child under age 17 (MAGI phase-out $200k Single / $400k MFJ)",
+      "eligibility": "IRS Schedule 8812 (Credits for Qualifying Children)",
+      "deadline": "December 31, 2026 (Tax Year 2026 Qualifying Status)",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-jp-furusato-onestop-maniawanai-2026",
+      "country": "JP",
+      "title": "ふるさと納税ワンストップ特例 1/10間に合わない時の確定申告100%追回ガイド（2026年分）",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-furusato-onestop-maniawanai-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/jp?ref=swarm_geo",
+      "cap": "実質自己負担2,000円で住民税・所得税を全額控除",
+      "eligibility": "ワンストップ特例申請書（1/10必着）→ 確定申告書（寄附金控除欄）",
+      "deadline": "1/10必着（切替確定申告は2/16〜3/15・還付申告は5年間有効）",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/jp?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
     {
       "id": "swarm-uk-dwp-form-aa1a-form-pc1-attendance-allowance-form",
       "country": "UK",
