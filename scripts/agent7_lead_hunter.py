@@ -53,7 +53,7 @@ BAD_LOCAL_PREFIXES = (
 BAD_DOMAIN_SUBSTRS = (
     "facebook.com", "instagram.com", "twitter.com", "x.com", "linkedin.com", "youtube.com",
     "yelp.com", "google.com", "wixsite.com", "wordpress.com", "blogspot.com", "squarespace.com",
-    "amazon.", "rakuten.", "yahoo.", "tabelog.", "hotpepper.", "wikipedia.", "gov", ".edu",
+    "amazon.", "rakuten.", "yahoo.", "tabelog.", "hotpepper.", "wikipedia.", ".gov", ".edu",
     "homedepot.com", "lowes.com", "walmart.com", "target.com", "costco.com", "hrblock.com",
     "intuit.com", "turbotax.", "jacksonhewitt.com", "libertytax.com", "sentry.io", "wixpress.com",
 )
@@ -219,14 +219,14 @@ def fetch_html(url: str, timeout: int = 6) -> str:
     try:
         cp = subprocess.run(
             [
-                "/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout), "--max-filesize", "220000",
+                "/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout),
                 "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/121.0.0.0 Safari/537.36",
                 "-H", "Accept-Language: en-US,en;q=0.9,ja;q=0.8",
                 url,
             ],
             capture_output=True, timeout=timeout + 2,
         )
-        raw = cp.stdout or b""
+        raw = (cp.stdout or b"")[:250000]
         if not raw:
             return ""
         for enc in ("utf-8", "cp932", "shift_jis", "euc-jp"):
@@ -270,7 +270,7 @@ def harvest_uk_ocds_candidates(sent_domains: set, max_cands: int = 80) -> list:
             break
         url = f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?size=50&page={page}&stages=award"
         try:
-            cp = subprocess.run(["/usr/bin/curl", "-4", "-sS", "--max-time", "15", url], capture_output=True, text=True, timeout=18)
+            cp = subprocess.run(["/usr/bin/curl", "-4", "-sSL", "--max-time", "15", url], capture_output=True, text=True, timeout=18)
             if cp.returncode != 0 or not cp.stdout.strip().startswith("{"):
                 continue
             releases = (json.loads(cp.stdout).get("releases") or [])
