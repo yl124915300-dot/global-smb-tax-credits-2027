@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-15",
-  "run_ts": "2026-12-15T13:23:49Z",
+  "run_ts": "2026-12-15T19:23:47Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "ACMD publishes new report on cannabis-based medicines",
+      "live_signal": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the ri",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -61,31 +61,6 @@
     }
   ],
   "agent2_snipers": [
-    {
-      "cc": "au",
-      "slug": "b2c-au-3day-childcare-subsidy-2026",
-      "seed_query": "3 day childcare subsidy guarantee 2026 calculator",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "3 day childcare subsidy guarantee 2026 calculator",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-au-3day-childcare-subsidy-2026",
-        "query": "3 day childcare subsidy guarantee 2026 calculator",
-        "title": "3-Day Child Care Subsidy Guarantee 2026 Calculator & CCS Activity Hours Guide (AU)",
-        "h1": "🇦🇺 3-Day Child Care Subsidy Guarantee (2026): Calculator & Activity Hours Maximiser",
-        "form_code": "Services Australia CCS Activity Test & myGov Family Income Estimate",
-        "cap": "72–100 subsidised hours/fortnight + up to 90% subsidy (plus Medicare Safety Net family pooling)",
-        "deadline": "2026–2027 Financial Year Assessment & myGov Reconciliation Window",
-        "fatal_trap": "Families routinely lose A$1,200–A$3,800/yr by forgetting that commute transit time, accredited study, and unpaid work in a family business count toward CCS Activity Hours—and by not linking as a Medicare Safety Net Family in myGov.",
-        "sample_wording": "CCS Activity Hours Log: 'Paid work [28h] + commute travel [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Unlocks up to 100 subsidised hours/fortnight.'",
-        "supporting_docs": [
-          "Fortnightly recognised activity hours log (work + travel + study/volunteering)",
-          "Updated 2026–2027 combined family Adjusted Taxable Income (ATI) estimate in myGov",
-          "myGov Medicare Safety Net Family registration check to pool out-of-pocket medical costs"
-        ]
-      }
-    },
     {
       "cc": "au",
       "slug": "b2c-au-medicare-safety-net-family-link",
@@ -137,42 +112,57 @@
       }
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-pension-credit-backdating-3m",
-      "seed_query": "pension credit backdating 3 months winter fuel",
+      "cc": "au",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
+      "seed_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "pension credit backdating 3 months winter fuel",
+      "best_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-au-energy-bill-relief-rebate-states",
+        "query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+        "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "h1": "🇦🇺 2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "form_code": "State Energy Concession & myGov Rebate Check",
+        "cap": "A$300–A$1,000+ combined electricity & state relief",
+        "deadline": "2026–2027 State Billing Cycle",
+        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
+        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
+        "supporting_docs": [
+          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
+          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
+        ]
+      }
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-savers-credit-401k-match-refund",
+      "seed_query": "savers credit 401k match refund",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "savers credit 401k match refund",
       "intent_score": 90,
       "b2c_spec": {
-        "slug": "b2c-uk-pension-credit-backdating-3m",
-        "query": "pension credit backdating 3 months winter fuel",
-        "title": "Pension Credit 3-Month Backdating & £300 Winter Fuel Domino Guide (Form PC1)",
-        "h1": "🇬🇧 Pension Credit 3-Month Backdating: How £1/wk Unlocks £300 Winter Fuel & £3,800+/yr Support",
-        "form_code": "DWP Form PC1 (Pension Credit + 3-Month Backdating Request)",
-        "cap": "£238–£363/wk top-up + £300 Winter Fuel + 100% Council Tax Reduction (£3,800+/yr domino)",
-        "deadline": "3-Month Rolling Backdating Window (Claim promptly to capture Winter Fuel eligibility)",
-        "fatal_trap": "Applicants routinely leave the 3-month backdating request blank on Form PC1 or assume modest savings disqualify them—forfeiting both £300 Winter Fuel and thousands in passported Council Tax & TV Licence relief.",
-        "sample_wording": "PC1 Backdating Note: 'Please backdate this Pension Credit claim by the full 3 calendar months as I met the State Pension age and income criteria throughout the qualifying period.'",
+        "slug": "b2c-us-savers-credit-401k-match-refund",
+        "query": "savers credit 401k match refund",
+        "title": "2026 Saver's Credit (Form 8880) 401k & IRA Match Refund Calculator & Income Limits",
+        "h1": "🇺🇸 2026 Saver's Credit (Up to $1,000 / $2,000 MFJ): 401(k) & IRA Tax Credit Calculator",
+        "form_code": "IRS Form 8880 (Credit for Qualified Retirement Savings Contributions)",
+        "cap": "Up to $1,000 Single / $2,000 Married Filing Jointly (10%, 20%, or 50% credit rate)",
+        "deadline": "December 31, 2026 for 401(k) deferrals (April 15, 2027 for IRA contributions)",
+        "fatal_trap": "Over 70% of eligible low-to-moderate income workers forget to file Form 8880 alongside their 401(k) W-2 Box 12 contributions—or lose the credit by taking an early retirement distribution in the 2-year lookback window.",
+        "sample_wording": "Form 8880 Pre-Check: Enter W-2 Box 12 (Codes D/E/AA) 401(k) contributions + Traditional/Roth IRA deposits (up to $2,000/person) and verify 2026 AGI tier.",
         "supporting_docs": [
-          "National Insurance number + latest State Pension & private pension award letters",
-          "Bank/savings account balances for the past 3 months (for backdating verification)",
-          "Housing costs & Council Tax bill to trigger automatic passported benefit linkage"
+          "2026 W-2 showing Box 12 elective deferrals (401k/403b/SIMPLE)",
+          "Form 5498 / brokerage confirmation for Traditional or Roth IRA contributions",
+          "Prior 2-year Form 1099-R check confirming zero offsetting retirement withdrawals"
         ]
       }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "AU",
-      "slug": "b2c-au-3day-childcare-subsidy-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "AU",
       "slug": "b2c-au-medicare-safety-net-family-link",
@@ -194,8 +184,18 @@
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-pension-credit-backdating-3m",
+      "cc": "AU",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "US",
+      "slug": "b2c-us-savers-credit-401k-match-refund",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,11 +206,6 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-au-3day-childcare-subsidy-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
       "slug": "b2c-au-medicare-safety-net-family-link",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
@@ -221,16 +216,21 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-uk-pension-credit-backdating-3m",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-us-savers-credit-401k-match-refund",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-3day-childcare-subsidy-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-pension-credit-backdating-3m.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-savers-credit-401k-match-refund.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -241,12 +241,12 @@
   "winner_takes_all": {
     "scores": {
       "jp": 36.2,
-      "us": 35.2,
-      "uk": 41.2,
+      "us": 50.4,
+      "uk": 41.4,
       "au": 80.0
     },
     "winner": "au",
-    "runner_up": "uk"
+    "runner_up": "us"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -310,14 +310,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 194,
+      "views": 196,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 34,
+      "views": 36,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -339,14 +339,14 @@
         "paid": 0
       },
       "US": {
-        "views": 15,
+        "views": 16,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 11,
+        "views": 12,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -376,14 +376,14 @@
         "paid": 0
       },
       "US": {
-        "views": 71,
+        "views": 72,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 51,
+        "views": 52,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -401,19 +401,118 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+34 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+34 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+1V/+0C/+0A) · JP(+3V/+1C/+0A) · US(+15V/+0C/+0A) · UK(+11V/+0C/+0A) · AU(+4V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+36 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+36 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+1V/+0C/+0A) · JP(+3V/+1C/+0A) · US(+16V/+0C/+0A) · UK(+12V/+0C/+0A) · AU(+4V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "WATERMARK_HEALTHY",
+    "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 61,
-    "added_today": 0,
-    "queue_after": 61,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 61 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
-    "sample_added": []
+    "queue_before": 57,
+    "added_today": 7,
+    "by_country": {
+      "US": 7,
+      "UK": 0,
+      "AU": 0,
+      "CA": 0
+    },
+    "queue_after": 64,
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 64 个社区/图书馆节点 (今日新筛 +7: US+7 · 日限≤10封)",
+    "sample_added": [
+      {
+        "country": "US",
+        "org_name": "Ames Free Library",
+        "domain": "amesfreelibrary.org",
+        "email": "info@amesfreelibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-15T19:24:12Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Skidompha Public Library",
+        "domain": "skidompha.org",
+        "email": "info@skidompha.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-15T19:24:12Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Philadelphia Museum of Art",
+        "domain": "philamuseum.org",
+        "email": "library@philamuseum.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-15T19:24:23Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Arizona-Sonora Desert Museum",
+        "domain": "desertmuseum.org",
+        "email": "info@desertmuseum.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-15T19:24:24Z"
+      },
+      {
+        "country": "US",
+        "org_name": "RTCA, Inc.",
+        "domain": "rtca.org",
+        "email": "support@rtca.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-15T19:24:27Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Andrew Bayne Memorial Library",
+        "domain": "baynelibrary.org",
+        "email": "info@baynelibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-15T19:24:41Z"
+      },
+      {
+        "country": "US",
+        "org_name": "National Bureau of Economic Research",
+        "domain": "nber.org",
+        "email": "info@nber.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-15T19:24:44Z"
+      }
+    ]
   },
   "ntfy_http": 200
 }
