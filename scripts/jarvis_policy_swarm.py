@@ -902,6 +902,38 @@ def run_l5_meta_strategist(blackboard: dict, repo_dir: Path) -> dict:
     return parsed
 
 
+def fetch_a2a_mcp_radar_line() -> str:
+    """Strictly READ-ONLY fetch of isolated KV key telemetry:a2a_mcp:v1 for ntfy brief."""
+    acc = os.environ.get("CF_ACCOUNT_ID", "").strip()
+    ns = os.environ.get("CF_KV_NS_ID", "").strip()
+    tok = os.environ.get("CF_API_TOKEN", "").strip()
+    em = os.environ.get("CF_API_EMAIL", "").strip() or os.environ.get("CLOUDFLARE_EMAIL", "").strip()
+    key = os.environ.get("CF_API_KEY", "").strip() or os.environ.get("CLOUDFLARE_API_KEY", "").strip()
+    if not (acc and ns and (tok or (em and key))):
+        return ""
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/storage/kv/namespaces/{ns}/values/telemetry:a2a_mcp:v1"
+    cmd = ["/usr/bin/curl", "-4", "-sS", "--max-time", "8"]
+    if tok:
+        cmd.extend(["-H", f"Authorization: Bearer {tok}"])
+    else:
+        cmd.extend(["-H", f"X-Auth-Email: {em}", "-H", f"X-Auth-Key: {key}"])
+    cmd.append(url)
+    try:
+        cp = subprocess.run(cmd, capture_output=True, text=True, timeout=10)
+        if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
+            d = json.loads(cp.stdout)
+            cards = int(d.get("agent_card_fetches", 0) or 0)
+            mcp_tot = int((d.get("mcp_tool_calls") or {}).get("total", 0) or 0)
+            a2a_msg = int(d.get("a2a_rpc_messages", 0) or 0)
+            w_loads = int(d.get("widget_loads", 0) or 0)
+            top_cc = sorted((d.get("by_country") or {}).items(), key=lambda kv: -int(kv[1] or 0))[:3]
+            cc_str = ",".join(f"{k}:{v}" for k, v in top_cc) if top_cc else "待首调"
+            return f"🤖 A2A/MCP 机器传播雷达: Card发现 {cards} | MCP调用 {mcp_tot} | A2A消息 {a2a_msg} | 外部挂件 {w_loads} (Top国: {cc_str})"
+    except Exception:
+        pass
+    return "🤖 A2A/MCP 机器传播雷达: Card发现 0 | MCP调用 0 | A2A消息 0 | 外部挂件 0 (监听就绪)"
+
+
 def send_swarm_ntfy_brief(blackboard: dict) -> int:
     topic_url = os.environ.get("NTFY_TOPIC_URL", "").strip().strip('"').strip("'")
     if not topic_url or not topic_url.startswith("http"):
@@ -938,6 +970,9 @@ def send_swarm_ntfy_brief(blackboard: dict) -> int:
     a7 = blackboard.get("agent7_lead_replenisher") or {}
     if a7.get("ntfy_line"):
         lines.append(a7["ntfy_line"])
+    a2a_line = fetch_a2a_mcp_radar_line()
+    if a2a_line:
+        lines.append(a2a_line)
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,

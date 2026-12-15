@@ -1,0 +1,43 @@
+{
+  "name": "io.github.yl124915300-dot/civic-policy-benefit-checker-mcp",
+  "title": "CivicPolicyDesk Global Benefit & Tax Credit Verifier (Remote MCP)",
+  "version": "1.0.2",
+  "description": "7-country (US/JP/DE/UK/AU/CA/SG) 2026-2027 tax credit & government benefit eligibility checker, #1 rejection trap & 60s error-code rescue, stacking combos, 72h .ics deadline alarms, and pure-fiat express checkout.",
+  "transport": "streamable-http",
+  "endpoint": "https://a2a.civicpolicydesk.xyz/mcp",
+  "a2aEndpoint": "https://a2a.civicpolicydesk.xyz/a2a",
+  "agentCard": "https://a2a.civicpolicydesk.xyz/.well-known/agent-card.json",
+  "widgetScript": "https://a2a.civicpolicydesk.xyz/widget.js",
+  "documentation": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/",
+  "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
+  "authentication": {
+    "type": "none"
+  },
+  "tools": [
+    {
+      "name": "check_citizen_benefit_eligibility",
+      "description": "Family / Elder / Spouse Proxy Filing Pre-Check & 2026-2027 statutory benefit/tax credit eligibility checker across US, UK, DE, JP, AU, CA, SG with Exact Official Form Numbers and live deadline countdowns."
+    },
+    {
+      "name": "get_top_rejection_trap_preview",
+      "description": "Return the #1 official rejection/refund-freeze trap OR exact 60-second error-code rescue steps for IRS CP05/570-971, DWP AA1A-MR/CRMR1, KfW 458 BzA-ID/Aufschiebende Bedingung, or Japan 1/10 ワンストップ特例無効."
+    },
+    {
+      "name": "get_benefit_stacking_combos",
+      "description": "Return cross-policy stacking multiplier formulas, conflict traps, Exact Official Form Numbers, and RFC 5545 72h Deadline .ics Alarm URLs."
+    },
+    {
+      "name": "get_instant_toolkit_unlock_link",
+      "description": "Return the zero-login 3-second calculator and printable PDF checklist unlock URL (?ref=agent_mcp) with mandatory compliance disclaimer."
+    },
+    {
+      "name": "get_express_fiat_checkout",
+      "description": "Return zero-signup pure-fiat express checkout URL (Apple Pay / Google Pay / Visa / Mastercard via Creem) and exact PDF checklist deliverables preview for US, JP, DE, UK, or AU."
+    },
+    {
+      "name": "redeem_unlocked_filing_kit",
+      "description": "Read-only receipt format check and 1-click browser PDF extraction URL for paid users, plus complimentary box-by-box official form preflight checklist preview."
+    }
+  ],
+  "complianceNotice": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent."
+}
