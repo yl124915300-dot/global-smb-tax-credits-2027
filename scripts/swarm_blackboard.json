@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-15",
-  "run_ts": "2026-12-15T07:23:46Z",
+  "run_ts": "2026-12-15T13:23:49Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "Prime Minister: Plan for Britain will treat AI as foundational to the economy",
+      "live_signal": "ACMD publishes new report on cannabis-based medicines",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -61,31 +61,6 @@
     }
   ],
   "agent2_snipers": [
-    {
-      "cc": "au",
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
-      "seed_query": "myGov unclaimed Medicare rebates held bank details fix",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "myGov unclaimed Medicare rebates held bank details fix",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-au-unclaimed-medicare-bank-details",
-        "query": "myGov unclaimed Medicare rebates held bank details fix",
-        "title": "Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
-        "h1": "🇦🇺 Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
-        "form_code": "myGov Medicare Express Plus Bank Details",
-        "cap": "Release A$150–A$1,200+ in held Medicare benefits",
-        "deadline": "Check immediately inside myGov",
-        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
-        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
-        "supporting_docs": [
-          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
-          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
-        ]
-      }
-    },
     {
       "cc": "au",
       "slug": "b2c-au-3day-childcare-subsidy-2026",
@@ -137,42 +112,57 @@
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-jutaku-loan-shonendo-furusato",
-      "seed_query": "住宅ローン控除 1年目 ふるさと納税 併用",
+      "cc": "au",
+      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "seed_query": "Family Tax Benefit Part A B supplement 2026 income limit",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "住宅ローン控除 1年目 ふるさと納税 併用",
+      "best_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+        "query": "Family Tax Benefit Part A B supplement 2026 income limit",
+        "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
+        "h1": "🇦🇺 AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
+        "form_code": "Services Australia myGov Centrelink FTB",
+        "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
+        "deadline": "Lodge tax return within 12 months of FY end",
+        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
+        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
+        "supporting_docs": [
+          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
+          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
+        ]
+      }
+    },
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-pension-credit-backdating-3m",
+      "seed_query": "pension credit backdating 3 months winter fuel",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "pension credit backdating 3 months winter fuel",
       "intent_score": 90,
       "b2c_spec": {
-        "slug": "b2c-jp-jutaku-loan-shonendo-furusato",
-        "query": "住宅ローン控除 1年目 ふるさと納税 併用",
-        "title": "住宅ローン控除1年目とふるさと納税の併用注意点（確定申告切替ガイド2026）",
-        "h1": "🇯🇵 住宅ローン控除1年目とふるさと納税の併用注意点（確定申告切替ガイド2026）",
-        "form_code": "確定申告書（住宅借入金等特別控除＋寄附金控除）",
-        "cap": "住宅ローン年末残高0.7%控除＋ふるさと納税",
-        "deadline": "2026年12月31日入居・寄附（確定申告3/15）",
-        "fatal_trap": "ワンストップ特例申請書（1月10日必着）のマイナンバー確認書類漏れや、6自治体以上への寄付・医療費控除併用時の確定申告切替忘れにより、控除が全額無効になる失敗が多発しています。",
-        "sample_wording": "1/10必着 提出前チェックメモ：「寄付先自治体数：[5自治体以内] ｜ 添付：マイナンバーカード両面コピー ＋ 寄附金受領証明書控え ｜ 医療費控除併用時：確定申告書へ全件転記」",
+        "slug": "b2c-uk-pension-credit-backdating-3m",
+        "query": "pension credit backdating 3 months winter fuel",
+        "title": "Pension Credit 3-Month Backdating & £300 Winter Fuel Domino Guide (Form PC1)",
+        "h1": "🇬🇧 Pension Credit 3-Month Backdating: How £1/wk Unlocks £300 Winter Fuel & £3,800+/yr Support",
+        "form_code": "DWP Form PC1 (Pension Credit + 3-Month Backdating Request)",
+        "cap": "£238–£363/wk top-up + £300 Winter Fuel + 100% Council Tax Reduction (£3,800+/yr domino)",
+        "deadline": "3-Month Rolling Backdating Window (Claim promptly to capture Winter Fuel eligibility)",
+        "fatal_trap": "Applicants routinely leave the 3-month backdating request blank on Form PC1 or assume modest savings disqualify them—forfeiting both £300 Winter Fuel and thousands in passported Council Tax & TV Licence relief.",
+        "sample_wording": "PC1 Backdating Note: 'Please backdate this Pension Credit claim by the full 3 calendar months as I met the State Pension age and income criteria throughout the qualifying period.'",
         "supporting_docs": [
-          "寄附金税額控除に係る申告特例申請書（各自治体ごとに1月10日必着）",
-          "マイナンバーカード両面写し（または通知カード＋運転免許証写し）",
-          "住宅取得資金贈与の非課税適用時は登記事項証明書・請負契約書写し"
+          "National Insurance number + latest State Pension & private pension award letters",
+          "Bank/savings account balances for the past 3 months (for backdating verification)",
+          "Housing costs & Council Tax bill to trigger automatic passported benefit linkage"
         ]
       }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "AU",
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "AU",
       "slug": "b2c-au-3day-childcare-subsidy-2026",
@@ -194,8 +184,18 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-jutaku-loan-shonendo-furusato",
+      "cc": "AU",
+      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "UK",
+      "slug": "b2c-uk-pension-credit-backdating-3m",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,11 +206,6 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
       "slug": "b2c-au-3day-childcare-subsidy-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
@@ -221,16 +216,21 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-jp-jutaku-loan-shonendo-furusato",
+      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-uk-pension-credit-backdating-3m",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-unclaimed-medicare-bank-details.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-3day-childcare-subsidy-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-jutaku-loan-shonendo-furusato.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-pension-credit-backdating-3m.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -240,13 +240,13 @@
   },
   "winner_takes_all": {
     "scores": {
-      "jp": 36.0,
-      "us": 34.8,
-      "uk": 25.4,
+      "jp": 36.2,
+      "us": 35.2,
+      "uk": 41.2,
       "au": 80.0
     },
     "winner": "au",
-    "runner_up": "jp"
+    "runner_up": "uk"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -310,14 +310,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 187,
+      "views": 194,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 27,
+      "views": 34,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -332,21 +332,21 @@
         "paid": 0
       },
       "JP": {
-        "views": 2,
+        "views": 3,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 13,
+        "views": 15,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 7,
+        "views": 11,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -369,21 +369,21 @@
         "paid": 0
       },
       "JP": {
-        "views": 25,
+        "views": 26,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 69,
+        "views": 71,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 47,
+        "views": 51,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -401,18 +401,18 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+27 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+27 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+1V/+0C/+0A) · JP(+2V/+1C/+0A) · US(+13V/+0C/+0A) · UK(+7V/+0C/+0A) · AU(+4V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+34 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+34 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+1V/+0C/+0A) · JP(+3V/+1C/+0A) · US(+15V/+0C/+0A) · UK(+11V/+0C/+0A) · AU(+4V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "WATERMARK_HEALTHY",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 65,
+    "queue_before": 61,
     "added_today": 0,
-    "queue_after": 65,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 65 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
+    "queue_after": 61,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 61 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
