@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "core_mission": "100% B2C ordinary citizens claiming government benefits, family tax credits, elder care allowances, and Japan Furusato Nozei (monetized via $12 / ¥980 / £9.90 / 14€ / A$15 pure-fiat Creem printable self-check PDF toolkits). Zero-cost infrastructure, zero social media, zero cold B2B enterprise spam.",
   "main_worker_freeze": {
     "frozen": true,
@@ -79,6 +79,12 @@
       "name": "feat(agent8): Add 4 January 2027 Tax-Season Citizen Emergency PDFs (EITC Schedule EIC, Form 2441, UK Marriage Allowance, AU Medicare Safety Net)",
       "shipped_at": "2026-12-14",
       "path": "scripts/build_citizen_pdfs.py, docs/pdfs/, docs/sitemap.xml"
+    },
+    {
+      "id": "add-citizen-pdfs-hub-index",
+      "name": "feat(agent8): Create Dedicated Printable Citizen PDF Checklists Directory Page (docs/pdfs/index.html) & Cross-Link in Hub",
+      "shipped_at": "2026-12-15",
+      "path": "docs/pdfs/index.html"
     }
   ],
   "deprecated_banlist": [
@@ -104,6 +110,14 @@
       "branch": "jarvis/auto-evolve-2026-12-14-expand-jan2027-tax-season-pd",
       "title": "feat(agent8): Add 4 January 2027 Tax-Season Citizen Emergency PDFs (EITC Schedule EIC, Form 2441, UK Marriage Allowance, AU Medicare Safety Net)",
       "summary_zh": "Add 4 January 2027 Tax-Season Citizen Emergency PDFs (EITC Schedule EIC, Form 2441, UK Marriage Allowance, AU Medicare Safety Net)",
+      "llm_source": "gap_driven_engine"
+    },
+    {
+      "task_id": "add-citizen-pdfs-hub-index",
+      "date": "2026-12-15",
+      "branch": "jarvis/auto-evolve-2026-12-15-add-citizen-pdfs-hub-index",
+      "title": "feat(agent8): Create Dedicated Printable Citizen PDF Checklists Directory Page (docs/pdfs/index.html) & Cross-Link in Hub",
+      "summary_zh": "Create Dedicated Printable Citizen PDF Checklists Directory Page (docs/pdfs/index.html) & Cross-Link in Hub",
       "llm_source": "gap_driven_engine"
     }
   ]
