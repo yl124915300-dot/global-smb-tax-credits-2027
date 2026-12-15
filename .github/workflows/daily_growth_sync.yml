@@ -1,9 +1,8 @@
 name: 6-Hourly Global Citizen Policy Hub & 7-Agent L5 B2C Swarm
 
 on:
-  schedule:
-    # 4x/day (every 6h, staggered :23 to avoid GitHub Actions top-of-hour queue drops)
-    - cron: "23 1,7,13,19 * * *"
+  # Native GitHub schedule disabled (prone to silent drops on free tier).
+  # Dispatched deterministically 4x/day (23 1,7,13,19 * * * UTC) by Cloudflare Worker `civic-policy-a2a-rpc`.
   workflow_dispatch:
 
 permissions:

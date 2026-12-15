@@ -1,9 +1,8 @@
 name: Agent 8 Sovereign Auto-PR Meta-Evolver & Canary Sentinel
 
 on:
-  schedule:
-    # Daily at 01:47 UTC (staggered off-peak right after 01:23 UTC primary brief)
-    - cron: "47 1 * * *"
+  # Native GitHub schedule disabled (prone to silent drops on free tier).
+  # Dispatched deterministically daily (47 1 * * * UTC) by Cloudflare Worker `civic-policy-a2a-rpc`.
   workflow_dispatch:
 
 permissions:
