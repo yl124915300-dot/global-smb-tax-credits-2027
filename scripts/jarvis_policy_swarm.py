@@ -445,15 +445,150 @@ def snipe_one_seed(scout: dict) -> dict:
     }
 
 
+def _cf_kv_write_regime(regime_payload: dict) -> bool:
+    """Strictly isolated KV PUT ONLY to `telemetry:regime:v1` (never touches telemetry:funnel:v1)."""
+    acc = os.environ.get("CF_ACCOUNT_ID", "").strip()
+    ns = os.environ.get("CF_KV_NS_ID", "").strip()
+    tok = os.environ.get("CF_API_TOKEN", "").strip()
+    em = os.environ.get("CF_API_EMAIL", "").strip() or os.environ.get("CLOUDFLARE_EMAIL", "").strip()
+    key = os.environ.get("CF_API_KEY", "").strip() or os.environ.get("CLOUDFLARE_API_KEY", "").strip()
+    if not (acc and ns and (tok or (em and key))):
+        return False
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/storage/kv/namespaces/{ns}/values/telemetry:regime:v1"
+    cmd = ["/usr/bin/curl", "-4", "-sS", "--max-time", "10", "-X", "PUT", "-H", "Content-Type: application/json"]
+    if tok:
+        cmd.extend(["-H", f"Authorization: Bearer {tok}"])
+    else:
+        cmd.extend(["-H", f"X-Auth-Email: {em}", "-H", f"X-Auth-Key: {key}"])
+    cmd.extend(["--data-binary", json.dumps(regime_payload, ensure_ascii=False), url])
+    try:
+        cp = subprocess.run(cmd, capture_output=True, text=True, timeout=12)
+        return cp.returncode == 0 and '"success":true' in cp.stdout.replace(" ", "")
+    except Exception:
+        return False
+
+
+def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
+    """4-Track Autonomous Market Regime Engine (reads funnel + a2a snapshots, outputs regime & actions).
+    Priority order:
+      D. WINNER_SCALE    : paid >= 1 -> 100% (4/4) topic allocation on winning country + priority cross-links
+      C. CHECKOUT_RESCUE : paid == 0 and checkouts >= 3 -> zero-friction trust card + price_test_recommended=True
+      B. HOOK_INTENSIFY  : paid == 0 and checkouts == 0 and calcs >= 20 -> high-urgency freeze/deadline hook mode
+      A. TRAFFIC_SURGE   : default ramp-up; if single country heat share >= 40%, boost allocation to 75%+ (3/4)
+    """
+    f = funnel_snap if isinstance(funnel_snap, dict) else {}
+    a = a2a_snap if isinstance(a2a_snap, dict) else {}
+
+    paid = int(f.get("paid", 0) or 0)
+    checkouts = int(f.get("checkouts", 0) or 0)
+    calcs = int(f.get("calcs", 0) or 0)
+    vh = int(f.get("vh", 0) or 0)
+    by_cc = f.get("by_country") if isinstance(f.get("by_country"), dict) else {}
+    mcp_by_cc = a.get("by_country") if isinstance(a.get("by_country"), dict) else {}
+
+    heat = {"jp": 0.0, "us": 0.0, "uk": 0.0, "au": 0.0}
+    for code, m in by_cc.items():
+        cc = str(code or "").lower()
+        if cc in heat and isinstance(m, dict):
+            heat[cc] += int(m.get("vh", 0) or 0) * 2.0 + int(m.get("calcs", 0) or 0) * 3.0
+    for code, cnt in mcp_by_cc.items():
+        cc = str(code or "").lower()
+        if cc in heat:
+            heat[cc] += int(cnt or 0) * 2.0
+
+    total_heat = sum(heat.values())
+    ranked = sorted(heat.keys(), key=lambda c: (-heat[c], c))
+    top_cc = ranked[0]
+    top_share = (heat[top_cc] / total_heat) if total_heat > 0 else 0.0
+
+    now_iso = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    if paid >= 1:
+        # Pick country with highest paid -> checkouts -> heat
+        win_cc = top_cc
+        best_metric = (-1, -1, -1.0)
+        for cc in ("au", "jp", "us", "uk", "de"):
+            m = by_cc.get(cc.upper()) or by_cc.get(cc) or {}
+            cand = (int(m.get("paid", 0) or 0), int(m.get("checkouts", 0) or 0), heat.get(cc, 0.0))
+            if cand > best_metric:
+                best_metric = cand
+                win_cc = cc if cc in heat else top_cc
+        return {
+            "regime": "WINNER_SCALE",
+            "regime_cn": "🔥 冠军复制放量档",
+            "card_mode": "winner_scale",
+            "target_country": win_cc,
+            "slot_allocation": "4/4 (100%)",
+            "saturated": True,
+            "top_share": round(top_share, 3),
+            "price_test_recommended": False,
+            "boss_explain": f"已达成 {paid} 笔真实成交，已自动将本轮 100%(4/4篇) 扩页配额集中裂变{_cn_country(win_cc)}同系列截止日防拒批长尾词并置顶内链，建议乘胜追击",
+            "metrics": {"paid": paid, "checkouts": checkouts, "calcs": calcs, "vh": vh, "heat": heat},
+            "updated_at": now_iso,
+        }
+
+    if paid == 0 and checkouts >= 3:
+        return {
+            "regime": "CHECKOUT_RESCUE",
+            "regime_cn": "⚠️ 收银台破冰强化档",
+            "card_mode": "checkout_rescue",
+            "target_country": top_cc,
+            "slot_allocation": "70/30",
+            "saturated": False,
+            "top_share": round(top_share, 3),
+            "price_test_recommended": True,
+            "boss_explain": f"已触发 {checkouts} 次结账但尚无成交，已自动切换外围核对卡与外部AI话术为免注册3秒出图/Apple Pay信任破冰模板（建议评估是否开启破冰折扣档）",
+            "metrics": {"paid": paid, "checkouts": checkouts, "calcs": calcs, "vh": vh, "heat": heat},
+            "updated_at": now_iso,
+        }
+
+    if paid == 0 and checkouts == 0 and calcs >= 20:
+        return {
+            "regime": "HOOK_INTENSIFY",
+            "regime_cn": "🧲 强痛点促付钩子档",
+            "card_mode": "hook_intensify",
+            "target_country": top_cc,
+            "slot_allocation": "70/30",
+            "saturated": False,
+            "top_share": round(top_share, 3),
+            "price_test_recommended": False,
+            "boss_explain": f"免费测算已达 {calcs} 次但结账为 0，已自动强化外围卡片与外部AI的12/31与1/10截止倒计时及6–12周退税冻结损失预警",
+            "metrics": {"paid": paid, "checkouts": checkouts, "calcs": calcs, "vh": vh, "heat": heat},
+            "updated_at": now_iso,
+        }
+
+    saturated = top_share >= 0.40 and total_heat > 0
+    if saturated:
+        explain = f"处于冷启动爬坡期（测算 {calcs} 次），检测到{_cn_country(top_cc)}热度占比达 {int(round(top_share*100))}%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词"
+        slot_alloc = "3/4 (75%+ 饱和追投)"
+    else:
+        explain = f"处于自然流量爬坡期（测算 {calcs} 次），已自动按 70/30 热度配额优先猛攻前 2 热门国并保持标准高信任促付卡"
+        slot_alloc = "70/30"
+    return {
+        "regime": "TRAFFIC_SURGE",
+        "regime_cn": "🚀 热点饱和追投档",
+        "card_mode": "standard_high_trust",
+        "target_country": top_cc,
+        "slot_allocation": slot_alloc,
+        "saturated": saturated,
+        "top_share": round(top_share, 3),
+        "price_test_recommended": False,
+        "boss_explain": explain,
+        "metrics": {"paid": paid, "checkouts": checkouts, "calcs": calcs, "vh": vh, "heat": heat},
+        "updated_at": now_iso,
+    }
+
+
 def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
-    """70/30 Dynamic Hotspot Country Sniper:
-    Reads telemetry:funnel:v1 (vh, calcs) + telemetry:a2a_mcp:v1 (MCP/A2A queries) read-only.
-    Heat score = vh * 2 + calcs * 3 + mcp_queries * 2 (+ 0.05 * views tie-breaker).
-    Allocates ~70% (3/4 slots: 2 to #1 + 1 to #2) to Top 2 hottest countries and ~30% (1/4 slot) rotating exploration across remaining countries.
+    """Autonomous Regime-Aware Hotspot Country Sniper:
+    Honors telemetry:regime:v1:
+      - WINNER_SCALE    -> 100% (4/4 slots) on winning country
+      - TRAFFIC_SURGE (saturated >=40%) -> 75% (3/4 slots) on Top #1 + 1 on #2
+      - Default (70/30) -> 2 slots on #1 + 1 on #2 + 1 rotating exploration
     """
     scores = {"jp": 1.0, "us": 1.0, "uk": 1.0, "au": 1.0}
     try:
-        funnel = fetch_main_funnel_readonly_snapshot()
+        funnel = blackboard.get("_funnel_snap") or fetch_main_funnel_readonly_snapshot()
         for code, m in (funnel.get("by_country") or {}).items():
             cc = str(code or "").lower()
             if cc in scores and isinstance(m, dict):
@@ -465,7 +600,7 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
     except Exception:
         pass
     try:
-        a2a = fetch_a2a_mcp_radar_snapshot()
+        a2a = blackboard.get("_a2a_snap") or fetch_a2a_mcp_radar_snapshot()
         for code, cnt in (a2a.get("by_country") or {}).items():
             cc = str(code or "").lower()
             if cc in scores:
@@ -479,10 +614,17 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
     remaining = ranked[2:]
     slot_idx = (datetime.datetime.utcnow().timetuple().tm_yday * 4) + (datetime.datetime.utcnow().hour // 6)
     explore_cc = remaining[slot_idx % len(remaining)] if remaining else runner_cc
+
+    regime = blackboard.get("market_regime") or {}
+    regime_code = regime.get("regime", "TRAFFIC_SURGE")
+    if regime_code == "WINNER_SCALE" and regime.get("target_country") in scores:
+        winner_cc = regime["target_country"]
+
     blackboard["winner_takes_all"] = {
         "formula": "vh*2 + calcs*3 + mcp_queries*2",
+        "regime": regime_code,
         "scores": {k: round(v, 1) for k, v in scores.items()},
-        "top2": [winner_cc, runner_cc],
+        "top2": [winner_cc] if regime_code == "WINNER_SCALE" else [winner_cc, runner_cc],
         "winner": winner_cc,
         "runner_up": runner_cc,
         "explore": explore_cc,
@@ -504,12 +646,16 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
                 chosen.append(rem[(slot_idx + i) % len(rem)])
         return chosen
 
-    # 70/30 allocation: 3 slots to Top 2 hot countries (2 for #1 + 1 for #2) + 1 slot rotating exploration
-    picks = (
-        [(winner_cc, x) for x in pick_fresh(winner_cc, 2)]
-        + [(runner_cc, x) for x in pick_fresh(runner_cc, 1)]
-        + [(explore_cc, x) for x in pick_fresh(explore_cc, 1)]
-    )
+    if regime_code == "WINNER_SCALE":
+        picks = [(winner_cc, x) for x in pick_fresh(winner_cc, 4)]
+    elif regime_code == "TRAFFIC_SURGE" and regime.get("saturated"):
+        picks = [(winner_cc, x) for x in pick_fresh(winner_cc, 3)] + [(runner_cc, x) for x in pick_fresh(runner_cc, 1)]
+    else:
+        picks = (
+            [(winner_cc, x) for x in pick_fresh(winner_cc, 2)]
+            + [(runner_cc, x) for x in pick_fresh(runner_cc, 1)]
+            + [(explore_cc, x) for x in pick_fresh(explore_cc, 1)]
+        )
     selected = []
     for cc, item in picks:
         q = item["query"]
@@ -520,7 +666,7 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
             "suggest_http": 200,
             "suggestions_count": 1,
             "best_query": q,
-            "intent_score": 96 if cc in (winner_cc, runner_cc) else 88,
+            "intent_score": 98 if regime_code == "WINNER_SCALE" else (96 if cc in (winner_cc, runner_cc) else 88),
             "b2c_spec": item,
         })
     blackboard["agent2_snipers"] = selected
@@ -672,7 +818,7 @@ def run_agent4_compliance(drafts: list, blackboard: dict):
 # ============================================================================
 # AGENT 5: Authority & GEO Queen (Publish to docs/guides/ + Sitemap + IndexNow + ntfy)
 # ============================================================================
-def render_swarm_guide_html(d: dict, pages_origin: str) -> str:
+def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> str:
     canonical = f"{pages_origin}/guides/{d['slug']}.html"
     cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}"
     schema = json.dumps({
@@ -704,6 +850,19 @@ def render_swarm_guide_html(d: dict, pages_origin: str) -> str:
         ],
     }, ensure_ascii=False)
     docs_li = "".join(f"<li style='margin:6px 0'>☐ {html.escape(x)}</li>" for x in d["supporting_docs"])
+    card_mode = (regime or {}).get("card_mode", "standard_high_trust")
+    if card_mode == "checkout_rescue":
+        guard_title = "🛡️ Zero-Friction Instant Delivery · Apple Pay / Google Pay Verified"
+        guard_badge = "⚡ Zero-Signup · Instant Browser PDF in 3s · Clear Box-by-Box Preview"
+        guard_cta = "⚡ Instant 1-Tap Unlock (Zero-Signup · Apple Pay / Google Pay / Card) →"
+    elif card_mode == "hook_intensify":
+        guard_title = "🚨 High-Urgency Pre-Filing Mistake Guard · Avoid 6–12 Week Refund Freezes"
+        guard_badge = f"⏳ Statutory Cutoff Closing: {html.escape(d['deadline'])}"
+        guard_cta = "🛡️ Don't Risk a 6–12 Week Freeze — Unlock Box-by-Box Checklist Now →"
+    else:
+        guard_title = "🛡️ Pre-Filing Mistake Guard · Prevent 6–12 Week Audit Freezes"
+        guard_badge = f"⏳ Deadline: {html.escape(d['deadline'])}"
+        guard_cta = "⚡ Verify &amp; Unlock Pre-Filing Checklist (Apple Pay / Google Pay / Card) →"
     return f"""<!doctype html>
 <html lang="{html.escape(d['locale'])}">
 <head>
@@ -763,10 +922,10 @@ def render_swarm_guide_html(d: dict, pages_origin: str) -> str:
     <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=stacking_combo" rel="dofollow" style="color:#34d399;font-weight:800;font-size:13px">Unlock Full Stacking &amp; Conflict-Proof Checklist PDF →</a>
   </div>
 
-  <div class="box" data-mistake-guard="v1" style="border:2px solid #f59e0b;background:linear-gradient(180deg,#111827,#0b1120);padding:18px 18px 16px">
+  <div class="box" data-mistake-guard="v1" data-regime="{html.escape(card_mode)}" style="border:2px solid #f59e0b;background:linear-gradient(180deg,#111827,#0b1120);padding:18px 18px 16px">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px">
-      <span style="color:#fbbf24;font-weight:900;font-size:14px">🛡️ Pre-Filing Mistake Guard · Prevent 6–12 Week Audit Freezes</span>
-      <span style="background:rgba(245,158,11,.18);color:#fde68a;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px">⏳ Deadline: {html.escape(d['deadline'])}</span>
+      <span style="color:#fbbf24;font-weight:900;font-size:14px">{guard_title}</span>
+      <span style="background:rgba(245,158,11,.18);color:#fde68a;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px">{guard_badge}</span>
     </div>
     <p style="margin:0 0 10px;font-size:13px;color:#e2e8f0"><strong>#1 Official Rejection Risk:</strong> {html.escape(d['fatal_trap'])} Missing or mis-ordering a single statutory box routinely triggers a 6–12 week manual freeze or forfeited benefit.</p>
     <div style="background:#020617;border:1px solid #1e293b;border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:12.5px;color:#cbd5e1">
@@ -777,7 +936,7 @@ def render_swarm_guide_html(d: dict, pages_origin: str) -> str:
         <li><strong>72h Mobile Calendar Deadline Alert (.ics)</strong> — automatic phone reminder before the statutory cutoff</li>
       </ul>
     </div>
-    <a class="cta" style="margin:0 0 8px" href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_mistake_guard" rel="dofollow">⚡ Verify &amp; Unlock Pre-Filing Checklist (Apple Pay / Google Pay / Card) →</a>
+    <a class="cta" style="margin:0 0 8px" href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_mistake_guard" rel="dofollow">{guard_cta}</a>
     <div style="font-size:11px;color:#94a3b8;text-align:center">Official government filing is always 100% free on official portals. CivicPolicyDesk provides an optional independent error-prevention checklist &amp; self-check toolkit.</div>
   </div>
 
@@ -802,9 +961,10 @@ def run_agent5_publish(cleared: list, repo_dir: Path, gh_user: str, gh_repo: str
     today_str = datetime.datetime.utcnow().strftime("%Y-%m-%d")
 
     published_urls = []
+    cur_regime = blackboard.get("market_regime") or {}
     for d in cleared:
         out_file = guides_dir / f"{d['slug']}.html"
-        out_file.write_text(render_swarm_guide_html(d, pages_origin), encoding="utf-8")
+        out_file.write_text(render_swarm_guide_html(d, pages_origin, regime=cur_regime), encoding="utf-8")
         published_urls.append(f"{pages_origin}/guides/{d['slug']}.html")
 
     # Merge all docs/guides/*.html into docs/sitemap.xml
@@ -1129,8 +1289,12 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     top2_codes = wta.get("top2") or ([wta.get("winner"), wta.get("runner_up")] if wta.get("winner") else [])
     top2_cn = "、".join(_cn_country(c) for c in top2_codes if c) or "🇦🇺澳洲、🇯🇵日本"
 
+    reg = blackboard.get("market_regime") or evaluate_market_regime(f_snap, ai_snap)
+    regime_line = f"🧠 自主作战档位：{reg.get('regime_cn', '🚀 热点饱和追投档')}（{reg.get('boss_explain', '')}）"
+
     lines = [
         f"📌【3秒老板结论】{boss_verdict}",
+        regime_line,
         "",
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
@@ -1207,6 +1371,15 @@ def main():
     }
 
     repo_dir = Path(args.repo_dir)
+    # 4-Track Autonomous Market Regime Engine (read-only telemetry -> isolated write to telemetry:regime:v1)
+    f_snap = fetch_main_funnel_readonly_snapshot()
+    a_snap = fetch_a2a_mcp_radar_snapshot()
+    blackboard["_funnel_snap"] = f_snap
+    blackboard["_a2a_snap"] = a_snap
+    regime_state = evaluate_market_regime(f_snap, a_snap)
+    regime_state["kv_persisted"] = _cf_kv_write_regime(regime_state)
+    blackboard["market_regime"] = regime_state
+
     run_agent1_scouts(blackboard)
     run_agent2_sniper(blackboard, repo_dir=repo_dir)
     approved = run_agent3_critic(blackboard)
