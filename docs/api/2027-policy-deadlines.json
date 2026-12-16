@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-16",
-  "updated_at": "2026-12-16T13:23:47Z",
+  "updated_at": "2026-12-16T19:23:47Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 143,
+  "total_policies": 144,
   "countries": [
     "AU",
     "CA",
@@ -16,15 +16,15 @@
   ],
   "policies": [
     {
-      "id": "b2c-us-eitc-2026-income-table-calculator",
-      "country": "US",
-      "title": "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-eitc-2026-income-table-calculator.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "cap": "Up to $7,830+ refundable EITC for working families",
-      "eligibility": "IRS Schedule EIC (Form 1040)",
-      "deadline": "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "id": "b2c-jp-tokyo-zero-emi-battery-2026",
+      "country": "JP",
+      "title": "東京ゼロエミ住宅・太陽光・蓄電池補助金（最大240万円）2026年併用チェック",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-tokyo-zero-emi-battery-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/jp?ref=swarm_geo",
+      "cap": "最大240万円＋蓄電池・太陽光上乗せ",
+      "eligibility": "クール・ネット東京 事前設計確認申請書",
+      "deadline": "着工前申請必須（2026年度予算枠）",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/jp?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {
@@ -40,15 +40,27 @@
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {
-      "id": "b2c-au-commonwealth-rent-assistance-2026",
-      "country": "AU",
-      "title": "AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-commonwealth-rent-assistance-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "cap": "Up to A$211+/fortnight tax-free rent support",
-      "eligibility": "Services Australia Rent Certificate (SU523)",
-      "deadline": "Verify rent certificate within 14 days of change",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
+      "id": "b2c-us-aotc-education-credit-2500-2026",
+      "country": "US",
+      "title": "2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-aotc-education-credit-2500-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "Up to $2,500/student ($1,000 refundable)",
+      "eligibility": "IRS Form 8863 & Form 1098-T",
+      "deadline": "Tuition paid by Dec 31, 2026",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-us-form-2441-childcare-credit-2026",
+      "country": "US",
+      "title": "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-childcare-credit-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "Up to $3,000 (1 child) / $6,000 (2+) expense base",
+      "eligibility": "IRS Form 2441 (Child and Dependent Care Expenses)",
+      "deadline": "Dec 31, 2026 Care Expenses Paid",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {
