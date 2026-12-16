@@ -446,27 +446,49 @@ def snipe_one_seed(scout: dict) -> dict:
 
 
 def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
-    """Winner-Takes-All B2C Everyday Citizen Sniper: reads KV verified_humans & calcs, allocates 70% (3/4 slots) to top country."""
+    """70/30 Dynamic Hotspot Country Sniper:
+    Reads telemetry:funnel:v1 (vh, calcs) + telemetry:a2a_mcp:v1 (MCP/A2A queries) read-only.
+    Heat score = vh * 2 + calcs * 3 + mcp_queries * 2 (+ 0.05 * views tie-breaker).
+    Allocates ~70% (3/4 slots: 2 to #1 + 1 to #2) to Top 2 hottest countries and ~30% (1/4 slot) rotating exploration across remaining countries.
+    """
     scores = {"jp": 1.0, "us": 1.0, "uk": 1.0, "au": 1.0}
     try:
-        import stage2_trigger_machine as s2m
-        funnel = s2m.fetch_readonly_cf_funnel()
-        for b in (funnel.get("buckets") or {}).values():
-            if not isinstance(b, dict):
-                continue
-            cc = str(b.get("cc") or "").lower()
+        funnel = fetch_main_funnel_readonly_snapshot()
+        for code, m in (funnel.get("by_country") or {}).items():
+            cc = str(code or "").lower()
+            if cc in scores and isinstance(m, dict):
+                scores[cc] += (
+                    int(m.get("vh", 0) or 0) * 2.0
+                    + int(m.get("calcs", 0) or 0) * 3.0
+                    + int(m.get("views", 0) or 0) * 0.05
+                )
+    except Exception:
+        pass
+    try:
+        a2a = fetch_a2a_mcp_radar_snapshot()
+        for code, cnt in (a2a.get("by_country") or {}).items():
+            cc = str(code or "").lower()
             if cc in scores:
-                scores[cc] += int(b.get("vh", 0) or 0) * 5.0 + int(b.get("calc", 0) or 0) * 10.0 + int(b.get("view", 0) or 0) * 0.2
+                scores[cc] += int(cnt or 0) * 2.0
     except Exception:
         pass
 
     ranked = sorted(scores.keys(), key=lambda c: (-scores[c], c))
     winner_cc = ranked[0]
     runner_cc = ranked[1]
-    blackboard["winner_takes_all"] = {"scores": {k: round(v, 1) for k, v in scores.items()}, "winner": winner_cc, "runner_up": runner_cc}
+    remaining = ranked[2:]
+    slot_idx = (datetime.datetime.utcnow().timetuple().tm_yday * 4) + (datetime.datetime.utcnow().hour // 6)
+    explore_cc = remaining[slot_idx % len(remaining)] if remaining else runner_cc
+    blackboard["winner_takes_all"] = {
+        "formula": "vh*2 + calcs*3 + mcp_queries*2",
+        "scores": {k: round(v, 1) for k, v in scores.items()},
+        "top2": [winner_cc, runner_cc],
+        "winner": winner_cc,
+        "runner_up": runner_cc,
+        "explore": explore_cc,
+    }
 
     guides_dir = (repo_dir / "docs" / "guides") if repo_dir else None
-    slot_idx = (datetime.datetime.utcnow().timetuple().tm_yday * 4) + (datetime.datetime.utcnow().hour // 6)
 
     def pick_fresh(cc: str, count: int) -> list:
         pool = B2C_EMERGENCY_QUERIES.get(cc) or []
@@ -482,8 +504,12 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
                 chosen.append(rem[(slot_idx + i) % len(rem)])
         return chosen
 
-    # 70% allocation (3 slots) to highest verified_humans/calcs country + 1 slot to runner-up
-    picks = [(winner_cc, x) for x in pick_fresh(winner_cc, 3)] + [(runner_cc, x) for x in pick_fresh(runner_cc, 1)]
+    # 70/30 allocation: 3 slots to Top 2 hot countries (2 for #1 + 1 for #2) + 1 slot rotating exploration
+    picks = (
+        [(winner_cc, x) for x in pick_fresh(winner_cc, 2)]
+        + [(runner_cc, x) for x in pick_fresh(runner_cc, 1)]
+        + [(explore_cc, x) for x in pick_fresh(explore_cc, 1)]
+    )
     selected = []
     for cc, item in picks:
         q = item["query"]
@@ -494,7 +520,7 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
             "suggest_http": 200,
             "suggestions_count": 1,
             "best_query": q,
-            "intent_score": 96 if cc == winner_cc else 90,
+            "intent_score": 96 if cc in (winner_cc, runner_cc) else 88,
             "b2c_spec": item,
         })
     blackboard["agent2_snipers"] = selected
@@ -737,7 +763,24 @@ def render_swarm_guide_html(d: dict, pages_origin: str) -> str:
     <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=stacking_combo" rel="dofollow" style="color:#34d399;font-weight:800;font-size:13px">Unlock Full Stacking &amp; Conflict-Proof Checklist PDF →</a>
   </div>
 
-  <a class="cta" href="{html.escape(cta_href)}" rel="dofollow">{html.escape(d['cta_label'])}</a>
+  <div class="box" data-mistake-guard="v1" style="border:2px solid #f59e0b;background:linear-gradient(180deg,#111827,#0b1120);padding:18px 18px 16px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px">
+      <span style="color:#fbbf24;font-weight:900;font-size:14px">🛡️ Pre-Filing Mistake Guard · Prevent 6–12 Week Audit Freezes</span>
+      <span style="background:rgba(245,158,11,.18);color:#fde68a;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px">⏳ Deadline: {html.escape(d['deadline'])}</span>
+    </div>
+    <p style="margin:0 0 10px;font-size:13px;color:#e2e8f0"><strong>#1 Official Rejection Risk:</strong> {html.escape(d['fatal_trap'])} Missing or mis-ordering a single statutory box routinely triggers a 6–12 week manual freeze or forfeited benefit.</p>
+    <div style="background:#020617;border:1px solid #1e293b;border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:12.5px;color:#cbd5e1">
+      <div style="color:#34d399;font-weight:800;margin-bottom:4px">📦 Instant Digital Toolkit Deliverables (Zero-Signup Unlock):</div>
+      <ul style="margin:0;padding-left:18px;line-height:1.55">
+        <li><strong>Line-by-Line Error-Prevention PDF Checklist</strong> — exact box numbers &amp; statutory traps highlighted</li>
+        <li><strong>Official Supplemental / Appeal Wording Templates</strong> — ready-to-copy phrases for agency review</li>
+        <li><strong>72h Mobile Calendar Deadline Alert (.ics)</strong> — automatic phone reminder before the statutory cutoff</li>
+      </ul>
+    </div>
+    <a class="cta" style="margin:0 0 8px" href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_mistake_guard" rel="dofollow">⚡ Verify &amp; Unlock Pre-Filing Checklist (Apple Pay / Google Pay / Card) →</a>
+    <div style="font-size:11px;color:#94a3b8;text-align:center">Official government filing is always 100% free on official portals. CivicPolicyDesk provides an optional independent error-prevention checklist &amp; self-check toolkit.</div>
+  </div>
+
   <a href="../calendars/{html.escape(ICS_FILES_BY_CC.get(d['cc'], 'us-irs-dec31.ics'))}" download style="display:block;text-align:center;margin-top:10px;padding:11px 14px;border-radius:10px;border:1px solid #334155;background:#1e293b;color:#38bdf8;font-weight:800;text-decoration:none;font-size:13px">📅 Add Official 72h Deadline Alert to Phone Calendar (.ics — Zero Spam, 1-Tap)</a>
 
   <footer style="margin-top:18px;padding-top:12px;border-top:1px solid #1e293b;font-size:11.5px;color:#94a3b8">
@@ -1082,6 +1125,10 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     human_prefix = f"主站真活人 {main_vh} 人（免费测算 {main_calcs} 次）| " if f_snap else ""
     idx_status = f"成功(HTTP {idx.get('http')})" if str(idx.get("http", "")).startswith("2") else f"状态({idx.get('http', '跳过')})"
 
+    wta = blackboard.get("winner_takes_all") or {}
+    top2_codes = wta.get("top2") or ([wta.get("winner"), wta.get("runner_up")] if wta.get("winner") else [])
+    top2_cn = "、".join(_cn_country(c) for c in top2_codes if c) or "🇦🇺澳洲、🇯🇵日本"
+
     lines = [
         f"📌【3秒老板结论】{boss_verdict}",
         "",
@@ -1090,6 +1137,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         f"🤖 外部AI带货：{card_fetches} 个外部 AI 发现本店 | 已调用查税工具 {mcp_calls} 次 | A2A 对话 {a2a_msgs} 次",
         f"🌍 最活跃国家：{active_cc_str}",
         f"📝 本轮自动扩页：已针对热门痛点自动发布 {len(urls)} 篇新指南并秒推搜索引擎收录（{idx_status}）",
+        f"🎯 自动扩流重仓：本轮已按真活人热度优先猛攻 {top2_cn}",
         "——————————",
         f"🔧【技术明细折叠区】({blackboard.get('run_date', '')})",
         f"• 质量与合规巡检：审核通过 {passed}/{len(reviews)} 篇（重写修正 {rewritten} 次，合规拦截 {vetoed} 篇，大模型调用 {blackboard.get('llm_calls_used', 0)}/{MAX_LLM_CALLS}）",
