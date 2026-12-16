@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-16",
-  "run_ts": "2026-12-16T01:23:49Z",
+  "run_ts": "2026-12-16T07:23:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -31,7 +31,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "アナログ規制見直しを進めるダイアローグ「RegTech ミート」12月の開催スケジュールを掲載しました",
+      "live_signal": "JP PINTの「民間事業者の取組（企業間取引編）―令和8年度」を更新しました",
       "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
       "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
       "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "Flu hit hospitals to get £30 million boost",
+      "live_signal": "PM’s 10-year plan for Britain to set out major change in housing policy - starting with neglected homes to be ",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -61,31 +61,6 @@
     }
   ],
   "agent2_snipers": [
-    {
-      "cc": "au",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "seed_query": "Family Tax Benefit Part A B supplement 2026 income limit",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "Family Tax Benefit Part A B supplement 2026 income limit",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-        "query": "Family Tax Benefit Part A B supplement 2026 income limit",
-        "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "h1": "🇦🇺 AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "form_code": "Services Australia myGov Centrelink FTB",
-        "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
-        "deadline": "Lodge tax return within 12 months of FY end",
-        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
-        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
-        "supporting_docs": [
-          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
-          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
-        ]
-      }
-    },
     {
       "cc": "au",
       "slug": "b2c-au-energy-bill-relief-rebate-states",
@@ -138,20 +113,20 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-form-5695-qm-pin-missing-fix",
-      "seed_query": "IRS Form 5695 missing QM PIN 2026 fix",
+      "slug": "b2c-us-solar-30-percent-placed-in-service",
+      "seed_query": "30% solar tax credit placed in service deadline 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 5695 missing QM PIN 2026 fix",
-      "intent_score": 90,
+      "best_query": "30% solar tax credit placed in service deadline 2026",
+      "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-form-5695-qm-pin-missing-fix",
-        "query": "IRS Form 5695 missing QM PIN 2026 fix",
-        "title": "IRS Form 5695 Missing 4-Char Qualified Manufacturer (QM) PIN: 2026 Fix Guide",
-        "h1": "🇺🇸 IRS Form 5695 Missing 4-Char Qualified Manufacturer (QM) PIN: 2026 Fix Guide",
-        "form_code": "IRS Form 5695 Part II Line 29a",
-        "cap": "Up to $2,000 Heat Pump / $1,200 Energy Upgrade",
-        "deadline": "Dec 31, 2026 Placed-in-Service Cutoff",
+        "slug": "b2c-us-solar-30-percent-placed-in-service",
+        "query": "30% solar tax credit placed in service deadline 2026",
+        "title": "30% Residential Solar & Battery Credit (Form 5695): Dec 31 Placed-in-Service Rules",
+        "h1": "🇺🇸 30% Residential Solar & Battery Credit (Form 5695): Dec 31 Placed-in-Service Rules",
+        "form_code": "IRS Form 5695 Part I (Residential Clean Energy)",
+        "cap": "30% uncapped federal solar & battery tax credit",
+        "deadline": "Physical installation <= Dec 31, 2026",
         "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
         "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
         "supporting_docs": [
@@ -160,19 +135,34 @@
           "2026 MAGI worksheet confirming Schedule 8812 ($200k single / $400k MFJ) phase-out eligibility"
         ]
       }
+    },
+    {
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
+      "seed_query": "ふるさと納税 6自治体以上 ワンストップ 無効 対処",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "ふるさと納税 6自治体以上 ワンストップ 無効 対処",
+      "intent_score": 88,
+      "b2c_spec": {
+        "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
+        "query": "ふるさと納税 6自治体以上 ワンストップ 無効 対処",
+        "title": "ふるさと納税6自治体以上でワンストップ特例が無効になった時の確定申告対処法",
+        "h1": "🇯🇵 ふるさと納税6自治体以上でワンストップ特例が無効になった時の確定申告対処法",
+        "form_code": "確定申告書 第一表・第二表（寄附金控除）",
+        "cap": "6自治体以上でも確定申告で全額控除復活",
+        "deadline": "2027年2/16〜3/15（還付申告5年有効）",
+        "fatal_trap": "ワンストップ特例申請書（1月10日必着）のマイナンバー確認書類漏れや、6自治体以上への寄付・医療費控除併用時の確定申告切替忘れにより、控除が全額無効になる失敗が多発しています。",
+        "sample_wording": "1/10必着 提出前チェックメモ：「寄付先自治体数：[5自治体以内] ｜ 添付：マイナンバーカード両面コピー ＋ 寄附金受領証明書控え ｜ 医療費控除併用時：確定申告書へ全件転記」",
+        "supporting_docs": [
+          "寄附金税額控除に係る申告特例申請書（各自治体ごとに1月10日必着）",
+          "マイナンバーカード両面写し（または通知カード＋運転免許証写し）",
+          "住宅取得資金贈与の非課税適用時は登記事項証明書・請負契約書写し"
+        ]
+      }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "AU",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "AU",
       "slug": "b2c-au-energy-bill-relief-rebate-states",
@@ -195,7 +185,17 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-form-5695-qm-pin-missing-fix",
+      "slug": "b2c-us-solar-30-percent-placed-in-service",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "JP",
+      "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -205,11 +205,6 @@
     }
   ],
   "agent4_compliance_verdicts": [
-    {
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
     {
       "slug": "b2c-au-energy-bill-relief-rebate-states",
       "vetoed": false,
@@ -221,16 +216,21 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-form-5695-qm-pin-missing-fix",
+      "slug": "b2c-us-solar-30-percent-placed-in-service",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-commonwealth-rent-assistance-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-5695-qm-pin-missing-fix.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-solar-30-percent-placed-in-service.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-furusato-6jichitai-invalid-fix.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,14 +239,20 @@
     "submitted": 4
   },
   "winner_takes_all": {
+    "formula": "vh*2 + calcs*3 + mcp_queries*2",
     "scores": {
-      "jp": 36.4,
-      "us": 57.0,
-      "uk": 42.2,
-      "au": 80.2
+      "jp": 11.4,
+      "us": 22.2,
+      "uk": 14.9,
+      "au": 29.2
     },
+    "top2": [
+      "au",
+      "us"
+    ],
     "winner": "au",
-    "runner_up": "us"
+    "runner_up": "us",
+    "explore": "jp"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -310,14 +316,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 213,
+      "views": 224,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 53,
+      "views": 64,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -332,28 +338,28 @@
         "paid": 0
       },
       "JP": {
-        "views": 4,
+        "views": 6,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 24,
+        "views": 28,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 16,
+        "views": 18,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 5,
+        "views": 8,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -369,28 +375,28 @@
         "paid": 0
       },
       "JP": {
-        "views": 27,
+        "views": 29,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 80,
+        "views": 84,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 56,
+        "views": 58,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 21,
+        "views": 24,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -401,8 +407,8 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+53 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+53 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+4V/+0C/+0A) · JP(+4V/+1C/+0A) · US(+24V/+0C/+0A) · UK(+16V/+0C/+0A) · AU(+5V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+64 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+64 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+4V/+0C/+0A) · JP(+6V/+1C/+0A) · US(+28V/+0C/+0A) · UK(+18V/+0C/+0A) · AU(+8V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
