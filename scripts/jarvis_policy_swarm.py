@@ -902,16 +902,35 @@ def run_l5_meta_strategist(blackboard: dict, repo_dir: Path) -> dict:
     return parsed
 
 
-def fetch_a2a_mcp_radar_line() -> str:
-    """Strictly READ-ONLY fetch of isolated KV key telemetry:a2a_mcp:v1 for ntfy brief."""
+COUNTRY_CN_MAP = {
+    "AU": "🇦🇺澳洲",
+    "US": "🇺🇸美国",
+    "UK": "🇬🇧英国",
+    "GB": "🇬🇧英国",
+    "DE": "🇩🇪德国",
+    "JP": "🇯🇵日本",
+    "CA": "🇨🇦加拿大",
+    "SG": "🇸🇬新加坡",
+    "GITH": "🤖GitHub自动巡检节点",
+    "GITHUB": "🤖GitHub自动巡检节点",
+}
+
+
+def _cn_country(code: str) -> str:
+    c = str(code or "").strip().upper()
+    return COUNTRY_CN_MAP.get(c, c or "🌐未知地区")
+
+
+def _cf_kv_readonly_get(key_name: str) -> dict:
+    """Strictly READ-ONLY GET from Cloudflare KV (never writes)."""
     acc = os.environ.get("CF_ACCOUNT_ID", "").strip()
     ns = os.environ.get("CF_KV_NS_ID", "").strip()
     tok = os.environ.get("CF_API_TOKEN", "").strip()
     em = os.environ.get("CF_API_EMAIL", "").strip() or os.environ.get("CLOUDFLARE_EMAIL", "").strip()
     key = os.environ.get("CF_API_KEY", "").strip() or os.environ.get("CLOUDFLARE_API_KEY", "").strip()
     if not (acc and ns and (tok or (em and key))):
-        return ""
-    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/storage/kv/namespaces/{ns}/values/telemetry:a2a_mcp:v1"
+        return {}
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/storage/kv/namespaces/{ns}/values/{key_name}"
     cmd = ["/usr/bin/curl", "-4", "-sS", "--max-time", "8"]
     if tok:
         cmd.extend(["-H", f"Authorization: Bearer {tok}"])
@@ -921,23 +940,82 @@ def fetch_a2a_mcp_radar_line() -> str:
     try:
         cp = subprocess.run(cmd, capture_output=True, text=True, timeout=10)
         if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
-            d = json.loads(cp.stdout)
-            cards = int(d.get("agent_card_fetches", 0) or 0)
-            mcp_tot = int((d.get("mcp_tool_calls") or {}).get("total", 0) or 0)
-            a2a_msg = int(d.get("a2a_rpc_messages", 0) or 0)
-            w_loads = int(d.get("widget_loads", 0) or 0)
-            top_cc = sorted((d.get("by_country") or {}).items(), key=lambda kv: -int(kv[1] or 0))[:3]
-            cc_str = ",".join(f"{k}:{v}" for k, v in top_cc) if top_cc else "待首调"
-            return f"🤖 A2A/MCP 机器传播雷达: Card发现 {cards} | MCP调用 {mcp_tot} | A2A消息 {a2a_msg} | 外部挂件 {w_loads} (Top国: {cc_str})"
+            return json.loads(cp.stdout)
     except Exception:
         pass
-    return "🤖 A2A/MCP 机器传播雷达: Card发现 0 | MCP调用 0 | A2A消息 0 | 外部挂件 0 (监听就绪)"
+    return {}
 
 
-def send_swarm_ntfy_brief(blackboard: dict) -> int:
-    topic_url = os.environ.get("NTFY_TOPIC_URL", "").strip().strip('"').strip("'")
-    if not topic_url or not topic_url.startswith("http"):
-        return 0
+def fetch_a2a_mcp_radar_snapshot() -> dict:
+    """Strictly READ-ONLY snapshot of isolated KV key telemetry:a2a_mcp:v1."""
+    d = _cf_kv_readonly_get("telemetry:a2a_mcp:v1")
+    if not isinstance(d, dict) or not d:
+        return {"agent_card_fetches": 0, "mcp_calls": 0, "a2a_msgs": 0, "widget_loads": 0, "by_country": {}, "ready": False}
+    return {
+        "agent_card_fetches": int(d.get("agent_card_fetches", 0) or 0),
+        "mcp_calls": int((d.get("mcp_tool_calls") or {}).get("total", 0) or 0),
+        "a2a_msgs": int(d.get("a2a_rpc_messages", 0) or 0),
+        "widget_loads": int(d.get("widget_loads", 0) or 0),
+        "by_country": d.get("by_country") if isinstance(d.get("by_country"), dict) else {},
+        "ready": True,
+    }
+
+
+def fetch_main_funnel_readonly_snapshot() -> dict:
+    """Strictly READ-ONLY snapshot of telemetry:funnel:v1 (views / vh / calcs / checkouts / paid)."""
+    d = _cf_kv_readonly_get("telemetry:funnel:v1")
+    buckets = d.get("buckets") if isinstance(d, dict) else None
+    if not isinstance(buckets, dict):
+        return {}
+    by_cc = {}
+    tot = {"views": 0, "vh": 0, "calcs": 0, "checkouts": 0, "paid": 0}
+    for b in buckets.values():
+        if not isinstance(b, dict):
+            continue
+        cc = str(b.get("cc") or "").upper()
+        v = int(b.get("view", 0) or 0)
+        vh = int(b.get("vh", 0) or 0)
+        c = int(b.get("calc", 0) or 0)
+        ck = int(b.get("checkout", 0) or 0)
+        pd = int(b.get("paid", 0) or 0)
+        tot["views"] += v
+        tot["vh"] += vh
+        tot["calcs"] += c
+        tot["checkouts"] += ck
+        tot["paid"] += pd
+        if cc:
+            row = by_cc.setdefault(cc, {"views": 0, "vh": 0, "calcs": 0, "checkouts": 0, "paid": 0})
+            row["views"] += v
+            row["vh"] += vh
+            row["calcs"] += c
+            row["checkouts"] += ck
+            row["paid"] += pd
+    tot["by_country"] = by_cc
+    return tot
+
+
+def _plain_chinese_translate(text: str) -> str:
+    """Replace technical jargon abbreviations with plain-Chinese explanations."""
+    if not text:
+        return ""
+    replacements = [
+        ("Stage-2A", "二期信任升级阶段(Stage-2A)"),
+        ("Stage-2B/2C", "二期邮件留资/老客裂变升级(Stage-2B/2C)"),
+        ("ΔViews", "新增阅读(ΔViews)"),
+        ("ΔCalcs", "新增免费测算(ΔCalcs)"),
+        ("ΔCTA", "新增结账按钮尝试(ΔCTA)"),
+        ("ΔCheckouts", "新增结账跳转(ΔCheckouts)"),
+        ("Card发现", "外部AI发现次数"),
+        ("GITH", "🤖GitHub自动巡检节点"),
+    ]
+    out = str(text)
+    for k, v in replacements:
+        out = out.replace(k, v)
+    return out
+
+
+def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap: dict = None) -> str:
+    """Render the plain-Chinese '3-Second Boss Dashboard' ntfy brief."""
     reviews = blackboard.get("agent3_critic_reviews") or []
     passed = sum(1 for r in reviews if r.get("passed"))
     rewritten = sum(1 for r in reviews if r.get("rewritten"))
@@ -945,41 +1023,107 @@ def send_swarm_ntfy_brief(blackboard: dict) -> int:
     urls = blackboard.get("agent5_published_pages") or []
     idx = blackboard.get("indexnow_result") or {}
     prop = blackboard.get("agent6_l5_proposal") or {}
+    s2 = blackboard.get("stage2_state_machine") or {}
+    a7 = blackboard.get("agent7_lead_replenisher") or {}
+
+    f_snap = funnel_snap if isinstance(funnel_snap, dict) else fetch_main_funnel_readonly_snapshot()
+    ai_snap = a2a_snap if isinstance(a2a_snap, dict) else fetch_a2a_mcp_radar_snapshot()
+
+    s2_totals = s2.get("totals") or {}
+    s2_delta = s2.get("delta_since_stage2a") or {}
+    paid = int(f_snap.get("paid", s2_totals.get("paid", 0)) or 0)
+    checkouts = int(f_snap.get("checkouts", s2_totals.get("checkouts", 0)) or 0)
+    main_vh = int(f_snap.get("vh", 0) or 0)
+    main_calcs = int(f_snap.get("calcs", s2_totals.get("calcs", 0)) or 0)
+    delta_views = int(s2_delta.get("views", 0) or 0)
+    delta_calcs = int(s2_delta.get("calcs", 0) or 0)
+
+    card_fetches = int(ai_snap.get("agent_card_fetches", 0) or 0)
+    mcp_calls = int(ai_snap.get("mcp_calls", 0) or 0)
+    a2a_msgs = int(ai_snap.get("a2a_msgs", 0) or 0)
+    w_loads = int(ai_snap.get("widget_loads", 0) or 0)
+
+    if paid > 0:
+        boss_verdict = f"🎉 已达成 {paid} 笔真实法币成交！建议立即查看 Creem 订单并考虑放量该国页面。"
+    elif checkouts > 0:
+        boss_verdict = f"🎉 出现 {checkouts} 次真实结账跳转信号，请关注转化临门一脚！"
+    elif s2.get("triggered"):
+        boss_verdict = "⚡ 已触发二期自动进化阈值，系统运行健康，可按下方建议一键提效。"
+    else:
+        boss_verdict = "自然流量与AI发现稳步爬坡中，系统健康，无需人工操作。"
+
+    # Rank top 3 active countries using real human signals (vh*5 + calcs*8 + views)
+    cc_source = f_snap.get("by_country") or s2.get("by_country") or {}
+    ranked = []
+    for code, m in cc_source.items():
+        if not isinstance(m, dict):
+            continue
+        cc_u = str(code).upper()
+        if cc_u not in ("US", "AU", "UK", "GB", "DE", "JP", "CA", "SG"):
+            continue
+        vh_c = int(m.get("vh", 0) or 0)
+        cal_c = int(m.get("calcs", 0) or 0)
+        vw_c = int(m.get("views", 0) or 0)
+        score = vh_c * 5 + cal_c * 8 + vw_c
+        if score > 0:
+            ranked.append((score, cc_u, vh_c, cal_c, vw_c))
+    ranked.sort(reverse=True)
+    if ranked:
+        top_cc_parts = []
+        for _, cc_u, vh_c, cal_c, vw_c in ranked[:3]:
+            if vh_c > 0:
+                top_cc_parts.append(f"{_cn_country(cc_u)}(活人{vh_c}/测算{cal_c})")
+            else:
+                top_cc_parts.append(f"{_cn_country(cc_u)}(阅读{vw_c}/测算{cal_c})")
+        active_cc_str = "、".join(top_cc_parts)
+    else:
+        active_cc_str = "五国（🇦🇺澳洲、🇺🇸美国、🇬🇧英国、🇩🇪德国、🇯🇵日本）平稳收录蓄水中"
+
+    human_prefix = f"主站真活人 {main_vh} 人（免费测算 {main_calcs} 次）| " if f_snap else ""
+    idx_status = f"成功(HTTP {idx.get('http')})" if str(idx.get("http", "")).startswith("2") else f"状态({idx.get('http', '跳过')})"
+
     lines = [
-        f"🐝【贾维斯 6 角色 L5 战略自驱蜂群日报】({blackboard['run_date']})",
-        "• Agent1 侦察兵: 并发扫描 5 国官方源 (US/UK/AU/DE/JP)",
-        "• Agent2 狙击手: 锁定 Top 3 高意图痛点词",
-        f"• Agent3 红队挑刺官: 通过 {passed}/{len(reviews)} 篇 (重写修正 {rewritten} 次，准入门槛 >=85分)",
-        f"• Agent4 合规宪兵: 否决 {vetoed} 篇 | LLM 消耗 {blackboard['llm_calls_used']}/{MAX_LLM_CALLS}",
-        f"• Agent5 GEO 蜂后: 发布 {len(urls)} 篇专题页（含连环套领+72h日历.ics）| IndexNow HTTP {idx.get('http', 'skip')}",
+        f"📌【3秒老板结论】{boss_verdict}",
+        "",
+        f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
+        f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
+        f"🤖 外部AI带货：{card_fetches} 个外部 AI 发现本店 | 已调用查税工具 {mcp_calls} 次 | A2A 对话 {a2a_msgs} 次",
+        f"🌍 最活跃国家：{active_cc_str}",
+        f"📝 本轮自动扩页：已针对热门痛点自动发布 {len(urls)} 篇新指南并秒推搜索引擎收录（{idx_status}）",
+        "——————————",
+        f"🔧【技术明细折叠区】({blackboard.get('run_date', '')})",
+        f"• 质量与合规巡检：审核通过 {passed}/{len(reviews)} 篇（重写修正 {rewritten} 次，合规拦截 {vetoed} 篇，大模型调用 {blackboard.get('llm_calls_used', 0)}/{MAX_LLM_CALLS}）",
     ]
     for u in urls[:3]:
         lines.append(f"  → {u}")
-    if prop:
-        lines.extend([
-            "",
-            f"💡【贾维斯 L5 破局提案 · Agent6 ({prop.get('source', 'l5')})】",
-            f"📌 {prop.get('title', '')}",
-            f"• 痛点洞察：{prop.get('pain_point_insight', '')}",
-            f"• 破局新招：{prop.get('breakthrough_play', '')}",
-            f"• 转化拉升：{prop.get('conversion_lift_logic', '')}",
-        ])
-    s2 = blackboard.get("stage2_state_machine") or {}
+    if prop and prop.get("title"):
+        lines.append(f"• 战略参谋建议：{_plain_chinese_translate(prop.get('title', ''))}")
     if s2.get("ntfy_block"):
-        lines.extend(["", s2["ntfy_block"]])
-    a7 = blackboard.get("agent7_lead_replenisher") or {}
+        lines.append(f"• 阶段演进进度：{_plain_chinese_translate(s2['ntfy_block'])}")
     if a7.get("ntfy_line"):
-        lines.append(a7["ntfy_line"])
-    a2a_line = fetch_a2a_mcp_radar_line()
-    if a2a_line:
-        lines.append(a2a_line)
+        lines.append(f"• 社区便民外联：{_plain_chinese_translate(a7['ntfy_line'])}")
+    ai_cc_items = sorted((ai_snap.get("by_country") or {}).items(), key=lambda kv: -int(kv[1] or 0))[:3]
+    ai_cc_str = "、".join(f"{_cn_country(k)}:{v}" for k, v in ai_cc_items) if ai_cc_items else "待首次外部调用"
+    lines.append(
+        f"• 外部AI与挂件明细：外部AI发现次数 {card_fetches} | 查税工具调用 {mcp_calls} | "
+        f"A2A对话 {a2a_msgs} | 外部网站挂件加载 {w_loads}（热门查询：{ai_cc_str}）"
+    )
+    return "\n".join(lines)
+
+
+def send_swarm_ntfy_brief(blackboard: dict) -> int:
+    topic_url = os.environ.get("NTFY_TOPIC_URL", "").strip().strip('"').strip("'")
+    if not topic_url or not topic_url.startswith("http"):
+        return 0
+    urls = blackboard.get("agent5_published_pages") or []
+    body = render_boss_ntfy_brief(blackboard)
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,
-            "-H", f"Title: Jarvis 7-Agent L5 Swarm ({len(urls)} Guides + Agent7 Ammo)",
+            "-H", f"Title: 贾维斯经营日报 (新增{len(urls)}篇指南)",
             "-H", "Priority: default",
-            "-H", "Tags: bee,bulb,dart",
-            "--data-binary", "\n".join(lines),
+            "-H", "Tags: bar_chart,robot",
+            "--data-binary", body,
             "-w", "\n__CODE__:%{http_code}",
         ],
         capture_output=True, text=True,
