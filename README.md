@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-15`)** · **138 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-16`)** · **140 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -54,7 +54,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | :--- | :--- | :---: | :---: | :---: |
 | 🇺🇸 **United States** (51) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
 | 🇬🇧 **United Kingdom** (15) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
-| 🇸🇬 **Singapore** (8) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
+| 🇸🇬 **Singapore** (10) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
 | 🇨🇦 **Canada** (1) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
 | 🇦🇺 **Australia** (13) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
 
@@ -108,7 +108,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **West Midlands — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-west-midlands-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 | **Yorkshire — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-yorkshire-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 
-## 🇸🇬 Singapore — Active 2026–2027 Deadlines (8 Programs)
+## 🇸🇬 Singapore — Active 2026–2027 Deadlines (10 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
@@ -119,6 +119,8 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Policy Radar: Singapore Enterprise Financing Scheme (2026–2027 Grant & Eligibility): Singapore Enterprise Financing Scheme** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-financing-scheme-2026-2027-?ref=gh_authority) |
 | **Policy Radar: Singapore Enterprise Financing Scheme Foreign Based Financial Institutions Multilateral Development Banks (2026–2027 Grant & Eligibility): Singapore Enterprise Financing Scheme** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-financing-scheme-foreign-ba?ref=gh_authority) |
 | **Policy Radar: Singapore Enterprise Financing Scheme Green (2026–2027 Grant & Eligibility): Singapore Enterprise Financing Scheme** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-financing-scheme-green-2026?ref=gh_authority) |
+| **Policy Radar: Singapore Enterprise Financing Scheme Mergers And Acquisitions (2026–2027 Grant & Eligibility): Singapore Enterprise Financing Scheme** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-financing-scheme-mergers-an?ref=gh_authority) |
+| **Policy Radar: Singapore Enterprise Financing Scheme Project Loan (2026–2027 Grant & Eligibility): Singapore Enterprise Financing Scheme** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-financing-scheme-project-lo?ref=gh_authority) |
 | **Policy Radar: Singapore Financial Support (2026–2027 Grant & Eligibility): Singapore Financial Support 2026** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-financial-support-2026-2027-grant-elig?ref=gh_authority) |
 
 ## 🇨🇦 Canada — Active 2026–2027 Deadlines (1 Programs)
