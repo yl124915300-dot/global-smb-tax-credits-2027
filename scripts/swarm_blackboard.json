@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-17",
-  "run_ts": "2026-12-17T01:23:48Z",
+  "run_ts": "2026-12-17T07:23:46Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -31,7 +31,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
+      "live_signal": "「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供",
       "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
       "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
       "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "Prime Minister unveils ten-year plan to reset Britain and take back control for people and places",
+      "live_signal": "PM announces £60bn fund for biggest council house building revolution in 40 years: 17 December 2026",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -63,20 +63,20 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
-      "seed_query": "IRS Form 8936 clean vehicle credit time of sale report",
+      "slug": "b2c-us-eitc-2026-income-table-calculator",
+      "seed_query": "2026 EITC earned income tax credit table calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 8936 clean vehicle credit time of sale report",
+      "best_query": "2026 EITC earned income tax credit table calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
-        "query": "IRS Form 8936 clean vehicle credit time of sale report",
-        "title": "IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
-        "h1": "🇺🇸 IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
-        "form_code": "IRS Form 8936 & Schedule A (8936)",
-        "cap": "Up to $7,500 New / $4,000 Used EV Credit",
-        "deadline": "Dealer IRS Energy Credits Online report at sale",
+        "slug": "b2c-us-eitc-2026-income-table-calculator",
+        "query": "2026 EITC earned income tax credit table calculator",
+        "title": "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
+        "h1": "🇺🇸 2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
+        "form_code": "IRS Schedule EIC (Form 1040)",
+        "cap": "Up to $7,830+ refundable EITC for working families",
+        "deadline": "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)",
         "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
         "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
         "supporting_docs": [
@@ -88,20 +88,20 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-actc-refundable-1700-worksheet",
-      "seed_query": "Additional Child Tax Credit ACTC refundable limit 2026",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
+      "seed_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Additional Child Tax Credit ACTC refundable limit 2026",
+      "best_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-actc-refundable-1700-worksheet",
-        "query": "Additional Child Tax Credit ACTC refundable limit 2026",
-        "title": "2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
-        "h1": "🇺🇸 2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
-        "form_code": "IRS Schedule 8812 Part II-A",
-        "cap": "Refundable portion above $2,500 earned income",
-        "deadline": "Tax Year 2026 Form 1040 Filing",
+        "slug": "b2c-us-form-2441-childcare-credit-2026",
+        "query": "IRS Form 2441 child care tax credit 2026 calculator",
+        "title": "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "h1": "🇺🇸 2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "form_code": "IRS Form 2441 (Child and Dependent Care Expenses)",
+        "cap": "Up to $3,000 (1 child) / $6,000 (2+) expense base",
+        "deadline": "Dec 31, 2026 Care Expenses Paid",
         "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
         "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
         "supporting_docs": [
@@ -113,51 +113,51 @@
     },
     {
       "cc": "au",
-      "slug": "b2c-au-3day-childcare-subsidy-2026",
-      "seed_query": "3 day childcare subsidy guarantee 2026 calculator",
+      "slug": "b2c-au-medicare-safety-net-family-link",
+      "seed_query": "myGov Medicare Safety Net family registration threshold",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "3 day childcare subsidy guarantee 2026 calculator",
+      "best_query": "myGov Medicare Safety Net family registration threshold",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-au-3day-childcare-subsidy-2026",
-        "query": "3 day childcare subsidy guarantee 2026 calculator",
-        "title": "3-Day Child Care Subsidy Guarantee 2026 Calculator & CCS Activity Hours Guide (AU)",
-        "h1": "🇦🇺 3-Day Child Care Subsidy Guarantee (2026): Calculator & Activity Hours Maximiser",
-        "form_code": "Services Australia CCS Activity Test & myGov Family Income Estimate",
-        "cap": "72–100 subsidised hours/fortnight + up to 90% subsidy (plus Medicare Safety Net family pooling)",
-        "deadline": "2026–2027 Financial Year Assessment & myGov Reconciliation Window",
-        "fatal_trap": "Families routinely lose A$1,200–A$3,800/yr by forgetting that commute transit time, accredited study, and unpaid work in a family business count toward CCS Activity Hours—and by not linking as a Medicare Safety Net Family in myGov.",
-        "sample_wording": "CCS Activity Hours Log: 'Paid work [28h] + commute travel [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Unlocks up to 100 subsidised hours/fortnight.'",
+        "slug": "b2c-au-medicare-safety-net-family-link",
+        "query": "myGov Medicare Safety Net family registration threshold",
+        "title": "AU Medicare Extended Safety Net: How Family Linking Unlocks 80% Out-of-Pocket Rebates",
+        "h1": "🇦🇺 AU Medicare Extended Safety Net: How Family Linking Unlocks 80% Out-of-Pocket Rebates",
+        "form_code": "Services Australia MS016 / myGov Medicare",
+        "cap": "80% out-of-pocket medical rebate once pooled",
+        "deadline": "Calendar Year Jan 1 – Dec 31 Threshold",
+        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
+        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
         "supporting_docs": [
-          "Fortnightly recognised activity hours log (work + travel + study/volunteering)",
-          "Updated 2026–2027 combined family Adjusted Taxable Income (ATI) estimate in myGov",
-          "myGov Medicare Safety Net Family registration check to pool out-of-pocket medical costs"
+          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
+          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
         ]
       }
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-crmr1-mandatory-reconsideration",
-      "seed_query": "DWP CRMR1 mandatory reconsideration 1 month template",
+      "cc": "jp",
+      "slug": "b2c-jp-mirai-eco-jutaku-125man-2026",
+      "seed_query": "みらいエコ住宅2026 補助金 125万円 条件",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "DWP CRMR1 mandatory reconsideration 1 month template",
+      "best_query": "みらいエコ住宅2026 補助金 125万円 条件",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-uk-crmr1-mandatory-reconsideration",
-        "query": "DWP CRMR1 mandatory reconsideration 1 month template",
-        "title": "DWP Form CRMR1 Mandatory Reconsideration: 1-Month Appeal Checklist & Care Diary",
-        "h1": "🇬🇧 DWP Form CRMR1 Mandatory Reconsideration: 1-Month Appeal Checklist & Care Diary",
-        "form_code": "DWP Form CRMR1 (Mandatory Reconsideration)",
-        "cap": "Recover refused £76.70–£114.60/wk Attendance Allowance",
-        "deadline": "Strictly 1 calendar month from DWP letter date",
-        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused because applicants list medical diagnoses instead of concrete day/night care frequency (e.g. 'requires prompting 3x/day for medication and safe bathing').",
-        "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
+        "slug": "b2c-jp-mirai-eco-jutaku-125man-2026",
+        "query": "みらいエコ住宅2026 補助金 125万円 条件",
+        "title": "みらいエコ住宅2026（最大125万円）子育て・若者夫婦世帯の要件＆申請期限",
+        "h1": "🇯🇵 みらいエコ住宅2026（最大125万円）子育て・若者夫婦世帯の要件＆申請期限",
+        "form_code": "みらいエコ住宅2026 交付申請書",
+        "cap": "新築最大125万円・リフォーム上限あり",
+        "deadline": "2026年12月31日予算上限到達まで",
+        "fatal_trap": "ワンストップ特例申請書（1月10日必着）のマイナンバー確認書類漏れや、6自治体以上への寄付・医療費控除併用時の確定申告切替忘れにより、控除が全額無効になる失敗が多発しています。",
+        "sample_wording": "1/10必着 提出前チェックメモ：「寄付先自治体数：[5自治体以内] ｜ 添付：マイナンバーカード両面コピー ＋ 寄附金受領証明書控え ｜ 医療費控除併用時：確定申告書へ全件転記」",
         "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & savings summary for Form PC1",
-          "Written 3-month backdating request note attached to your Pension Credit submission"
+          "寄附金税額控除に係る申告特例申請書（各自治体ごとに1月10日必着）",
+          "マイナンバーカード両面写し（または通知カード＋運転免許証写し）",
+          "住宅取得資金贈与の非課税適用時は登記事項証明書・請負契約書写し"
         ]
       }
     }
@@ -165,7 +165,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+      "slug": "b2c-us-eitc-2026-income-table-calculator",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -175,7 +175,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -185,7 +185,7 @@
     },
     {
       "cc": "AU",
-      "slug": "b2c-au-3day-childcare-subsidy-2026",
+      "slug": "b2c-au-medicare-safety-net-family-link",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -194,8 +194,8 @@
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-crmr1-mandatory-reconsideration",
+      "cc": "JP",
+      "slug": "b2c-jp-mirai-eco-jutaku-125man-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,31 +206,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+      "slug": "b2c-us-eitc-2026-income-table-calculator",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-3day-childcare-subsidy-2026",
+      "slug": "b2c-au-medicare-safety-net-family-link",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-uk-crmr1-mandatory-reconsideration",
+      "slug": "b2c-jp-mirai-eco-jutaku-125man-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ev-used-4000-point-of-sale-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-actc-refundable-1700-worksheet.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-3day-childcare-subsidy-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-crmr1-mandatory-reconsideration.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-eitc-2026-income-table-calculator.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-childcare-credit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-mirai-eco-jutaku-125man-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,7 +239,7 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 227,
+    "views": 231,
     "vh": 31,
     "calcs": 10,
     "checkouts": 0,
@@ -253,7 +253,7 @@
         "paid": 0
       },
       "US": {
-        "views": 87,
+        "views": 89,
         "vh": 10,
         "calcs": 1,
         "checkouts": 0,
@@ -267,7 +267,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 29,
+        "views": 31,
         "vh": 0,
         "calcs": 3,
         "checkouts": 0,
@@ -283,8 +283,8 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 137,
-    "mcp_calls": 8,
+    "agent_card_fetches": 186,
+    "mcp_calls": 9,
     "a2a_msgs": 1,
     "widget_loads": 1,
     "by_country": {
@@ -315,14 +315,14 @@
         "au": 27.0
       }
     },
-    "updated_at": "2026-12-17T01:23:49Z",
+    "updated_at": "2026-12-17T07:23:47Z",
     "kv_persisted": true
   },
   "winner_takes_all": {
     "formula": "vh*2 + calcs*3 + mcp_queries*2",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "jp": 11.4,
+      "jp": 11.6,
       "us": 30.4,
       "uk": 16.9,
       "au": 29.2
@@ -333,7 +333,7 @@
     ],
     "winner": "us",
     "runner_up": "au",
-    "explore": "uk"
+    "explore": "jp"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -397,14 +397,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 227,
+      "views": 231,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 67,
+      "views": 71,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -419,14 +419,14 @@
         "paid": 0
       },
       "JP": {
-        "views": 6,
+        "views": 8,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 31,
+        "views": 33,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -456,14 +456,14 @@
         "paid": 0
       },
       "JP": {
-        "views": 29,
+        "views": 31,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 87,
+        "views": 89,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -488,51 +488,38 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+67 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+67 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+4V/+0C/+0A) · JP(+6V/+1C/+0A) · US(+31V/+0C/+0A) · UK(+18V/+0C/+0A) · AU(+8V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+71 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+71 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+4V/+0C/+0A) · JP(+8V/+1C/+0A) · US(+33V/+0C/+0A) · UK(+18V/+0C/+0A) · AU(+8V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 56,
-    "added_today": 2,
+    "queue_before": 58,
+    "added_today": 1,
     "by_country": {
-      "US": 2,
+      "US": 1,
       "UK": 0,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 58,
+    "queue_after": 59,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 58 个社区/图书馆节点 (今日新筛 +2: US+2 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 59 个社区/图书馆节点 (今日新筛 +1: US+1 · 日限≤10封)",
     "sample_added": [
       {
         "country": "US",
-        "org_name": "Laguna Art Museum",
-        "domain": "lagunaartmuseum.org",
-        "email": "info@lagunaartmuseum.org",
-        "category": "community_family_center",
+        "org_name": "Kent Free Library",
+        "domain": "kentfreelibrary.org",
+        "email": "hello@kentfreelibrary.org",
+        "category": "public_library",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-17T01:24:28Z"
-      },
-      {
-        "country": "US",
-        "org_name": "YIVO Institute for Jewish Research",
-        "domain": "yivo.org",
-        "email": "info@yivo.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-17T01:24:31Z"
+        "captured_at": "2026-12-17T07:24:05Z"
       }
     ]
   },
