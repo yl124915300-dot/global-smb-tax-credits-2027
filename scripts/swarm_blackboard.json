@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-16",
-  "run_ts": "2026-12-16T19:23:47Z",
+  "run_date": "2026-12-17",
+  "run_ts": "2026-12-17T01:23:48Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -31,7 +31,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "JP PINTの「民間事業者の取組（企業間取引編）―令和8年度」を更新しました",
+      "live_signal": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
       "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
       "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
       "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "Transforming Whitehaven's former bus station into a thriving business hub",
+      "live_signal": "Prime Minister unveils ten-year plan to reset Britain and take back control for people and places",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -63,20 +63,20 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-form-2441-childcare-credit-2026",
-      "seed_query": "IRS Form 2441 child care tax credit 2026 calculator",
+      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+      "seed_query": "IRS Form 8936 clean vehicle credit time of sale report",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 2441 child care tax credit 2026 calculator",
+      "best_query": "IRS Form 8936 clean vehicle credit time of sale report",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-form-2441-childcare-credit-2026",
-        "query": "IRS Form 2441 child care tax credit 2026 calculator",
-        "title": "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
-        "h1": "🇺🇸 2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
-        "form_code": "IRS Form 2441 (Child and Dependent Care Expenses)",
-        "cap": "Up to $3,000 (1 child) / $6,000 (2+) expense base",
-        "deadline": "Dec 31, 2026 Care Expenses Paid",
+        "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+        "query": "IRS Form 8936 clean vehicle credit time of sale report",
+        "title": "IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
+        "h1": "🇺🇸 IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
+        "form_code": "IRS Form 8936 & Schedule A (8936)",
+        "cap": "Up to $7,500 New / $4,000 Used EV Credit",
+        "deadline": "Dealer IRS Energy Credits Online report at sale",
         "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
         "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
         "supporting_docs": [
@@ -88,20 +88,20 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-aotc-education-credit-2500-2026",
-      "seed_query": "American Opportunity Tax Credit 2500 Form 8863 2026",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "seed_query": "Additional Child Tax Credit ACTC refundable limit 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "American Opportunity Tax Credit 2500 Form 8863 2026",
+      "best_query": "Additional Child Tax Credit ACTC refundable limit 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-aotc-education-credit-2500-2026",
-        "query": "American Opportunity Tax Credit 2500 Form 8863 2026",
-        "title": "2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist",
-        "h1": "🇺🇸 2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist",
-        "form_code": "IRS Form 8863 & Form 1098-T",
-        "cap": "Up to $2,500/student ($1,000 refundable)",
-        "deadline": "Tuition paid by Dec 31, 2026",
+        "slug": "b2c-us-actc-refundable-1700-worksheet",
+        "query": "Additional Child Tax Credit ACTC refundable limit 2026",
+        "title": "2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
+        "h1": "🇺🇸 2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
+        "form_code": "IRS Schedule 8812 Part II-A",
+        "cap": "Refundable portion above $2,500 earned income",
+        "deadline": "Tax Year 2026 Form 1040 Filing",
         "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
         "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
         "supporting_docs": [
@@ -113,51 +113,51 @@
     },
     {
       "cc": "au",
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
-      "seed_query": "myGov unclaimed Medicare rebates held bank details fix",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
+      "seed_query": "3 day childcare subsidy guarantee 2026 calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "myGov unclaimed Medicare rebates held bank details fix",
+      "best_query": "3 day childcare subsidy guarantee 2026 calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-au-unclaimed-medicare-bank-details",
-        "query": "myGov unclaimed Medicare rebates held bank details fix",
-        "title": "Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
-        "h1": "🇦🇺 Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
-        "form_code": "myGov Medicare Express Plus Bank Details",
-        "cap": "Release A$150–A$1,200+ in held Medicare benefits",
-        "deadline": "Check immediately inside myGov",
-        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
-        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
+        "slug": "b2c-au-3day-childcare-subsidy-2026",
+        "query": "3 day childcare subsidy guarantee 2026 calculator",
+        "title": "3-Day Child Care Subsidy Guarantee 2026 Calculator & CCS Activity Hours Guide (AU)",
+        "h1": "🇦🇺 3-Day Child Care Subsidy Guarantee (2026): Calculator & Activity Hours Maximiser",
+        "form_code": "Services Australia CCS Activity Test & myGov Family Income Estimate",
+        "cap": "72–100 subsidised hours/fortnight + up to 90% subsidy (plus Medicare Safety Net family pooling)",
+        "deadline": "2026–2027 Financial Year Assessment & myGov Reconciliation Window",
+        "fatal_trap": "Families routinely lose A$1,200–A$3,800/yr by forgetting that commute transit time, accredited study, and unpaid work in a family business count toward CCS Activity Hours—and by not linking as a Medicare Safety Net Family in myGov.",
+        "sample_wording": "CCS Activity Hours Log: 'Paid work [28h] + commute travel [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Unlocks up to 100 subsidised hours/fortnight.'",
         "supporting_docs": [
-          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
-          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
+          "Fortnightly recognised activity hours log (work + travel + study/volunteering)",
+          "Updated 2026–2027 combined family Adjusted Taxable Income (ATI) estimate in myGov",
+          "myGov Medicare Safety Net Family registration check to pool out-of-pocket medical costs"
         ]
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-tokyo-zero-emi-battery-2026",
-      "seed_query": "東京ゼロエミ住宅 蓄電池 補助金 2026 申請",
+      "cc": "uk",
+      "slug": "b2c-uk-crmr1-mandatory-reconsideration",
+      "seed_query": "DWP CRMR1 mandatory reconsideration 1 month template",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "東京ゼロエミ住宅 蓄電池 補助金 2026 申請",
+      "best_query": "DWP CRMR1 mandatory reconsideration 1 month template",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-jp-tokyo-zero-emi-battery-2026",
-        "query": "東京ゼロエミ住宅 蓄電池 補助金 2026 申請",
-        "title": "東京ゼロエミ住宅・太陽光・蓄電池補助金（最大240万円）2026年併用チェック",
-        "h1": "🇯🇵 東京ゼロエミ住宅・太陽光・蓄電池補助金（最大240万円）2026年併用チェック",
-        "form_code": "クール・ネット東京 事前設計確認申請書",
-        "cap": "最大240万円＋蓄電池・太陽光上乗せ",
-        "deadline": "着工前申請必須（2026年度予算枠）",
-        "fatal_trap": "ワンストップ特例申請書（1月10日必着）のマイナンバー確認書類漏れや、6自治体以上への寄付・医療費控除併用時の確定申告切替忘れにより、控除が全額無効になる失敗が多発しています。",
-        "sample_wording": "1/10必着 提出前チェックメモ：「寄付先自治体数：[5自治体以内] ｜ 添付：マイナンバーカード両面コピー ＋ 寄附金受領証明書控え ｜ 医療費控除併用時：確定申告書へ全件転記」",
+        "slug": "b2c-uk-crmr1-mandatory-reconsideration",
+        "query": "DWP CRMR1 mandatory reconsideration 1 month template",
+        "title": "DWP Form CRMR1 Mandatory Reconsideration: 1-Month Appeal Checklist & Care Diary",
+        "h1": "🇬🇧 DWP Form CRMR1 Mandatory Reconsideration: 1-Month Appeal Checklist & Care Diary",
+        "form_code": "DWP Form CRMR1 (Mandatory Reconsideration)",
+        "cap": "Recover refused £76.70–£114.60/wk Attendance Allowance",
+        "deadline": "Strictly 1 calendar month from DWP letter date",
+        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused because applicants list medical diagnoses instead of concrete day/night care frequency (e.g. 'requires prompting 3x/day for medication and safe bathing').",
+        "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
         "supporting_docs": [
-          "寄附金税額控除に係る申告特例申請書（各自治体ごとに1月10日必着）",
-          "マイナンバーカード両面写し（または通知カード＋運転免許証写し）",
-          "住宅取得資金贈与の非課税適用時は登記事項証明書・請負契約書写し"
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & savings summary for Form PC1",
+          "Written 3-month backdating request note attached to your Pension Credit submission"
         ]
       }
     }
@@ -165,7 +165,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-form-2441-childcare-credit-2026",
+      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -175,7 +175,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-aotc-education-credit-2500-2026",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -185,7 +185,7 @@
     },
     {
       "cc": "AU",
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -194,8 +194,8 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-tokyo-zero-emi-battery-2026",
+      "cc": "UK",
+      "slug": "b2c-uk-crmr1-mandatory-reconsideration",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,31 +206,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-2441-childcare-credit-2026",
+      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-aotc-education-credit-2500-2026",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-jp-tokyo-zero-emi-battery-2026",
+      "slug": "b2c-uk-crmr1-mandatory-reconsideration",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-childcare-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-aotc-education-credit-2500-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-unclaimed-medicare-bank-details.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-tokyo-zero-emi-battery-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ev-used-4000-point-of-sale-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-actc-refundable-1700-worksheet.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-3day-childcare-subsidy-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-crmr1-mandatory-reconsideration.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -283,8 +283,8 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 127,
-    "mcp_calls": 7,
+    "agent_card_fetches": 137,
+    "mcp_calls": 8,
     "a2a_msgs": 1,
     "widget_loads": 1,
     "by_country": {
@@ -315,7 +315,7 @@
         "au": 27.0
       }
     },
-    "updated_at": "2026-12-16T19:23:48Z",
+    "updated_at": "2026-12-17T01:23:49Z",
     "kv_persisted": true
   },
   "winner_takes_all": {
@@ -333,17 +333,17 @@
     ],
     "winner": "us",
     "runner_up": "au",
-    "explore": "jp"
+    "explore": "uk"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
-    "pain_point_insight": "距 12/31 仅 15 天（日本 1/10 特例 25 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
+    "pain_point_insight": "距 12/31 仅 14 天（日本 1/10 特例 24 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
     "breakthrough_play": "基于 state/evolution_memory.json 持久化记忆，自动扫描缺少 BreadcrumbList/FAQPage Schema 或 2027 年 1 月报税季新 PDF 的缺口并自动开 PR。",
     "conversion_lift_logic": "告别硬编码复读，直接把每个新发现的 B2C 市民流量缺口转化为可一键合并的真实代码升级。",
     "countdowns": {
-      "dec25": 9,
-      "dec31": 15,
-      "jan10": 25
+      "dec25": 8,
+      "dec31": 14,
+      "jan10": 24
     },
     "source": "memory_backed_agent8_handoff"
   },
@@ -496,56 +496,43 @@
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 54,
-    "added_today": 3,
+    "queue_before": 56,
+    "added_today": 2,
     "by_country": {
-      "US": 3,
+      "US": 2,
       "UK": 0,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 57,
+    "queue_after": 58,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 57 个社区/图书馆节点 (今日新筛 +3: US+3 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 58 个社区/图书馆节点 (今日新筛 +2: US+2 · 日限≤10封)",
     "sample_added": [
       {
         "country": "US",
-        "org_name": "OWASP",
-        "domain": "owasp.org",
-        "email": "support@owasp.org",
+        "org_name": "Laguna Art Museum",
+        "domain": "lagunaartmuseum.org",
+        "email": "info@lagunaartmuseum.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-16T19:24:19Z"
+        "captured_at": "2026-12-17T01:24:28Z"
       },
       {
         "country": "US",
-        "org_name": "Les Ballets Trockadero de Monte Carlo",
-        "domain": "trockadero.org",
-        "email": "info@trockadero.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": true,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-16T19:24:23Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Akron Art Museum",
-        "domain": "akronartmuseum.org",
-        "email": "mail@akronartmuseum.org",
+        "org_name": "YIVO Institute for Jewish Research",
+        "domain": "yivo.org",
+        "email": "info@yivo.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-16T19:24:24Z"
+        "captured_at": "2026-12-17T01:24:31Z"
       }
     ]
   },
