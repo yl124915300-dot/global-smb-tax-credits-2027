@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-17",
-  "run_ts": "2026-12-17T13:23:53Z",
+  "run_ts": "2026-12-17T19:23:49Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / GOV.UK",
       "feed_http": 200,
-      "live_signal": "LAA mileage rates increase from today",
+      "live_signal": "2027 rate published as government saves from off-patent medicines",
       "form_code": "DWP Form AA1A & Form PC1",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
       "deadline": "3-Month Rolling Backdating Window (2026–2027)",
@@ -61,31 +61,6 @@
     }
   ],
   "agent2_snipers": [
-    {
-      "cc": "us",
-      "slug": "b2c-us-form-2441-childcare-credit-2026",
-      "seed_query": "IRS Form 2441 child care tax credit 2026 calculator",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "IRS Form 2441 child care tax credit 2026 calculator",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-form-2441-childcare-credit-2026",
-        "query": "IRS Form 2441 child care tax credit 2026 calculator",
-        "title": "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
-        "h1": "🇺🇸 2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
-        "form_code": "IRS Form 2441 (Child and Dependent Care Expenses)",
-        "cap": "Up to $3,000 (1 child) / $6,000 (2+) expense base",
-        "deadline": "Dec 31, 2026 Care Expenses Paid",
-        "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
-        "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
-        "supporting_docs": [
-          "Itemized contractor invoice showing 'Placed in Service' completion date on or before Dec 31, 2026",
-          "4-character IRS Qualified Manufacturer (QM) PIN for Heat Pump / Solar / Battery equipment",
-          "2026 MAGI worksheet confirming Schedule 8812 ($200k single / $400k MFJ) phase-out eligibility"
-        ]
-      }
-    },
     {
       "cc": "us",
       "slug": "b2c-us-aotc-education-credit-2500-2026",
@@ -112,21 +87,71 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "seed_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "cc": "us",
+      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+      "seed_query": "IRS Form 8936 clean vehicle credit time of sale report",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "best_query": "IRS Form 8936 clean vehicle credit time of sale report",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-        "query": "Family Tax Benefit Part A B supplement 2026 income limit",
-        "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "h1": "🇦🇺 AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "form_code": "Services Australia myGov Centrelink FTB",
-        "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
-        "deadline": "Lodge tax return within 12 months of FY end",
+        "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+        "query": "IRS Form 8936 clean vehicle credit time of sale report",
+        "title": "IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
+        "h1": "🇺🇸 IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
+        "form_code": "IRS Form 8936 & Schedule A (8936)",
+        "cap": "Up to $7,500 New / $4,000 Used EV Credit",
+        "deadline": "Dealer IRS Energy Credits Online report at sale",
+        "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
+        "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
+        "supporting_docs": [
+          "Itemized contractor invoice showing 'Placed in Service' completion date on or before Dec 31, 2026",
+          "4-character IRS Qualified Manufacturer (QM) PIN for Heat Pump / Solar / Battery equipment",
+          "2026 MAGI worksheet confirming Schedule 8812 ($200k single / $400k MFJ) phase-out eligibility"
+        ]
+      }
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "seed_query": "Additional Child Tax Credit ACTC refundable limit 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Additional Child Tax Credit ACTC refundable limit 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-us-actc-refundable-1700-worksheet",
+        "query": "Additional Child Tax Credit ACTC refundable limit 2026",
+        "title": "2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
+        "h1": "🇺🇸 2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
+        "form_code": "IRS Schedule 8812 Part II-A",
+        "cap": "Refundable portion above $2,500 earned income",
+        "deadline": "Tax Year 2026 Form 1040 Filing",
+        "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
+        "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
+        "supporting_docs": [
+          "Itemized contractor invoice showing 'Placed in Service' completion date on or before Dec 31, 2026",
+          "4-character IRS Qualified Manufacturer (QM) PIN for Heat Pump / Solar / Battery equipment",
+          "2026 MAGI worksheet confirming Schedule 8812 ($200k single / $400k MFJ) phase-out eligibility"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
+      "seed_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-au-energy-bill-relief-rebate-states",
+        "query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+        "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "h1": "🇦🇺 2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "form_code": "State Energy Concession & myGov Rebate Check",
+        "cap": "A$300–A$1,000+ combined electricity & state relief",
+        "deadline": "2026–2027 State Billing Cycle",
         "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
         "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
         "supporting_docs": [
@@ -135,44 +160,9 @@
           "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
         ]
       }
-    },
-    {
-      "cc": "uk",
-      "slug": "b2c-uk-winter-fuel-300-pension-credit",
-      "seed_query": "Winter Fuel Payment 300 qualify via Pension Credit 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "Winter Fuel Payment 300 qualify via Pension Credit 2026",
-      "intent_score": 88,
-      "b2c_spec": {
-        "slug": "b2c-uk-winter-fuel-300-pension-credit",
-        "query": "Winter Fuel Payment 300 qualify via Pension Credit 2026",
-        "title": "How £1/Week Pension Credit Unlocks £300 Winter Fuel Payment & £150 Warm Home Discount",
-        "h1": "🇬🇧 How £1/Week Pension Credit Unlocks £300 Winter Fuel Payment & £150 Warm Home Discount",
-        "form_code": "DWP Form PC1 (Passported Benefits Trigger)",
-        "cap": "£300 Winter Fuel + £150 Warm Home + Council Tax",
-        "deadline": "3-Month Backdating Window",
-        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused because applicants list medical diagnoses instead of concrete day/night care frequency (e.g. 'requires prompting 3x/day for medication and safe bathing').",
-        "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
-        "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & savings summary for Form PC1",
-          "Written 3-month backdating request note attached to your Pension Credit submission"
-        ]
-      }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "US",
-      "slug": "b2c-us-form-2441-childcare-credit-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "US",
       "slug": "b2c-us-aotc-education-credit-2500-2026",
@@ -184,8 +174,8 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "cc": "US",
+      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -194,8 +184,18 @@
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-winter-fuel-300-pension-credit",
+      "cc": "US",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "AU",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,31 +206,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-2441-childcare-credit-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
       "slug": "b2c-us-aotc-education-credit-2500-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-uk-winter-fuel-300-pension-credit",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-childcare-credit-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-aotc-education-credit-2500-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-winter-fuel-300-pension-credit.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ev-used-4000-point-of-sale-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-actc-refundable-1700-worksheet.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,43 +239,43 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 232,
-    "vh": 31,
+    "views": 243,
+    "vh": 38,
     "calcs": 10,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
       "UK": {
-        "views": 58,
+        "views": 59,
         "vh": 5,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 89,
-        "vh": 10,
+        "views": 92,
+        "vh": 15,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 24,
+        "views": 28,
         "vh": 9,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 32,
+        "views": 34,
         "vh": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "DE": {
-        "views": 29,
-        "vh": 7,
+        "views": 30,
+        "vh": 9,
         "calcs": 2,
         "checkouts": 0,
         "paid": 0
@@ -283,13 +283,14 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 256,
-    "mcp_calls": 11,
-    "a2a_msgs": 1,
+    "agent_card_fetches": 300,
+    "mcp_calls": 12,
+    "a2a_msgs": 2,
     "widget_loads": 1,
     "by_country": {
       "GITH": 2,
-      "US": 1
+      "US": 1,
+      "DE": 1
     },
     "ready": true
   },
@@ -297,35 +298,35 @@
     "regime": "TRAFFIC_SURGE",
     "regime_cn": "🚀 热点饱和追投档",
     "card_mode": "standard_high_trust",
-    "target_country": "au",
-    "slot_allocation": "70/30",
-    "saturated": false,
-    "top_share": 0.365,
+    "target_country": "us",
+    "slot_allocation": "3/4 (75%+ 饱和追投)",
+    "saturated": true,
+    "top_share": 0.417,
     "price_test_recommended": false,
-    "boss_explain": "处于自然流量爬坡期（测算 10 次），已自动按 70/30 热度配额优先猛攻前 2 热门国并保持标准高信任促付卡",
+    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇺🇸美国热度占比达 42%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 31,
+      "vh": 38,
       "heat": {
         "jp": 9.0,
-        "us": 25.0,
+        "us": 35.0,
         "uk": 13.0,
         "au": 27.0
       }
     },
-    "updated_at": "2026-12-17T13:23:53Z",
+    "updated_at": "2026-12-17T19:23:49Z",
     "kv_persisted": true
   },
   "winner_takes_all": {
     "formula": "vh*2 + calcs*3 + mcp_queries*2",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "jp": 11.6,
-      "us": 30.4,
+      "jp": 11.7,
+      "us": 40.6,
       "uk": 16.9,
-      "au": 29.2
+      "au": 29.4
     },
     "top2": [
       "us",
@@ -333,7 +334,7 @@
     ],
     "winner": "us",
     "runner_up": "au",
-    "explore": "uk"
+    "explore": "jp"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -397,14 +398,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 232,
+      "views": 243,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 72,
+      "views": 83,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -412,35 +413,35 @@
     },
     "delta_by_country": {
       "DE": {
-        "views": 4,
+        "views": 5,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 9,
+        "views": 11,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 33,
+        "views": 36,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 18,
+        "views": 19,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 8,
+        "views": 12,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -449,35 +450,35 @@
     },
     "by_country": {
       "DE": {
-        "views": 29,
+        "views": 30,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 32,
+        "views": 34,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 89,
+        "views": 92,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 58,
+        "views": 59,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 24,
+        "views": 28,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -488,8 +489,8 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+72 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+72 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+4V/+0C/+0A) · JP(+9V/+1C/+0A) · US(+33V/+0C/+0A) · UK(+18V/+0C/+0A) · AU(+8V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+83 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+83 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+5V/+0C/+0A) · JP(+11V/+1C/+0A) · US(+36V/+0C/+0A) · UK(+19V/+0C/+0A) · AU(+12V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
@@ -497,133 +498,94 @@
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
     "queue_before": 59,
-    "added_today": 9,
+    "added_today": 6,
     "by_country": {
-      "US": 9,
+      "US": 6,
       "UK": 0,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 68,
+    "queue_after": 65,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 68 个社区/图书馆节点 (今日新筛 +9: US+9 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 65 个社区/图书馆节点 (今日新筛 +6: US+6 · 日限≤10封)",
     "sample_added": [
       {
         "country": "US",
-        "org_name": "First Book",
-        "domain": "firstbook.org",
-        "email": "help@firstbook.org",
+        "org_name": "Shining Hope for Communities",
+        "domain": "shofco.org",
+        "email": "info@shofco.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:18Z"
+        "captured_at": "2026-12-17T19:24:13Z"
       },
       {
         "country": "US",
-        "org_name": "National Endowment for Democracy",
-        "domain": "ned.org",
-        "email": "info@ned.org",
+        "org_name": "Committee to Protect Journalists",
+        "domain": "cpj.org",
+        "email": "info@cpj.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:19Z"
+        "captured_at": "2026-12-17T19:24:14Z"
       },
       {
         "country": "US",
-        "org_name": "International Justice Mission",
-        "domain": "ijm.org",
-        "email": "contact@ijm.org",
+        "org_name": "New York Academy of Sciences",
+        "domain": "nyas.org",
+        "email": "info@nyas.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:19Z"
+        "captured_at": "2026-12-17T19:24:14Z"
       },
       {
         "country": "US",
-        "org_name": "Travelers' Century Club",
-        "domain": "travelerscenturyclub.org",
-        "email": "info@travelerscenturyclub.org",
+        "org_name": "Conservation International",
+        "domain": "conservation.org",
+        "email": "community@conservation.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:22Z"
+        "captured_at": "2026-12-17T19:24:16Z"
       },
       {
         "country": "US",
-        "org_name": "Food First",
-        "domain": "foodfirst.org",
-        "email": "info@foodfirst.org",
+        "org_name": "Surfrider Foundation",
+        "domain": "surfrider.org",
+        "email": "info@surfrider.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:22Z"
+        "captured_at": "2026-12-17T19:24:16Z"
       },
       {
         "country": "US",
-        "org_name": "Q1459878",
-        "domain": "ncartmuseum.org",
-        "email": "help@ncartmuseum.org",
+        "org_name": "Country Music Foundation",
+        "domain": "countrymusichalloffame.org",
+        "email": "info@countrymusichalloffame.org",
         "category": "community_family_center",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:24Z"
-      },
-      {
-        "country": "US",
-        "org_name": "GMHC",
-        "domain": "gmhc.org",
-        "email": "info@gmhc.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:25Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Georgia O'Keeffe Museum",
-        "domain": "okeeffemuseum.org",
-        "email": "library@okeeffemuseum.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:25Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Modern Language Association",
-        "domain": "mla.org",
-        "email": "help@mla.org",
-        "category": "community_family_center",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-17T13:24:27Z"
+        "captured_at": "2026-12-17T19:24:21Z"
       }
     ]
   },
