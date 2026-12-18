@@ -44,7 +44,7 @@
     },
     "DE": {
       "flag": "🇩🇪",
-      "http": 0,
+      "http": 200,
       "closure_signal": "",
       "active_programs": 2,
       "sunset_blocked": 0,

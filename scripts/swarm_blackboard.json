@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-18",
-  "run_ts": "2026-12-18T01:24:08Z",
+  "run_ts": "2026-12-18T07:23:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -10,154 +10,154 @@
       "agency": "Services Australia / ATO",
       "feed_http": 200,
       "live_signal": "Interview with Sarah Harris, Waleed Aly and Sam Taunton, The Project, Channel 10",
-      "form_code": "Services Australia CCS Activity Test & myGov Medicare Express",
-      "cap": "3-Day Child Care Guarantee + State Energy Relief + Unclaimed Medicare Safety Net",
-      "deadline": "2026–2027 Financial Year Assessment Window",
-      "seed_query": "child care subsidy activity hours calculator"
+      "form_code": "myGov Medicare Safety Net ($861.20 / $2,699.10) · Services Australia CCS Activity Test",
+      "cap": "Medicare Safety Net ($861.20 Concessional / $2,699.10 General → rises $894.70/$2,804.30 Jan 1, 2027) + 3-Day CCS + State Rebates",
+      "deadline": "December 31, 2026 Medicare Safety Net Reset (Manual Family Registration Required)",
+      "seed_query": "medicare safety net 2026 threshold family registration ccs"
     },
     {
       "cc": "de",
       "country": "Germany",
-      "agency": "KfW / BAFA",
+      "agency": "KfW / BAFA / BMF",
       "feed_http": 503,
-      "live_signal": "KfW 458 (BzA-ID) & E-Auto-Prämie 2026 (31.12.2026 (Rückwirkend ab 01.01.2026))",
-      "form_code": "KfW 458 (BzA-ID) & E-Auto-Prämie 2026",
-      "cap": "KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € – 6.000 €",
-      "deadline": "31.12.2026 (Rückwirkend ab 01.01.2026)",
-      "seed_query": "kfw 458 bza id antrag checkliste"
+      "live_signal": "KfW 458 (BzA-ID · ab 21.07.2026 bis 80 % / 22.400 €) · BAFA (TPB-ID) · §35a/§35c EStG · KiZ/Wohngeld (31.12.2026 (Neuregelung seit 21.07.2026))",
+      "form_code": "KfW 458 (BzA-ID · ab 21.07.2026 bis 80 % / 22.400 €) · BAFA (TPB-ID) · §35a/§35c EStG · KiZ/Wohngeld",
+      "cap": "KfW 458 bis 80 % auf max. 28.000 € (= max. 22.400 € seit 21.07.2026) + BAFA (TPB-ID) + §35a/§35c EStG + KiZ/Wohngeld",
+      "deadline": "31.12.2026 (Neuregelung seit 21.07.2026)",
+      "seed_query": "kfw 458 80 prozent 22400 bafa tpb id checkliste 2026"
     },
     {
       "cc": "jp",
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供",
-      "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
-      "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
-      "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
-      "seed_query": "ふるさと納税 ワンストップ特例 不備 チェックリスト"
+      "live_signal": "アナログ規制見直しを進めるダイアローグ「RegTech ミート」11月の開催実績に資料を掲載しました",
+      "form_code": "みらいエコ住宅2026（GX125万円・予算81%）· 東京ゼロエミ（2027/3/31締切）· ワンストップ特例（1/10必着）",
+      "cap": "制度別上限目安：みらいエコ住宅GX125万円（東京ゼロエミ満額併用不可・注文ZEH 9/30終了済）・東京ゼロエミ最大240万円・贈与非課税1,000万円(12/31)",
+      "deadline": "2026年12月31日（ワンストップ特例は2027年1月10日必着・東京ゼロエミは2027年3月31日）",
+      "seed_query": "みらいエコ住宅2026 GX 東京ゼロエミ 併用不可 ふるさと納税 1月10日"
     },
     {
       "cc": "uk",
       "country": "United Kingdom",
-      "agency": "DWP / GOV.UK",
+      "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
       "live_signal": "Jade's Law introduced to protect children from killer parents' control",
-      "form_code": "DWP Form AA1A & Form PC1",
-      "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
-      "deadline": "3-Month Rolling Backdating Window (2026–2027)",
-      "seed_query": "attendance allowance form aa1a rejection"
+      "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
+      "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
+      "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
+      "seed_query": "attendance allowance form aa1a boiler upgrade scheme 9000"
     },
     {
       "cc": "us",
       "country": "United States",
       "agency": "IRS / US Treasury",
       "feed_http": 200,
-      "live_signal": "Base Erosion and Anti-Abuse Tax Rules for Qualified Derivative Payments on Securities Lending Transactions",
-      "form_code": "IRS Form 5695 & Schedule 8812",
-      "cap": "$2,200/child CTC + up to $2,000 Heat Pump / 30% Solar Credit",
+      "live_signal": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Por",
+      "form_code": "IRS Schedule 8812 (CTC) · Schedule EIC / Form 8862 (EITC) · Form 8880 · Form 2441 · Form 8889 (HSA)",
+      "cap": "$2,200/child CTC + up to $7,830+ EITC + $2,000 Saver's Credit + HSA (Form 8889)",
       "deadline": "December 31, 2026",
-      "seed_query": "irs form 5695 heat pump checklist"
+      "seed_query": "2026 child tax credit schedule 8812 eitc hsa checklist"
     }
   ],
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
-      "seed_query": "IRS Form 8936 clean vehicle credit time of sale report",
+      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
+      "seed_query": "IRS Form 8962 premium tax credit reconciliation 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 8936 clean vehicle credit time of sale report",
+      "best_query": "IRS Form 8962 premium tax credit reconciliation 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
-        "query": "IRS Form 8936 clean vehicle credit time of sale report",
-        "title": "IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
-        "h1": "🇺🇸 IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist",
-        "form_code": "IRS Form 8936 & Schedule A (8936)",
-        "cap": "Up to $7,500 New / $4,000 Used EV Credit",
-        "deadline": "Dealer IRS Energy Credits Online report at sale",
-        "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
-        "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
-        "supporting_docs": [
-          "Itemized contractor invoice showing 'Placed in Service' completion date on or before Dec 31, 2026",
-          "4-character IRS Qualified Manufacturer (QM) PIN for Heat Pump / Solar / Battery equipment",
-          "2026 MAGI worksheet confirming Schedule 8812 ($200k single / $400k MFJ) phase-out eligibility"
-        ]
-      }
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-actc-refundable-1700-worksheet",
-      "seed_query": "Additional Child Tax Credit ACTC refundable limit 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "Additional Child Tax Credit ACTC refundable limit 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-actc-refundable-1700-worksheet",
-        "query": "Additional Child Tax Credit ACTC refundable limit 2026",
-        "title": "2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
-        "h1": "🇺🇸 2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
-        "form_code": "IRS Schedule 8812 Part II-A",
-        "cap": "Refundable portion above $2,500 earned income",
+        "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
+        "query": "IRS Form 8962 premium tax credit reconciliation 2026",
+        "title": "2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch",
+        "h1": "🇺🇸 2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch",
+        "form_code": "IRS Form 8962 & Form 1095-A",
+        "cap": "Reconcile & protect $1,200–$6,000+ ACA Marketplace credits",
         "deadline": "Tax Year 2026 Form 1040 Filing",
-        "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
-        "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
+        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
+        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
-          "Itemized contractor invoice showing 'Placed in Service' completion date on or before Dec 31, 2026",
-          "4-character IRS Qualified Manufacturer (QM) PIN for Heat Pump / Solar / Battery equipment",
-          "2026 MAGI worksheet confirming Schedule 8812 ($200k single / $400k MFJ) phase-out eligibility"
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ]
       }
     },
     {
       "cc": "us",
-      "slug": "b2c-us-ctc-2200-income-limit-2026",
-      "seed_query": "2026 child tax credit $2200 income limit calculator",
+      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "seed_query": "IRS Form 8839 adoption tax credit 2026 limit",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "2026 child tax credit $2200 income limit calculator",
+      "best_query": "IRS Form 8839 adoption tax credit 2026 limit",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-ctc-2200-income-limit-2026",
-        "query": "2026 child tax credit $2200 income limit calculator",
-        "title": "2026 Child Tax Credit $2,200 Income Limit Calculator & Schedule 8812 Checklist",
-        "h1": "🇺🇸 2026 Child Tax Credit ($2,200/Child): Income Limit Calculator & Schedule 8812 Pitfall Guide",
-        "form_code": "IRS Schedule 8812 (Credits for Qualifying Children)",
-        "cap": "Up to $2,200 per qualifying child under age 17 (MAGI phase-out $200k Single / $400k MFJ)",
-        "deadline": "December 31, 2026 (Tax Year 2026 Qualifying Status)",
-        "fatal_trap": "Misordering non-refundable credits (Form 2441 Child Care & Form 5695 Clean Energy) before Schedule 8812 Worksheet B or missing a valid work-authorized SSN before the filing deadline forfeits up to $2,200/child.",
-        "sample_wording": "Schedule 8812 Pre-Check: Confirm each child is under 17 on Dec 31, 2026, lived with you >6 months, holds a valid SSN, and check MAGI against $200,000 ($400,000 MFJ) phase-out.",
+        "slug": "b2c-us-form-8839-adoption-credit-2026",
+        "query": "IRS Form 8839 adoption tax credit 2026 limit",
+        "title": "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
+        "h1": "🇺🇸 2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
+        "form_code": "IRS Form 8839 (Qualified Adoption Expenses)",
+        "cap": "Up to $16,810+ federal adoption tax credit",
+        "deadline": "Tax Year 2026 Form 1040 Filing",
+        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
+        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
-          "Valid Social Security Cards for all qualifying children under age 17",
-          "2026 W-2 / 1099-NEC wage statements to verify $2,500+ earned income for refundable ACTC",
-          "Form 2441 & Form 5695 totals to run Schedule 8812 Credit Limit Worksheet B in the right order"
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ]
       }
     },
     {
       "cc": "au",
-      "slug": "b2c-au-commonwealth-rent-assistance-2026",
-      "seed_query": "Commonwealth Rent Assistance 2026 fortnightly rate calculator",
+      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "seed_query": "myGov unclaimed Medicare rebates held bank details fix",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Commonwealth Rent Assistance 2026 fortnightly rate calculator",
+      "best_query": "myGov unclaimed Medicare rebates held bank details fix",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-au-commonwealth-rent-assistance-2026",
-        "query": "Commonwealth Rent Assistance 2026 fortnightly rate calculator",
-        "title": "AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide",
-        "h1": "🇦🇺 AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide",
-        "form_code": "Services Australia Rent Certificate (SU523)",
-        "cap": "Up to A$211+/fortnight tax-free rent support",
-        "deadline": "Verify rent certificate within 14 days of change",
-        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
-        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
+        "slug": "b2c-au-unclaimed-medicare-bank-details",
+        "query": "myGov unclaimed Medicare rebates held bank details fix",
+        "title": "Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
+        "h1": "🇦🇺 Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
+        "form_code": "myGov Medicare Express Plus Bank Details",
+        "cap": "Release A$150–A$1,200+ in held Medicare benefits",
+        "deadline": "Check immediately inside myGov",
+        "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
         "supporting_docs": [
-          "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
-          "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates"
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ]
+      }
+    },
+    {
+      "cc": "jp",
+      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
+      "seed_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+      "intent_score": 88,
+      "b2c_spec": {
+        "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
+        "query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+        "title": "親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
+        "h1": "🇯🇵 親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
+        "form_code": "贈与税申告書＋登記事項証明書",
+        "cap": "省エネ住宅最大1,000万円＋基礎控除110万円",
+        "deadline": "2026年12/31贈与（申告は翌年3/15）",
+        "fatal_trap": "みらいエコ住宅2026のGX志向型125万円（第2期予算81%・注文ZEH枠は9/30終了済）と東京ゼロエミ住宅（最大240万円）は満額併用不可。またワンストップ特例（1/10必着）は6自治体以上や確定申告併用で全件無効化します。",
+        "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
+        "supporting_docs": [
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ]
       }
     }
@@ -165,7 +165,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -175,17 +175,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-actc-refundable-1700-worksheet",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-ctc-2200-income-limit-2026",
+      "slug": "b2c-us-form-8839-adoption-credit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -195,7 +185,17 @@
     },
     {
       "cc": "AU",
-      "slug": "b2c-au-commonwealth-rent-assistance-2026",
+      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "JP",
+      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,31 +206,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-ev-used-4000-point-of-sale-2026",
+      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "slug": "b2c-us-form-8839-adoption-credit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-ctc-2200-income-limit-2026",
+      "slug": "b2c-au-unclaimed-medicare-bank-details",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-commonwealth-rent-assistance-2026",
+      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ev-used-4000-point-of-sale-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-actc-refundable-1700-worksheet.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ctc-2200-income-limit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-commonwealth-rent-assistance-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8962-aca-ptc-reconcile-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-unclaimed-medicare-bank-details.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-zoyozei-1000man-hikazei-dec31.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,43 +239,43 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 289,
-    "vh": 38,
+    "views": 306,
+    "vh": 50,
     "calcs": 10,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
       "UK": {
-        "views": 63,
+        "views": 64,
         "vh": 5,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 114,
-        "vh": 15,
+        "views": 123,
+        "vh": 16,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 32,
-        "vh": 9,
+        "views": 33,
+        "vh": 15,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 46,
-        "vh": 0,
+        "views": 52,
+        "vh": 2,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "DE": {
         "views": 34,
-        "vh": 9,
+        "vh": 12,
         "calcs": 2,
         "checkouts": 0,
         "paid": 0
@@ -283,14 +283,20 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 357,
-    "mcp_calls": 12,
-    "a2a_msgs": 2,
-    "widget_loads": 1,
+    "agent_card_fetches": 423,
+    "mcp_calls": 18,
+    "mcp_real_calls": 12,
+    "mcp_probe_calls": 6,
+    "a2a_msgs": 4,
+    "widget_loads": 4,
     "by_country": {
       "GITH": 2,
-      "US": 1,
-      "DE": 1
+      "US": 3,
+      "DE": 2,
+      "PROBE_OR_OTHER": 1,
+      "JP": 1,
+      "AU": 1,
+      "UK": 1
     },
     "ready": true
   },
@@ -298,35 +304,286 @@
     "regime": "TRAFFIC_SURGE",
     "regime_cn": "🚀 热点饱和追投档",
     "card_mode": "standard_high_trust",
-    "target_country": "us",
-    "slot_allocation": "3/4 (75%+ 饱和追投)",
-    "saturated": true,
-    "top_share": 0.417,
+    "target_country": "au",
+    "slot_allocation": "70/30",
+    "saturated": false,
+    "top_share": 0.366,
     "price_test_recommended": false,
-    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇺🇸美国热度占比达 42%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
+    "boss_explain": "处于自然流量爬坡期（测算 10 次），已自动按 70/30 热度配额优先猛攻前 2 热门国并保持标准高信任促付卡",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 38,
+      "vh": 50,
       "heat": {
-        "jp": 9.0,
-        "us": 35.0,
-        "uk": 13.0,
-        "au": 27.0
+        "jp": 15.0,
+        "us": 41.0,
+        "uk": 15.0,
+        "au": 41.0
       }
     },
-    "updated_at": "2026-12-18T01:24:08Z",
+    "updated_at": "2026-12-18T07:23:50Z",
     "kv_persisted": true
+  },
+  "live_policy_watcher": {
+    "checked_date": "2026-12-18",
+    "zero_expired_confirmed": true,
+    "frozen_program_ids": [
+      "us_obbba_sunset_ev_clean_energy_2025"
+    ],
+    "action_cards": [],
+    "countries": {
+      "US": {
+        "flag": "🇺🇸",
+        "http": 200,
+        "closure_signal": "",
+        "active_programs": 1,
+        "sunset_blocked": 1,
+        "nearest_days": 13,
+        "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
+      },
+      "JP": {
+        "flag": "🇯🇵",
+        "http": 0,
+        "closure_signal": "",
+        "active_programs": 3,
+        "sunset_blocked": 0,
+        "nearest_days": 13,
+        "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
+      },
+      "AU": {
+        "flag": "🇦🇺",
+        "http": 0,
+        "closure_signal": "",
+        "active_programs": 2,
+        "sunset_blocked": 0,
+        "nearest_days": 13,
+        "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
+      },
+      "UK": {
+        "flag": "🇬🇧",
+        "http": 200,
+        "closure_signal": "",
+        "active_programs": 2,
+        "sunset_blocked": 0,
+        "nearest_days": 103,
+        "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
+      },
+      "DE": {
+        "flag": "🇩🇪",
+        "http": 200,
+        "closure_signal": "",
+        "active_programs": 2,
+        "sunset_blocked": 0,
+        "nearest_days": 13,
+        "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
+      }
+    }
+  },
+  "_policy_truth_registry": {
+    "schema_version": "2026-12-18.1",
+    "last_verified_date": "2026-12-18",
+    "business_constitution": {
+      "mission": "Help ordinary citizens across US, JP, AU, UK, and DE claim 100% real, active 2026-2027 government tax credits and household subsidies without rejection traps, monetizing via $12 / £9.90 / 14 € / ¥980 / A$15 instant Creem fiat self-filing PDF checklists.",
+      "core_truth_laws": [
+        "NEVER generate content or promote any program marked status='sunset', auto_frozen=true, or past its sunset_date.",
+        "NEVER blindly sum mutually exclusive or non-stackable subsidies (e.g., JP みらいエコ住宅2026 GX 125万円 cannot stack at full cap with 東京ゼロエミ住宅 240万円).",
+        "ALWAYS preserve exact Creem fiat settlement prices ($12 / £9.90 / 14 € / ¥980 / A$15) and clear independent third-party disclaimer (official government filing is always free).",
+        "AUTOMATICALLY freeze any policy within <=3 days of sunset_date or when official government pages announce closure/budget exhaustion, and emit a 【🔄 政策换季/调整行动卡】 for rollover_2027."
+      ],
+      "creem_prices": {
+        "US": "$12",
+        "UK": "£9.90",
+        "DE": "14 €",
+        "JP": "¥980",
+        "AU": "A$15"
+      }
+    },
+    "countries": {
+      "us": {
+        "name": "United States",
+        "flag": "🇺🇸",
+        "watcher_url": "https://www.irs.gov/credits-and-deductions-for-individuals",
+        "closure_signals": [
+          "program ended",
+          "credit expired",
+          "repealed",
+          "no longer available"
+        ],
+        "programs": [
+          {
+            "id": "us_ctc_eitc_hsa_2026",
+            "name": "2026 IRS Child Tax Credit ($2,200, Schedule 8812), EITC (Schedule EIC / Form 8862), Saver's Credit (Form 8880), Care Credit (Form 2441) & HSA (Form 8889)",
+            "status": "active",
+            "sunset_date": "2026-12-31",
+            "official_url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+            "budget_warning": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)",
+            "anti_rejection_trap": "IRS Notice CP05 / Code 570-971 6-16 week refund freeze triggered by W-2 Box 1 mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors.",
+            "rollover_2027": "2027 Tax Filing Season (Jan-Apr 2027) IRS Schedule 8812 / Schedule EIC / Form 8889 & CP05 Refund-Freeze Rescue"
+          },
+          {
+            "id": "us_obbba_sunset_ev_clean_energy_2025",
+            "name": "Federal Clean Vehicle Credits (25E/30D Form 8936) & Residential Clean Energy Credits (25C/25D Form 5695)",
+            "status": "sunset",
+            "sunset_date": "2025-12-31",
+            "official_url": "https://www.irs.gov/credits-deductions/home-energy-tax-credits",
+            "budget_warning": "TERMINATED under OBBBA (effective end of 2025) — STRICTLY FORBIDDEN for 2026 new-purchase claims",
+            "anti_rejection_trap": "Filing Form 5695 (25C/25D) or Form 8936 (25E/30D) for 2026 purchases triggers automatic IRS disallowance.",
+            "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889)."
+          }
+        ]
+      },
+      "jp": {
+        "name": "Japan",
+        "flag": "🇯🇵",
+        "watcher_url": "https://mirai-eco-jutaku2026.mlit.go.jp/",
+        "closure_signals": [
+          "受付を終了しました",
+          "予算上限に達しました",
+          "交付申請の受付終了",
+          "新規受付終了"
+        ],
+        "programs": [
+          {
+            "id": "jp_mirai_eco_gx_2026",
+            "name": "みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済",
+            "status": "active",
+            "sunset_date": "2026-12-31",
+            "official_url": "https://mirai-eco-jutaku2026.mlit.go.jp/",
+            "budget_warning": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済",
+            "anti_rejection_trap": "GX志向型125万円は東京ゼロエミ住宅（最大240万円）と満額併用不可（長期優良80万円等は要件内併用可）。",
+            "rollover_2027": "東京ゼロエミ住宅（2027/3/31締切）＆ 2027年度国交省省エネ住宅新補助枠"
+          },
+          {
+            "id": "jp_tokyo_zero_emi_2026",
+            "name": "東京ゼロエミ住宅（最大240万円・2027/3/31締切）",
+            "status": "active",
+            "sunset_date": "2027-03-31",
+            "official_url": "https://www.tokyo-co2down.jp/subsidy/tokyo_zero_emi_house",
+            "budget_warning": "現行受付期限 2027-03-31（着工前の事前設計確認が必須）",
+            "anti_rejection_trap": "国GX125万円との満額併用不可トラップ、および着工後申請による失格。",
+            "rollover_2027": "令和9年度（2027年度）東京都ゼロエミ住宅助成金改定版"
+          },
+          {
+            "id": "jp_furusato_zoyo_2026",
+            "name": "住宅取得資金贈与非課税（12/31締切）＆ ふるさと納税ワンストップ特例（1/10必着）",
+            "status": "active",
+            "sunset_date": "2027-01-10",
+            "official_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4508.htm",
+            "budget_warning": "12/31寄附・贈与締切 → 1/10ワンストップ必着（逃したら2/16-3/15確定申告切替）",
+            "anti_rejection_trap": "6自治体以上寄附・医療費控除・住宅ローン初年度確定申告併用によるワンストップ特例全件自動無効化。",
+            "rollover_2027": "2027年2月16日〜3月15日 確定申告（寄附金控除・医療費控除・住宅ローン控除）リカバリー特集"
+          }
+        ]
+      },
+      "au": {
+        "name": "Australia",
+        "flag": "🇦🇺",
+        "watcher_url": "https://www.servicesaustralia.gov.au/medicare-safety-nets",
+        "closure_signals": [
+          "scheme has closed",
+          "program closed",
+          "no longer open",
+          "ended on"
+        ],
+        "programs": [
+          {
+            "id": "au_medicare_safety_net_2026",
+            "name": "2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)",
+            "status": "active",
+            "sunset_date": "2026-12-31",
+            "official_url": "https://www.servicesaustralia.gov.au/medicare-safety-nets",
+            "budget_warning": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov",
+            "anti_rejection_trap": "Families are NOT automatically linked for Medicare Safety Net pooling — unregistered families miss 80% out-of-pocket rebates before Dec 31 reset.",
+            "rollover_2027": "2027 Medicare Safety Net ($894.70 Concessional / $2,804.30 General) Family Registration + 3-Day Child Care Subsidy (CCS)"
+          },
+          {
+            "id": "au_ccs_3day_2026",
+            "name": "3-Day Child Care Subsidy (CCS) Guarantee & ATO FTB Balancing",
+            "status": "active",
+            "sunset_date": "2027-06-30",
+            "official_url": "https://www.servicesaustralia.gov.au/child-care-subsidy",
+            "budget_warning": "Active 2026-2027 FY ongoing entitlement",
+            "anti_rejection_trap": "Omitting commute transit, study, or unpaid family business hours in CCS Activity Test loses A$1,200-A$3,800/yr.",
+            "rollover_2027": "2027-2028 FY CCS Balancing & Family Tax Benefit Reconciliation"
+          }
+        ]
+      },
+      "uk": {
+        "name": "United Kingdom",
+        "flag": "🇬🇧",
+        "watcher_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+        "closure_signals": [
+          "scheme has closed",
+          "applications are closed",
+          "no longer accepting applications"
+        ],
+        "programs": [
+          {
+            "id": "uk_bus_2026_2027",
+            "name": "UK Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid boost Jul 21, 2026 – Mar 31, 2027)",
+            "status": "active",
+            "sunset_date": "2027-03-31",
+            "official_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+            "budget_warning": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must apply)",
+            "anti_rejection_trap": "Hiring a non-MCS installer or missing EPC/off-gas-grid verification disqualifies the £7,500–£9,000 voucher.",
+            "rollover_2027": "2027-2028 UK Clean Heat Grant & DWP AA1A / Pension Credit / HMRC HICBC"
+          },
+          {
+            "id": "uk_dwp_aa1a_pc1_hicbc_2026",
+            "name": "DWP Attendance Allowance (AA1A), Pension Credit (PC1 3-Month Backdating) & HMRC HICBC",
+            "status": "active",
+            "sunset_date": "2027-04-05",
+            "official_url": "https://www.gov.uk/attendance-allowance",
+            "budget_warning": "Active 2026-2027 UK tax year (ends 2027-04-05)",
+            "anti_rejection_trap": "Over 40% of AA1A claims are delayed/refused by listing diagnoses instead of day/night care frequency; PC1 backdating box often left blank.",
+            "rollover_2027": "2027-2028 UK Tax Year DWP Uprated Rates & HMRC Child Benefit HICBC"
+          }
+        ]
+      },
+      "de": {
+        "name": "Germany",
+        "flag": "🇩🇪",
+        "watcher_url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Heizungsf%C3%B6rderung-f%C3%BCr-Privatpersonen-Wohngeb%C3%A4ude-(458)/",
+        "closure_signals": [
+          "Antragsstopp",
+          "Mittel erschöpft",
+          "Förderung eingestellt",
+          "nicht mehr verfügbar"
+        ],
+        "programs": [
+          {
+            "id": "de_kfw458_bafa_2026",
+            "name": "KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (TPB-ID)",
+            "status": "active",
+            "sunset_date": "2026-12-31",
+            "official_url": "https://www.kfw.de/458",
+            "budget_warning": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert TPB-ID",
+            "anti_rejection_trap": "Vertragsunterschrift vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung führt zur unwiderruflichen Vollablehnung.",
+            "rollover_2027": "2027 KfW 458 / BAFA TPB-ID Richtlinie, §35a/§35c EStG & Kinderzuschlag/Wohngeld-Anpassung"
+          },
+          {
+            "id": "de_estg_kiz_wohngeld_2026",
+            "name": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
+            "status": "active",
+            "sunset_date": "2026-12-31",
+            "official_url": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen",
+            "budget_warning": "Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)",
+            "anti_rejection_trap": "Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.",
+            "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
+          }
+        ]
+      }
+    }
   },
   "winner_takes_all": {
     "formula": "vh*2 + calcs*3 + mcp_queries*2",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "jp": 12.3,
-      "us": 41.7,
-      "uk": 17.1,
-      "au": 29.6
+      "jp": 18.6,
+      "us": 48.1,
+      "uk": 19.2,
+      "au": 43.6
     },
     "top2": [
       "us",
@@ -334,7 +591,7 @@
     ],
     "winner": "us",
     "runner_up": "au",
-    "explore": "uk"
+    "explore": "jp"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -347,6 +604,12 @@
       "jan10": 23
     },
     "source": "memory_backed_agent8_handoff"
+  },
+  "price_consistency_audit": {
+    "ok": true,
+    "passed": 5,
+    "total": 5,
+    "mismatches": []
   },
   "stage2_state_machine": {
     "ok": true,
@@ -398,14 +661,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 289,
+      "views": 306,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 129,
+      "views": 146,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -420,28 +683,28 @@
         "paid": 0
       },
       "JP": {
-        "views": 23,
+        "views": 29,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 58,
+        "views": 67,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 23,
+        "views": 24,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 16,
+        "views": 17,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -457,28 +720,28 @@
         "paid": 0
       },
       "JP": {
-        "views": 46,
+        "views": 52,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 114,
+        "views": 123,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 63,
+        "views": 64,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 32,
+        "views": 33,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -489,18 +752,18 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+129 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+129 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+9V/+0C/+0A) · JP(+23V/+1C/+0A) · US(+58V/+0C/+0A) · UK(+23V/+0C/+0A) · AU(+16V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+146 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+146 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+9V/+0C/+0A) · JP(+29V/+1C/+0A) · US(+67V/+0C/+0A) · UK(+24V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "WATERMARK_HEALTHY",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 64,
+    "queue_before": 69,
     "added_today": 0,
-    "queue_after": 64,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 64 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
+    "queue_after": 69,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 69 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
