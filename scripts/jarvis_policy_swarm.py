@@ -1511,6 +1511,13 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     if isinstance(price_audit, dict) and not price_audit.get("ok", True):
         audit_alerts.append(f"五国价格重影告警：{', '.join(price_audit.get('mismatches') or [])}")
 
+    watcher = blackboard.get("live_policy_watcher") or {}
+    policy_ok = bool(watcher.get("zero_expired_confirmed", True))
+    price_ok = bool(price_audit.get("ok", True)) if isinstance(price_audit, dict) else True
+    needs_boss = bool(paid > 0 or checkouts > 0 or audit_alerts or not policy_ok or not price_ok)
+    health_tag = "✅ 零报错/零过期" if (policy_ok and price_ok and not audit_alerts) else "🚨 存在预警"
+    boss_action_tag = "🚨 需要老板查看处理" if needs_boss else "✅ 无需老板操作（全自动运行）"
+
     if paid > 0:
         boss_verdict = f"🎉 已达成 {paid} 笔真实法币成交！建议立即查看 Creem 订单并考虑放量该国页面。"
     elif checkouts > 0:
@@ -1521,6 +1528,10 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         boss_verdict = "⚡ 已触发二期自动进化阈值，系统运行健康，可按下方建议一键提效。"
     else:
         boss_verdict = "自然流量与AI发现稳步爬坡中，系统健康，无需人工操作。"
+    boss_3sec_summary = (
+        f"真人 {main_vh} 人 · 测算 {main_calcs} 次 · 付款点击 {total_cta} 次 · 结账 {checkouts} 次 · 成交 {paid} 笔"
+        f" ｜ 状态：{health_tag} ｜ 老板动作：{boss_action_tag}（{boss_verdict}）"
+    )
     ranked = []
     for code, m in cc_source.items():
         if not isinstance(m, dict):
@@ -1584,7 +1595,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
             )
 
     lines = [
-        f"📌【3秒老板结论】{boss_verdict}",
+        f"📌【3秒老板结论】{boss_3sec_summary}",
         regime_line,
         "",
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
