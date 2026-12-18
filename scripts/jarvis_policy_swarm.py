@@ -1407,31 +1407,52 @@ def check_5country_price_consistency() -> dict:
 
 
 def fetch_main_funnel_readonly_snapshot() -> dict:
-    """Strictly READ-ONLY snapshot of telemetry:funnel:v1 (views / vh / calcs / checkouts / paid)."""
+    """Strictly READ-ONLY snapshot of telemetry:funnel:v1 (splits C-end buyers vs institutional reviewers)."""
     d = _cf_kv_readonly_get("telemetry:funnel:v1")
     buckets = d.get("buckets") if isinstance(d, dict) else None
     if not isinstance(buckets, dict):
         return {}
     by_cc = {}
-    tot = {"views": 0, "vh": 0, "calcs": 0, "checkouts": 0, "paid": 0}
+    tot = {
+        "views": 0,
+        "vh": 0,
+        "vh_b2c": 0,
+        "vh_inst": 0,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0,
+    }
     for b in buckets.values():
         if not isinstance(b, dict):
             continue
         cc = str(b.get("cc") or "").upper()
+        src = str(b.get("source") or "").lower()
+        is_inst = ("community_library" in src) or ("community_resource" in src) or src.startswith("outreach_")
         v = int(b.get("view", 0) or 0)
         vh = int(b.get("vh", 0) or 0)
         c = int(b.get("calc", 0) or 0)
+        cta = int(b.get("cta_attempt", 0) or 0)
         ck = int(b.get("checkout", 0) or 0)
         pd = int(b.get("paid", 0) or 0)
         tot["views"] += v
         tot["vh"] += vh
+        if is_inst:
+            tot["vh_inst"] += vh
+        else:
+            tot["vh_b2c"] += vh
         tot["calcs"] += c
+        tot["cta_attempts"] += cta
         tot["checkouts"] += ck
         tot["paid"] += pd
         if cc:
-            row = by_cc.setdefault(cc, {"views": 0, "vh": 0, "calcs": 0, "checkouts": 0, "paid": 0})
+            row = by_cc.setdefault(cc, {"views": 0, "vh": 0, "vh_b2c": 0, "vh_inst": 0, "calcs": 0, "checkouts": 0, "paid": 0})
             row["views"] += v
             row["vh"] += vh
+            if is_inst:
+                row["vh_inst"] += vh
+            else:
+                row["vh_b2c"] += vh
             row["calcs"] += c
             row["checkouts"] += ck
             row["paid"] += pd
@@ -1479,6 +1500,8 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     paid = int(f_snap.get("paid", s2_totals.get("paid", 0)) or 0)
     checkouts = int(f_snap.get("checkouts", s2_totals.get("checkouts", 0)) or 0)
     main_vh = int(f_snap.get("vh", 0) or 0)
+    vh_inst = int(f_snap.get("vh_inst", 0) or 0)
+    vh_b2c = int(f_snap.get("vh_b2c", max(0, main_vh - vh_inst)) or 0)
     main_calcs = int(f_snap.get("calcs", s2_totals.get("calcs", 0)) or 0)
     delta_views = int(s2_delta.get("views", 0) or 0)
     delta_calcs = int(s2_delta.get("calcs", 0) or 0)
@@ -1490,22 +1513,15 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     a2a_msgs = int(ai_snap.get("a2a_msgs", 0) or 0)
     w_loads = int(ai_snap.get("widget_loads", 0) or 0)
 
-    # Commercial Audit Rule 1: Funnel Drop-off Red Alert (forbids complacent "系统健康")
+    # Calibrated Commercial Audit Rule:
+    # /citizen/{cc} renders default estimate + blur preview immediately on load (calc only logs manual checkbox edits),
+    # and ref_community_library traffic is institutional reviewer traffic.
+    # Only trigger a funnel red alert when C-end potential buyers >= 35 with CTA == 0 (or price/policy anomalies).
     audit_alerts = []
     cc_source = f_snap.get("by_country") or s2.get("by_country") or {}
-    total_cta = int(s2_totals.get("cta_attempts", 0) or 0)
-    for code, m in cc_source.items():
-        if not isinstance(m, dict):
-            continue
-        cc_u = str(code).upper()
-        if cc_u not in ("US", "AU", "UK", "GB", "DE", "JP"):
-            continue
-        vh_c = int(m.get("vh", 0) or 0)
-        cal_c = int(m.get("calcs", 0) or 0)
-        if vh_c >= 10 and (cal_c / max(1, vh_c)) < 0.15:
-            audit_alerts.append(f"{_cn_country(cc_u)}真活人{vh_c}人仅{cal_c}次测算（测算率{int(round(cal_c*100/vh_c))}%<15%，存在进店不测算断层）")
-    if main_calcs >= 15 and total_cta == 0 and checkouts == 0:
-        audit_alerts.append(f"全站免费测算已达{main_calcs}次但促付交互CTA仍为0（测算→点击购买断层）")
+    total_cta = int(f_snap.get("cta_attempts", s2_totals.get("cta_attempts", 0)) or 0)
+    if vh_b2c >= 35 and total_cta == 0 and checkouts == 0:
+        audit_alerts.append(f"C端潜在买家已达{vh_b2c}人但付款点击CTA仍为0（存在临门一脚促付断层）")
 
     price_audit = blackboard.get("price_consistency_audit")
     if isinstance(price_audit, dict) and not price_audit.get("ok", True):
@@ -1529,7 +1545,8 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     else:
         boss_verdict = "自然流量与AI发现稳步爬坡中，系统健康，无需人工操作。"
     boss_3sec_summary = (
-        f"真人 {main_vh} 人 · 测算 {main_calcs} 次 · 付款点击 {total_cta} 次 · 结账 {checkouts} 次 · 成交 {paid} 笔"
+        f"C端潜在买家 {vh_b2c} 人 + 机构审阅官 {vh_inst} 人（ref_community_library） · "
+        f"自定义改表 {main_calcs} 次（全员首屏已默认出价） · 付款点击 {total_cta} 次 · 结账 {checkouts} 次 · 成交 {paid} 笔"
         f" ｜ 状态：{health_tag} ｜ 老板动作：{boss_action_tag}（{boss_verdict}）"
     )
     ranked = []
@@ -1557,7 +1574,11 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     else:
         active_cc_str = "五国（🇦🇺澳洲、🇺🇸美国、🇬🇧英国、🇩🇪德国、🇯🇵日本）平稳收录蓄水中"
 
-    human_prefix = f"主站真活人 {main_vh} 人（免费测算 {main_calcs} 次）| " if f_snap else ""
+    human_prefix = (
+        f"主站C端潜在买家 {vh_b2c} 人 + 机构审阅官 {vh_inst} 人（自定义改表 {main_calcs} 次，全员首屏已默认出价）| "
+        if f_snap
+        else ""
+    )
     idx_status = f"成功(HTTP {idx.get('http')})" if str(idx.get("http", "")).startswith("2") else f"状态({idx.get('http', '跳过')})"
 
     wta = blackboard.get("winner_takes_all") or {}
