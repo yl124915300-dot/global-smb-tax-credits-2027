@@ -205,12 +205,12 @@ _EXTRA_B2C_TOPICS = [
     ("jp", "b2c-jp-tokyo-zero-emi-battery-2026", "東京ゼロエミ住宅 蓄電池 補助金 2026 申請", "東京ゼロエミ住宅・太陽光・蓄電池補助金（最大240万円）2026年併用チェック", "クール・ネット東京 事前設計確認申請書", "最大240万円＋蓄電池・太陽光上乗せ", "着工前申請必須（2026年度予算枠）"),
     ("jp", "b2c-jp-mirai-eco-jutaku-125man-2026", "みらいエコ住宅2026 補助金 125万円 条件", "みらいエコ住宅2026（最大125万円）子育て・若者夫婦世帯の要件＆申請期限", "みらいエコ住宅2026 交付申請書", "新築最大125万円・リフォーム上限あり", "2026年12月31日予算上限到達まで"),
     ("jp", "b2c-jp-zoyozei-1000man-hikazei-dec31", "住宅取得等資金 贈与税 非課税 1000万円 期限", "親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）", "贈与税申告書＋登記事項証明書", "省エネ住宅最大1,000万円＋基礎控除110万円", "2026年12/31贈与（申告は翌年3/15）"),
-    ("us", "b2c-us-form-5695-qm-pin-missing-fix", "IRS Form 5695 missing QM PIN 2026 fix", "IRS Form 5695 Missing 4-Char Qualified Manufacturer (QM) PIN: 2026 Fix Guide", "IRS Form 5695 Part II Line 29a", "Up to $2,000 Heat Pump / $1,200 Energy Upgrade", "Dec 31, 2026 Placed-in-Service Cutoff"),
-    ("us", "b2c-us-solar-30-percent-placed-in-service", "30% solar tax credit placed in service deadline 2026", "30% Residential Solar & Battery Credit (Form 5695): Dec 31 Placed-in-Service Rules", "IRS Form 5695 Part I (Residential Clean Energy)", "30% uncapped federal solar & battery tax credit", "Physical installation <= Dec 31, 2026"),
+    ("us", "b2c-us-form-8962-aca-ptc-reconcile-2026", "IRS Form 8962 premium tax credit reconciliation 2026", "2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch", "IRS Form 8962 & Form 1095-A", "Reconcile & protect $1,200–$6,000+ ACA Marketplace credits", "Tax Year 2026 Form 1040 Filing"),
+    ("us", "b2c-us-form-8839-adoption-credit-2026", "IRS Form 8839 adoption tax credit 2026 limit", "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist", "IRS Form 8839 (Qualified Adoption Expenses)", "Up to $16,810+ federal adoption tax credit", "Tax Year 2026 Form 1040 Filing"),
     ("us", "b2c-us-eitc-2026-income-table-calculator", "2026 EITC earned income tax credit table calculator", "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)", "IRS Schedule EIC (Form 1040)", "Up to $7,830+ refundable EITC for working families", "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)"),
     ("us", "b2c-us-form-2441-childcare-credit-2026", "IRS Form 2441 child care tax credit 2026 calculator", "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide", "IRS Form 2441 (Child and Dependent Care Expenses)", "Up to $3,000 (1 child) / $6,000 (2+) expense base", "Dec 31, 2026 Care Expenses Paid"),
     ("us", "b2c-us-aotc-education-credit-2500-2026", "American Opportunity Tax Credit 2500 Form 8863 2026", "2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist", "IRS Form 8863 & Form 1098-T", "Up to $2,500/student ($1,000 refundable)", "Tuition paid by Dec 31, 2026"),
-    ("us", "b2c-us-ev-used-4000-point-of-sale-2026", "IRS Form 8936 clean vehicle credit time of sale report", "IRS Form 8936 Clean Vehicle Credit: Mandatory Dealer Time-of-Sale Report Checklist", "IRS Form 8936 & Schedule A (8936)", "Up to $7,500 New / $4,000 Used EV Credit", "Dealer IRS Energy Credits Online report at sale"),
+    ("us", "b2c-us-hsa-ira-dec31-tax-deduction-2026", "2026 HSA IRA contribution tax deduction checklist Form 8889", "2026 HSA & IRA Tax Deduction Checklist (Form 8889 + Form 8880 Saver's Credit Stacking)", "IRS Form 8889 & Form 8880", "Up to $4,300/$8,550 HSA + up to $2,000 Saver's Credit", "Dec 31, 2026 / April 15, 2027 Contribution Window"),
     ("us", "b2c-us-actc-refundable-1700-worksheet", "Additional Child Tax Credit ACTC refundable limit 2026", "2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula", "IRS Schedule 8812 Part II-A", "Refundable portion above $2,500 earned income", "Tax Year 2026 Form 1040 Filing"),
     ("uk", "b2c-uk-crmr1-mandatory-reconsideration", "DWP CRMR1 mandatory reconsideration 1 month template", "DWP Form CRMR1 Mandatory Reconsideration: 1-Month Appeal Checklist & Care Diary", "DWP Form CRMR1 (Mandatory Reconsideration)", "Recover refused £76.70–£114.60/wk Attendance Allowance", "Strictly 1 calendar month from DWP letter date"),
     ("uk", "b2c-uk-winter-fuel-300-pension-credit", "Winter Fuel Payment 300 qualify via Pension Credit 2026", "How £1/Week Pension Credit Unlocks £300 Winter Fuel Payment & £150 Warm Home Discount", "DWP Form PC1 (Passported Benefits Trigger)", "£300 Winter Fuel + £150 Warm Home + Council Tax", "3-Month Backdating Window"),
@@ -796,15 +796,26 @@ def run_agent3_critic(blackboard: dict):
 # ============================================================================
 # AGENT 4: Compliance Gatekeeper (Hard Veto)
 # ============================================================================
+OBBBA_EXPIRED_US_RE = re.compile(
+    r"(Form\s*8936|clean\s+vehicle\s+credit|used\s+ev\s+credit|\$4,000\s+used\s+ev|\$7,500\s+new\s*/?\s*\$4,000\s+used\s+ev|"
+    r"section\s*25E|section\s*30D|section\s*25C|section\s*25D|ev-used-4000|point-of-sale\s+ev)",
+    re.I,
+)
+
+
 def run_agent4_compliance(drafts: list, blackboard: dict):
     cleared = []
     verdicts = []
     for d in drafts:
-        blob = " ".join([d["title"], d["h1"], d["desc"], d["fatal_trap"], d["sample_wording"], d["cta_label"]])
+        blob = " ".join([d["slug"], d["title"], d["h1"], d["desc"], d["fatal_trap"], d["sample_wording"], d["cta_label"]])
         bad = FORBIDDEN_COMPLIANCE_RE.search(blob)
+        expired_obbba = OBBBA_EXPIRED_US_RE.search(blob) if str(d.get("cc", "")).lower() == "us" else None
         has_disclaimer = bool(re.search(r"(independent third-party|not a government agency)", d.get("disclaimer", ""), re.I))
         if bad:
             verdicts.append({"slug": d["slug"], "vetoed": True, "reason": f"forbidden_claim:{bad.group(0)}"})
+            continue
+        if expired_obbba:
+            verdicts.append({"slug": d["slug"], "vetoed": True, "reason": f"obbba_2025_sunset_expired_credit:{expired_obbba.group(0)}"})
             continue
         if not has_disclaimer:
             verdicts.append({"slug": d["slug"], "vetoed": True, "reason": "missing_mandatory_disclaimer"})
@@ -1150,18 +1161,62 @@ def _cf_kv_readonly_get(key_name: str) -> dict:
 
 
 def fetch_a2a_mcp_radar_snapshot() -> dict:
-    """Strictly READ-ONLY snapshot of isolated KV key telemetry:a2a_mcp:v1."""
+    """Strictly READ-ONLY snapshot of isolated KV key telemetry:a2a_mcp:v1, separating real business calls vs directory probes."""
     d = _cf_kv_readonly_get("telemetry:a2a_mcp:v1")
     if not isinstance(d, dict) or not d:
-        return {"agent_card_fetches": 0, "mcp_calls": 0, "a2a_msgs": 0, "widget_loads": 0, "by_country": {}, "ready": False}
+        return {
+            "agent_card_fetches": 0, "mcp_calls": 0, "mcp_real_calls": 0, "mcp_probe_calls": 0,
+            "a2a_msgs": 0, "widget_loads": 0, "by_country": {}, "ready": False,
+        }
+    mcp_dict = d.get("mcp_tool_calls") if isinstance(d.get("mcp_tool_calls"), dict) else {}
+    real_calls = 0
+    probe_calls = 0
+    for k, v in mcp_dict.items():
+        if k == "total":
+            continue
+        cnt = int(v or 0)
+        if k.startswith("__verifymcp_") or k.startswith("__mcp_index_") or k.startswith("__"):
+            probe_calls += cnt
+        else:
+            real_calls += cnt
     return {
         "agent_card_fetches": int(d.get("agent_card_fetches", 0) or 0),
-        "mcp_calls": int((d.get("mcp_tool_calls") or {}).get("total", 0) or 0),
+        "mcp_calls": int(mcp_dict.get("total", real_calls + probe_calls) or 0),
+        "mcp_real_calls": real_calls,
+        "mcp_probe_calls": probe_calls,
         "a2a_msgs": int(d.get("a2a_rpc_messages", 0) or 0),
         "widget_loads": int(d.get("widget_loads", 0) or 0),
         "by_country": d.get("by_country") if isinstance(d.get("by_country"), dict) else {},
         "ready": True,
     }
+
+
+def check_5country_price_consistency() -> dict:
+    """Read-only daily price consistency audit against Creem real settlement prices ($12/£9.90/14€/¥980/A$15)."""
+    expected = {
+        "us": ("$12", ["$9 ·", "($9"]),
+        "uk": ("£9.90", ["£6.90"]),
+        "de": ("14 €", ["9,90 €"]),
+        "jp": ("¥980", ["¥680"]),
+        "au": ("A$15", ["A$11"]),
+    }
+    ok_n = 0
+    mismatches = []
+    for cc, (price, banned) in expected.items():
+        cp = subprocess.run(
+            ["/usr/bin/curl", "-4", "-sS", "--max-time", "10", "-H", "User-Agent: Googlebot/2.1 (+http://www.google.com/bot.html)", f"{MAIN_ORIGIN}/citizen/{cc}"],
+            capture_output=True, text=True, timeout=12,
+        )
+        if cp.returncode != 0 or not cp.stdout:
+            mismatches.append(f"{cc.upper()}:fetch_err")
+            continue
+        body = cp.stdout
+        leaked = [b for b in banned if b in body]
+        if f"{price} ·" in body and not leaked:
+            ok_n += 1
+        else:
+            mismatches.append(f"{cc.upper()}(缺{price}/残留{leaked})")
+    return {"ok": len(mismatches) == 0, "passed": ok_n, "total": 5, "mismatches": mismatches}
 
 
 def fetch_main_funnel_readonly_snapshot() -> dict:
@@ -1243,20 +1298,42 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
 
     card_fetches = int(ai_snap.get("agent_card_fetches", 0) or 0)
     mcp_calls = int(ai_snap.get("mcp_calls", 0) or 0)
+    mcp_real_calls = int(ai_snap.get("mcp_real_calls", mcp_calls) or 0)
+    mcp_probe_calls = int(ai_snap.get("mcp_probe_calls", 0) or 0)
     a2a_msgs = int(ai_snap.get("a2a_msgs", 0) or 0)
     w_loads = int(ai_snap.get("widget_loads", 0) or 0)
+
+    # Commercial Audit Rule 1: Funnel Drop-off Red Alert (forbids complacent "系统健康")
+    audit_alerts = []
+    cc_source = f_snap.get("by_country") or s2.get("by_country") or {}
+    total_cta = int(s2_totals.get("cta_attempts", 0) or 0)
+    for code, m in cc_source.items():
+        if not isinstance(m, dict):
+            continue
+        cc_u = str(code).upper()
+        if cc_u not in ("US", "AU", "UK", "GB", "DE", "JP"):
+            continue
+        vh_c = int(m.get("vh", 0) or 0)
+        cal_c = int(m.get("calcs", 0) or 0)
+        if vh_c >= 10 and (cal_c / max(1, vh_c)) < 0.15:
+            audit_alerts.append(f"{_cn_country(cc_u)}真活人{vh_c}人仅{cal_c}次测算（测算率{int(round(cal_c*100/vh_c))}%<15%，存在进店不测算断层）")
+    if main_calcs >= 15 and total_cta == 0 and checkouts == 0:
+        audit_alerts.append(f"全站免费测算已达{main_calcs}次但促付交互CTA仍为0（测算→点击购买断层）")
+
+    price_audit = blackboard.get("price_consistency_audit")
+    if isinstance(price_audit, dict) and not price_audit.get("ok", True):
+        audit_alerts.append(f"五国价格重影告警：{', '.join(price_audit.get('mismatches') or [])}")
 
     if paid > 0:
         boss_verdict = f"🎉 已达成 {paid} 笔真实法币成交！建议立即查看 Creem 订单并考虑放量该国页面。"
     elif checkouts > 0:
         boss_verdict = f"🎉 出现 {checkouts} 次真实结账跳转信号，请关注转化临门一脚！"
+    elif audit_alerts:
+        boss_verdict = "🚨 漏斗/商业巡检预警：" + "；".join(audit_alerts)
     elif s2.get("triggered"):
         boss_verdict = "⚡ 已触发二期自动进化阈值，系统运行健康，可按下方建议一键提效。"
     else:
         boss_verdict = "自然流量与AI发现稳步爬坡中，系统健康，无需人工操作。"
-
-    # Rank top 3 active countries using real human signals (vh*5 + calcs*8 + views)
-    cc_source = f_snap.get("by_country") or s2.get("by_country") or {}
     ranked = []
     for code, m in cc_source.items():
         if not isinstance(m, dict):
@@ -1292,16 +1369,25 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     reg = blackboard.get("market_regime") or evaluate_market_regime(f_snap, ai_snap)
     regime_line = f"🧠 自主作战档位：{reg.get('regime_cn', '🚀 热点饱和追投档')}（{reg.get('boss_explain', '')}）"
 
+    price_line = ""
+    if isinstance(price_audit, dict):
+        price_line = (
+            f"🏷️ 五国价格一致性巡检：✅ {price_audit.get('passed', 5)}/5 与Creem实价一致（$12/£9.90/14€/¥980/A$15，零重影）"
+            if price_audit.get("ok")
+            else f"🏷️ 五国价格一致性巡检：🚨 发现异常（{', '.join(price_audit.get('mismatches') or [])}）"
+        )
+
     lines = [
         f"📌【3秒老板结论】{boss_verdict}",
         regime_line,
         "",
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
-        f"🤖 外部AI带货：{card_fetches} 个外部 AI 发现本店 | 已调用查税工具 {mcp_calls} 次 | A2A 对话 {a2a_msgs} 次",
+        f"🤖 外部AI带货：{card_fetches} 个外部 AI 发现本店 | 真实业务查税调用 {mcp_real_calls} 次（另有目录探针验活 {mcp_probe_calls} 次）| A2A 对话 {a2a_msgs} 次",
         f"🌍 最活跃国家：{active_cc_str}",
         f"📝 本轮自动扩页：已针对热门痛点自动发布 {len(urls)} 篇新指南并秒推搜索引擎收录（{idx_status}）",
         f"🎯 自动扩流重仓：本轮已按真活人热度优先猛攻 {top2_cn}",
+        *([price_line] if price_line else []),
         "——————————",
         f"🔧【技术明细折叠区】({blackboard.get('run_date', '')})",
         f"• 质量与合规巡检：审核通过 {passed}/{len(reviews)} 篇（重写修正 {rewritten} 次，合规拦截 {vetoed} 篇，大模型调用 {blackboard.get('llm_calls_used', 0)}/{MAX_LLM_CALLS}）",
@@ -1386,6 +1472,12 @@ def main():
     cleared = run_agent4_compliance(approved, blackboard)
     run_agent5_publish(cleared, repo_dir, args.gh_user, args.gh_repo, args.push_indexnow, blackboard)
     run_l5_meta_strategist(blackboard, repo_dir)
+
+    # Commercial Audit Rule 3: Read-only 5-country Creem price consistency check
+    try:
+        blackboard["price_consistency_audit"] = check_5country_price_consistency()
+    except Exception as exc:
+        blackboard["price_consistency_audit"] = {"ok": False, "passed": 0, "total": 5, "mismatches": [str(exc)[:80]]}
 
     # Evaluate Stage-2 Autonomous Evolution Trigger State Machine (read-only)
     try:
