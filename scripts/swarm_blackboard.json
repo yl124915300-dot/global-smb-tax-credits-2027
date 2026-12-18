@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-18",
-  "run_ts": "2026-12-18T07:23:50Z",
+  "run_ts": "2026-12-18T13:23:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -31,7 +31,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "アナログ規制見直しを進めるダイアローグ「RegTech ミート」11月の開催実績に資料を掲載しました",
+      "live_signal": "電子署名法に関するグレーゾーン解消制度に基づく回答（ウイングアーク1st株式会社）を掲載しました",
       "form_code": "みらいエコ住宅2026（GX125万円・予算81%）· 東京ゼロエミ（2027/3/31締切）· ワンストップ特例（1/10必着）",
       "cap": "制度別上限目安：みらいエコ住宅GX125万円（東京ゼロエミ満額併用不可・注文ZEH 9/30終了済）・東京ゼロエミ最大240万円・贈与非課税1,000万円(12/31)",
       "deadline": "2026年12月31日（ワンストップ特例は2027年1月10日必着・東京ゼロエミは2027年3月31日）",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "Jade's Law introduced to protect children from killer parents' control",
+      "live_signal": "Temporary disruption to some DWP online services",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -63,20 +63,20 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
-      "seed_query": "IRS Form 8962 premium tax credit reconciliation 2026",
+      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
+      "seed_query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 8962 premium tax credit reconciliation 2026",
+      "best_query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
-        "query": "IRS Form 8962 premium tax credit reconciliation 2026",
-        "title": "2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch",
-        "h1": "🇺🇸 2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch",
-        "form_code": "IRS Form 8962 & Form 1095-A",
-        "cap": "Reconcile & protect $1,200–$6,000+ ACA Marketplace credits",
-        "deadline": "Tax Year 2026 Form 1040 Filing",
+        "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
+        "query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
+        "title": "2026 HSA & IRA Tax Deduction Checklist (Form 8889 + Form 8880 Saver's Credit Stacking)",
+        "h1": "🇺🇸 2026 HSA & IRA Tax Deduction Checklist (Form 8889 + Form 8880 Saver's Credit Stacking)",
+        "form_code": "IRS Form 8889 & Form 8880",
+        "cap": "Up to $4,300/$8,550 HSA + up to $2,000 Saver's Credit",
+        "deadline": "Dec 31, 2026 / April 15, 2027 Contribution Window",
         "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
         "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
@@ -88,20 +88,20 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-form-8839-adoption-credit-2026",
-      "seed_query": "IRS Form 8839 adoption tax credit 2026 limit",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
+      "seed_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 8839 adoption tax credit 2026 limit",
+      "best_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-form-8839-adoption-credit-2026",
-        "query": "IRS Form 8839 adoption tax credit 2026 limit",
-        "title": "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
-        "h1": "🇺🇸 2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
-        "form_code": "IRS Form 8839 (Qualified Adoption Expenses)",
-        "cap": "Up to $16,810+ federal adoption tax credit",
-        "deadline": "Tax Year 2026 Form 1040 Filing",
+        "slug": "b2c-us-form-2441-childcare-credit-2026",
+        "query": "IRS Form 2441 child care tax credit 2026 calculator",
+        "title": "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "h1": "🇺🇸 2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "form_code": "IRS Form 2441 (Child and Dependent Care Expenses)",
+        "cap": "Up to $3,000 (1 child) / $6,000 (2+) expense base",
+        "deadline": "Dec 31, 2026 Care Expenses Paid",
         "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
         "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
@@ -113,51 +113,51 @@
     },
     {
       "cc": "au",
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
-      "seed_query": "myGov unclaimed Medicare rebates held bank details fix",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
+      "seed_query": "3 day childcare subsidy guarantee 2026 calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "myGov unclaimed Medicare rebates held bank details fix",
+      "best_query": "3 day childcare subsidy guarantee 2026 calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-au-unclaimed-medicare-bank-details",
-        "query": "myGov unclaimed Medicare rebates held bank details fix",
-        "title": "Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
-        "h1": "🇦🇺 Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist",
-        "form_code": "myGov Medicare Express Plus Bank Details",
-        "cap": "Release A$150–A$1,200+ in held Medicare benefits",
-        "deadline": "Check immediately inside myGov",
-        "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
+        "slug": "b2c-au-3day-childcare-subsidy-2026",
+        "query": "3 day childcare subsidy guarantee 2026 calculator",
+        "title": "3-Day Child Care Subsidy Guarantee 2026 Calculator & CCS Activity Hours Guide (AU)",
+        "h1": "🇦🇺 3-Day Child Care Subsidy Guarantee (2026): Calculator & Activity Hours Maximiser",
+        "form_code": "Services Australia CCS Activity Test & myGov Family Income Estimate",
+        "cap": "72–100 subsidised hours/fortnight + up to 90% subsidy (plus Medicare Safety Net family pooling)",
+        "deadline": "2026–2027 Financial Year Assessment & myGov Reconciliation Window",
+        "fatal_trap": "Families routinely lose A$1,200–A$3,800/yr by forgetting that commute transit time, accredited study, and unpaid work in a family business count toward CCS Activity Hours—and by not linking as a Medicare Safety Net Family in myGov.",
+        "sample_wording": "CCS Activity Hours Log: 'Paid work [28h] + commute travel [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Unlocks up to 100 subsidised hours/fortnight.'",
         "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+          "Fortnightly recognised activity hours log (work + travel + study/volunteering)",
+          "Updated 2026–2027 combined family Adjusted Taxable Income (ATI) estimate in myGov",
+          "myGov Medicare Safety Net Family registration check to pool out-of-pocket medical costs"
         ]
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
-      "seed_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+      "cc": "uk",
+      "slug": "b2c-uk-marriage-allowance-1260-backdate",
+      "seed_query": "UK Marriage Allowance backdate 4 years 1260 HMRC",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+      "best_query": "UK Marriage Allowance backdate 4 years 1260 HMRC",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
-        "query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
-        "title": "親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
-        "h1": "🇯🇵 親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
-        "form_code": "贈与税申告書＋登記事項証明書",
-        "cap": "省エネ住宅最大1,000万円＋基礎控除110万円",
-        "deadline": "2026年12/31贈与（申告は翌年3/15）",
-        "fatal_trap": "みらいエコ住宅2026のGX志向型125万円（第2期予算81%・注文ZEH枠は9/30終了済）と東京ゼロエミ住宅（最大240万円）は満額併用不可。またワンストップ特例（1/10必着）は6自治体以上や確定申告併用で全件無効化します。",
-        "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
+        "slug": "b2c-uk-marriage-allowance-1260-backdate",
+        "query": "UK Marriage Allowance backdate 4 years 1260 HMRC",
+        "title": "UK Marriage Allowance: How Couples Backdate Up to 4 Tax Years (£1,260+ HMRC Rebate)",
+        "h1": "🇬🇧 UK Marriage Allowance: How Couples Backdate Up to 4 Tax Years (£1,260+ HMRC Rebate)",
+        "form_code": "HMRC Marriage Allowance Online / MATCF",
+        "cap": "Up to £252/yr (£1,260+ across 4 backdated years)",
+        "deadline": "4-Tax-Year Statutory Backdating Limit",
+        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused by listing diagnoses instead of day/night care frequency, while off-gas-grid heat pump buyers miss the £9,000 Boiler Upgrade Scheme boost (21 Jul 2026 – 31 Mar 2027) or HMRC HICBC thresholds.",
+        "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
         "supporting_docs": [
-          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
         ]
       }
     }
@@ -165,7 +165,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
+      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -175,7 +175,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -185,7 +185,7 @@
     },
     {
       "cc": "AU",
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -194,8 +194,8 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
+      "cc": "UK",
+      "slug": "b2c-uk-marriage-allowance-1260-backdate",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,31 +206,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
+      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-unclaimed-medicare-bank-details",
+      "slug": "b2c-au-3day-childcare-subsidy-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
+      "slug": "b2c-uk-marriage-allowance-1260-backdate",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8962-aca-ptc-reconcile-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-unclaimed-medicare-bank-details.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-zoyozei-1000man-hikazei-dec31.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-hsa-ira-dec31-tax-deduction-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-childcare-credit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-3day-childcare-subsidy-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-marriage-allowance-1260-backdate.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,29 +239,38 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 306,
-    "vh": 50,
+    "views": 311,
+    "vh": 53,
+    "vh_b2c": 31,
+    "vh_inst": 22,
     "calcs": 10,
+    "cta_attempts": 0,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
       "UK": {
         "views": 64,
         "vh": 5,
+        "vh_b2c": 2,
+        "vh_inst": 3,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 123,
+        "views": 128,
         "vh": 16,
+        "vh_b2c": 8,
+        "vh_inst": 8,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
         "views": 33,
-        "vh": 15,
+        "vh": 17,
+        "vh_b2c": 6,
+        "vh_inst": 11,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
@@ -269,13 +278,17 @@
       "JP": {
         "views": 52,
         "vh": 2,
+        "vh_b2c": 2,
+        "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "DE": {
         "views": 34,
-        "vh": 12,
+        "vh": 13,
+        "vh_b2c": 13,
+        "vh_inst": 0,
         "calcs": 2,
         "checkouts": 0,
         "paid": 0
@@ -283,16 +296,16 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 423,
-    "mcp_calls": 18,
+    "agent_card_fetches": 497,
+    "mcp_calls": 19,
     "mcp_real_calls": 12,
-    "mcp_probe_calls": 6,
-    "a2a_msgs": 4,
-    "widget_loads": 4,
+    "mcp_probe_calls": 7,
+    "a2a_msgs": 7,
+    "widget_loads": 7,
     "by_country": {
       "GITH": 2,
-      "US": 3,
-      "DE": 2,
+      "US": 5,
+      "DE": 3,
       "PROBE_OR_OTHER": 1,
       "JP": 1,
       "AU": 1,
@@ -307,22 +320,22 @@
     "target_country": "au",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.366,
+    "top_share": 0.375,
     "price_test_recommended": false,
     "boss_explain": "处于自然流量爬坡期（测算 10 次），已自动按 70/30 热度配额优先猛攻前 2 热门国并保持标准高信任促付卡",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 50,
+      "vh": 53,
       "heat": {
         "jp": 15.0,
-        "us": 41.0,
+        "us": 45.0,
         "uk": 15.0,
-        "au": 41.0
+        "au": 45.0
       }
     },
-    "updated_at": "2026-12-18T07:23:50Z",
+    "updated_at": "2026-12-18T13:23:50Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -581,9 +594,9 @@
     "regime": "TRAFFIC_SURGE",
     "scores": {
       "jp": 18.6,
-      "us": 48.1,
+      "us": 52.4,
       "uk": 19.2,
-      "au": 43.6
+      "au": 47.6
     },
     "top2": [
       "us",
@@ -591,7 +604,7 @@
     ],
     "winner": "us",
     "runner_up": "au",
-    "explore": "jp"
+    "explore": "uk"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -661,14 +674,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 306,
+      "views": 311,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 146,
+      "views": 151,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -690,7 +703,7 @@
         "paid": 0
       },
       "US": {
-        "views": 67,
+        "views": 72,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -727,7 +740,7 @@
         "paid": 0
       },
       "US": {
-        "views": 123,
+        "views": 128,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -752,18 +765,18 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+146 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+146 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+9V/+0C/+0A) · JP(+29V/+1C/+0A) · US(+67V/+0C/+0A) · UK(+24V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+151 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+151 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+9V/+0C/+0A) · JP(+29V/+1C/+0A) · US(+72V/+0C/+0A) · UK(+24V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "WATERMARK_HEALTHY",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 69,
+    "queue_before": 67,
     "added_today": 0,
-    "queue_after": 69,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 69 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
+    "queue_after": 67,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 67 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
