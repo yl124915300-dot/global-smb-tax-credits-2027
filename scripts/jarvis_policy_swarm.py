@@ -991,9 +991,29 @@ def run_agent4_compliance(drafts: list, blackboard: dict):
 # ============================================================================
 # AGENT 5: Authority & GEO Queen (Publish to docs/guides/ + Sitemap + IndexNow + ntfy)
 # ============================================================================
+HERO_BENCHMARK_EST = {
+    "us": 2200,
+    "jp": 1250000,
+    "de": 22400,
+    "uk": 3800,
+    "au": 3800,
+}
+
+HERO_CTA_COPY = {
+    "us": ("⚡ Free 3-Second US Eligibility Check & Filing Checklist ($12 Optional PDF)", "Official IRS filing is 100% free · Instant browser access · No signup"),
+    "jp": ("⚡ 登録不要・3秒無料試算＆併用不可トラップ確認（完全版PDF ¥980）", "※公式窓口の申請自体は無料です · スマホ即時確認 · 登録不要"),
+    "de": ("⚡ Gratis 3-Sek.-Fördercheck & KfW-458/BAFA Prüfliste (PDF 14 €)", "Offizieller Behördenantrag ist kostenlos · Sofortzugang ohne Login"),
+    "uk": ("⚡ Free 3-Second UK Eligibility Check & Claim Pack (£9.90 Optional PDF)", "Official DWP/GOV.UK filing is 100% free · Instant access · No signup"),
+    "au": ("⚡ Free 3-Second AU Eligibility Check & Claim Guide (A$15 Optional PDF)", "Official myGov/Services Australia filing is 100% free · Instant access"),
+}
+
+
 def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> str:
     canonical = f"{pages_origin}/guides/{d['slug']}.html"
     cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}"
+    hero_est = HERO_BENCHMARK_EST.get(d['cc'], 2200)
+    hero_cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=guide_hero_cta&est={hero_est}"
+    hero_btn_label, hero_sub_note = HERO_CTA_COPY.get(d['cc'], HERO_CTA_COPY["us"])
     schema = json.dumps({
         "@context": "https://schema.org",
         "@graph": [
@@ -1062,6 +1082,11 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
   <span style="color:#34d399;font-size:12px;font-weight:800">{html.escape(d['flag'])} {html.escape(d['country'].upper())} CITIZEN POLICY BRIEF · VERIFIED BY RED-TEAM CRITIC</span>
   <h1 style="font-size:22px;margin:10px 0 8px;line-height:1.35">{html.escape(d['h1'])}</h1>
   <p style="color:#cbd5e1;font-size:14px">{html.escape(d['desc'])}</p>
+
+  <div data-hero-cta="nojs-v1" style="margin:14px 0;padding:14px 16px;border-radius:12px;border:1.5px solid #10b981;background:linear-gradient(135deg,#022c22,#0f172a)">
+    <a class="cta" style="margin:0 0 6px" href="{html.escape(hero_cta_href)}" rel="dofollow">{html.escape(hero_btn_label)} →</a>
+    <div style="font-size:11.5px;color:#94a3b8;text-align:center">{html.escape(hero_sub_note)}</div>
+  </div>
 
   <div style="margin:14px 0"><script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="{html.escape(d['cc'].upper())}" data-mode="b2c" data-ref="guide_inline_widget"></script></div>
 
@@ -1211,11 +1236,11 @@ ICS_FILES_BY_CC = {
 }
 
 STACKING_GUIDE_HINTS = {
-    "uk": "UK Passported Domino: Even £1/wk Pension Credit automatically unlocks £300 Winter Fuel + 100% Council Tax Reduction + Free TV Licence (75+) + NHS Dental/Optical (£3,800+/yr hidden total).",
-    "jp": "JP 年末3大控除の防衝突：ふるさと納税(12/31・1/10必着) × 住宅ローン控除 × みらいエコ住宅2026。確定申告が必要な年はワンストップ特例が全件無効化される罠に注意！",
-    "us": "US Triple Stack Ordering: Schedule 8812 ($2,200 CTC) + Form 2441 (Child Care) + Form 5695 (30% Clean Energy) — wrong non-refundable credit ordering forfeits thousands.",
-    "de": "DE KfW 458 Dreifach-Boni: 30% Basis + 20% Klima-Tempo + 30% Einkommensbonus = max. 70% (21.000 €) — Reihenfolge BzA-ID -> Vertrag mit aufschiebender Bedingung zwingend!",
-    "au": "AU Family & Energy Combo: 3-Day CCS Activity Hours + State Energy Relief + myGov Medicare Extended Safety Net family threshold linking (A$2,000–A$5,500+/yr).",
+    "uk": "UK Passported Domino + Energy Stack: £1/wk Pension Credit unlocks £3,800+/yr (Winter Fuel + Council Tax + TV Licence) alongside AA1A (£114.60/wk) & Boiler Upgrade Scheme (£7,500 / £9,000 off-gas-grid boost to 31 Mar 2027).",
+    "jp": "JP 制度別併用ルール＆防衝突：みらいエコ住宅2026（GX125万円・第2期予算81%・注文ZEH9/30終了済）は東京ゼロエミ（最大240万円）と満額併用不可（長期優良80万円等と比較必須）＋ふるさと納税(12/31・1/10必着)＋贈与非課税(12/31)。",
+    "us": "US 2026 Family Stack Ordering: Schedule 8812 ($2,200 CTC) + Schedule EIC / Form 8862 (EITC) + Form 2441 (Child Care) + Form 8880 (Saver's) + Form 8889 (HSA) — wrong ordering or W-2 mismatch triggers CP05 freezes.",
+    "de": "DE Förder- & Familien-Check (Stand 21.07.2026): KfW 458 bis 80 % auf max. 28.000 € (= max. 22.400 €) & BAFA (TPB-ID) — keine Doppelförderung mit §35c EStG; KiZ/Wohngeld-Anrechnung vorab prüfen!",
+    "au": "AU Family & Medicare Combo: 2026 Medicare Safety Net ($861.20 / $2,699.10 — resets Dec 31, rises Jan 1, 2027 to $894.70 / $2,804.30; manual myGov family registration required) + 3-Day CCS Activity Hours.",
 }
 
 
