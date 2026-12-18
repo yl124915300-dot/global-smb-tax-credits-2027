@@ -1,0 +1,172 @@
+{
+  "schema_version": "2026-12-18.1",
+  "last_verified_date": "2026-12-18",
+  "business_constitution": {
+    "mission": "Help ordinary citizens across US, JP, AU, UK, and DE claim 100% real, active 2026-2027 government tax credits and household subsidies without rejection traps, monetizing via $12 / £9.90 / 14 € / ¥980 / A$15 instant Creem fiat self-filing PDF checklists.",
+    "core_truth_laws": [
+      "NEVER generate content or promote any program marked status='sunset', auto_frozen=true, or past its sunset_date.",
+      "NEVER blindly sum mutually exclusive or non-stackable subsidies (e.g., JP みらいエコ住宅2026 GX 125万円 cannot stack at full cap with 東京ゼロエミ住宅 240万円).",
+      "ALWAYS preserve exact Creem fiat settlement prices ($12 / £9.90 / 14 € / ¥980 / A$15) and clear independent third-party disclaimer (official government filing is always free).",
+      "AUTOMATICALLY freeze any policy within <=3 days of sunset_date or when official government pages announce closure/budget exhaustion, and emit a 【🔄 政策换季/调整行动卡】 for rollover_2027."
+    ],
+    "creem_prices": {
+      "US": "$12",
+      "UK": "£9.90",
+      "DE": "14 €",
+      "JP": "¥980",
+      "AU": "A$15"
+    }
+  },
+  "countries": {
+    "us": {
+      "name": "United States",
+      "flag": "🇺🇸",
+      "watcher_url": "https://www.irs.gov/credits-and-deductions-for-individuals",
+      "closure_signals": ["program ended", "credit expired", "repealed", "no longer available"],
+      "programs": [
+        {
+          "id": "us_ctc_eitc_hsa_2026",
+          "name": "2026 IRS Child Tax Credit ($2,200, Schedule 8812), EITC (Schedule EIC / Form 8862), Saver's Credit (Form 8880), Care Credit (Form 2441) & HSA (Form 8889)",
+          "status": "active",
+          "sunset_date": "2026-12-31",
+          "official_url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+          "budget_warning": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)",
+          "anti_rejection_trap": "IRS Notice CP05 / Code 570-971 6-16 week refund freeze triggered by W-2 Box 1 mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors.",
+          "rollover_2027": "2027 Tax Filing Season (Jan-Apr 2027) IRS Schedule 8812 / Schedule EIC / Form 8889 & CP05 Refund-Freeze Rescue"
+        },
+        {
+          "id": "us_obbba_sunset_ev_clean_energy_2025",
+          "name": "Federal Clean Vehicle Credits (25E/30D Form 8936) & Residential Clean Energy Credits (25C/25D Form 5695)",
+          "status": "sunset",
+          "sunset_date": "2025-12-31",
+          "official_url": "https://www.irs.gov/credits-deductions/home-energy-tax-credits",
+          "budget_warning": "TERMINATED under OBBBA (effective end of 2025) — STRICTLY FORBIDDEN for 2026 new-purchase claims",
+          "anti_rejection_trap": "Filing Form 5695 (25C/25D) or Form 8936 (25E/30D) for 2026 purchases triggers automatic IRS disallowance.",
+          "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889)."
+        }
+      ]
+    },
+    "jp": {
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "watcher_url": "https://mirai-eco-jutaku2026.mlit.go.jp/",
+      "closure_signals": ["受付を終了しました", "予算上限に達しました", "交付申請の受付終了", "新規受付終了"],
+      "programs": [
+        {
+          "id": "jp_mirai_eco_gx_2026",
+          "name": "みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済",
+          "status": "active",
+          "sunset_date": "2026-12-31",
+          "official_url": "https://mirai-eco-jutaku2026.mlit.go.jp/",
+          "budget_warning": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済",
+          "anti_rejection_trap": "GX志向型125万円は東京ゼロエミ住宅（最大240万円）と満額併用不可（長期優良80万円等は要件内併用可）。",
+          "rollover_2027": "東京ゼロエミ住宅（2027/3/31締切）＆ 2027年度国交省省エネ住宅新補助枠"
+        },
+        {
+          "id": "jp_tokyo_zero_emi_2026",
+          "name": "東京ゼロエミ住宅（最大240万円・2027/3/31締切）",
+          "status": "active",
+          "sunset_date": "2027-03-31",
+          "official_url": "https://www.tokyo-co2down.jp/subsidy/tokyo_zero_emi_house",
+          "budget_warning": "現行受付期限 2027-03-31（着工前の事前設計確認が必須）",
+          "anti_rejection_trap": "国GX125万円との満額併用不可トラップ、および着工後申請による失格。",
+          "rollover_2027": "令和9年度（2027年度）東京都ゼロエミ住宅助成金改定版"
+        },
+        {
+          "id": "jp_furusato_zoyo_2026",
+          "name": "住宅取得資金贈与非課税（12/31締切）＆ ふるさと納税ワンストップ特例（1/10必着）",
+          "status": "active",
+          "sunset_date": "2027-01-10",
+          "official_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4508.htm",
+          "budget_warning": "12/31寄附・贈与締切 → 1/10ワンストップ必着（逃したら2/16-3/15確定申告切替）",
+          "anti_rejection_trap": "6自治体以上寄附・医療費控除・住宅ローン初年度確定申告併用によるワンストップ特例全件自動無効化。",
+          "rollover_2027": "2027年2月16日〜3月15日 確定申告（寄附金控除・医療費控除・住宅ローン控除）リカバリー特集"
+        }
+      ]
+    },
+    "au": {
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "watcher_url": "https://www.servicesaustralia.gov.au/medicare-safety-nets",
+      "closure_signals": ["scheme has closed", "program closed", "no longer open", "ended on"],
+      "programs": [
+        {
+          "id": "au_medicare_safety_net_2026",
+          "name": "2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)",
+          "status": "active",
+          "sunset_date": "2026-12-31",
+          "official_url": "https://www.servicesaustralia.gov.au/medicare-safety-nets",
+          "budget_warning": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov",
+          "anti_rejection_trap": "Families are NOT automatically linked for Medicare Safety Net pooling — unregistered families miss 80% out-of-pocket rebates before Dec 31 reset.",
+          "rollover_2027": "2027 Medicare Safety Net ($894.70 Concessional / $2,804.30 General) Family Registration + 3-Day Child Care Subsidy (CCS)"
+        },
+        {
+          "id": "au_ccs_3day_2026",
+          "name": "3-Day Child Care Subsidy (CCS) Guarantee & ATO FTB Balancing",
+          "status": "active",
+          "sunset_date": "2027-06-30",
+          "official_url": "https://www.servicesaustralia.gov.au/child-care-subsidy",
+          "budget_warning": "Active 2026-2027 FY ongoing entitlement",
+          "anti_rejection_trap": "Omitting commute transit, study, or unpaid family business hours in CCS Activity Test loses A$1,200-A$3,800/yr.",
+          "rollover_2027": "2027-2028 FY CCS Balancing & Family Tax Benefit Reconciliation"
+        }
+      ]
+    },
+    "uk": {
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "watcher_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "closure_signals": ["scheme has closed", "applications are closed", "no longer accepting applications"],
+      "programs": [
+        {
+          "id": "uk_bus_2026_2027",
+          "name": "UK Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid boost Jul 21, 2026 – Mar 31, 2027)",
+          "status": "active",
+          "sunset_date": "2027-03-31",
+          "official_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+          "budget_warning": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must apply)",
+          "anti_rejection_trap": "Hiring a non-MCS installer or missing EPC/off-gas-grid verification disqualifies the £7,500–£9,000 voucher.",
+          "rollover_2027": "2027-2028 UK Clean Heat Grant & DWP AA1A / Pension Credit / HMRC HICBC"
+        },
+        {
+          "id": "uk_dwp_aa1a_pc1_hicbc_2026",
+          "name": "DWP Attendance Allowance (AA1A), Pension Credit (PC1 3-Month Backdating) & HMRC HICBC",
+          "status": "active",
+          "sunset_date": "2027-04-05",
+          "official_url": "https://www.gov.uk/attendance-allowance",
+          "budget_warning": "Active 2026-2027 UK tax year (ends 2027-04-05)",
+          "anti_rejection_trap": "Over 40% of AA1A claims are delayed/refused by listing diagnoses instead of day/night care frequency; PC1 backdating box often left blank.",
+          "rollover_2027": "2027-2028 UK Tax Year DWP Uprated Rates & HMRC Child Benefit HICBC"
+        }
+      ]
+    },
+    "de": {
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "watcher_url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Heizungsf%C3%B6rderung-f%C3%BCr-Privatpersonen-Wohngeb%C3%A4ude-(458)/",
+      "closure_signals": ["Antragsstopp", "Mittel erschöpft", "Förderung eingestellt", "nicht mehr verfügbar"],
+      "programs": [
+        {
+          "id": "de_kfw458_bafa_2026",
+          "name": "KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (TPB-ID)",
+          "status": "active",
+          "sunset_date": "2026-12-31",
+          "official_url": "https://www.kfw.de/458",
+          "budget_warning": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert TPB-ID",
+          "anti_rejection_trap": "Vertragsunterschrift vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung führt zur unwiderruflichen Vollablehnung.",
+          "rollover_2027": "2027 KfW 458 / BAFA TPB-ID Richtlinie, §35a/§35c EStG & Kinderzuschlag/Wohngeld-Anpassung"
+        },
+        {
+          "id": "de_estg_kiz_wohngeld_2026",
+          "name": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
+          "status": "active",
+          "sunset_date": "2026-12-31",
+          "official_url": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen",
+          "budget_warning": "Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)",
+          "anti_rejection_trap": "Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.",
+          "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
+        }
+      ]
+    }
+  }
+}

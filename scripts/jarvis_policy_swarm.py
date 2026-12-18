@@ -202,8 +202,8 @@ B2C_EMERGENCY_QUERIES = {
 _EXTRA_B2C_TOPICS = [
     ("jp", "b2c-jp-jutaku-loan-shonendo-furusato", "住宅ローン控除 1年目 ふるさと納税 併用", "住宅ローン控除1年目とふるさと納税の併用注意点（確定申告切替ガイド2026）", "確定申告書（住宅借入金等特別控除＋寄附金控除）", "住宅ローン年末残高0.7%控除＋ふるさと納税", "2026年12月31日入居・寄附（確定申告3/15）"),
     ("jp", "b2c-jp-furusato-6jichitai-invalid-fix", "ふるさと納税 6自治体以上 ワンストップ 無効 対処", "ふるさと納税6自治体以上でワンストップ特例が無効になった時の確定申告対処法", "確定申告書 第一表・第二表（寄附金控除）", "6自治体以上でも確定申告で全額控除復活", "2027年2/16〜3/15（還付申告5年有効）"),
-    ("jp", "b2c-jp-tokyo-zero-emi-battery-2026", "東京ゼロエミ住宅 蓄電池 補助金 2026 申請", "東京ゼロエミ住宅・太陽光・蓄電池補助金（最大240万円）2026年併用チェック", "クール・ネット東京 事前設計確認申請書", "最大240万円＋蓄電池・太陽光上乗せ", "着工前申請必須（2026年度予算枠）"),
-    ("jp", "b2c-jp-mirai-eco-jutaku-125man-2026", "みらいエコ住宅2026 補助金 125万円 条件", "みらいエコ住宅2026（最大125万円）子育て・若者夫婦世帯の要件＆申請期限", "みらいエコ住宅2026 交付申請書", "新築最大125万円・リフォーム上限あり", "2026年12月31日予算上限到達まで"),
+    ("jp", "b2c-jp-tokyo-zero-emi-battery-2026", "東京ゼロエミ住宅 蓄電池 補助金 2026 申請", "東京ゼロエミ住宅（最大240万円・2027/3/31締切）国GX125万円との併用不可ルール＆比較", "クール・ネット東京 事前設計確認申請書", "最大240万円（国GX125万円とは満額併用不可・長期優良80万円等と有利比較）", "2027年3月31日締切（着工前申請必須）"),
+    ("jp", "b2c-jp-mirai-eco-jutaku-125man-2026", "みらいエコ住宅2026 補助金 125万円 条件", "みらいエコ住宅2026（GX最大125万円・第2期予算81%）併用不可トラップ＆最新要件", "みらいエコ住宅2026 交付申請書", "GX志向型最大125万円（注文ZEH枠は9/30終了済・東京ゼロエミ満額併用不可）", "2026年12月31日（予算上限到達で早期終了）"),
     ("jp", "b2c-jp-zoyozei-1000man-hikazei-dec31", "住宅取得等資金 贈与税 非課税 1000万円 期限", "親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）", "贈与税申告書＋登記事項証明書", "省エネ住宅最大1,000万円＋基礎控除110万円", "2026年12/31贈与（申告は翌年3/15）"),
     ("us", "b2c-us-form-8962-aca-ptc-reconcile-2026", "IRS Form 8962 premium tax credit reconciliation 2026", "2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch", "IRS Form 8962 & Form 1095-A", "Reconcile & protect $1,200–$6,000+ ACA Marketplace credits", "Tax Year 2026 Form 1040 Filing"),
     ("us", "b2c-us-form-8839-adoption-credit-2026", "IRS Form 8839 adoption tax credit 2026 limit", "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist", "IRS Form 8839 (Qualified Adoption Expenses)", "Up to $16,810+ federal adoption tax credit", "Tax Year 2026 Form 1040 Filing"),
@@ -218,7 +218,7 @@ _EXTRA_B2C_TOPICS = [
     ("uk", "b2c-uk-council-tax-reduction-pensioners", "100% Council Tax Reduction UK pension credit eligibility", "UK 100% Council Tax Reduction for Pensioners & Low-Income Households (2026 Guide)", "Local Council CTR + DWP PC1 Linkage", "Up to 100% Council Tax Reduction (£1,500–£2,200/yr)", "Claim immediately upon Pension Credit award"),
     ("uk", "b2c-uk-carers-allowance-35-hours-rules", "UK Carers Allowance 35 hours earnings limit 2026", "UK Carer's Allowance 2026: 35-Hour Rule, Weekly Earnings Cap & Underlying Entitlement", "DWP Form DS700 (Carer's Allowance)", "£81.90+/wk + Carer Premium on Pension Credit", "3-Month Backdating Window"),
     ("uk", "b2c-uk-child-benefit-60k-80k-taper-2026", "UK Child Benefit 60000 to 80000 taper calculator 2026", "UK Child Benefit £60,000–£80,000 HICBC Taper Calculator & NI Credits Protection", "HMRC CH2 / High Income Child Benefit Charge", "£25.60/wk first child + £16.95/wk additional", "3-Month Backdating Window"),
-    ("au", "b2c-au-medicare-safety-net-family-link", "myGov Medicare Safety Net family registration threshold", "AU Medicare Extended Safety Net: How Family Linking Unlocks 80% Out-of-Pocket Rebates", "Services Australia MS016 / myGov Medicare", "80% out-of-pocket medical rebate once pooled", "Calendar Year Jan 1 – Dec 31 Threshold"),
+    ("au", "b2c-au-medicare-safety-net-family-link", "myGov Medicare Safety Net family registration threshold", "AU 2026 Medicare Safety Net ($861.20 / $2,699.10): Register Before Dec 31 Reset (Rises Jan 1, 2027)", "Services Australia MS016 / myGov Medicare Family Registration", "80% out-of-pocket rebate ($861.20 Concessional / $2,699.10 General → $894.70 / $2,804.30 Jan 1, 2027)", "Calendar Year Reset Dec 31, 2026 (Manual Family Registration Required)"),
     ("au", "b2c-au-ftb-part-a-b-supplement-2026", "Family Tax Benefit Part A B supplement 2026 income limit", "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check", "Services Australia myGov Centrelink FTB", "Up to A$916+/child FTB-A Supplement + FTB-B", "Lodge tax return within 12 months of FY end"),
     ("au", "b2c-au-energy-bill-relief-rebate-states", "Australia state energy bill relief rebate NSW QLD VIC 2026", "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)", "State Energy Concession & myGov Rebate Check", "A$300–A$1,000+ combined electricity & state relief", "2026–2027 State Billing Cycle"),
     ("au", "b2c-au-commonwealth-rent-assistance-2026", "Commonwealth Rent Assistance 2026 fortnightly rate calculator", "AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide", "Services Australia Rent Certificate (SU523)", "Up to A$211+/fortnight tax-free rent support", "Verify rent certificate within 14 days of change"),
@@ -231,18 +231,18 @@ OFFICIAL_COUNTRY_SPECS = {
         "name": "United States",
         "flag": "🇺🇸",
         "locale": "en-US",
-        "feed_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5&conditions%5Bterm%5D=tax+credit+rebate",
+        "feed_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5&conditions%5Bterm%5D=child+tax+credit+earned+income",
         "agency": "IRS / US Treasury",
-        "form_code": "IRS Form 5695 & Schedule 8812",
-        "cap": "$2,200/child CTC + up to $2,000 Heat Pump / 30% Solar Credit",
+        "form_code": "IRS Schedule 8812 (CTC) · Schedule EIC / Form 8862 (EITC) · Form 8880 · Form 2441 · Form 8889 (HSA)",
+        "cap": "$2,200/child CTC + up to $7,830+ EITC + $2,000 Saver's Credit + HSA (Form 8889)",
         "deadline": "December 31, 2026",
-        "seed_query": "irs form 5695 heat pump checklist",
-        "fatal_trap": "Omitting the Qualified Manufacturer (QM) PIN code or placed-in-service installation date on IRS Form 5695 triggers automated IRS CP05 refund freezes lasting 60–120 days.",
-        "sample_wording": "Form 5695 Part II Line 29 Pre-Audit: Verify contractor invoice shows physical installation date <= 2026-12-31, 4-character Manufacturer QM PIN, and net-cost basis after utility point-of-sale rebates.",
+        "seed_query": "2026 child tax credit schedule 8812 eitc hsa checklist",
+        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
+        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
-            "Itemized contractor invoice showing 'Placed in Service' completion date on or before Dec 31, 2026",
-            "4-character IRS Qualified Manufacturer (QM) PIN for Heat Pump / Solar / Battery equipment",
-            "2026 MAGI worksheet confirming Schedule 8812 ($200k single / $400k MFJ) phase-out eligibility",
+            "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+            "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+            "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements",
         ],
     },
     "uk": {
@@ -250,17 +250,17 @@ OFFICIAL_COUNTRY_SPECS = {
         "flag": "🇬🇧",
         "locale": "en-GB",
         "feed_url": "https://www.gov.uk/search/news-and-communications.atom?topics%5B%5D=benefits",
-        "agency": "DWP / GOV.UK",
-        "form_code": "DWP Form AA1A & Form PC1",
-        "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance",
-        "deadline": "3-Month Rolling Backdating Window (2026–2027)",
-        "seed_query": "attendance allowance form aa1a rejection",
-        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused because applicants list medical diagnoses instead of concrete day/night care frequency (e.g. 'requires prompting 3x/day for medication and safe bathing').",
+        "agency": "DWP / HMRC / DESNZ (GOV.UK)",
+        "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
+        "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
+        "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
+        "seed_query": "attendance allowance form aa1a boiler upgrade scheme 9000",
+        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused by listing diagnoses instead of day/night care frequency, while off-gas-grid heat pump buyers miss the £9,000 Boiler Upgrade Scheme boost (21 Jul 2026 – 31 Mar 2027) or HMRC HICBC thresholds.",
         "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
         "supporting_docs": [
             "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-            "Latest State Pension letter, private pension statements & savings summary for Form PC1",
-            "Written 3-month backdating request note attached to your Pension Credit submission",
+            "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+            "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)",
         ],
     },
     "au": {
@@ -269,16 +269,16 @@ OFFICIAL_COUNTRY_SPECS = {
         "locale": "en-AU",
         "feed_url": "https://ministers.treasury.gov.au/rss.xml",
         "agency": "Services Australia / ATO",
-        "form_code": "Services Australia CCS Activity Test & myGov Medicare Express",
-        "cap": "3-Day Child Care Guarantee + State Energy Relief + Unclaimed Medicare Safety Net",
-        "deadline": "2026–2027 Financial Year Assessment Window",
-        "seed_query": "child care subsidy activity hours calculator",
-        "fatal_trap": "Australian families routinely lose A$1,200–A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' (commute travel, study, and unpaid family business work all count toward the 36-hour threshold).",
-        "sample_wording": "CCS Recognised Activity Hours Worksheet: 'Fortnightly paid work [28h] + commute transit [6h] + accredited study/unpaid family business [4h] = 38 hrs/fortnight -> Qualifies for 100 subsidised hours/fortnight.'",
+        "form_code": "myGov Medicare Safety Net ($861.20 / $2,699.10) · Services Australia CCS Activity Test",
+        "cap": "Medicare Safety Net ($861.20 Concessional / $2,699.10 General → rises $894.70/$2,804.30 Jan 1, 2027) + 3-Day CCS + State Rebates",
+        "deadline": "December 31, 2026 Medicare Safety Net Reset (Manual Family Registration Required)",
+        "seed_query": "medicare safety net 2026 threshold family registration ccs",
+        "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
         "supporting_docs": [
-            "Fortnightly activity hours breakdown (payslips, study enrolment, travel time log)",
-            "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate in myGov",
-            "myGov Medicare Express bank-details check to release held/unclaimed Medicare rebates",
+            "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+            "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+            "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov",
         ],
     },
     "de": {
@@ -286,17 +286,17 @@ OFFICIAL_COUNTRY_SPECS = {
         "flag": "🇩🇪",
         "locale": "de-DE",
         "feed_url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Pressemitteilungen/RSSPressemitteilungen.xml",
-        "agency": "KfW / BAFA",
-        "form_code": "KfW 458 (BzA-ID) & E-Auto-Prämie 2026",
-        "cap": "KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € – 6.000 €",
-        "deadline": "31.12.2026 (Rückwirkend ab 01.01.2026)",
-        "seed_query": "kfw 458 bza id antrag checkliste",
-        "fatal_trap": "Wer bei KfW 458 den Handwerkervertrag ohne aufschiebende Bedingung oder vor Erstellung der BzA-ID unterschreibt, verliert den kompletten Förderanspruch von bis zu 21.000 € unwiderruflich.",
-        "sample_wording": "KfW 458 Pflicht-Klausel für den Liefer-/Leistungsvertrag: 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458) nach Vorlage der BzA-ID.'",
+        "agency": "KfW / BAFA / BMF",
+        "form_code": "KfW 458 (BzA-ID · ab 21.07.2026 bis 80 % / 22.400 €) · BAFA (TPB-ID) · §35a/§35c EStG · KiZ/Wohngeld",
+        "cap": "KfW 458 bis 80 % auf max. 28.000 € (= max. 22.400 € seit 21.07.2026) + BAFA (TPB-ID) + §35a/§35c EStG + KiZ/Wohngeld",
+        "deadline": "31.12.2026 (Neuregelung seit 21.07.2026)",
+        "seed_query": "kfw 458 80 prozent 22400 bafa tpb id checkliste 2026",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
         "supporting_docs": [
-            "Bestätigung zum Antrag (BzA-ID) durch einen zertifizierten Energie-Effizienz-Experten (EEE)",
-            "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel",
-            "Einkommensteuerbescheide der letzten 2 Jahre für den 30%-Einkommensbonus",
+            "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+            "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+            "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise",
         ],
     },
     "jp": {
@@ -305,16 +305,16 @@ OFFICIAL_COUNTRY_SPECS = {
         "locale": "ja-JP",
         "feed_url": "https://www.digital.go.jp/rss/news.xml",
         "agency": "国税庁・国土交通省・東京都",
-        "form_code": "ワンストップ特例申請書（1/10必着）・みらいエコ住宅2026",
-        "cap": "みらいエコ住宅最大125万円・東京ゼロエミ最大240万円・贈与非課税1,000万円",
-        "deadline": "2026年12月31日（特例申請書は2027年1月10日必着）",
-        "seed_query": "ふるさと納税 ワンストップ特例 不備 チェックリスト",
-        "fatal_trap": "ワンストップ特例申請書（1月10日必着）のマイナンバー確認書類漏れや、6自治体以上への寄付・医療費控除併用時の確定申告切替忘れにより、控除が全額無効になる失敗が多発しています。",
-        "sample_wording": "1/10必着 提出前チェックメモ：「寄付先自治体数：[5自治体以内] ｜ 添付：マイナンバーカード両面コピー ＋ 寄附金受領証明書控え ｜ 医療費控除併用時：確定申告書へ全件転記」",
+        "form_code": "みらいエコ住宅2026（GX125万円・予算81%）· 東京ゼロエミ（2027/3/31締切）· ワンストップ特例（1/10必着）",
+        "cap": "制度別上限目安：みらいエコ住宅GX125万円（東京ゼロエミ満額併用不可・注文ZEH 9/30終了済）・東京ゼロエミ最大240万円・贈与非課税1,000万円(12/31)",
+        "deadline": "2026年12月31日（ワンストップ特例は2027年1月10日必着・東京ゼロエミは2027年3月31日）",
+        "seed_query": "みらいエコ住宅2026 GX 東京ゼロエミ 併用不可 ふるさと納税 1月10日",
+        "fatal_trap": "みらいエコ住宅2026のGX志向型125万円（第2期予算81%・注文ZEH枠は9/30終了済）と東京ゼロエミ住宅（最大240万円）は満額併用不可。またワンストップ特例（1/10必着）は6自治体以上や確定申告併用で全件無効化します。",
+        "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
         "supporting_docs": [
-            "寄附金税額控除に係る申告特例申請書（各自治体ごとに1月10日必着）",
-            "マイナンバーカード両面写し（または通知カード＋運転免許証写し）",
-            "住宅取得資金贈与の非課税適用時は登記事項証明書・請負契約書写し",
+            "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+            "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+            "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し",
         ],
     },
 }
@@ -794,28 +794,190 @@ def run_agent3_critic(blackboard: dict):
 
 
 # ============================================================================
-# AGENT 4: Compliance Gatekeeper (Hard Veto)
+# POLICY TRUTH LEDGER & LIVE 5-COUNTRY OFFICIAL POLICY WATCHER
+# ============================================================================
+def load_policy_truth_registry(repo_dir: Path) -> dict:
+    reg_path = Path(repo_dir) / "state" / "policy_truth_registry.json"
+    if not reg_path.exists():
+        return {"countries": {}, "business_constitution": {}}
+    try:
+        return json.loads(reg_path.read_text(encoding="utf-8"))
+    except Exception:
+        return {"countries": {}, "business_constitution": {}}
+
+
+def run_live_policy_watcher(repo_dir: Path, blackboard: dict = None) -> dict:
+    """Probe 5-country official policy URLs, compute exact sunset countdowns, auto-freeze <=3d or closed policies."""
+    reg_path = Path(repo_dir) / "state" / "policy_truth_registry.json"
+    registry = load_policy_truth_registry(repo_dir)
+    today = datetime.date.today()
+    countries = registry.get("countries") or {}
+    country_summaries = {}
+    action_cards = []
+    frozen_ids = []
+    registry_dirty = False
+
+    def _probe_one(cc: str, cinfo: dict) -> tuple:
+        url = cinfo.get("watcher_url", "")
+        code, body = http_get(url, timeout=5) if url else (0, "")
+        hit_signal = ""
+        if code == 200 and body:
+            low = body.lower()
+            for sig in (cinfo.get("closure_signals") or []):
+                if sig.lower() in low:
+                    hit_signal = sig
+                    break
+        return cc, code, hit_signal
+
+    probes = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+        futs = [ex.submit(_probe_one, cc, cinfo) for cc, cinfo in countries.items()]
+        for fut in concurrent.futures.as_completed(futs):
+            try:
+                cc, code, hit_signal = fut.result()
+                probes[cc] = {"http": code, "closure_signal": hit_signal}
+            except Exception:
+                pass
+
+    for cc, cinfo in countries.items():
+        pr = probes.get(cc, {"http": 0, "closure_signal": ""})
+        nearest_days = None
+        active_cnt = 0
+        sunset_cnt = 0
+        budget_note = ""
+        for prog in (cinfo.get("programs") or []):
+            pid = prog.get("id", "")
+            status = str(prog.get("status", "active")).lower()
+            sdate_str = str(prog.get("sunset_date", "")).strip()
+            days_left = None
+            if sdate_str and len(sdate_str) >= 10:
+                try:
+                    sdate = datetime.date.fromisoformat(sdate_str[:10])
+                    days_left = (sdate - today).days
+                except Exception:
+                    days_left = None
+
+            if status == "sunset":
+                sunset_cnt += 1
+                frozen_ids.append(pid)
+                continue
+
+            active_cnt += 1
+            if days_left is not None and (nearest_days is None or days_left < nearest_days):
+                nearest_days = days_left
+            if not budget_note and prog.get("budget_warning"):
+                budget_note = prog["budget_warning"]
+
+            should_freeze = False
+            freeze_reason = ""
+            if days_left is not None and days_left <= 3:
+                should_freeze = True
+                freeze_reason = f"sunset_within_3d({days_left}d:{sdate_str})"
+            elif pr.get("closure_signal"):
+                should_freeze = True
+                freeze_reason = f"official_closure_signal:{pr['closure_signal']}"
+
+            if should_freeze:
+                if not prog.get("auto_frozen"):
+                    prog["auto_frozen"] = True
+                    prog["freeze_reason"] = freeze_reason
+                    prog["frozen_at"] = today.isoformat()
+                    registry_dirty = True
+                frozen_ids.append(pid)
+                action_cards.append({
+                    "cc": cc.upper(),
+                    "program_id": pid,
+                    "program_name": prog.get("name", pid),
+                    "reason": freeze_reason,
+                    "sunset_date": sdate_str,
+                    "days_left": days_left,
+                    "rollover_2027": prog.get("rollover_2027", "Switch to 2027 active program"),
+                })
+
+        country_summaries[cc.upper()] = {
+            "flag": cinfo.get("flag", ""),
+            "http": pr.get("http", 0),
+            "closure_signal": pr.get("closure_signal", ""),
+            "active_programs": active_cnt,
+            "sunset_blocked": sunset_cnt,
+            "nearest_days": nearest_days,
+            "budget_note": budget_note[:90],
+        }
+
+    if registry_dirty and reg_path.exists():
+        try:
+            reg_path.write_text(json.dumps(registry, indent=2, ensure_ascii=False), encoding="utf-8")
+        except Exception:
+            pass
+
+    report = {
+        "checked_date": today.isoformat(),
+        "zero_expired_confirmed": len(action_cards) == 0,
+        "frozen_program_ids": sorted(set(frozen_ids)),
+        "action_cards": action_cards,
+        "countries": country_summaries,
+    }
+    try:
+        (Path(repo_dir) / "state" / "live_policy_watcher_report.json").write_text(
+            json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
+    except Exception:
+        pass
+    if blackboard is not None:
+        blackboard["live_policy_watcher"] = report
+        blackboard["_policy_truth_registry"] = registry
+    return report
+
+
+# ============================================================================
+# AGENT 4: Compliance Gatekeeper (Hard Veto + Policy Truth Ledger Gate)
 # ============================================================================
 OBBBA_EXPIRED_US_RE = re.compile(
-    r"(Form\s*8936|clean\s+vehicle\s+credit|used\s+ev\s+credit|\$4,000\s+used\s+ev|\$7,500\s+new\s*/?\s*\$4,000\s+used\s+ev|"
-    r"section\s*25E|section\s*30D|section\s*25C|section\s*25D|ev-used-4000|point-of-sale\s+ev)",
+    r"(Form\s*8936|Form\s*5695|clean\s+vehicle\s+credit|used\s+ev\s+credit|\$4,000\s+used\s+ev|\$7,500\s+new\s*/?\s*\$4,000\s+used\s+ev|"
+    r"residential\s+clean\s+energy|energy\s+efficient\s+home\s+improvement|QM\s*PIN|section\s*25E|section\s*30D|section\s*25C|section\s*25D|ev-used-4000|point-of-sale\s+ev)",
     re.I,
 )
+STALE_DE_KFW_RE = re.compile(r"(KfW\s*458[^\n]{0,40}(70\s*%|21\.000\s*€)|21\.000\s*€[^\n]{0,30}KfW\s*458)", re.I)
 
 
 def run_agent4_compliance(drafts: list, blackboard: dict):
     cleared = []
     verdicts = []
+    watcher = blackboard.get("live_policy_watcher") or {}
+    frozen_ids = set(watcher.get("frozen_program_ids") or [])
+    registry = blackboard.get("_policy_truth_registry") or {}
+    today = datetime.date.today()
+
+    # Build active-country check from Policy Truth Registry
+    active_countries = set()
+    for cc, cinfo in (registry.get("countries") or {}).items():
+        for prog in (cinfo.get("programs") or []):
+            if str(prog.get("status", "")).lower() == "active" and not prog.get("auto_frozen"):
+                sdate_str = str(prog.get("sunset_date", ""))
+                try:
+                    if not sdate_str or datetime.date.fromisoformat(sdate_str[:10]) >= today:
+                        active_countries.add(cc.lower())
+                except Exception:
+                    active_countries.add(cc.lower())
+
     for d in drafts:
+        cc_low = str(d.get("cc", "")).lower()
         blob = " ".join([d["slug"], d["title"], d["h1"], d["desc"], d["fatal_trap"], d["sample_wording"], d["cta_label"]])
         bad = FORBIDDEN_COMPLIANCE_RE.search(blob)
-        expired_obbba = OBBBA_EXPIRED_US_RE.search(blob) if str(d.get("cc", "")).lower() == "us" else None
+        expired_obbba = OBBBA_EXPIRED_US_RE.search(blob) if cc_low == "us" else None
+        stale_de = STALE_DE_KFW_RE.search(blob) if cc_low == "de" else None
         has_disclaimer = bool(re.search(r"(independent third-party|not a government agency)", d.get("disclaimer", ""), re.I))
         if bad:
             verdicts.append({"slug": d["slug"], "vetoed": True, "reason": f"forbidden_claim:{bad.group(0)}"})
             continue
         if expired_obbba:
             verdicts.append({"slug": d["slug"], "vetoed": True, "reason": f"obbba_2025_sunset_expired_credit:{expired_obbba.group(0)}"})
+            continue
+        if stale_de:
+            verdicts.append({"slug": d["slug"], "vetoed": True, "reason": f"stale_de_kfw458_pre_20260721:{stale_de.group(0)}"})
+            continue
+        if active_countries and cc_low not in active_countries:
+            verdicts.append({"slug": d["slug"], "vetoed": True, "reason": f"policy_truth_registry_country_frozen:{cc_low}"})
             continue
         if not has_disclaimer:
             verdicts.append({"slug": d["slug"], "vetoed": True, "reason": "missing_mandatory_disclaimer"})
@@ -1377,6 +1539,25 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
             else f"🏷️ 五国价格一致性巡检：🚨 发现异常（{', '.join(price_audit.get('mismatches') or [])}）"
         )
 
+    watcher = blackboard.get("live_policy_watcher") or {}
+    watcher_lines = []
+    if watcher.get("countries"):
+        w_parts = []
+        for cc_code in ("US", "JP", "AU", "UK", "DE"):
+            cw = (watcher.get("countries") or {}).get(cc_code)
+            if not cw:
+                continue
+            nd = cw.get("nearest_days")
+            d_txt = f"距截{nd}天" if nd is not None else "常规有效"
+            sig_txt = f"🚨{cw['closure_signal']}" if cw.get("closure_signal") else "✅"
+            w_parts.append(f"{cw.get('flag', '')}{cc_code}({sig_txt}{d_txt})")
+        zero_tag = "✅ 零过期确认" if watcher.get("zero_expired_confirmed") else f"🚨 {len(watcher.get('action_cards') or [])}项触发换季冻结"
+        watcher_lines.append(f"🌍 五国政策时效与预算雷达（{zero_tag}）：{' | '.join(w_parts)}")
+        for card in (watcher.get("action_cards") or [])[:3]:
+            watcher_lines.append(
+                f"【🔄 政策换季/调整行动卡】{card.get('cc')} {card.get('program_name')}（原因：{card.get('reason')}）→ 已自动冻结旧词并建议切换：{card.get('rollover_2027')}"
+            )
+
     lines = [
         f"📌【3秒老板结论】{boss_verdict}",
         regime_line,
@@ -1388,6 +1569,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         f"📝 本轮自动扩页：已针对热门痛点自动发布 {len(urls)} 篇新指南并秒推搜索引擎收录（{idx_status}）",
         f"🎯 自动扩流重仓：本轮已按真活人热度优先猛攻 {top2_cn}",
         *([price_line] if price_line else []),
+        *watcher_lines,
         "——————————",
         f"🔧【技术明细折叠区】({blackboard.get('run_date', '')})",
         f"• 质量与合规巡检：审核通过 {passed}/{len(reviews)} 篇（重写修正 {rewritten} 次，合规拦截 {vetoed} 篇，大模型调用 {blackboard.get('llm_calls_used', 0)}/{MAX_LLM_CALLS}）",
@@ -1466,6 +1648,12 @@ def main():
     regime_state["kv_persisted"] = _cf_kv_write_regime(regime_state)
     blackboard["market_regime"] = regime_state
 
+    # 5-Country Live Official Policy Watcher & Policy Truth Registry Gate (auto-freeze <=3d / closed policies)
+    try:
+        run_live_policy_watcher(repo_dir, blackboard)
+    except Exception as exc:
+        blackboard["live_policy_watcher"] = {"ok": False, "error": str(exc)[:120]}
+
     run_agent1_scouts(blackboard)
     run_agent2_sniper(blackboard, repo_dir=repo_dir)
     approved = run_agent3_critic(blackboard)
@@ -1496,10 +1684,11 @@ def main():
     except Exception as exc:
         blackboard["agent7_lead_replenisher"] = {"ok": False, "error": str(exc)[:120]}
 
-    # Smart ntfy throttle: send ONLY on main 01:00 UTC shift, manual --force-ntfy, or Stage-2 trigger!
+    # Smart ntfy throttle: send ONLY on main 01:00 UTC shift, manual --force-ntfy, Stage-2 trigger, or Policy Rollover Action Card!
     utc_hour = datetime.datetime.utcnow().hour
     s2_triggered = bool((blackboard.get("stage2_state_machine") or {}).get("triggered"))
-    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered):
+    rollover_alert = bool((blackboard.get("live_policy_watcher") or {}).get("action_cards"))
+    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert):
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
     else:
         blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"
