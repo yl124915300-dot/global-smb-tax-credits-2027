@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
-  "version": "2026-12-17",
-  "updated_at": "2026-12-17T19:23:48Z",
+  "version": "2026-12-18",
+  "updated_at": "2026-12-18T01:24:06Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 145,
+  "total_policies": 146,
   "countries": [
     "AU",
     "CA",
@@ -16,14 +16,14 @@
   ],
   "policies": [
     {
-      "id": "b2c-au-energy-bill-relief-rebate-states",
+      "id": "b2c-au-commonwealth-rent-assistance-2026",
       "country": "AU",
-      "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html",
+      "title": "AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-commonwealth-rent-assistance-2026.html",
       "url_with_ref": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "cap": "A$300–A$1,000+ combined electricity & state relief",
-      "eligibility": "State Energy Concession & myGov Rebate Check",
-      "deadline": "2026–2027 State Billing Cycle",
+      "cap": "Up to A$211+/fortnight tax-free rent support",
+      "eligibility": "Services Australia Rent Certificate (SU523)",
+      "deadline": "Verify rent certificate within 14 days of change",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
@@ -48,18 +48,6 @@
       "cap": "Up to $7,500 New / $4,000 Used EV Credit",
       "eligibility": "IRS Form 8936 & Schedule A (8936)",
       "deadline": "Dealer IRS Energy Credits Online report at sale",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
-    {
-      "id": "b2c-us-aotc-education-credit-2500-2026",
-      "country": "US",
-      "title": "2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-aotc-education-credit-2500-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "cap": "Up to $2,500/student ($1,000 refundable)",
-      "eligibility": "IRS Form 8863 & Form 1098-T",
-      "deadline": "Tuition paid by Dec 31, 2026",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
@@ -217,6 +205,18 @@
       "eligibility": "Income & residency verified in 3s",
       "deadline": "Dec 31, 2026",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "ca-canada-groceries-and-essentials-benefit-one-time",
+      "country": "CA",
+      "title": "Policy Radar: Canada Groceries and Essentials Benefit one-time top-up payment to make groceries and other essentials more affordable is coming June 5: Canada Groceries And Essentials Benefit 2026 Payment Dates",
+      "url": "https://civicpolicydesk.xyz/guides/ca-canada-groceries-and-essentials-benefit-one-time",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/ca-canada-groceries-and-essentials-benefit-one-time?ref=gh_authority",
+      "cap": "Varies by income / business tier",
+      "eligibility": "Eligible households & individual filers meeting statutory income limits",
+      "deadline": "2026–2027 Statutory Filing Window",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
       "category": "Household Benefits & Tax Credits"
     },
     {
@@ -1020,6 +1020,18 @@
       "cap": "Regional 2026 Program Cap",
       "eligibility": "Income & residency verified in 3s",
       "deadline": "Dec 31, 2026",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "uk-2027-rate-published-as-government-saves-from-off",
+      "country": "UK",
+      "title": "Policy Radar: 2027 rate published as government saves from off-patent medicines",
+      "url": "https://civicpolicydesk.xyz/guides/uk-2027-rate-published-as-government-saves-from-off",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/uk-2027-rate-published-as-government-saves-from-off?ref=gh_authority",
+      "cap": "Varies by income / business tier",
+      "eligibility": "Eligible households & individual filers meeting statutory income limits",
+      "deadline": "2027",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority",
       "category": "Household Benefits & Tax Credits"
     },

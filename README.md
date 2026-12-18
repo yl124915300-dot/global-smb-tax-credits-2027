@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-17`)** · **141 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-18`)** · **143 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -53,9 +53,9 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | Country | Key 2026–2027 Programs | Hard Window | GitHub Pages Index | Live 3s Calculator |
 | :--- | :--- | :---: | :---: | :---: |
 | 🇺🇸 **United States** (51) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
-| 🇬🇧 **United Kingdom** (15) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
+| 🇬🇧 **United Kingdom** (16) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
 | 🇸🇬 **Singapore** (10) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
-| 🇨🇦 **Canada** (2) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
+| 🇨🇦 **Canada** (3) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
 | 🇦🇺 **Australia** (13) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
 
 ## 🇺🇸 United States — Active 2026–2027 Deadlines (51 Programs)
@@ -88,7 +88,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Us 2026 Child Tax Credit 2200 Calculator** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-child-tax-credit-2200-calculator?ref=gh_authority) |
 | **Us 2026 Heat Pump Solar Clean Energy Tax Credit** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-heat-pump-solar-clean-energy-tax-credit?ref=gh_authority) |
 
-## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (15 Programs)
+## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (16 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
@@ -97,6 +97,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **B2C Uk Pension Credit Backdating 3M** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-uk-pension-credit-backdating-3m?ref=gh_authority) |
 | **Greater Manchester — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-manchester-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 | **London — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-london-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
+| **Policy Radar: 2027 rate published as government saves from off-patent medicines** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2027-rate-published-as-government-saves-from-off?ref=gh_authority) |
 | **Scotland — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-scotland-pension-credit-winter-fuel-2026-2026?ref=gh_authority) |
 | **UK 2026 Pension Credit, Winter Fuel & Attendance Allowance** | £238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk Attendance Allowance | `Ongoing 2026–2027` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
 | **Uk 20261206 10 150 Warm Home Discount T** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-20261206-10-150-warm-home-discount-t?ref=gh_authority) |
@@ -123,10 +124,11 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Policy Radar: Singapore Enterprise Financing Scheme Project Loan (2026–2027 Grant & Eligibility): Singapore Enterprise Financing Scheme** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-financing-scheme-project-lo?ref=gh_authority) |
 | **Policy Radar: Singapore Financial Support (2026–2027 Grant & Eligibility): Singapore Financial Support 2026** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-financial-support-2026-2027-grant-elig?ref=gh_authority) |
 
-## 🇨🇦 Canada — Active 2026–2027 Deadlines (2 Programs)
+## 🇨🇦 Canada — Active 2026–2027 Deadlines (3 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
+| **Policy Radar: Canada Groceries and Essentials Benefit one-time top-up payment to make groceries and other essentials more affordable is coming June 5: Canada Groceries And Essentials Benefit 2026 Payment Dates** | Varies by income / business tier | `2026–2027 Statutory Filing Window` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/ca-canada-groceries-and-essentials-benefit-one-time?ref=gh_authority) |
 | **Policy Radar: Canada Groceries and Essentials Benefit one-time top-up payment to make groceries and other essentials more affordable is coming June 5: Canada Groceries And Essentials Benefit Eligibility** | Varies by income / business tier | `2026–2027 Statutory Filing Window` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/ca-canada-groceries-and-essentials-benefit-eligibil?ref=gh_authority) |
 | **Policy Radar: The Canada Child Benefit payments increasing in 2026-2027: Nearly 81,000 families in New Brunswick benefiting from more generous payments starting this month: The Canada Child Benefit** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/ca-the-canada-child-benefit-payments-increasing-in-?ref=gh_authority) |
 
