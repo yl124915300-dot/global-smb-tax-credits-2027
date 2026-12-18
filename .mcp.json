@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "civicpolicydesk": {
+      "type": "http",
+      "url": "https://a2a.civicpolicydesk.xyz/mcp"
+    }
+  }
+}
