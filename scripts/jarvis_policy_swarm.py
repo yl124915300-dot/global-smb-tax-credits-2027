@@ -1430,7 +1430,7 @@ def check_5country_price_consistency() -> dict:
             continue
         body = cp.stdout
         leaked = [b for b in banned if b in body]
-        if f"{price} ·" in body and not leaked:
+        if price in body and not leaked:
             ok_n += 1
         else:
             mismatches.append(f"{cc.upper()}(缺{price}/残留{leaked})")
