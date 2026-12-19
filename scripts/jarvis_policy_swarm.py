@@ -1167,6 +1167,45 @@ def run_agent5_publish(cleared: list, repo_dir: Path, gh_user: str, gh_repo: str
     ) + "\n</urlset>\n"
     sm_path.write_text(sm_xml, encoding="utf-8")
 
+    # Auto-refresh docs/index.html with Cheat Sheets Hub + Latest B2C Guides (1-hop crawlability for Google/Bing/AI bots)
+    idx_path = docs_dir / "index.html"
+    if idx_path.exists():
+        try:
+            idx_html = idx_path.read_text(encoding="utf-8")
+            recent_guides = sorted(
+                [p for p in guides_dir.glob("b2c-*.html") if "ev-used-4000" not in p.name],
+                key=lambda p: (0 if p.name.startswith("b2c-de-") else 1, -p.stat().st_mtime),
+            )[:12]
+            g_links = []
+            for gp in recent_guides:
+                m_t = re.search(r"<title>([^<]+)</title>", gp.read_text(encoding="utf-8", errors="ignore"))
+                lbl = m_t.group(1).strip() if m_t else gp.stem
+                g_links.append(f'<li><a href="./guides/{gp.name}">{html.escape(lbl)}</a></li>')
+            block = (
+                '<!-- AUTO_LATEST_GUIDES_START -->\n'
+                '  <div class="hero" style="border-color:#f59e0b">\n'
+                '    <span style="color:#fde68a;font-weight:800;font-size:12px">📋 2026 5-COUNTRY CHEAT SHEETS (PUBLIC GITHUB GISTS) &amp; LATEST CITIZEN GUIDES</span>\n'
+                '    <div style="margin:8px 0 10px"><a class="cta" style="padding:9px 14px;font-size:13.5px" href="./guides/cheat-sheets-index-2026.html">⚡ Open 5-Country Anti-Rejection Cheat Sheets Hub (DE · US · JP · AU · UK) →</a></div>\n'
+                '    <ul style="margin:6px 0 0;padding-left:18px;font-size:13px;line-height:1.7">' + "".join(g_links) + '</ul>\n'
+                '  </div>\n'
+                '  <!-- AUTO_LATEST_GUIDES_END -->'
+            )
+            if "<!-- AUTO_LATEST_GUIDES_START -->" in idx_html:
+                idx_html = re.sub(
+                    r"<!-- AUTO_LATEST_GUIDES_START -->[\s\S]*?<!-- AUTO_LATEST_GUIDES_END -->",
+                    block,
+                    idx_html,
+                )
+            elif '<div class="hero" style="border-color:#38bdf8">' in idx_html:
+                idx_html = idx_html.replace(
+                    '<div class="hero" style="border-color:#38bdf8">',
+                    block + '\n  <div class="hero" style="border-color:#38bdf8">',
+                    1,
+                )
+            idx_path.write_text(idx_html, encoding="utf-8")
+        except Exception:
+            pass
+
     # Merge swarm guides into docs/api/2027-policy-deadlines.json
     ds_path = docs_dir / "api" / "2027-policy-deadlines.json"
     if ds_path.exists():

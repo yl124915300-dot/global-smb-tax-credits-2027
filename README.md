@@ -7,6 +7,8 @@
 > 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json) · [`openapi.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json) · [`mcp-server/`](mcp-server/)  
 > 👨‍👩‍👧 **Family / Elder / Spouse Proxy Pre-Check (1-Min Printable Checklist)**: [`guides/family-proxy-precheck-2026.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/family-proxy-precheck-2026.html)
 > 🚨 **60-Second Error-Code Rescue (IRS CP05 · DWP CRMR1 · KfW BzA-ID · JP 1/10)**: [`guides/rejection-recovery-cp05-aa1a-bza-2026.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/rejection-recovery-cp05-aa1a-bza-2026.html)
+> 📋 **5-Country Anti-Rejection Cheat Sheets Hub (Public GitHub Gists — DE · US · JP · AU · UK)**: [`guides/cheat-sheets-index-2026.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/cheat-sheets-index-2026.html)  
+> 🇩🇪 **Latest Germany 2026–2027 Guides**: [KfW 458 (80 % / 22.400 €)](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html) · [BAFA TPB-ID](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-bafa-tpb-id-einzelmassnahmen-2026.html) · [§35a/§35c EStG Steuerbonus](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html)
 
 ## 🤖 Connect Your AI Agent (MCP / A2A / Custom GPT OpenAPI)
 
