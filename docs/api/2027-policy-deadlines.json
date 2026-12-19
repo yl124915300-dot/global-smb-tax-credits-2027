@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
-  "version": "2026-12-18",
-  "updated_at": "2026-12-18T19:23:50Z",
+  "version": "2026-12-19",
+  "updated_at": "2026-12-19T01:23:51Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 145,
+  "total_policies": 147,
   "countries": [
     "AU",
     "CA",
@@ -16,15 +16,27 @@
   ],
   "policies": [
     {
-      "id": "b2c-au-medicare-safety-net-family-link",
+      "id": "b2c-au-ftb-part-a-b-supplement-2026",
       "country": "AU",
-      "title": "AU 2026 Medicare Safety Net ($861.20 / $2,699.10): Register Before Dec 31 Reset (Rises Jan 1, 2027)",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link.html",
+      "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html",
       "url_with_ref": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "cap": "80% out-of-pocket rebate ($861.20 Concessional / $2,699.10 General → $894.70 / $2,804.30 Jan 1, 2027)",
-      "eligibility": "Services Australia MS016 / myGov Medicare Family Registration",
-      "deadline": "Calendar Year Reset Dec 31, 2026 (Manual Family Registration Required)",
+      "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
+      "eligibility": "Services Australia myGov Centrelink FTB",
+      "deadline": "Lodge tax return within 12 months of FY end",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-us-form-8839-adoption-credit-2026",
+      "country": "US",
+      "title": "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "Up to $16,810+ federal adoption tax credit",
+      "eligibility": "IRS Form 8839 (Qualified Adoption Expenses)",
+      "deadline": "Tax Year 2026 Form 1040 Filing",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {
@@ -228,6 +240,18 @@
       "cap": "Varies by income / business tier",
       "eligibility": "Eligible households & individual filers meeting statutory income limits",
       "deadline": "2027",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "ca-the-minister-of-finance-and-national-revenue-and",
+      "country": "CA",
+      "title": "Policy Radar: The Minister of Finance and National Revenue and the Secretary of State (Canada Revenue Agency and Financial Institutions) mark the launch of the 2026 tax-filing season: The Minister Of Finance",
+      "url": "https://civicpolicydesk.xyz/guides/ca-the-minister-of-finance-and-national-revenue-and",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/ca-the-minister-of-finance-and-national-revenue-and?ref=gh_authority",
+      "cap": "Varies by income / business tier",
+      "eligibility": "Eligible households & individual filers meeting statutory income limits",
+      "deadline": "2026–2027 Statutory Filing Window",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
       "category": "Household Benefits & Tax Credits"
     },

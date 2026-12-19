@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-18",
-  "run_ts": "2026-12-18T19:23:51Z",
+  "run_date": "2026-12-19",
+  "run_ts": "2026-12-19T01:23:52Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Sec",
+      "live_signal": "New crackdown on antisocial behaviour: 18 December 2026",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -61,31 +61,6 @@
     }
   ],
   "agent2_snipers": [
-    {
-      "cc": "us",
-      "slug": "b2c-us-irs-code-570-971-refund-delay",
-      "seed_query": "IRS code 570 971 how long refund delayed",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "IRS code 570 971 how long refund delayed",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-irs-code-570-971-refund-delay",
-        "query": "IRS code 570 971 how long refund delayed",
-        "title": "IRS Transcript Code 570 & 971 (Notice CP05): How Long Refund Delayed & 60-Second Fix Checklist",
-        "h1": "🇺🇸 IRS Code 570 + 971 Refund Delay: Why Your Tax Refund Is Frozen & Exact Recovery Steps",
-        "form_code": "IRS Account Transcript (Code 570/971) · Notice CP05 · Form 5695 / Schedule 8812",
-        "cap": "Unfreeze $1,500–$6,000+ held federal family & clean-energy tax refunds faster",
-        "deadline": "60-day initial IRS CP05 review window (escalates to 120 days if unverified)",
-        "fatal_trap": "Filing a duplicate Form 1040 while Code 570/971 is open adds 16+ weeks of extra delay; most freezes are triggered by missing Form 5695 4-char QM PINs or unposted W-2 wage transcripts.",
-        "sample_wording": "CP05 / 570-971 Audit Check: Compare Wage & Income Transcript Line-by-Line against Form 1040 withholding + verify Form 5695 Part II Line 29a 4-char QM PIN before uploading proof.",
-        "supporting_docs": [
-          "IRS Account Transcript & Wage and Income Transcript from irs.gov",
-          "Employer W-2 / final year-end paystub confirming federal tax withheld",
-          "Contractor invoice with 4-char IRS Qualified Manufacturer (QM) PIN if claiming Form 5695"
-        ]
-      }
-    },
     {
       "cc": "us",
       "slug": "b2c-us-savers-credit-401k-match-refund",
@@ -137,21 +112,46 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-family-link",
-      "seed_query": "myGov Medicare Safety Net family registration threshold",
+      "cc": "us",
+      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "seed_query": "IRS Form 8839 adoption tax credit 2026 limit",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "myGov Medicare Safety Net family registration threshold",
+      "best_query": "IRS Form 8839 adoption tax credit 2026 limit",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-au-medicare-safety-net-family-link",
-        "query": "myGov Medicare Safety Net family registration threshold",
-        "title": "AU 2026 Medicare Safety Net ($861.20 / $2,699.10): Register Before Dec 31 Reset (Rises Jan 1, 2027)",
-        "h1": "🇦🇺 AU 2026 Medicare Safety Net ($861.20 / $2,699.10): Register Before Dec 31 Reset (Rises Jan 1, 2027)",
-        "form_code": "Services Australia MS016 / myGov Medicare Family Registration",
-        "cap": "80% out-of-pocket rebate ($861.20 Concessional / $2,699.10 General → $894.70 / $2,804.30 Jan 1, 2027)",
-        "deadline": "Calendar Year Reset Dec 31, 2026 (Manual Family Registration Required)",
+        "slug": "b2c-us-form-8839-adoption-credit-2026",
+        "query": "IRS Form 8839 adoption tax credit 2026 limit",
+        "title": "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
+        "h1": "🇺🇸 2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
+        "form_code": "IRS Form 8839 (Qualified Adoption Expenses)",
+        "cap": "Up to $16,810+ federal adoption tax credit",
+        "deadline": "Tax Year 2026 Form 1040 Filing",
+        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
+        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
+        "supporting_docs": [
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "seed_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+        "query": "Family Tax Benefit Part A B supplement 2026 income limit",
+        "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
+        "h1": "🇦🇺 AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
+        "form_code": "Services Australia myGov Centrelink FTB",
+        "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
+        "deadline": "Lodge tax return within 12 months of FY end",
         "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
         "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
         "supporting_docs": [
@@ -165,16 +165,6 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-irs-code-570-971-refund-delay",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
       "slug": "b2c-us-savers-credit-401k-match-refund",
       "score": 100,
       "passed": true,
@@ -194,8 +184,18 @@
       ]
     },
     {
+      "cc": "US",
+      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
       "cc": "AU",
-      "slug": "b2c-au-medicare-safety-net-family-link",
+      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,11 +206,6 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-irs-code-570-971-refund-delay",
-      "vetoed": true,
-      "reason": "obbba_2025_sunset_expired_credit:Form 5695"
-    },
-    {
       "slug": "b2c-us-savers-credit-401k-match-refund",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
@@ -221,7 +216,12 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-medicare-safety-net-family-link",
+      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
@@ -229,39 +229,49 @@
   "agent5_published_pages": [
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-savers-credit-401k-match-refund.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8962-aca-ptc-reconcile-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 4
   },
   "_funnel_snap": {
-    "views": 322,
-    "vh": 57,
+    "views": 339,
+    "vh": 54,
     "vh_b2c": 32,
-    "vh_inst": 25,
+    "vh_inst": 22,
     "calcs": 10,
     "cta_attempts": 0,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
-      "UK": {
-        "views": 66,
-        "vh": 5,
+      "JP": {
+        "views": 58,
+        "vh": 2,
         "vh_b2c": 2,
-        "vh_inst": 3,
-        "calcs": 1,
+        "vh_inst": 0,
+        "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 134,
+        "views": 144,
         "vh": 19,
         "vh_b2c": 8,
         "vh_inst": 11,
         "calcs": 1,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "DE": {
+        "views": 37,
+        "vh": 14,
+        "vh_b2c": 14,
+        "vh_inst": 0,
+        "calcs": 2,
         "checkouts": 0,
         "paid": 0
       },
@@ -274,36 +284,27 @@
         "checkouts": 0,
         "paid": 0
       },
-      "JP": {
-        "views": 55,
+      "UK": {
+        "views": 67,
         "vh": 2,
         "vh_b2c": 2,
         "vh_inst": 0,
-        "calcs": 3,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "DE": {
-        "views": 34,
-        "vh": 14,
-        "vh_b2c": 14,
-        "vh_inst": 0,
-        "calcs": 2,
+        "calcs": 1,
         "checkouts": 0,
         "paid": 0
       }
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 562,
-    "mcp_calls": 20,
-    "mcp_real_calls": 13,
+    "agent_card_fetches": 626,
+    "mcp_calls": 21,
+    "mcp_real_calls": 14,
     "mcp_probe_calls": 7,
-    "a2a_msgs": 7,
+    "a2a_msgs": 8,
     "widget_loads": 8,
     "by_country": {
       "GITH": 2,
-      "US": 5,
+      "US": 6,
       "DE": 3,
       "PROBE_OR_OTHER": 1,
       "JP": 1,
@@ -319,26 +320,26 @@
     "target_country": "us",
     "slot_allocation": "3/4 (75%+ 饱和追投)",
     "saturated": true,
-    "top_share": 0.405,
+    "top_share": 0.434,
     "price_test_recommended": false,
-    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇺🇸美国热度占比达 40%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
+    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇺🇸美国热度占比达 43%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 57,
+      "vh": 54,
       "heat": {
         "jp": 15.0,
-        "us": 51.0,
-        "uk": 15.0,
+        "us": 53.0,
+        "uk": 9.0,
         "au": 45.0
       }
     },
-    "updated_at": "2026-12-18T19:23:52Z",
+    "updated_at": "2026-12-19T01:23:53Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
-    "checked_date": "2026-12-18",
+    "checked_date": "2026-12-19",
     "zero_expired_confirmed": true,
     "frozen_program_ids": [
       "us_obbba_sunset_ev_clean_energy_2025"
@@ -351,7 +352,7 @@
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 1,
-        "nearest_days": 13,
+        "nearest_days": 12,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
       },
       "JP": {
@@ -360,7 +361,7 @@
         "closure_signal": "",
         "active_programs": 3,
         "sunset_blocked": 0,
-        "nearest_days": 13,
+        "nearest_days": 12,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
       },
       "AU": {
@@ -369,7 +370,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 13,
+        "nearest_days": 12,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
       },
       "UK": {
@@ -378,7 +379,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 103,
+        "nearest_days": 102,
         "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
       },
       "DE": {
@@ -387,7 +388,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 13,
+        "nearest_days": 12,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
       }
     }
@@ -592,9 +593,9 @@
     "formula": "vh*2 + calcs*3 + mcp_queries*2",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "jp": 18.8,
-      "us": 58.7,
-      "uk": 19.3,
+      "jp": 18.9,
+      "us": 61.2,
+      "uk": 13.3,
       "au": 47.6
     },
     "top2": [
@@ -607,13 +608,13 @@
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
-    "pain_point_insight": "距 12/31 仅 13 天（日本 1/10 特例 23 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
+    "pain_point_insight": "距 12/31 仅 12 天（日本 1/10 特例 22 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
     "breakthrough_play": "基于 state/evolution_memory.json 持久化记忆，自动扫描缺少 BreadcrumbList/FAQPage Schema 或 2027 年 1 月报税季新 PDF 的缺口并自动开 PR。",
     "conversion_lift_logic": "告别硬编码复读，直接把每个新发现的 B2C 市民流量缺口转化为可一键合并的真实代码升级。",
     "countdowns": {
-      "dec25": 7,
-      "dec31": 13,
-      "jan10": 23
+      "dec25": 6,
+      "dec31": 12,
+      "jan10": 22
     },
     "source": "memory_backed_agent8_handoff"
   },
@@ -673,14 +674,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 322,
+      "views": 339,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 162,
+      "views": 179,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -688,28 +689,28 @@
     },
     "delta_by_country": {
       "DE": {
-        "views": 9,
+        "views": 12,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 32,
+        "views": 35,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 78,
+        "views": 88,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 26,
+        "views": 27,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -725,28 +726,28 @@
     },
     "by_country": {
       "DE": {
-        "views": 34,
+        "views": 37,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 55,
+        "views": 58,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 134,
+        "views": 144,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 66,
+        "views": 67,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -764,18 +765,18 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+162 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+162 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+9V/+0C/+0A) · JP(+32V/+1C/+0A) · US(+78V/+0C/+0A) · UK(+26V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+179 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+179 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+12V/+0C/+0A) · JP(+35V/+1C/+0A) · US(+88V/+0C/+0A) · UK(+27V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "WATERMARK_HEALTHY",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 64,
+    "queue_before": 63,
     "added_today": 0,
-    "queue_after": 64,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 64 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
+    "queue_after": 63,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 63 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200

@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-18`)** · **143 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-19`)** · **144 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -55,7 +55,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | 🇺🇸 **United States** (51) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
 | 🇬🇧 **United Kingdom** (16) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
 | 🇸🇬 **Singapore** (10) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
-| 🇨🇦 **Canada** (3) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
+| 🇨🇦 **Canada** (4) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
 | 🇦🇺 **Australia** (13) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
 
 ## 🇺🇸 United States — Active 2026–2027 Deadlines (51 Programs)
@@ -124,13 +124,14 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Policy Radar: Singapore Enterprise Financing Scheme Project Loan (2026–2027 Grant & Eligibility): Singapore Enterprise Financing Scheme** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-enterprise-financing-scheme-project-lo?ref=gh_authority) |
 | **Policy Radar: Singapore Financial Support (2026–2027 Grant & Eligibility): Singapore Financial Support 2026** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/sg-singapore-financial-support-2026-2027-grant-elig?ref=gh_authority) |
 
-## 🇨🇦 Canada — Active 2026–2027 Deadlines (3 Programs)
+## 🇨🇦 Canada — Active 2026–2027 Deadlines (4 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
 | **Policy Radar: Canada Groceries and Essentials Benefit one-time top-up payment to make groceries and other essentials more affordable is coming June 5: Canada Groceries And Essentials Benefit 2026 Payment Dates** | Varies by income / business tier | `2026–2027 Statutory Filing Window` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/ca-canada-groceries-and-essentials-benefit-one-time?ref=gh_authority) |
 | **Policy Radar: Canada Groceries and Essentials Benefit one-time top-up payment to make groceries and other essentials more affordable is coming June 5: Canada Groceries And Essentials Benefit Eligibility** | Varies by income / business tier | `2026–2027 Statutory Filing Window` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/ca-canada-groceries-and-essentials-benefit-eligibil?ref=gh_authority) |
 | **Policy Radar: The Canada Child Benefit payments increasing in 2026-2027: Nearly 81,000 families in New Brunswick benefiting from more generous payments starting this month: The Canada Child Benefit** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/ca-the-canada-child-benefit-payments-increasing-in-?ref=gh_authority) |
+| **Policy Radar: The Minister of Finance and National Revenue and the Secretary of State (Canada Revenue Agency and Financial Institutions) mark the launch of the 2026 tax-filing season: The Minister Of Finance** | Varies by income / business tier | `2026–2027 Statutory Filing Window` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/ca-the-minister-of-finance-and-national-revenue-and?ref=gh_authority) |
 
 ## 🇦🇺 Australia — Active 2026–2027 Deadlines (13 Programs)
 
