@@ -1406,6 +1406,44 @@ def check_5country_price_consistency() -> dict:
     return {"ok": len(mismatches) == 0, "passed": ok_n, "total": 5, "mismatches": mismatches}
 
 
+def check_glama_approval_status(repo_dir: Path = None) -> dict:
+    """Lightweight read-only probe: detects when Glama.ai publishes our MCP server so boss can submit 99k★ punkpeye PR."""
+    punkpeye_submitted = False
+    if repo_dir is not None:
+        mem_path = Path(repo_dir) / "state" / "evolution_memory.json"
+        if mem_path.exists():
+            try:
+                mem_txt = mem_path.read_text(encoding="utf-8", errors="ignore").lower()
+                if "punkpeye_pr_submitted" in mem_txt or "punkpeye_merged" in mem_txt:
+                    punkpeye_submitted = True
+            except Exception:
+                pass
+    candidates = [
+        "https://glama.ai/mcp/servers/@yl124915300-dot/global-smb-tax-credits-2027",
+        "https://glama.ai/mcp/servers/yl124915300-dot/global-smb-tax-credits-2027",
+        "https://glama.ai/mcp/servers/@yl124915300-dot/civic-policy-benefit-checker-mcp",
+    ]
+    live_url = ""
+    for u in candidates:
+        code, _ = http_get(u, timeout=6)
+        if code == 200:
+            live_url = u
+            break
+    if not live_url:
+        code, body = http_get("https://glama.ai/mcp/servers?query=yl124915300-dot", timeout=6)
+        if code == 200 and body:
+            m = re.search(r"(/mcp/servers/(?:@?yl124915300-dot)/[a-zA-Z0-9._-]+)", body, re.I)
+            if m:
+                live_url = "https://glama.ai" + m.group(1)
+    approved = bool(live_url)
+    return {
+        "approved": approved,
+        "live_url": live_url,
+        "punkpeye_submitted": punkpeye_submitted,
+        "alert_needed": approved and not punkpeye_submitted,
+    }
+
+
 def fetch_main_funnel_readonly_snapshot() -> dict:
     """Strictly READ-ONLY snapshot of telemetry:funnel:v1 (splits C-end buyers vs institutional reviewers)."""
     d = _cf_kv_readonly_get("telemetry:funnel:v1")
@@ -1615,7 +1653,15 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
                 f"【🔄 政策换季/调整行动卡】{card.get('cc')} {card.get('program_name')}（原因：{card.get('reason')}）→ 已自动冻结旧词并建议切换：{card.get('rollover_2027')}"
             )
 
+    glama_probe = blackboard.get("glama_approval_probe") or {}
+    glama_banner = []
+    if glama_probe.get("alert_needed"):
+        glama_banner.append(
+            f"【🚀 Glama 已过审！可一键提交 99k⭐ punkpeye 总榜 PR】收录页：{glama_probe.get('live_url')}"
+        )
+
     lines = [
+        *glama_banner,
         f"📌【3秒老板结论】{boss_3sec_summary}",
         regime_line,
         "",
@@ -1724,6 +1770,12 @@ def main():
     except Exception as exc:
         blackboard["price_consistency_audit"] = {"ok": False, "passed": 0, "total": 5, "mismatches": [str(exc)[:80]]}
 
+    # Route B: Lightweight read-only Glama.ai approval probe (triggers top ntfy alert for 99k★ punkpeye PR)
+    try:
+        blackboard["glama_approval_probe"] = check_glama_approval_status(repo_dir)
+    except Exception as exc:
+        blackboard["glama_approval_probe"] = {"approved": False, "alert_needed": False, "error": str(exc)[:100]}
+
     # Evaluate Stage-2 Autonomous Evolution Trigger State Machine (read-only)
     try:
         import stage2_trigger_machine as s2m
@@ -1745,7 +1797,8 @@ def main():
     utc_hour = datetime.datetime.utcnow().hour
     s2_triggered = bool((blackboard.get("stage2_state_machine") or {}).get("triggered"))
     rollover_alert = bool((blackboard.get("live_policy_watcher") or {}).get("action_cards"))
-    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert):
+    glama_alert = bool((blackboard.get("glama_approval_probe") or {}).get("alert_needed"))
+    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert):
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
     else:
         blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"
