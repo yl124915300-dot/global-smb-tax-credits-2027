@@ -1,7 +1,7 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-19",
-  "updated_at": "2026-12-19T07:24:04Z",
+  "updated_at": "2026-12-19T13:23:51Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
   "total_policies": 148,
@@ -16,30 +16,6 @@
   ],
   "policies": [
     {
-      "id": "b2c-au-energy-bill-relief-rebate-states",
-      "country": "AU",
-      "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "cap": "A$300–A$1,000+ combined electricity & state relief",
-      "eligibility": "State Energy Concession & myGov Rebate Check",
-      "deadline": "2026–2027 State Billing Cycle",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
-    {
-      "id": "b2c-us-eitc-2026-income-table-calculator",
-      "country": "US",
-      "title": "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-eitc-2026-income-table-calculator.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "cap": "Up to $7,830+ refundable EITC for working families",
-      "eligibility": "IRS Schedule EIC (Form 1040)",
-      "deadline": "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
-    {
       "id": "b2c-us-form-8839-adoption-credit-2026",
       "country": "US",
       "title": "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
@@ -52,15 +28,39 @@
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {
-      "id": "b2c-us-form-8962-aca-ptc-reconcile-2026",
-      "country": "US",
-      "title": "2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8962-aca-ptc-reconcile-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "cap": "Reconcile & protect $1,200–$6,000+ ACA Marketplace credits",
-      "eligibility": "IRS Form 8962 & Form 1095-A",
-      "deadline": "Tax Year 2026 Form 1040 Filing",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "id": "b2c-de-estg-35a-35c-steuerbonus-dec31",
+      "country": "DE",
+      "title": "§35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "20 % über 3 Jahre (max. 40.000 € bei §35c) + 1.200 € Handwerker",
+      "eligibility": "EStG §35a / §35c (Anlage Energetische Maßnahmen)",
+      "deadline": "Zahlungsabfluss per Überweisung bis 31.12.2026",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
+      "country": "DE",
+      "title": "BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-bafa-tpb-id-einzelmassnahmen-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "15 %–20 % Zuschuss auf Dämmung, Fenster & Heizungsoptimierung",
+      "eligibility": "BAFA BEG EM (TPB-ID durch zertifizierten EEE)",
+      "deadline": "Antrag mit TPB-ID zwingend VOR Vertragsschluss",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "country": "DE",
+      "title": "KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "Bis zu 22.400 € Zuschuss (Neuregelung ab 21.07.2026)",
+      "eligibility": "KfW 458 (BzA-ID · max. 28.000 € Basis × 80 %)",
+      "deadline": "31.12.2026 (Antrag & aufschiebende Klausel VOR Baubeginn)",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {

@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-19",
-  "run_ts": "2026-12-19T07:24:05Z",
+  "run_ts": "2026-12-19T13:23:52Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "New crackdown on antisocial behaviour: 18 December 2026",
+      "live_signal": "UK secures £1.2 billion in fishing quota deals for 2027",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -62,27 +62,77 @@
   ],
   "agent2_snipers": [
     {
-      "cc": "us",
-      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
-      "seed_query": "IRS Form 8962 premium tax credit reconciliation 2026",
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "seed_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 8962 premium tax credit reconciliation 2026",
+      "best_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
-        "query": "IRS Form 8962 premium tax credit reconciliation 2026",
-        "title": "2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch",
-        "h1": "🇺🇸 2026 IRS Form 8962 Premium Tax Credit: Avoid Refund Holds & Form 1095-A Mismatch",
-        "form_code": "IRS Form 8962 & Form 1095-A",
-        "cap": "Reconcile & protect $1,200–$6,000+ ACA Marketplace credits",
-        "deadline": "Tax Year 2026 Form 1040 Filing",
-        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
-        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
+        "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+        "query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
+        "title": "KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
+        "h1": "🇩🇪 KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
+        "form_code": "KfW 458 (BzA-ID · max. 28.000 € Basis × 80 %)",
+        "cap": "Bis zu 22.400 € Zuschuss (Neuregelung ab 21.07.2026)",
+        "deadline": "31.12.2026 (Antrag & aufschiebende Klausel VOR Baubeginn)",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
         "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
+      "seed_query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
+        "query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
+        "title": "BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
+        "h1": "🇩🇪 BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
+        "form_code": "BAFA BEG EM (TPB-ID durch zertifizierten EEE)",
+        "cap": "15 %–20 % Zuschuss auf Dämmung, Fenster & Heizungsoptimierung",
+        "deadline": "Antrag mit TPB-ID zwingend VOR Vertragsschluss",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
+      "seed_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
+        "query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
+        "title": "§35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
+        "h1": "🇩🇪 §35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
+        "form_code": "EStG §35a / §35c (Anlage Energetische Maßnahmen)",
+        "cap": "20 % über 3 Jahre (max. 40.000 € bei §35c) + 1.200 € Handwerker",
+        "deadline": "Zahlungsabfluss per Überweisung bis 31.12.2026",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ]
       }
     },
@@ -110,62 +160,32 @@
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ]
       }
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-eitc-2026-income-table-calculator",
-      "seed_query": "2026 EITC earned income tax credit table calculator",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "2026 EITC earned income tax credit table calculator",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-eitc-2026-income-table-calculator",
-        "query": "2026 EITC earned income tax credit table calculator",
-        "title": "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
-        "h1": "🇺🇸 2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
-        "form_code": "IRS Schedule EIC (Form 1040)",
-        "cap": "Up to $7,830+ refundable EITC for working families",
-        "deadline": "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)",
-        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
-        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
-        "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ]
-      }
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-energy-bill-relief-rebate-states",
-      "seed_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-au-energy-bill-relief-rebate-states",
-        "query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
-        "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
-        "h1": "🇦🇺 2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
-        "form_code": "State Energy Concession & myGov Rebate Check",
-        "cap": "A$300–A$1,000+ combined electricity & state relief",
-        "deadline": "2026–2027 State Billing Cycle",
-        "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
-        "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ]
-      }
     }
   ],
   "agent3_critic_reviews": [
     {
-      "cc": "US",
-      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
+      "cc": "DE",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -176,26 +196,6 @@
     {
       "cc": "US",
       "slug": "b2c-us-form-8839-adoption-credit-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-eitc-2026-income-table-calculator",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "AU",
-      "slug": "b2c-au-energy-bill-relief-rebate-states",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,7 +206,17 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
@@ -214,23 +224,13 @@
       "slug": "b2c-us-form-8839-adoption-credit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-us-eitc-2026-income-table-calculator",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-energy-bill-relief-rebate-states",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8962-aca-ptc-reconcile-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-eitc-2026-income-table-calculator.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-bafa-tpb-id-einzelmassnahmen-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,17 +239,18 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 353,
+    "views": 363,
     "vh": 57,
     "vh_b2c": 33,
     "vh_inst": 24,
+    "ai_human_clicks": 0,
     "calcs": 10,
     "cta_attempts": 0,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
       "JP": {
-        "views": 61,
+        "views": 66,
         "vh": 3,
         "vh_b2c": 3,
         "vh_inst": 0,
@@ -258,7 +259,7 @@
         "paid": 0
       },
       "US": {
-        "views": 148,
+        "views": 151,
         "vh": 21,
         "vh_b2c": 8,
         "vh_inst": 13,
@@ -285,7 +286,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 72,
+        "views": 74,
         "vh": 2,
         "vh_b2c": 2,
         "vh_inst": 0,
@@ -296,15 +297,15 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 696,
-    "mcp_calls": 22,
-    "mcp_real_calls": 14,
-    "mcp_probe_calls": 8,
-    "a2a_msgs": 10,
-    "widget_loads": 11,
+    "agent_card_fetches": 776,
+    "mcp_calls": 24,
+    "mcp_real_calls": 15,
+    "mcp_probe_calls": 9,
+    "a2a_msgs": 11,
+    "widget_loads": 19,
     "by_country": {
       "GITH": 2,
-      "US": 7,
+      "US": 8,
       "DE": 4,
       "PROBE_OR_OTHER": 1,
       "JP": 1,
@@ -317,25 +318,26 @@
     "regime": "TRAFFIC_SURGE",
     "regime_cn": "🚀 热点饱和追投档",
     "card_mode": "standard_high_trust",
-    "target_country": "us",
+    "target_country": "de",
     "slot_allocation": "3/4 (75%+ 饱和追投)",
     "saturated": true,
-    "top_share": 0.454,
+    "top_share": 0.418,
     "price_test_recommended": false,
-    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇺🇸美国热度占比达 45%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
+    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇩🇪德国热度占比达 42%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 57,
+      "vh": 33,
       "heat": {
-        "jp": 17.0,
-        "us": 59.0,
-        "uk": 9.0,
-        "au": 45.0
+        "de": 142.0,
+        "us": 81.0,
+        "au": 63.0,
+        "jp": 33.0,
+        "uk": 21.0
       }
     },
-    "updated_at": "2026-12-19T07:24:05Z",
+    "updated_at": "2026-12-19T13:23:52Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -590,21 +592,22 @@
     }
   },
   "winner_takes_all": {
-    "formula": "vh*2 + calcs*3 + mcp_queries*2",
+    "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "jp": 21.1,
-      "us": 67.4,
-      "uk": 13.6,
-      "au": 47.6
+      "de": 142.1,
+      "us": 81.1,
+      "au": 63.1,
+      "jp": 33.1,
+      "uk": 21.1
     },
     "top2": [
-      "us",
-      "au"
+      "de",
+      "us"
     ],
-    "winner": "us",
-    "runner_up": "au",
-    "explore": "uk"
+    "winner": "de",
+    "runner_up": "us",
+    "explore": "jp"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -680,14 +683,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 353,
+      "views": 363,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 193,
+      "views": 203,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -702,21 +705,21 @@
         "paid": 0
       },
       "JP": {
-        "views": 38,
+        "views": 43,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 92,
+        "views": 95,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 32,
+        "views": 34,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -739,21 +742,21 @@
         "paid": 0
       },
       "JP": {
-        "views": 61,
+        "views": 66,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 148,
+        "views": 151,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 72,
+        "views": 74,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -771,8 +774,8 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+193 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+193 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+14V/+0C/+0A) · JP(+38V/+1C/+0A) · US(+92V/+0C/+0A) · UK(+32V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+203 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+203 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+14V/+0C/+0A) · JP(+43V/+1C/+0A) · US(+95V/+0C/+0A) · UK(+34V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
