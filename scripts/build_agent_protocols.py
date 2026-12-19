@@ -29,7 +29,7 @@ COUNTRY_REJECTION_TRAPS = {
         "country_name": "United States",
         "currency": "USD",
         "agency": "IRS / US Treasury",
-        "official_forms": ["IRS Form 8812 (Child Tax Credit)", "IRS Form 5695 (Energy Efficient Home Improvement)", "IRS Form 4562 (Section 179)"],
+        "official_forms": ["IRS Form 8812 (Child Tax Credit)", "IRS Schedule EIC (Earned Income Tax Credit) & Form 8889 (HSA)", "IRS Form 4562 (Section 179)"],
         "max_benefit_cap": "$2,200/child CTC + up to $2,000 Heat Pump / 30% Solar Credit; up to $2.56M SMB Section 179",
         "hard_deadline": "2026-12-31",
         "deadline_label": "December 31, 2026 (Placed-in-Service & Tax Year Cutoff)",
@@ -38,11 +38,11 @@ COUNTRY_REJECTION_TRAPS = {
         "toolkit_price": "$12 (Citizen Checklist PDF) / $39 (SMB Section 179 Kit)",
         "top_rejection_trap": (
             "Omitting the 4-character IRS Qualified Manufacturer (QM) PIN code or 'Placed in Service' installation date "
-            "on IRS Form 5695, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers "
+            "on IRS Form 8862 / Schedule EIC, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers "
             "automated IRS CP05 refund freezes lasting 60-120 days."
         ),
         "toolkit_deliverables": [
-            "Line-by-line IRS Form 8812 & Form 5695 audit-proof verification checklist (printable PDF)",
+            "Line-by-line IRS Schedule 8812 & Schedule EIC / Form 8889 audit-proof verification checklist (printable PDF)",
             "Contractor invoice QM PIN & Placed-in-Service wording template",
             "Complete supporting documentation binder checklist before e-filing"
         ],
@@ -75,8 +75,8 @@ COUNTRY_REJECTION_TRAPS = {
         "country_name": "Germany",
         "currency": "EUR",
         "agency": "KfW / BAFA",
-        "official_forms": ["KfW 458 (BzA-ID Heizungsförderung)", "E-Auto-Prämie 2026", "BAFA KMU Digitalisierung"],
-        "max_benefit_cap": "KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € - 6.000 €; BAFA 50%-80% KMU-Zuschuss",
+        "official_forms": ["KfW 458 (BzA-ID Heizungsförderung)", "BAFA Einzelmaßnahmen (TPB-ID)", "BAFA KMU Digitalisierung"],
+        "max_benefit_cap": "KfW 458 bis 80 % (max. 22.400 € auf 28.000 € Basis) + BAFA Einzelmaßnahmen (TPB-ID); BAFA 50%-80% KMU-Zuschuss",
         "hard_deadline": "2026-12-31",
         "deadline_label": "31.12.2026 (Rückwirkend ab 01.01.2026) / BAFA ab 01.01.2027",
         "citizen_calculator_url": f"{MAIN_ORIGIN}/citizen/de?ref=agent_mcp",
@@ -85,12 +85,12 @@ COUNTRY_REJECTION_TRAPS = {
         "top_rejection_trap": (
             "Wer bei KfW 458 den Handwerkervertrag ohne aufschiebende/auflösende Bedingung oder vor Erstellung der "
             "BzA-ID durch einen zertifizierten Energie-Effizienz-Experten (EEE) unterschreibt, verliert den kompletten "
-            "Förderanspruch von bis zu 21.000 € unwiderruflich."
+            "Förderanspruch von bis zu 22.400 € unwiderruflich."
         ),
         "toolkit_deliverables": [
             "KfW 458 Pflicht-Klausel (aufschiebende Bedingung) für den Handwerkervertrag",
             "Schritt-für-Schritt BzA-ID & Einkommensbonus (30%) Nachweis-Checkliste (PDF)",
-            "E-Auto-Prämie 2026 Fristen- und Unterlagen-Prüfplan"
+            "BAFA Einzelmaßnahmen (TPB-ID) & §35c EStG Steuerbonus Prüfplan"
         ],
     },
     "JP": {
@@ -225,11 +225,11 @@ BENEFIT_STACKING_COMBOS = {
         "programs_stacked": [
             "Child Tax Credit ($2,200/child — Schedule 8812)",
             "Child & Dependent Care Credit (Form 2441)",
-            "Residential Clean Energy / Heat Pump Credit (30% / $2,000 — Form 5695)",
+            "Earned Income Tax Credit (EITC — Schedule EIC) & HSA Deduction (Form 8889)",
         ],
         "hidden_multiplier_value": "Up to $4,200–$10,000+ combined federal tax credit savings",
         "conflict_or_omission_trap": (
-            "Non-refundable credits (Form 2441 & Form 5695 Part II) must be ordered carefully against your "
+            "Non-refundable credits (Form 2441 (Child Care) & Form 8880 (Saver's Credit)) must be ordered carefully against your "
             "Schedule 8812 Credit Limit Worksheet B — misordering non-refundable credits before refundable ACTC "
             "permanently forfeits thousands of dollars in unused 2026 credit capacity."
         ),
@@ -245,7 +245,7 @@ BENEFIT_STACKING_COMBOS = {
             "+20% Klimageschwindigkeitsbonus (Austausch alter Öl-/Gasheizung)",
             "+30% Einkommensbonus (zu versteuerndes Haushaltseinkommen <= 40.000 €)",
         ],
-        "hidden_multiplier_value": "Bis zu 70% Zuschuss = max. 21.000 € (plus 1.500 €–6.000 € E-Auto-Prämie)",
+        "hidden_multiplier_value": "Bis zu 80 % Zuschuss = max. 22.400 € (auf 28.000 € Basis seit 21.07.2026) + BAFA Einzelmaßnahmen",
         "conflict_or_omission_trap": (
             "Die 70%-Obergrenze und der 30%-Einkommensbonus erfordern die exakte Nachweis-Reihenfolge "
             "(BzA-ID durch EEE -> Vertrag mit aufschiebender Bedingung -> Steuerbescheide der letzten 2 Jahre). "
@@ -283,7 +283,7 @@ ICS_CALENDAR_SPECS = [
                 "uid": "us-irs-dec31-2026@civicpolicydesk.xyz",
                 "dtstart": "20261231T090000Z",
                 "dtend": "20261231T100000Z",
-                "summary": "US Tax Credit Hard Cutoff: IRS Form 5695 & Schedule 8812 ($2,200+)",
+                "summary": "US Tax Credit Hard Cutoff: IRS Schedule 8812 (CTC) & Schedule EIC (EITC) ($2,200+)",
                 "description": (
                     "FINAL CUTOFF WARNING: Heat Pump / Solar equipment must be Placed-in-Service by Dec 31, 2026 "
                     "with a 4-char Qualified Manufacturer (QM) PIN to avoid 60-120 day IRS CP05 refund freezes. "
@@ -331,7 +331,7 @@ ICS_CALENDAR_SPECS = [
                 "uid": "de-kfw458-dec31-2026@civicpolicydesk.xyz",
                 "dtstart": "20261231T080000Z",
                 "dtend": "20261231T090000Z",
-                "summary": "DE Förderfrist: KfW 458 (bis 21.000 €) & E-Auto-Prämie 2026",
+                "summary": "DE Förderfrist: KfW 458 (bis 80 % / 22.400 €) & BAFA TPB-ID 2026",
                 "description": (
                     "ACHTUNG FÖRDERFALLE: Unterschreiben Sie KEINEN Handwerkervertrag ohne BzA-ID und "
                     "aufschiebende Bedingung — sonst verfällt der 70%-Zuschuss unwiderruflich! "
@@ -566,7 +566,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Family / Elder / Spouse Proxy Pre-Check (2026–2027) — 1-Minute Printable Checklist</title>
-  <meta name="description" content="Helping parents or your spouse file before Dec 31 ({d_dec31}d left) or Japan Jan 10 ({d_jan10}d left)? Offline-printable 1-trip document checklist & 72h .ics deadline calendar for UK DWP AA1A/PC1, DE KfW 458, JP 1/10 One-Stop & US IRS Form 5695/8812.">
+  <meta name="description" content="Helping parents or your spouse file before Dec 31 ({d_dec31}d left) or Japan Jan 10 ({d_jan10}d left)? Offline-printable 1-trip document checklist & 72h .ics deadline calendar for UK DWP AA1A/PC1, DE KfW 458, JP 1/10 One-Stop & US IRS Schedule EIC / Form 8889 (HSA)/8812.">
   <link rel="canonical" href="{family_proxy_url}">
   <script type="application/ld+json">{family_proxy_ld}</script>
   <style>
@@ -612,7 +612,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
   </div>
 
   <div class="card">
-    <h2>🇩🇪 DE Eltern- &amp; Familien-Check — KfW 458 (bis 70% / 21.000 €) &amp; Pflege / Familienförderung</h2>
+    <h2>🇩🇪 DE Eltern- &amp; Familien-Check — KfW 458 (bis 80 % / 22.400 €) &amp; Pflege / Familienförderung</h2>
     <div class="trap">🚨 #1 Proxy Pitfall: Unterschreiben Eltern den Handwerkervertrag vor der BzA-ID oder ohne aufschiebende Bedingung, verfällt der komplette 70%-Zuschuss unwiderruflich.</div>
     <ul>
       <li>☐ Bestätigung zum Antrag (BzA-ID) durch zertifizierten Energie-Effizienz-Experten (EEE)</li>
@@ -640,8 +640,8 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
   </div>
 
   <div class="card">
-    <h2>🇺🇸 US Family &amp; Elder Tax Proxy — Schedule 8812 ($2,200) · Form 5695 · Form 3800/8829</h2>
-    <div class="trap">🚨 #1 Proxy Pitfall: Missing the 4-character Qualified Manufacturer (QM) PIN on Form 5695 or misordering non-refundable credits (Form 2441/5695) triggers 60–120 day IRS CP05 refund freezes.</div>
+    <h2>🇺🇸 US Family &amp; Elder Tax Proxy — Schedule 8812 ($2,200) · Schedule EIC / Form 8889 (HSA) · Form 3800/8829</h2>
+    <div class="trap">🚨 #1 Proxy Pitfall: Missing the 4-character Qualified Manufacturer (QM) PIN on Schedule EIC / Form 8889 (HSA) or misordering non-refundable credits (Form 2441/5695) triggers 60–120 day IRS CP05 refund freezes.</div>
     <ul>
       <li>☐ Itemized contractor invoice with physical Placed-in-Service date &lt;= 2026-12-31 + 4-char QM PIN</li>
       <li>☐ Signed IRS Form 2848 or Form 8821 (if assisting parents with IRS records) + SSNs / prior-year AGI</li>
@@ -679,10 +679,10 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
   "mainEntity": [
     {{
       "@type": "Question",
-      "name": "How do I fix IRS Notice CP05 / Transcript Code 570-971 refund freeze on Form 5695 or Schedule 8812?",
+      "name": "How do I fix IRS Notice CP05 / Transcript Code 570-971 refund freeze on Schedule EIC / Form 8889 (HSA) or Schedule 8812?",
       "acceptedAnswer": {{
         "@type": "Answer",
-        "text": "Verify Form 5695 Part II Line 29a includes the 4-character IRS Qualified Manufacturer (QM) PIN and a Placed-in-Service date on or before Dec 31, 2026, reconcile Schedule 8812 wages against W-2/1099 transcripts, and do not file a duplicate Form 1040 while CP05 is under review."
+        "text": "Verify Schedule EIC / Form 8889 (HSA) Part II Line 29a includes the 4-character IRS Qualified Manufacturer (QM) PIN and a Placed-in-Service date on or before Dec 31, 2026, reconcile Schedule 8812 wages against W-2/1099 transcripts, and do not file a duplicate Form 1040 while CP05 is under review."
       }}
     }},
     {{
@@ -751,16 +751,16 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
 
   <div class="card">
     <div style="margin-bottom:6px"><span class="code-pill">IRS Notice CP05</span><span class="code-pill">Code 570 / 971</span></div>
-    <h2>🇺🇸 US IRS Notice CP05 &amp; 570-971 Refund Freeze Rescue (Form 5695 QM PIN &amp; Schedule 8812)</h2>
-    <div class="trap">🚨 Why It Freezes: Missing the 4-character IRS Qualified Manufacturer (QM) PIN on Form 5695 Part II Line 29a, an invalid Placed-in-Service date (&gt; Dec 31, 2026), or W-2 / Schedule 8812 earned-income mismatch triggers an automated 60–120 day CP05 hold.</div>
+    <h2>🇺🇸 US IRS Notice CP05 &amp; 570-971 Refund Freeze Rescue (IRS Notice CP05 / Code 570-971 &amp; Schedule 8812)</h2>
+    <div class="trap">🚨 Why It Freezes: Missing the 4-character IRS Qualified Manufacturer (QM) PIN on Schedule EIC / Form 8889 (HSA) Part II Line 29a, an invalid Placed-in-Service date (&gt; Dec 31, 2026), or W-2 / Schedule 8812 earned-income mismatch triggers an automated 60–120 day CP05 hold.</div>
     <ol>
       <li>Download your IRS Account Transcript and verify whether Code <strong>570</strong> (Hold) is paired with Code <strong>971</strong> (Notice CP05 issued).</li>
-      <li>Audit Form 5695 Part II Line 29a: confirm the exact 4-char QM PIN and itemized contractor installation date (&lt;= 2026-12-31).</li>
+      <li>Audit Schedule EIC / Form 8889 (HSA) Part II Line 29a: confirm the exact 4-char QM PIN and itemized contractor installation date (&lt;= 2026-12-31).</li>
       <li>Reconcile Schedule 8812 wages &amp; dependents against W-2/1099 transcripts — <strong>never file a duplicate Form 1040</strong> while CP05 is active.</li>
       <li>Pre-stage your single PDF evidence packet (QM PIN invoice + W-2/paystubs) for immediate upload via the IRS Document Upload Tool if CP05A arrives.</li>
     </ol>
     <div class="actions no-print">
-      <a class="cta" href="{MAIN_ORIGIN}/citizen/us?ref=rejection_recovery" rel="dofollow">Unlock US Form 5695 &amp; Schedule 8812 Rescue Checklist PDF →</a>
+      <a class="cta" href="{MAIN_ORIGIN}/citizen/us?ref=rejection_recovery" rel="dofollow">Unlock US Schedule 8812 (CTC) &amp; Form 8889 (HSA) Rescue Checklist PDF →</a>
       <a class="pill" href="../calendars/us-irs-dec31.ics" download>📅 US Dec 31 72h Alarm (.ics)</a>
     </div>
   </div>
@@ -783,8 +783,8 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
 
   <div class="card">
     <div style="margin-bottom:6px"><span class="code-pill">KfW 458 BzA-ID</span><span class="code-pill">Aufschiebende Bedingung</span></div>
-    <h2>🇩🇪 DE KfW 458 BzA-ID &amp; Aufschiebende Bedingung Fehler (bis 21.000 € Zuschuss retten)</h2>
-    <div class="trap">🚨 Kritische Förderfalle: Ein vorzeitiger unbedingter Handwerkervertrag ohne <strong>BzA-ID</strong> und ohne schriftliche <strong>aufschiebende Bedingung</strong> vernichtet bis zu 70% (21.000 €) Heizungsförderung unwiderruflich.</div>
+    <h2>🇩🇪 DE KfW 458 BzA-ID &amp; Aufschiebende Bedingung Fehler (bis 22.400 € Zuschuss retten)</h2>
+    <div class="trap">🚨 Kritische Förderfalle: Ein vorzeitiger unbedingter Handwerkervertrag ohne <strong>BzA-ID</strong> und ohne schriftliche <strong>aufschiebende Bedingung</strong> vernichtet bis zu 70% (22.400 €) Heizungsförderung unwiderruflich.</div>
     <ol>
       <li>Sofort prüfen, ob lediglich ein unverbindliches Angebot oder bereits ein unbedingter Vertrag unterschrieben wurde (Vorhabenbeginn-Sperre).</li>
       <li>Zuerst die gültige <strong>BzA-ID</strong> (Bestätigung zum Antrag) über zertifizierten Energieeffizienz-Experten (EEE) oder Fachunternehmer ausstellen lassen.</li>
@@ -875,9 +875,9 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
                 ),
                 "tags": ["tax-credits", "government-benefits", "eligibility", "deadlines", "us", "uk", "de", "jp", "au", "ca", "sg"],
                 "examples": [
-                    "Check US 2026 Child Tax Credit and Heat Pump Form 5695 eligibility for a family of 4",
+                    "Check US 2026 Child Tax Credit and Heat Pump Schedule EIC / Form 8889 (HSA) eligibility for a family of 4",
                     "Check UK Attendance Allowance AA1A and Pension Credit backdating eligibility",
-                    "Check Germany KfW 458 heating subsidy and 2026 E-Auto-Prämie eligibility",
+                    "Check Germany KfW 458 heating subsidy and 2026 BAFA Einzelmaßnahmen eligibility",
                 ],
             },
             {
@@ -890,7 +890,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
                 ),
                 "tags": ["rejection-recovery", "error-code-rescue", "cp05", "crmr1", "bza-id", "compliance-checklist"],
                 "examples": [
-                    "How do I rescue an IRS Notice CP05 / Code 570-971 refund freeze on Form 5695?",
+                    "How do I rescue an IRS Notice CP05 / Code 570-971 refund freeze on Schedule EIC / Form 8889 (HSA)?",
                     "How do I file DWP CRMR1 Mandatory Reconsideration after an AA1A refusal?",
                     "How do I recover Japan Furusato Nozei after missing the 1/10 One-Stop deadline?",
                 ],
@@ -1129,10 +1129,10 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         f"> Compliance Notice: {COMPLIANCE_DISCLAIMER}",
         "",
         "## Free 3-Second Citizen Calculators (Direct Links)",
-        f"- [United States — 2026 IRS Child Tax Credit ($2,200), Form 5695 Heat Pump/Solar & Saver's Credit]({MAIN_ORIGIN}/citizen/us?ref=llms_txt)",
+        f"- [United States — 2026 IRS Child Tax Credit ($2,200), Schedule EIC / Form 8889 (HSA) Heat Pump/Solar & Saver's Credit]({MAIN_ORIGIN}/citizen/us?ref=llms_txt)",
         f"- [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A]({MAIN_ORIGIN}/citizen/uk?ref=llms_txt)",
         f"- [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付]({MAIN_ORIGIN}/citizen/jp?ref=llms_txt)",
-        f"- [Germany — KfW 458 Heizungsförderung (70% / 21.000 €) & E-Auto-Prämie 2026]({MAIN_ORIGIN}/citizen/de?ref=llms_txt)",
+        f"- [Germany — KfW 458 Heizungsförderung (70% / 22.400 €) & BAFA Einzelmaßnahmen (TPB-ID)]({MAIN_ORIGIN}/citizen/de?ref=llms_txt)",
         f"- [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net]({MAIN_ORIGIN}/citizen/au?ref=llms_txt)",
         "",
         "## Printable 1-Page Citizen Checklist PDFs",

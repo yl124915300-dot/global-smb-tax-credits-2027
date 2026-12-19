@@ -300,7 +300,7 @@ def apply_pdfs_hub_index(repo_dir: Path) -> list:
     html_out = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Printable 1-Page Citizen Benefit &amp; Tax Credit PDF Checklists (2026–2027)</title>
-<meta name="description" content="Free 1-page printable citizen pre-filing checklists for US IRS CP05/CTC/Form 5695, UK DWP AA1A/PC1, AU 3-Day CCS, DE KfW 458, and Japan Furusato Nozei.">
+<meta name="description" content="Free 1-page printable citizen pre-filing checklists for US IRS CP05/CTC/EITC/HSA, UK DWP AA1A/PC1, AU 3-Day CCS, DE KfW 458, and Japan Furusato Nozei.">
 <link rel="canonical" href="{PAGES_ORIGIN}/pdfs/">
 <style>body{{font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;background:#0b1120;color:#f8fafc;padding:28px 16px}}.wrap{{max-width:780px;margin:0 auto;background:#0f172a;border:1px solid #1e3a5f;border-radius:16px;padding:24px}}li{{margin:10px 0}}</style>
 </head><body><div class="wrap">

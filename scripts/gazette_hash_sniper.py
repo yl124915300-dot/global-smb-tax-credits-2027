@@ -31,15 +31,15 @@ COMPLIANCE_DISCLAIMER = (
 
 GAZETTE_TARGETS = [
     {
-        "id": "us-irs-form5695-dec31-alert",
+        "id": "us-irs-Schedule EIC / Form 8889-dec31-alert",
         "cc": "us",
         "country": "United States",
         "flag": "🇺🇸",
         "agency": "IRS",
         "official_url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
-        "form_code": "IRS Form 5695 & Schedule 8812",
+        "form_code": "IRS Schedule 8812 (CTC) & Schedule EIC (EITC)",
         "deadline": "2026-12-31",
-        "headline": "US IRS Form 5695 & Section 179 Year-End Cutoff Alert (Dec 31, 2026)",
+        "headline": "US IRS Family Tax Credits (CTC/EITC/HSA) & Section 179 Year-End Cutoff Alert (Dec 31, 2026)",
         "trap": "Omitting the 4-character Qualified Manufacturer (QM) PIN or physical Placed-in-Service date (<= 2026-12-31) triggers 60-120 day IRS CP05 refund freezes.",
         "cta_url": f"{MAIN_ORIGIN}/citizen/us?ref=gazette_sniper",
     },
@@ -65,7 +65,7 @@ GAZETTE_TARGETS = [
         "official_url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Heizungsf%C3%B6rderung-f%C3%BCr-Privatpersonen-Wohngeb%C3%A4ude-(458)/",
         "form_code": "KfW 458 (BzA-ID) & BAFA KMU 2027",
         "deadline": "2026-12-31",
-        "headline": "DE Eilmeldung: KfW 458 (bis 70% / 21.000 €) & E-Auto-Prämie Frist 31.12.2026",
+        "headline": "DE Eilmeldung: KfW 458 (bis 80 % / 22.400 €) & BAFA Einzelmaßnahmen Frist 31.12.2026",
         "trap": "Unterschrift eines Handwerkervertrags ohne BzA-ID oder ohne aufschiebende Bedingung führt zum sofortigen, unwiderruflichen Verlust der gesamten KfW-458-Förderung.",
         "cta_url": f"{MAIN_ORIGIN}/citizen/de?ref=gazette_sniper",
     },

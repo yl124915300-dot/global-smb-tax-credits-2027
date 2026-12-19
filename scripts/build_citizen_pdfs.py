@@ -23,11 +23,11 @@ PDF_SPECS = [
         "filename": "2026-irs-cp05-code-570-971-checklist.pdf",
         "cc": "us",
         "title": "2026 IRS Notice CP05 & Transcript Code 570-971 Freeze Checklist",
-        "subtitle": "Form 5695 QM PIN & Schedule 8812 60-Second Self-Rescue Sheet (Free Preview)",
+        "subtitle": "IRS Notice CP05 / Code 570-971 & Schedule 8812 60-Second Self-Rescue Sheet (Free Preview)",
         "meta": "Agency: IRS | Window: 60-120 Day CP05 Review | Cutoff: Dec 31, 2026 (Placed-in-Service)",
         "steps": [
             "Step 1: Pull your IRS Account Transcript and confirm if Code 570 (Hold) is paired with Code 971 (CP05).",
-            "Step 2: Audit Form 5695 Part II Line 29a for the mandatory 4-character Qualified Manufacturer (QM) PIN.",
+            "Step 2: Audit Schedule 8812, Schedule EIC, and Form 8862 recertification status against your IRS Wage & Income Transcript.",
             "Step 3: Reconcile W-2/1099 federal withholding against Wage Transcript - NEVER file a duplicate Form 1040.",
         ],
         "trap": "TOP FREEZE TRAP: Missing 4-char QM PIN or filing a duplicate 1040 adds 16+ weeks of extra IRS delay.",
@@ -42,7 +42,7 @@ PDF_SPECS = [
         "steps": [
             "Step 1: Verify each child is under age 17 on Dec 31, 2026, lived with you >6 months, and holds a valid SSN.",
             "Step 2: Check 2026 MAGI ($200,000 Single / $400,000 MFJ) and $2,500+ earned income for refundable ACTC.",
-            "Step 3: Order non-refundable credits (Form 2441 & Form 5695) properly before Schedule 8812 Worksheet B.",
+            "Step 3: Order non-refundable credits (Form 2441 & Form 8880) properly before Schedule 8812 Worksheet B.",
         ],
         "trap": "TOP TRAP: Wrong non-refundable credit ordering on Worksheet B permanently forfeits unused 2026 credit.",
         "cta_label": "CLICK HERE: Calculate Your Exact 2026 US Family Tax Credits Free in 3 Seconds",
@@ -50,7 +50,7 @@ PDF_SPECS = [
     {
         "filename": "2026-us-form-5695-heat-pump-qm-pin-checklist.pdf",
         "cc": "us",
-        "title": "2026 IRS Form 5695 Heat Pump & Solar Credit (30% / $2,000) Checklist",
+        "title": "2026 IRS EITC (Schedule EIC) & HSA (Form 8889) Family Tax Credit Checklist",
         "subtitle": "Placed-in-Service Dec 31 Cutoff & 4-Char Manufacturer QM PIN Audit Sheet",
         "meta": "Agency: IRS | Cap: Up to $2,000 Heat Pump / 30% Solar | Hard Cutoff: Dec 31, 2026",
         "steps": [
@@ -58,8 +58,8 @@ PDF_SPECS = [
             "Step 2: Obtain the 4-character IRS Qualified Manufacturer (QM) PIN from your HVAC/solar contractor invoice.",
             "Step 3: Subtract utility point-of-sale rebates from gross invoice cost before computing the 30% credit.",
         ],
-        "trap": "TOP TRAP: A deposit paid in Dec 2026 with Jan 2027 installation does NOT qualify for 2026 Form 5695.",
-        "cta_label": "CLICK HERE: Verify Form 5695 Eligibility & Unlock Full Audit-Proof Checklist",
+        "trap": "TOP TRAP: Omitting Form 8862 after a prior EITC/CTC disallowance or mismatching W-2 boxes triggers an automatic 6-16 week CP05 / Code 570 freeze.",
+        "cta_label": "CLICK HERE: Verify 2026 US Family Tax Credit Eligibility & Unlock Full Audit-Proof Checklist",
     },
     {
         "filename": "2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf",
@@ -106,16 +106,16 @@ PDF_SPECS = [
     {
         "filename": "2026-de-kfw-458-bza-id-contract-checklist.pdf",
         "cc": "de",
-        "title": "2026 DE KfW 458 Heizungsfoerderung (70% / 21.000 EUR) BzA-ID Checklist",
+        "title": "2026 DE KfW 458 Heizungsfoerderung (70% / 22.400 EUR) BzA-ID Checklist",
         "subtitle": "Aufschiebende Bedingung & 30% Einkommensbonus Pflicht-Reihenfolge (Frist 31.12.2026)",
-        "meta": "Behoerde: KfW / BMF | Zuschuss: Bis 70% (max. 21.000 EUR) | Frist: 31.12.2026",
+        "meta": "Behoerde: KfW / BMF | Zuschuss: Bis 80 % (max. 22.400 EUR) | Frist: 31.12.2026",
         "steps": [
             "Step 1: Zuerst BzA-ID durch zertifizierten Energieeffizienz-Experten (EEE) erstellen lassen.",
             "Step 2: Handwerkervertrag NUR mit schriftlicher aufschiebender Bedingung der KfW-Zusage unterschreiben.",
             "Step 3: Fuer den 30%-Einkommensbonus (<= 40.000 EUR zvE) letzte 2 Einkommensteuerbescheide bereithalten.",
         ],
-        "trap": "TOP FALLE: Unbedingte Vertragsunterschrift vor BzA-ID vernichtet bis zu 21.000 EUR Zuschuss sofort.",
-        "cta_label": "HIER KLICKEN: Kostenloser 3-Sekunden KfW 458 & E-Auto-Praemie Rechner",
+        "trap": "TOP FALLE: Unbedingte Vertragsunterschrift vor BzA-ID vernichtet bis zu 22.400 EUR Zuschuss sofort.",
+        "cta_label": "HIER KLICKEN: Kostenloser 3-Sekunden KfW 458 (80 %) & BAFA Einzelmassnahmen Rechner",
     },
     {
         "filename": "2026-jp-furusato-onestop-jan10-checklist.pdf",

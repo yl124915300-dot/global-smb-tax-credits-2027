@@ -444,8 +444,8 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     stacking_cards_data = [
         ("uk", "🇬🇧 UK Passported Benefits Domino", "£1/wk Pension Credit → £3,800+/yr (Winter Fuel £300 + Council Tax + TV Licence 75+ + NHS)", "uk-backdating-window.ics"),
         ("jp", "🇯🇵 JP 年末 3 大控除・補助金 防衝突コンボ", "ふるさと納税(12/31・1/10) × 住宅ローン控除 × みらいエコ住宅2026（確定申告切替の罠を回避）", "jp-furusato-dec31-jan10.ics"),
-        ("us", "🇺🇸 US Family & Clean Energy Triple Stack", "Schedule 8812 ($2,200) + Form 2441 + Form 5695 (30%) — Non-Refundable Credit Ordering Trap", "us-irs-dec31.ics"),
-        ("de", "🇩🇪 DE KfW 458 Dreifach-Boni Stack", "30% Basis + 20% Klima-Tempo + 30% Einkommensbonus = max. 70% (21.000 €) mit BzA-ID-Reihenfolge", "de-kfw-dec31.ics"),
+        ("us", "🇺🇸 US Family & Clean Energy Triple Stack", "Schedule 8812 ($2,200) + Schedule EIC (EITC) + Form 8880 + Form 8889 (HSA) — Non-Refundable Credit Ordering Trap", "us-irs-dec31.ics"),
+        ("de", "🇩🇪 DE KfW 458 Dreifach-Boni Stack", "30% Basis + 20% Klima-Tempo + 30% Einkommensbonus = max. 80 % (22.400 €) mit BzA-ID-Reihenfolge", "de-kfw-dec31.ics"),
         ("au", "🇦🇺 AU Family, Energy & Medicare Combo", "3-Day CCS Activity Hours + State Energy Rebates + myGov Medicare Extended Safety Net Linking", "au-fy-check.ics"),
     ]
     stacking_rows = "".join([
