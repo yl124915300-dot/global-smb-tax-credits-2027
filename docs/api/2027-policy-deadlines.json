@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-19",
-  "updated_at": "2026-12-19T01:23:51Z",
+  "updated_at": "2026-12-19T07:24:04Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 147,
+  "total_policies": 148,
   "countries": [
     "AU",
     "CA",
@@ -16,15 +16,27 @@
   ],
   "policies": [
     {
-      "id": "b2c-au-ftb-part-a-b-supplement-2026",
+      "id": "b2c-au-energy-bill-relief-rebate-states",
       "country": "AU",
-      "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html",
+      "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html",
       "url_with_ref": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
-      "eligibility": "Services Australia myGov Centrelink FTB",
-      "deadline": "Lodge tax return within 12 months of FY end",
+      "cap": "A$300–A$1,000+ combined electricity & state relief",
+      "eligibility": "State Energy Concession & myGov Rebate Check",
+      "deadline": "2026–2027 State Billing Cycle",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-us-eitc-2026-income-table-calculator",
+      "country": "US",
+      "title": "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-eitc-2026-income-table-calculator.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "Up to $7,830+ refundable EITC for working families",
+      "eligibility": "IRS Schedule EIC (Form 1040)",
+      "deadline": "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {

@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-19",
-  "run_ts": "2026-12-19T01:23:52Z",
+  "run_ts": "2026-12-19T07:24:05Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -63,31 +63,6 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-savers-credit-401k-match-refund",
-      "seed_query": "savers credit 401k match refund",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "savers credit 401k match refund",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-savers-credit-401k-match-refund",
-        "query": "savers credit 401k match refund",
-        "title": "2026 Saver's Credit (Form 8880) 401k & IRA Match Refund Calculator & Income Limits",
-        "h1": "🇺🇸 2026 Saver's Credit (Up to $1,000 / $2,000 MFJ): 401(k) & IRA Tax Credit Calculator",
-        "form_code": "IRS Form 8880 (Credit for Qualified Retirement Savings Contributions)",
-        "cap": "Up to $1,000 Single / $2,000 Married Filing Jointly (10%, 20%, or 50% credit rate)",
-        "deadline": "December 31, 2026 for 401(k) deferrals (April 15, 2027 for IRA contributions)",
-        "fatal_trap": "Over 70% of eligible low-to-moderate income workers forget to file Form 8880 alongside their 401(k) W-2 Box 12 contributions—or lose the credit by taking an early retirement distribution in the 2-year lookback window.",
-        "sample_wording": "Form 8880 Pre-Check: Enter W-2 Box 12 (Codes D/E/AA) 401(k) contributions + Traditional/Roth IRA deposits (up to $2,000/person) and verify 2026 AGI tier.",
-        "supporting_docs": [
-          "2026 W-2 showing Box 12 elective deferrals (401k/403b/SIMPLE)",
-          "Form 5498 / brokerage confirmation for Traditional or Roth IRA contributions",
-          "Prior 2-year Form 1099-R check confirming zero offsetting retirement withdrawals"
-        ]
-      }
-    },
-    {
-      "cc": "us",
       "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
       "seed_query": "IRS Form 8962 premium tax credit reconciliation 2026",
       "suggest_http": 200,
@@ -137,21 +112,46 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-      "seed_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "cc": "us",
+      "slug": "b2c-us-eitc-2026-income-table-calculator",
+      "seed_query": "2026 EITC earned income tax credit table calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Family Tax Benefit Part A B supplement 2026 income limit",
+      "best_query": "2026 EITC earned income tax credit table calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-au-ftb-part-a-b-supplement-2026",
-        "query": "Family Tax Benefit Part A B supplement 2026 income limit",
-        "title": "AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "h1": "🇦🇺 AU Family Tax Benefit (FTB) Part A & B Supplement 2026: Income Test & Immunisation Check",
-        "form_code": "Services Australia myGov Centrelink FTB",
-        "cap": "Up to A$916+/child FTB-A Supplement + FTB-B",
-        "deadline": "Lodge tax return within 12 months of FY end",
+        "slug": "b2c-us-eitc-2026-income-table-calculator",
+        "query": "2026 EITC earned income tax credit table calculator",
+        "title": "2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
+        "h1": "🇺🇸 2026 Earned Income Tax Credit (EITC) Income Limits & Max Refund Table (Schedule EIC)",
+        "form_code": "IRS Schedule EIC (Form 1040)",
+        "cap": "Up to $7,830+ refundable EITC for working families",
+        "deadline": "Tax Year 2026 Filing (IRS PATH Act mid-Feb release)",
+        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
+        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
+        "supporting_docs": [
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
+      "seed_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-au-energy-bill-relief-rebate-states",
+        "query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+        "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "h1": "🇦🇺 2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "form_code": "State Energy Concession & myGov Rebate Check",
+        "cap": "A$300–A$1,000+ combined electricity & state relief",
+        "deadline": "2026–2027 State Billing Cycle",
         "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
         "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
         "supporting_docs": [
@@ -165,16 +165,6 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-savers-credit-401k-match-refund",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
       "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
       "score": 100,
       "passed": true,
@@ -194,8 +184,18 @@
       ]
     },
     {
+      "cc": "US",
+      "slug": "b2c-us-eitc-2026-income-table-calculator",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
       "cc": "AU",
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,11 +206,6 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-savers-credit-401k-match-refund",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
       "slug": "b2c-us-form-8962-aca-ptc-reconcile-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
@@ -221,16 +216,21 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-ftb-part-a-b-supplement-2026",
+      "slug": "b2c-us-eitc-2026-income-table-calculator",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-savers-credit-401k-match-refund.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8962-aca-ptc-reconcile-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ftb-part-a-b-supplement-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-eitc-2026-income-table-calculator.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,35 +239,35 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 339,
-    "vh": 54,
-    "vh_b2c": 32,
-    "vh_inst": 22,
+    "views": 353,
+    "vh": 57,
+    "vh_b2c": 33,
+    "vh_inst": 24,
     "calcs": 10,
     "cta_attempts": 0,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
       "JP": {
-        "views": 58,
-        "vh": 2,
-        "vh_b2c": 2,
+        "views": 61,
+        "vh": 3,
+        "vh_b2c": 3,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 144,
-        "vh": 19,
+        "views": 148,
+        "vh": 21,
         "vh_b2c": 8,
-        "vh_inst": 11,
+        "vh_inst": 13,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "DE": {
-        "views": 37,
+        "views": 39,
         "vh": 14,
         "vh_b2c": 14,
         "vh_inst": 0,
@@ -285,7 +285,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 67,
+        "views": 72,
         "vh": 2,
         "vh_b2c": 2,
         "vh_inst": 0,
@@ -296,16 +296,16 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 626,
-    "mcp_calls": 21,
+    "agent_card_fetches": 696,
+    "mcp_calls": 22,
     "mcp_real_calls": 14,
-    "mcp_probe_calls": 7,
-    "a2a_msgs": 8,
-    "widget_loads": 8,
+    "mcp_probe_calls": 8,
+    "a2a_msgs": 10,
+    "widget_loads": 11,
     "by_country": {
       "GITH": 2,
-      "US": 6,
-      "DE": 3,
+      "US": 7,
+      "DE": 4,
       "PROBE_OR_OTHER": 1,
       "JP": 1,
       "AU": 1,
@@ -320,22 +320,22 @@
     "target_country": "us",
     "slot_allocation": "3/4 (75%+ 饱和追投)",
     "saturated": true,
-    "top_share": 0.434,
+    "top_share": 0.454,
     "price_test_recommended": false,
-    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇺🇸美国热度占比达 43%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
+    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇺🇸美国热度占比达 45%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 54,
+      "vh": 57,
       "heat": {
-        "jp": 15.0,
-        "us": 53.0,
+        "jp": 17.0,
+        "us": 59.0,
         "uk": 9.0,
         "au": 45.0
       }
     },
-    "updated_at": "2026-12-19T01:23:53Z",
+    "updated_at": "2026-12-19T07:24:05Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -593,9 +593,9 @@
     "formula": "vh*2 + calcs*3 + mcp_queries*2",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "jp": 18.9,
-      "us": 61.2,
-      "uk": 13.3,
+      "jp": 21.1,
+      "us": 67.4,
+      "uk": 13.6,
       "au": 47.6
     },
     "top2": [
@@ -604,7 +604,7 @@
     ],
     "winner": "us",
     "runner_up": "au",
-    "explore": "jp"
+    "explore": "uk"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -623,6 +623,12 @@
     "passed": 5,
     "total": 5,
     "mismatches": []
+  },
+  "glama_approval_probe": {
+    "approved": false,
+    "live_url": "",
+    "punkpeye_submitted": false,
+    "alert_needed": false
   },
   "stage2_state_machine": {
     "ok": true,
@@ -674,14 +680,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 339,
+      "views": 353,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 179,
+      "views": 193,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -689,28 +695,28 @@
     },
     "delta_by_country": {
       "DE": {
-        "views": 12,
+        "views": 14,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 35,
+        "views": 38,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 88,
+        "views": 92,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 27,
+        "views": 32,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -726,28 +732,28 @@
     },
     "by_country": {
       "DE": {
-        "views": 37,
+        "views": 39,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 58,
+        "views": 61,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 144,
+        "views": 148,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 67,
+        "views": 72,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -765,8 +771,8 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+179 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+179 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+12V/+0C/+0A) · JP(+35V/+1C/+0A) · US(+88V/+0C/+0A) · UK(+27V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+193 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+193 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+14V/+0C/+0A) · JP(+38V/+1C/+0A) · US(+92V/+0C/+0A) · UK(+32V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
