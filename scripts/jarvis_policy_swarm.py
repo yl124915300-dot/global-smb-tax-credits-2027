@@ -223,6 +223,10 @@ _EXTRA_B2C_TOPICS = [
     ("au", "b2c-au-energy-bill-relief-rebate-states", "Australia state energy bill relief rebate NSW QLD VIC 2026", "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)", "State Energy Concession & myGov Rebate Check", "A$300–A$1,000+ combined electricity & state relief", "2026–2027 State Billing Cycle"),
     ("au", "b2c-au-commonwealth-rent-assistance-2026", "Commonwealth Rent Assistance 2026 fortnightly rate calculator", "AU Commonwealth Rent Assistance (CRA) 2026: Fortnightly Rate & Lease Verification Guide", "Services Australia Rent Certificate (SU523)", "Up to A$211+/fortnight tax-free rent support", "Verify rent certificate within 14 days of change"),
     ("au", "b2c-au-unclaimed-medicare-bank-details", "myGov unclaimed Medicare rebates held bank details fix", "Unclaimed Australian Medicare Rebates: 60-Second myGov Bank Details Release Checklist", "myGov Medicare Express Plus Bank Details", "Release A$150–A$1,200+ in held Medicare benefits", "Check immediately inside myGov"),
+    ("de", "b2c-de-kfw-458-80-prozent-22400-2026", "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner", "KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check", "KfW 458 (BzA-ID · max. 28.000 € Basis × 80 %)", "Bis zu 22.400 € Zuschuss (Neuregelung ab 21.07.2026)", "31.12.2026 (Antrag & aufschiebende Klausel VOR Baubeginn)"),
+    ("de", "b2c-de-bafa-tpb-id-einzelmassnahmen-2026", "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste", "BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen", "BAFA BEG EM (TPB-ID durch zertifizierten EEE)", "15 %–20 % Zuschuss auf Dämmung, Fenster & Heizungsoptimierung", "Antrag mit TPB-ID zwingend VOR Vertragsschluss"),
+    ("de", "b2c-de-estg-35a-35c-steuerbonus-dec31", "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026", "§35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung", "EStG §35a / §35c (Anlage Energetische Maßnahmen)", "20 % über 3 Jahre (max. 40.000 € bei §35c) + 1.200 € Handwerker", "Zahlungsabfluss per Überweisung bis 31.12.2026"),
+    ("de", "b2c-de-kinderzuschlag-wohngeld-plus-2026", "Kinderzuschlag Wohngeld Plus 2026 Kombination Anrechnung Rechner", "Kinderzuschlag (292 €/Kind) & Wohngeld Plus 2026: Einkommensanrechnung & BuT-Paket Check", "Familienkasse KiZ + Wohngeld Plus Antrag", "Bis zu 292 €/Monat pro Kind + Wohngeld Plus + BuT", "Antragsmonat zählt (keine Rückwirkung — sofort einreichen)"),
 ]
 
 # Ground-truth official statutory registry (ensures 100% factual form codes & zero hallucinations)
@@ -482,19 +486,17 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
     paid = int(f.get("paid", 0) or 0)
     checkouts = int(f.get("checkouts", 0) or 0)
     calcs = int(f.get("calcs", 0) or 0)
-    vh = int(f.get("vh", 0) or 0)
+    vh = int(f.get("vh_b2c", f.get("vh", 0)) or 0)
     by_cc = f.get("by_country") if isinstance(f.get("by_country"), dict) else {}
-    mcp_by_cc = a.get("by_country") if isinstance(a.get("by_country"), dict) else {}
 
-    heat = {"jp": 0.0, "us": 0.0, "uk": 0.0, "au": 0.0}
+    # Strictly rank by pure wild C-end buyers (vh_b2c), EXCLUDING ref_community_library institutional reviewers & directory bots!
+    heat = {"de": 0.0, "us": 0.0, "au": 0.0, "jp": 0.0, "uk": 0.0}
     for code, m in by_cc.items():
         cc = str(code or "").lower()
         if cc in heat and isinstance(m, dict):
-            heat[cc] += int(m.get("vh", 0) or 0) * 2.0 + int(m.get("calcs", 0) or 0) * 3.0
-    for code, cnt in mcp_by_cc.items():
-        cc = str(code or "").lower()
-        if cc in heat:
-            heat[cc] += int(cnt or 0) * 2.0
+            vh_wild = int(m.get("vh_b2c", 0) or 0)
+            cal_c = int(m.get("calcs", 0) or 0)
+            heat[cc] += vh_wild * 10.0 + cal_c * 1.0
 
     total_heat = sum(heat.values())
     ranked = sorted(heat.keys(), key=lambda c: (-heat[c], c))
@@ -586,25 +588,15 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
       - TRAFFIC_SURGE (saturated >=40%) -> 75% (3/4 slots) on Top #1 + 1 on #2
       - Default (70/30) -> 2 slots on #1 + 1 on #2 + 1 rotating exploration
     """
-    scores = {"jp": 1.0, "us": 1.0, "uk": 1.0, "au": 1.0}
+    scores = {"de": 0.1, "us": 0.1, "au": 0.1, "jp": 0.1, "uk": 0.1}
     try:
         funnel = blackboard.get("_funnel_snap") or fetch_main_funnel_readonly_snapshot()
         for code, m in (funnel.get("by_country") or {}).items():
             cc = str(code or "").lower()
             if cc in scores and isinstance(m, dict):
-                scores[cc] += (
-                    int(m.get("vh", 0) or 0) * 2.0
-                    + int(m.get("calcs", 0) or 0) * 3.0
-                    + int(m.get("views", 0) or 0) * 0.05
-                )
-    except Exception:
-        pass
-    try:
-        a2a = blackboard.get("_a2a_snap") or fetch_a2a_mcp_radar_snapshot()
-        for code, cnt in (a2a.get("by_country") or {}).items():
-            cc = str(code or "").lower()
-            if cc in scores:
-                scores[cc] += int(cnt or 0) * 2.0
+                # Strictly rank by pure wild C-end buyers (vh_b2c), excluding ref_community_library reviewers & bots
+                vh_wild = int(m.get("vh_b2c", 0) or 0)
+                scores[cc] += vh_wild * 10.0 + int(m.get("calcs", 0) or 0) * 1.0
     except Exception:
         pass
 
@@ -621,7 +613,7 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
         winner_cc = regime["target_country"]
 
     blackboard["winner_takes_all"] = {
-        "formula": "vh*2 + calcs*3 + mcp_queries*2",
+        "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
         "regime": regime_code,
         "scores": {k: round(v, 1) for k, v in scores.items()},
         "top2": [winner_cc] if regime_code == "WINNER_SCALE" else [winner_cc, runner_cc],
@@ -1456,6 +1448,7 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
         "vh": 0,
         "vh_b2c": 0,
         "vh_inst": 0,
+        "ai_human_clicks": 0,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -1467,6 +1460,7 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
         cc = str(b.get("cc") or "").upper()
         src = str(b.get("source") or "").lower()
         is_inst = ("community_library" in src) or ("community_resource" in src) or src.startswith("outreach_")
+        is_ai_ref = ("mcp" in src) or ("a2a" in src)
         v = int(b.get("view", 0) or 0)
         vh = int(b.get("vh", 0) or 0)
         c = int(b.get("calc", 0) or 0)
@@ -1479,6 +1473,8 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
             tot["vh_inst"] += vh
         else:
             tot["vh_b2c"] += vh
+        if is_ai_ref:
+            tot["ai_human_clicks"] += max(vh, v, c)
         tot["calcs"] += c
         tot["cta_attempts"] += cta
         tot["checkouts"] += ck
@@ -1594,10 +1590,10 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         cc_u = str(code).upper()
         if cc_u not in ("US", "AU", "UK", "GB", "DE", "JP", "CA", "SG"):
             continue
-        vh_c = int(m.get("vh", 0) or 0)
+        vh_c = int(m.get("vh_b2c", m.get("vh", 0)) or 0)
         cal_c = int(m.get("calcs", 0) or 0)
         vw_c = int(m.get("views", 0) or 0)
-        score = vh_c * 5 + cal_c * 8 + vw_c
+        score = vh_c * 10 + cal_c * 2 + vw_c * 0.01
         if score > 0:
             ranked.append((score, cc_u, vh_c, cal_c, vw_c))
     ranked.sort(reverse=True)
@@ -1605,9 +1601,9 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         top_cc_parts = []
         for _, cc_u, vh_c, cal_c, vw_c in ranked[:3]:
             if vh_c > 0:
-                top_cc_parts.append(f"{_cn_country(cc_u)}(活人{vh_c}/测算{cal_c})")
+                top_cc_parts.append(f"{_cn_country(cc_u)}(散户{vh_c}/改表{cal_c})")
             else:
-                top_cc_parts.append(f"{_cn_country(cc_u)}(阅读{vw_c}/测算{cal_c})")
+                top_cc_parts.append(f"{_cn_country(cc_u)}(阅读{vw_c}/改表{cal_c})")
         active_cc_str = "、".join(top_cc_parts)
     else:
         active_cc_str = "五国（🇦🇺澳洲、🇺🇸美国、🇬🇧英国、🇩🇪德国、🇯🇵日本）平稳收录蓄水中"
@@ -1667,10 +1663,10 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         "",
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
-        f"🤖 外部AI带货：{card_fetches} 个外部 AI 发现本店 | 真实业务查税调用 {mcp_real_calls} 次（另有目录探针验活 {mcp_probe_calls} 次）| A2A 对话 {a2a_msgs} 次",
-        f"🌍 最活跃国家：{active_cc_str}",
+        f"🤖 外部AI管道：目录发现 {card_fetches} 次 · 验活/业务调用 {mcp_calls} 次 + A2A对话 {a2a_msgs} 次（主要为目录验活机器人）｜ 真人经AI点击进站：{int(f_snap.get('ai_human_clicks', 0) or 0)} 人",
+        f"🌍 最活跃国家（按纯野生C端散户排）：{active_cc_str}",
         f"📝 本轮自动扩页：已针对热门痛点自动发布 {len(urls)} 篇新指南并秒推搜索引擎收录（{idx_status}）",
-        f"🎯 自动扩流重仓：本轮已按真活人热度优先猛攻 {top2_cn}",
+        f"🎯 自动扩流重仓（纯野生散户驱动）：本轮已剔除机构审阅流量，优先猛攻 {top2_cn}",
         *([price_line] if price_line else []),
         *watcher_lines,
         "——————————",

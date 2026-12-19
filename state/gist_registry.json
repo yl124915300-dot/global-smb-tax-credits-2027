@@ -5,6 +5,30 @@
       "url": "https://gist.github.com/yl124915300-dot/1718353fad2484d32990ef0c644ac65a",
       "file": "2026-IRS-Notice-CP05-Code-570-971-CTC-EITC-Freeze-Checklist.md",
       "desc": "2026 IRS Notice CP05 / Code 570-971 Freeze Checklist (Schedule 8812 CTC, Schedule EIC, Form 8862 & Form 8889 HSA — Post-OBBBA Active Rules)"
+    },
+    "de": {
+      "id": "db8d5c071b1e356cfca130df0e7526bc",
+      "url": "https://gist.github.com/yl124915300-dot/db8d5c071b1e356cfca130df0e7526bc",
+      "file": "2026-KfW-458-80-Percent-Heizungsfoerderung-and-BAFA-TPB-ID-Checklist.md",
+      "desc": "2026 Germany KfW 458 (80% / max 22,400 EUR since 21.07.2026) & BAFA TPB-ID Anti-Rejection Checklist"
+    },
+    "jp": {
+      "id": "6ba08c76bb031d05a9a33c2e5fbb3f98",
+      "url": "https://gist.github.com/yl124915300-dot/6ba08c76bb031d05a9a33c2e5fbb3f98",
+      "file": "2026-Furusato-Nozei-Jan10-Deadline-and-Mirai-Eco-GX-Stacking-Trap.md",
+      "desc": "2026 Japan Furusato Nozei (Jan 10 Deadline) & Mirai Eco Housing GX 125万 vs Tokyo Zero-Emi Non-Stacking Trap Checklist"
+    },
+    "au": {
+      "id": "db7812a9865cf2060512d6647079c13b",
+      "url": "https://gist.github.com/yl124915300-dot/db7812a9865cf2060512d6647079c13b",
+      "file": "2026-Medicare-Safety-Net-Dec31-Reset-and-FTB-Balancing-Checklist.md",
+      "desc": "2026 Australia Medicare Safety Net ($861.20 / $2,699.10 Dec 31 Reset -> Jan 1 2027 Indexation) & CCS/FTB Balancing Checklist"
+    },
+    "uk": {
+      "id": "c075d13b6b1fb1eec6cad44eb70e924d",
+      "url": "https://gist.github.com/yl124915300-dot/c075d13b6b1fb1eec6cad44eb70e924d",
+      "file": "2026-DWP-Attendance-Allowance-AA1A-and-BUS-9000-Grant-Checklist.md",
+      "desc": "2026-2027 UK DWP Attendance Allowance (AA1A Section 12), Pension Credit PC1 & Boiler Upgrade Scheme (£7,500/£9,000 Boost) Checklist"
     }
   }
 }

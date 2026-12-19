@@ -51,7 +51,7 @@ def find_gh_bin() -> str:
 
 
 def check_gist_scope(gh_bin: str) -> tuple:
-    cp = subprocess.run([gh_bin, "auth", "status"], capture_output=True, text=True, timeout=15)
+    cp = subprocess.run([gh_bin, "auth", "status"], capture_output=True, text=True, timeout=45)
     out = (cp.stdout or "") + "\n" + (cp.stderr or "")
     has_gist = bool(re.search(r"'gist'|\"gist\"|\bgist\b", out))
     return cp.returncode == 0 and has_gist, out.strip()
