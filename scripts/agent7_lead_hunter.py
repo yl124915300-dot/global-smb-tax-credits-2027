@@ -50,14 +50,35 @@ BAD_DOMAIN_SUBSTRS = (
     "partners", "architect", "aircraft", "motors", "realty", "holdings", "sentry.io", "wixpress.com",
 )
 COMMUNITY_SIGNAL_RE = re.compile(
-    r"\b(library|libraries|community center|community centre|senior center|senior services|"
+    r"\b(library|libraries|public library|community center|community centre|senior center|senior services|"
     r"citizens advice|carers centre|carers support|senior advice|neighbourhood centre|"
-    r"neighborhood center|community action|family resource|tax help|free tax|vita|benefit|"
-    r"useful links|community resources|family support|family services|aging|elder|"
-    r"older adults|nonprofit|non-profit|charity|public service|resident resources|"
-    r"food bank|housing assistance|childcare)\b",
+    r"neighborhood center|community action|family resource|tax help|free tax|vita|"
+    r"financial wellness|useful links|community resources|family support|family services|"
+    r"aging|elder|older adults|council on aging|housing assistance|legal aid|united way)\b",
     re.I,
 )
+ORG_WHITELIST_RE = re.compile(
+    r"\b(library|libraries|public library|community action|community center|community centre|"
+    r"neighbourhood centre|neighborhood center|senior center|senior services|council on aging|"
+    r"aging|elder|citizens advice|carers|family resource|family services|legal aid|tax help|"
+    r"vita|financial wellness|housing authority|human services|united way|social services|"
+    r"civic center|welfare|support centre|support center|county library|city library|memorial library)\b",
+    re.I,
+)
+ORG_BLACKLIST_RE = re.compile(
+    r"\b(ballet|trockadero|museum|mcachicago|radio|rfa\.org|broadcast|orchestra|symphony|"
+    r"opera|theater|theatre|cinema|film|gallery|art|arts|dance|music|choir|sports|athletic|"
+    r"soccer|football|baseball|hockey|anitab|women in tech|political|pac|ministry|church|"
+    r"bible|zoo|aquarium|botanical|planetarium|festival|magazine|news|media|publishing)\b",
+    re.I,
+)
+
+
+def is_qualified_community_org(org_name: str, domain: str) -> bool:
+    hay = f"{org_name or ''} {domain or ''}".strip()
+    if not hay or ORG_BLACKLIST_RE.search(hay):
+        return False
+    return bool(ORG_WHITELIST_RE.search(hay))
 EMAIL_RE = re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}")
 
 
@@ -215,33 +236,33 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
     cands = []
     seen = set()
     queries = [
-        # 1. US Public Libraries (Tax Help / Useful Links hosts)
+        # 1. US Public Libraries (Tax Help / Useful Links hosts — strictly Q28564 public libraries)
         ("US", "public_library", """SELECT ?itemLabel ?web WHERE {
   ?item wdt:P17 wd:Q30; wdt:P31 wd:Q28564; wdt:P856 ?web.
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 120"""),
-        # 2. US Community Action, Family Resource & Senior Centers (VITA / Benefit Navigation)
+} LIMIT 200"""),
+        # 2. US Community Centers & Senior / Community Action Hubs (NO generic Q163740 nonprofits!)
         ("US", "community_family_center", """SELECT ?itemLabel ?web WHERE {
   ?item wdt:P17 wd:Q30; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q77115 wd:Q163740 wd:Q7450686 }
+  VALUES ?t { wd:Q77115 wd:Q7450686 wd:Q5154994 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 } LIMIT 120"""),
-        # 3. UK Public Libraries, Carers Centres, Senior Advice & Citizens Advice Charities
-        ("UK", "uk_carers_senior_advice", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q145; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q708676 wd:Q163740 }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 140"""),
-        # 4. AU Neighbourhood Centres, Public Libraries & Community Advice Charities
+        # 3. AU Public Libraries & Neighbourhood / Community Centres
         ("AU", "au_neighbourhood_centre", """SELECT ?itemLabel ?web WHERE {
   ?item wdt:P17 wd:Q408; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q163740 wd:Q708676 }
+  VALUES ?t { wd:Q28564 wd:Q77115 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 110"""),
+} LIMIT 140"""),
+        # 4. UK Public Libraries & Community Centres
+        ("UK", "uk_carers_senior_advice", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q145; wdt:P856 ?web; wdt:P31 ?t.
+  VALUES ?t { wd:Q28564 wd:Q77115 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 120"""),
         # 5. CA Public Libraries & Community Centres
         ("CA", "ca_community_library", """SELECT ?itemLabel ?web WHERE {
   ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q163740 }
+  VALUES ?t { wd:Q28564 wd:Q77115 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 } LIMIT 90"""),
     ]
@@ -255,6 +276,8 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
             web = str((row.get("web") or {}).get("value") or "").strip()
             dom = extract_domain(web)
             if not dom or dom in sent_domains or dom in seen:
+                continue
+            if not is_qualified_community_org(name, dom):
                 continue
             if dom in PERSONAL_DOMAINS or any(dom.endswith(t) for t in EU_BLOCKED_TLDS) or any(b in dom for b in BAD_DOMAIN_SUBSTRS):
                 continue
@@ -338,9 +361,10 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
         dom = str(item.get("domain", "")).strip().lower()
         em = str(item.get("email", "")).strip().lower()
         cc = str(item.get("country", "")).strip().upper()
+        org = str(item.get("org_name", "")).strip()
         if dom in sent_domains or dom in q_domains:
             continue
-        if not is_safe_community_email(dom, em, cc):
+        if not is_safe_community_email(dom, em, cc) or not is_qualified_community_org(org, dom):
             continue
         q_domains.add(dom)
         clean_queue.append(item)

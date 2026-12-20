@@ -24,13 +24,13 @@ PDF_SPECS = [
         "cc": "us",
         "title": "2026 IRS Notice CP05 & Transcript Code 570-971 Freeze Checklist",
         "subtitle": "IRS Notice CP05 / Code 570-971 & Schedule 8812 60-Second Self-Rescue Sheet (Free Preview)",
-        "meta": "Agency: IRS | Window: 60-120 Day CP05 Review | Cutoff: Dec 31, 2026 (Placed-in-Service)",
+        "meta": "Agency: IRS | Window: 60-120 Day CP05 Review | Cutoff: Dec 31, 2026 (2026 Tax-Year)",
         "steps": [
             "Step 1: Pull your IRS Account Transcript and confirm if Code 570 (Hold) is paired with Code 971 (CP05).",
             "Step 2: Audit Schedule 8812, Schedule EIC, and Form 8862 recertification status against your IRS Wage & Income Transcript.",
             "Step 3: Reconcile W-2/1099 federal withholding against Wage Transcript - NEVER file a duplicate Form 1040.",
         ],
-        "trap": "TOP FREEZE TRAP: Missing 4-char QM PIN or filing a duplicate 1040 adds 16+ weeks of extra IRS delay.",
+        "trap": "TOP FREEZE TRAP: Omitting Form 8862 recertification or filing a duplicate 1040 adds 16+ weeks of extra IRS delay.",
         "cta_label": "CLICK HERE: Open Free 3-Second US Tax Credit Calculator & Full Printable PDF Kit",
     },
     {

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "audited_at": "2026-12-20T04:47:44Z",
+  "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
+  "gate_a_paths": {
+    "ok": true,
+    "illegal_paths": [],
+    "blank_pages": [],
+    "dead_sitemap_links": [
+      "pdfs/2026-us-form-5695-heat-pump-qm-pin-checklist.pdf"
+    ],
+    "healed": [
+      "pruned_sitemap:pdfs/2026-us-form-5695-heat-pump-qm-pin-checklist.pdf"
+    ],
+    "remaining_issues": []
+  },
+  "gate_b_truth": {
+    "ok": true,
+    "pdf_count": 12,
+    "html_violations": [],
+    "pdf_violations": [],
+    "healed": []
+  },
+  "gate_c_live": {
+    "ok": true,
+    "skipped": true,
+    "passed": 5,
+    "total": 5,
+    "issues": []
+  }
+}

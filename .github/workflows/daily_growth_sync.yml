@@ -71,6 +71,10 @@ jobs:
         run: |
           python3 scripts/check_glama_and_submit_punkpeye.py
 
+      - name: Jarvis Autonomous 3-Gate Pre-Flight Self-Audit (Path / Truth Constitution / PDF / Live 5-Country F12)
+        run: |
+          python3 scripts/jarvis_self_audit.py --repo-dir . --auto-heal --strict
+
       - name: Commit & Push Updated Citizen Policy Hub, PDFs, llms.txt & Swarm Guides (Zero Empty Commits)
         run: |
           git config user.name "Jarvis Open Policy Bot"

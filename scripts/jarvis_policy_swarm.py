@@ -1695,10 +1695,14 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
             f"【🚀 Glama 已过审！可一键提交 99k⭐ punkpeye 总榜 PR】收录页：{glama_probe.get('live_url')}"
         )
 
+    self_audit = blackboard.get("self_audit_gate") or {}
+    self_audit_line = str(self_audit.get("ntfy_line") or "").strip()
+
     lines = [
         *glama_banner,
         f"📌【3秒老板结论】{boss_3sec_summary}",
         regime_line,
+        *([self_audit_line] if self_audit_line else []),
         "",
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
@@ -1805,6 +1809,16 @@ def main():
     except Exception as exc:
         blackboard["price_consistency_audit"] = {"ok": False, "passed": 0, "total": 5, "mismatches": [str(exc)[:80]]}
 
+    # Permanent Immune Gate: 3-Gate Self-Audit (Path legality + Truth Constitution + Live 5-country F12/price contract)
+    try:
+        import jarvis_self_audit as jsa
+        blackboard["self_audit_gate"] = jsa.run_full_self_audit(repo_dir, auto_heal=True, skip_live=False)
+    except Exception as exc:
+        blackboard["self_audit_gate"] = {
+            "ok": False,
+            "ntfy_line": f"🛡 贾维斯自检门禁：🚨 门禁执行异常（{str(exc)[:80]}）",
+        }
+
     # Route B: Lightweight read-only Glama.ai approval probe (triggers top ntfy alert for 99k★ punkpeye PR)
     try:
         blackboard["glama_approval_probe"] = check_glama_approval_status(repo_dir)
@@ -1833,7 +1847,8 @@ def main():
     s2_triggered = bool((blackboard.get("stage2_state_machine") or {}).get("triggered"))
     rollover_alert = bool((blackboard.get("live_policy_watcher") or {}).get("action_cards"))
     glama_alert = bool((blackboard.get("glama_approval_probe") or {}).get("alert_needed"))
-    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert):
+    audit_failed = not bool((blackboard.get("self_audit_gate") or {}).get("ok", True))
+    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed):
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
     else:
         blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"
