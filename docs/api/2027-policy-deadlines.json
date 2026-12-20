@@ -1,7 +1,7 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-20",
-  "updated_at": "2026-12-20T04:09:14Z",
+  "updated_at": "2026-12-20T04:56:11Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
   "total_policies": 114,
@@ -28,6 +28,18 @@
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {
+      "id": "b2c-de-estg-35a-35c-steuerbonus-dec31",
+      "country": "DE",
+      "title": "§35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "20 % über 3 Jahre (max. 40.000 € bei §35c) + 1.200 € Handwerker",
+      "eligibility": "EStG §35a / §35c (Anlage Energetische Maßnahmen)",
+      "deadline": "Zahlungsabfluss per Überweisung bis 31.12.2026",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
       "id": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
       "country": "DE",
       "title": "BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
@@ -48,18 +60,6 @@
       "cap": "Bis zu 22.400 € Zuschuss (Neuregelung ab 21.07.2026)",
       "eligibility": "KfW 458 (BzA-ID · max. 28.000 € Basis × 80 %)",
       "deadline": "31.12.2026 (Antrag & aufschiebende Klausel VOR Baubeginn)",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
-    {
-      "id": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
-      "country": "DE",
-      "title": "Kinderzuschlag (292 €/Kind) & Wohngeld Plus 2026: Einkommensanrechnung & BuT-Paket Check",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
-      "cap": "Bis zu 292 €/Monat pro Kind + Wohngeld Plus + BuT",
-      "eligibility": "Familienkasse KiZ + Wohngeld Plus Antrag",
-      "deadline": "Antragsmonat zählt (keine Rückwirkung — sofort einreichen)",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
@@ -1096,18 +1096,6 @@
       "category": "Household Benefits & Tax Credits"
     },
     {
-      "id": "us-michigan-child-tax-credit-dec31-2026",
-      "country": "US",
-      "title": "Michigan — 2026 IRS $2,200 Child Tax Credit & Family Refund Deadline (Dec 31)",
-      "url": "https://civicpolicydesk.xyz/guides/us-michigan-child-tax-credit-dec31-2026",
-      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-michigan-child-tax-credit-dec31-2026?ref=gh_authority",
-      "cap": "Regional 2026 Program Cap",
-      "eligibility": "Income & residency verified in 3s",
-      "deadline": "Dec 31, 2026",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
-      "category": "Household Benefits & Tax Credits"
-    },
-    {
       "id": "us-federal-scholarship-tax-credit",
       "country": "US",
       "title": "Policy Radar: Federal Scholarship Tax Credit: Federal Scholarship Tax Credit 2027",
@@ -1245,6 +1233,18 @@
       "title": "Us Illinois Savers Credit Year End 2026",
       "url": "https://civicpolicydesk.xyz/guides/us-illinois-savers-credit-year-end-2026",
       "url_with_ref": "https://civicpolicydesk.xyz/guides/us-illinois-savers-credit-year-end-2026?ref=gh_authority",
+      "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
+      "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
+      "deadline": "2026-12-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=gh_authority",
+      "category": "Household Benefits & Tax Credits"
+    },
+    {
+      "id": "us-michigan-child-tax-credit-dec31-2026",
+      "country": "US",
+      "title": "Us Michigan Child Tax Credit Dec31 2026",
+      "url": "https://civicpolicydesk.xyz/guides/us-michigan-child-tax-credit-dec31-2026",
+      "url_with_ref": "https://civicpolicydesk.xyz/guides/us-michigan-child-tax-credit-dec31-2026?ref=gh_authority",
       "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
       "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
       "deadline": "2026-12-31",
