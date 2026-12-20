@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-20`)** · **112 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-20`)** · **124 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -146,19 +146,20 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Japan 2026 Housing, Childcare & Tax-Free Gift Calculator** | Program caps ¥2.4M (東京ゼロエミ, ends 2027-03-31) / ¥1.25M (みらいエコ住宅2026 GX, 81% budget; non-stackable at full cap with 東京ゼロエミ) / ¥10M Gift Tax (Dec 31) / Furusato (Jan 10) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/jp?ref=gh_authority) |
 | **Jp Aichi Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-aichi-furusato-tax-dec31-2026?ref=gh_authority) |
 | **Jp Chiba Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-chiba-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Fukuoka Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-fukuoka-furusato-tax-dec31-2026?ref=gh_authority) |
 | **Jp Furusato Nozei 2026 Limit Calculator** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-furusato-nozei-2026-limit-calculator?ref=gh_authority) |
+| **Jp Hokkaido Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hokkaido-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Hyogo Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hyogo-furusato-tax-dec31-2026?ref=gh_authority) |
 | **Jp Jutaku Zoyo Hikazei Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-jutaku-zoyo-hikazei-dec31-2026?ref=gh_authority) |
 | **Jp Kanagawa Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Kyoto Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kyoto-furusato-tax-dec31-2026?ref=gh_authority) |
 | **Jp Mirai Eco Jutaku 2026 Hojo 125Man** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-mirai-eco-jutaku-2026-hojo-125man?ref=gh_authority) |
 | **Jp Osaka Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-osaka-furusato-tax-dec31-2026?ref=gh_authority) |
 | **Jp Saitama Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-saitama-furusato-tax-dec31-2026?ref=gh_authority) |
 | **Jp Tokyo Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-tokyo-furusato-tax-dec31-2026?ref=gh_authority) |
 | **Jp Tokyo Zero Emi Jutaku 240Man 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-tokyo-zero-emi-jutaku-240man-2026?ref=gh_authority) |
-| **京都府 — 2026年12月31日締切 ふるさと納税上限＆住宅贈与非課税チェック** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kyoto-furusato-tax-dec31-2026?ref=gh_authority) |
 | **京都府 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kyoto-mirai-eco-housing-2026?ref=gh_authority) |
-| **兵庫県 — 2026年12月31日締切 ふるさと納税上限＆住宅贈与非課税チェック** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hyogo-furusato-tax-dec31-2026?ref=gh_authority) |
 | **兵庫県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hyogo-mirai-eco-housing-2026?ref=gh_authority) |
-| **北海道 — 2026年12月31日締切 ふるさと納税上限＆住宅贈与非課税チェック** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hokkaido-furusato-tax-dec31-2026?ref=gh_authority) |
 | **北海道 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hokkaido-mirai-eco-housing-2026?ref=gh_authority) |
 | **千葉県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-chiba-mirai-eco-housing-2026?ref=gh_authority) |
 | **埼玉県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-saitama-mirai-eco-housing-2026?ref=gh_authority) |
@@ -166,19 +167,30 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **愛知県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-aichi-mirai-eco-housing-2026?ref=gh_authority) |
 | **東京都 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-tokyo-mirai-eco-housing-2026?ref=gh_authority) |
 | **神奈川県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-mirai-eco-housing-2026?ref=gh_authority) |
-| **福岡県 — 2026年12月31日締切 ふるさと納税上限＆住宅贈与非課税チェック** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-fukuoka-furusato-tax-dec31-2026?ref=gh_authority) |
 
-## 🌐 DE — Active 2026–2027 Deadlines (7 Programs)
+## 🌐 DE — Active 2026–2027 Deadlines (19 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
 | **Germany BAFA KMU Digitalisierung & KI 2027** | 50%–80% Advisory Subsidy | `Effective 2027-01-01` | [Check Eligibility →](https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority) |
+| **Baden-Württemberg — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Baden-Württemberg — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-kfw-458-heizung-80-2026?ref=gh_authority) |
 | **Bayern — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
 | **Bayern — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Berlin — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-berlin-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Berlin — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-berlin-kfw-458-heizung-80-2026?ref=gh_authority) |
 | **De Kfw 458 Heizungsfoerderung 80 Prozent** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-kfw-458-heizungsfoerderung-80-prozent?ref=gh_authority) |
 | **De Steuererklaerung 2026 Pauschalen Rueckerstattung** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-steuererklaerung-2026-pauschalen-rueckerstattung?ref=gh_authority) |
 | **De Wohngeld Plus Kinderzuschlag 2026 Check** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-wohngeld-plus-kinderzuschlag-2026-check?ref=gh_authority) |
 | **Germany 2026 KfW 458, BAFA & Family Subsidies** | Up to 80% KfW 458 (max 22,400 € on 28,000 € base since 2026-07-21) + BAFA (TPB-ID) + §35a/§35c EStG + KiZ/Wohngeld | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/de?ref=gh_authority) |
+| **Hamburg — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hamburg-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Hamburg — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hamburg-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Hessen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hessen-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Hessen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hessen-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Niedersachsen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-niedersachsen-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Niedersachsen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-niedersachsen-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Nordrhein-Westfalen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-nrw-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Nordrhein-Westfalen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-nrw-kfw-458-heizung-80-2026?ref=gh_authority) |
 
 ## 🧩 Embed Free 3-Second Tax Credit Calculator on Your Accounting / Advisory Blog
 

@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-20",
-  "run_ts": "2026-12-20T07:23:48Z",
+  "run_ts": "2026-12-20T13:23:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -63,31 +63,6 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
-      "seed_query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
-        "query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
-        "title": "BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
-        "h1": "🇩🇪 BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
-        "form_code": "BAFA BEG EM (TPB-ID durch zertifizierten EEE)",
-        "cap": "15 %–20 % Zuschuss auf Dämmung, Fenster & Heizungsoptimierung",
-        "deadline": "Antrag mit TPB-ID zwingend VOR Vertragsschluss",
-        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
-      }
-    },
-    {
-      "cc": "de",
       "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
       "seed_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
       "suggest_http": 200,
@@ -137,21 +112,46 @@
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-aotc-education-credit-2500-2026",
-      "seed_query": "American Opportunity Tax Credit 2500 Form 8863 2026",
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "seed_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "American Opportunity Tax Credit 2500 Form 8863 2026",
+      "best_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-aotc-education-credit-2500-2026",
-        "query": "American Opportunity Tax Credit 2500 Form 8863 2026",
-        "title": "2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist",
-        "h1": "🇺🇸 2026 American Opportunity Tax Credit ($2,500/Student): Form 1098-T & 8863 Checklist",
-        "form_code": "IRS Form 8863 & Form 1098-T",
-        "cap": "Up to $2,500/student ($1,000 refundable)",
-        "deadline": "Tuition paid by Dec 31, 2026",
+        "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+        "query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
+        "title": "KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
+        "h1": "🇩🇪 KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
+        "form_code": "KfW 458 (BzA-ID · max. 28.000 € Basis × 80 %)",
+        "cap": "Bis zu 22.400 € Zuschuss (Neuregelung ab 21.07.2026)",
+        "deadline": "31.12.2026 (Antrag & aufschiebende Klausel VOR Baubeginn)",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
+      }
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
+      "seed_query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
+        "query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
+        "title": "2026 HSA & IRA Tax Deduction Checklist (Form 8889 + Form 8880 Saver's Credit Stacking)",
+        "h1": "🇺🇸 2026 HSA & IRA Tax Deduction Checklist (Form 8889 + Form 8880 Saver's Credit Stacking)",
+        "form_code": "IRS Form 8889 & Form 8880",
+        "cap": "Up to $4,300/$8,550 HSA + up to $2,000 Saver's Credit",
+        "deadline": "Dec 31, 2026 / April 15, 2027 Contribution Window",
         "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
         "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
@@ -165,16 +165,6 @@
   "agent3_critic_reviews": [
     {
       "cc": "DE",
-      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "DE",
       "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
       "score": 100,
       "passed": true,
@@ -194,8 +184,18 @@
       ]
     },
     {
+      "cc": "DE",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
       "cc": "US",
-      "slug": "b2c-us-aotc-education-credit-2500-2026",
+      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,11 +206,6 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
       "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
@@ -221,16 +216,21 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-aotc-education-credit-2500-2026",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-bafa-tpb-id-einzelmassnahmen-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-aotc-education-credit-2500-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-hsa-ira-dec31-tax-deduction-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -240,9 +240,9 @@
   },
   "_funnel_snap": {
     "views": 378,
-    "vh": 69,
-    "vh_b2c": 39,
-    "vh_inst": 30,
+    "vh": 73,
+    "vh_b2c": 42,
+    "vh_inst": 31,
     "ai_human_clicks": 0,
     "calcs": 10,
     "cta_attempts": 0,
@@ -260,8 +260,8 @@
       },
       "US": {
         "views": 155,
-        "vh": 30,
-        "vh_b2c": 11,
+        "vh": 32,
+        "vh_b2c": 13,
         "vh_inst": 19,
         "calcs": 1,
         "checkouts": 0,
@@ -269,8 +269,8 @@
       },
       "DE": {
         "views": 39,
-        "vh": 16,
-        "vh_b2c": 16,
+        "vh": 17,
+        "vh_b2c": 17,
         "vh_inst": 0,
         "calcs": 2,
         "checkouts": 0,
@@ -278,9 +278,9 @@
       },
       "AU": {
         "views": 34,
-        "vh": 17,
+        "vh": 18,
         "vh_b2c": 6,
-        "vh_inst": 11,
+        "vh_inst": 12,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
@@ -297,16 +297,16 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 978,
-    "mcp_calls": 25,
-    "mcp_real_calls": 15,
-    "mcp_probe_calls": 10,
-    "a2a_msgs": 15,
-    "widget_loads": 25,
+    "agent_card_fetches": 1057,
+    "mcp_calls": 28,
+    "mcp_real_calls": 17,
+    "mcp_probe_calls": 11,
+    "a2a_msgs": 17,
+    "widget_loads": 28,
     "by_country": {
       "GITH": 2,
-      "US": 11,
-      "DE": 5,
+      "US": 12,
+      "DE": 6,
       "PROBE_OR_OTHER": 1,
       "JP": 1,
       "AU": 1,
@@ -321,23 +321,23 @@
     "target_country": "de",
     "slot_allocation": "3/4 (75%+ 饱和追投)",
     "saturated": true,
-    "top_share": 0.405,
+    "top_share": 0.4,
     "price_test_recommended": false,
     "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇩🇪德国热度占比达 40%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 39,
+      "vh": 42,
       "heat": {
-        "de": 162.0,
-        "us": 111.0,
+        "de": 172.0,
+        "us": 131.0,
         "au": 63.0,
         "jp": 43.0,
         "uk": 21.0
       }
     },
-    "updated_at": "2026-12-20T07:23:49Z",
+    "updated_at": "2026-12-20T13:23:51Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -595,8 +595,8 @@
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "de": 162.1,
-      "us": 111.1,
+      "de": 172.1,
+      "us": 131.1,
       "au": 63.1,
       "jp": 43.1,
       "uk": 21.1
@@ -607,7 +607,7 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "jp"
+    "explore": "uk"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -629,7 +629,7 @@
   },
   "self_audit_gate": {
     "ok": true,
-    "audited_at": "2026-12-20T07:23:55Z",
+    "audited_at": "2026-12-20T13:23:57Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -828,61 +828,21 @@
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "REPLENISHED",
+    "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 20,
-    "added_today": 3,
+    "queue_before": 19,
+    "added_today": 0,
     "by_country": {
-      "US": 2,
+      "US": 0,
       "UK": 0,
-      "AU": 1,
+      "AU": 0,
       "CA": 0
     },
-    "queue_after": 23,
-    "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 23 个社区/图书馆节点 (今日新筛 +3: US+2 / AU+1 · 日限≤10封)",
-    "sample_added": [
-      {
-        "country": "US",
-        "org_name": "Northbrook Public Library",
-        "domain": "northbrook.info",
-        "email": "director@northbrook.info",
-        "category": "public_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-20T07:24:31Z"
-      },
-      {
-        "country": "US",
-        "org_name": "Mount Prospect Public Library",
-        "domain": "mppl.org",
-        "email": "info@mppl.org",
-        "category": "public_library",
-        "has_resource_page_signal": true,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-20T07:24:31Z"
-      },
-      {
-        "country": "AU",
-        "org_name": "Oberon Library",
-        "domain": "oberon.nsw.gov.au",
-        "email": "library@oberon.nsw.gov.au",
-        "category": "au_neighbourhood_centre",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/au?ref=community_resource_au",
-        "mx_verified": true,
-        "captured_at": "2026-12-20T07:25:17Z"
-      }
-    ]
+    "queue_after": 19,
+    "kv_written": false,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 19 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "sample_added": []
   },
   "ntfy_http": 200
 }
