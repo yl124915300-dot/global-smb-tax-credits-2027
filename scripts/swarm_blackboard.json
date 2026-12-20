@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-20",
-  "run_ts": "2026-12-20T13:23:50Z",
+  "run_ts": "2026-12-20T19:23:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "UK secures £1.2 billion in fishing quota deals for 2027",
+      "live_signal": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -61,31 +61,6 @@
     }
   ],
   "agent2_snipers": [
-    {
-      "cc": "de",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-      "seed_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-        "query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
-        "title": "§35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
-        "h1": "🇩🇪 §35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
-        "form_code": "EStG §35a / §35c (Anlage Energetische Maßnahmen)",
-        "cap": "20 % über 3 Jahre (max. 40.000 € bei §35c) + 1.200 € Handwerker",
-        "deadline": "Zahlungsabfluss per Überweisung bis 31.12.2026",
-        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
-      }
-    },
     {
       "cc": "de",
       "slug": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
@@ -138,20 +113,20 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
-      "seed_query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "seed_query": "Additional Child Tax Credit ACTC refundable limit 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
+      "best_query": "Additional Child Tax Credit ACTC refundable limit 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
-        "query": "2026 HSA IRA contribution tax deduction checklist Form 8889",
-        "title": "2026 HSA & IRA Tax Deduction Checklist (Form 8889 + Form 8880 Saver's Credit Stacking)",
-        "h1": "🇺🇸 2026 HSA & IRA Tax Deduction Checklist (Form 8889 + Form 8880 Saver's Credit Stacking)",
-        "form_code": "IRS Form 8889 & Form 8880",
-        "cap": "Up to $4,300/$8,550 HSA + up to $2,000 Saver's Credit",
-        "deadline": "Dec 31, 2026 / April 15, 2027 Contribution Window",
+        "slug": "b2c-us-actc-refundable-1700-worksheet",
+        "query": "Additional Child Tax Credit ACTC refundable limit 2026",
+        "title": "2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
+        "h1": "🇺🇸 2026 Additional Child Tax Credit (ACTC) Refundable Limit & Earned Income Formula",
+        "form_code": "IRS Schedule 8812 Part II-A",
+        "cap": "Refundable portion above $2,500 earned income",
+        "deadline": "Tax Year 2026 Form 1040 Filing",
         "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
         "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
@@ -160,19 +135,34 @@
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ]
       }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
+      "seed_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+      "intent_score": 88,
+      "b2c_spec": {
+        "slug": "b2c-au-energy-bill-relief-rebate-states",
+        "query": "Australia state energy bill relief rebate NSW QLD VIC 2026",
+        "title": "2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "h1": "🇦🇺 2026 Australia State Energy Bill Relief & Cost-of-Living Vouchers (NSW / QLD / VIC)",
+        "form_code": "State Energy Concession & myGov Rebate Check",
+        "cap": "A$300–A$1,000+ combined electricity & state relief",
+        "deadline": "2026–2027 State Billing Cycle",
+        "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
+        "supporting_docs": [
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ]
+      }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "DE",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "DE",
       "slug": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
@@ -195,7 +185,17 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "AU",
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -205,11 +205,6 @@
     }
   ],
   "agent4_compliance_verdicts": [
-    {
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
     {
       "slug": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
       "vetoed": false,
@@ -221,16 +216,21 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-hsa-ira-dec31-tax-deduction-2026",
+      "slug": "b2c-us-actc-refundable-1700-worksheet",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-au-energy-bill-relief-rebate-states",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-hsa-ira-dec31-tax-deduction-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-actc-refundable-1700-worksheet.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-energy-bill-relief-rebate-states.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,10 +239,10 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 378,
-    "vh": 73,
-    "vh_b2c": 42,
-    "vh_inst": 31,
+    "views": 407,
+    "vh": 76,
+    "vh_b2c": 44,
+    "vh_inst": 32,
     "ai_human_clicks": 0,
     "calcs": 10,
     "cta_attempts": 0,
@@ -250,25 +250,25 @@
     "paid": 0,
     "by_country": {
       "JP": {
-        "views": 71,
-        "vh": 4,
-        "vh_b2c": 4,
+        "views": 75,
+        "vh": 5,
+        "vh_b2c": 5,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 155,
-        "vh": 32,
-        "vh_b2c": 13,
-        "vh_inst": 19,
+        "views": 171,
+        "vh": 34,
+        "vh_b2c": 14,
+        "vh_inst": 20,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "DE": {
-        "views": 39,
+        "views": 47,
         "vh": 17,
         "vh_b2c": 17,
         "vh_inst": 0,
@@ -286,7 +286,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 79,
+        "views": 80,
         "vh": 2,
         "vh_b2c": 2,
         "vh_inst": 0,
@@ -297,17 +297,17 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 1057,
-    "mcp_calls": 28,
-    "mcp_real_calls": 17,
+    "agent_card_fetches": 1148,
+    "mcp_calls": 29,
+    "mcp_real_calls": 18,
     "mcp_probe_calls": 11,
-    "a2a_msgs": 17,
+    "a2a_msgs": 19,
     "widget_loads": 28,
     "by_country": {
       "GITH": 2,
-      "US": 12,
+      "US": 14,
       "DE": 6,
-      "PROBE_OR_OTHER": 1,
+      "PROBE_OR_OTHER": 2,
       "JP": 1,
       "AU": 1,
       "UK": 1
@@ -319,25 +319,25 @@
     "regime_cn": "🚀 热点饱和追投档",
     "card_mode": "standard_high_trust",
     "target_country": "de",
-    "slot_allocation": "3/4 (75%+ 饱和追投)",
-    "saturated": true,
-    "top_share": 0.4,
+    "slot_allocation": "70/30",
+    "saturated": false,
+    "top_share": 0.382,
     "price_test_recommended": false,
-    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇩🇪德国热度占比达 40%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
+    "boss_explain": "处于自然流量爬坡期（测算 10 次），已自动按 70/30 热度配额优先猛攻前 2 热门国并保持标准高信任促付卡",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 42,
+      "vh": 44,
       "heat": {
         "de": 172.0,
-        "us": 131.0,
+        "us": 141.0,
         "au": 63.0,
-        "jp": 43.0,
+        "jp": 53.0,
         "uk": 21.0
       }
     },
-    "updated_at": "2026-12-20T13:23:51Z",
+    "updated_at": "2026-12-20T19:23:50Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -596,9 +596,9 @@
     "regime": "TRAFFIC_SURGE",
     "scores": {
       "de": 172.1,
-      "us": 131.1,
+      "us": 141.1,
       "au": 63.1,
-      "jp": 43.1,
+      "jp": 53.1,
       "uk": 21.1
     },
     "top2": [
@@ -607,7 +607,7 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "uk"
+    "explore": "au"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -629,7 +629,7 @@
   },
   "self_audit_gate": {
     "ok": true,
-    "audited_at": "2026-12-20T13:23:57Z",
+    "audited_at": "2026-12-20T19:23:57Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -732,14 +732,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 378,
+      "views": 407,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 218,
+      "views": 247,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -747,28 +747,28 @@
     },
     "delta_by_country": {
       "DE": {
-        "views": 14,
+        "views": 22,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 48,
+        "views": 52,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 99,
+        "views": 115,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 39,
+        "views": 40,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -784,28 +784,28 @@
     },
     "by_country": {
       "DE": {
-        "views": 39,
+        "views": 47,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 71,
+        "views": 75,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 155,
+        "views": 171,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 79,
+        "views": 80,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -823,26 +823,131 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+218 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+218 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+14V/+0C/+0A) · JP(+48V/+1C/+0A) · US(+99V/+0C/+0A) · UK(+39V/+0C/+0A) · AU(+18V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+247 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+247 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+22V/+0C/+0A) · JP(+52V/+1C/+0A) · US(+115V/+0C/+0A) · UK(+40V/+0C/+0A) · AU(+18V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "NO_NEW_VERIFIED",
+    "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 19,
-    "added_today": 0,
+    "queue_before": 17,
+    "added_today": 8,
     "by_country": {
-      "US": 0,
+      "US": 4,
       "UK": 0,
       "AU": 0,
-      "CA": 0
+      "CA": 4
     },
-    "queue_after": 19,
-    "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 19 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
-    "sample_added": []
+    "queue_after": 25,
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 25 个社区/图书馆节点 (今日新筛 +8: US+4 / CA+4 · 日限≤10封)",
+    "sample_added": [
+      {
+        "country": "US",
+        "org_name": "Brooks Memorial Library",
+        "domain": "brookslibraryvt.org",
+        "email": "outreach@brookslibraryvt.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:25:15Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Eckhart Public Library and Park",
+        "domain": "epl.lib.in.us",
+        "email": "info@epl.lib.in.us",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:25:16Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Newark Public Library",
+        "domain": "npl.org",
+        "email": "reference@npl.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:25:30Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Rosenberg Library",
+        "domain": "rosenberg-library.org",
+        "email": "reference@rosenberg-library.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:25:39Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Hanover Public Library",
+        "domain": "hanoverlibrary.ca",
+        "email": "info@hanoverlibrary.ca",
+        "category": "ca_community_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:25:57Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Haliburton County Public Library",
+        "domain": "haliburtonlibrary.ca",
+        "email": "info@haliburtonlibrary.ca",
+        "category": "ca_community_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:25:57Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Huntsville Public Library",
+        "domain": "huntsvillelibrary.ca",
+        "email": "circulation@huntsvillelibrary.ca",
+        "category": "ca_community_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:25:59Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Grey Highlands Public Library",
+        "domain": "greyhighlandspubliclibrary.com",
+        "email": "contact@greyhighlandspubliclibrary.com",
+        "category": "ca_community_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T19:26:02Z"
+      }
+    ]
   },
   "ntfy_http": 200
 }

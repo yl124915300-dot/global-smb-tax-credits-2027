@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-20`)** · **124 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-20`)** · **126 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -168,7 +168,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **東京都 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-tokyo-mirai-eco-housing-2026?ref=gh_authority) |
 | **神奈川県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-mirai-eco-housing-2026?ref=gh_authority) |
 
-## 🌐 DE — Active 2026–2027 Deadlines (19 Programs)
+## 🌐 DE — Active 2026–2027 Deadlines (21 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
@@ -191,6 +191,8 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Niedersachsen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-niedersachsen-kfw-458-heizung-80-2026?ref=gh_authority) |
 | **Nordrhein-Westfalen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-nrw-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
 | **Nordrhein-Westfalen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-nrw-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Sachsen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-sachsen-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Sachsen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-sachsen-kfw-458-heizung-80-2026?ref=gh_authority) |
 
 ## 🧩 Embed Free 3-Second Tax Credit Calculator on Your Accounting / Advisory Blog
 
