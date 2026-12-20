@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-19",
-  "run_ts": "2026-12-19T13:23:52Z",
+  "run_date": "2026-12-20",
+  "run_ts": "2026-12-20T04:09:15Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -63,6 +63,31 @@
   "agent2_snipers": [
     {
       "cc": "de",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
+      "seed_query": "Kinderzuschlag Wohngeld Plus 2026 Kombination Anrechnung Rechner",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Kinderzuschlag Wohngeld Plus 2026 Kombination Anrechnung Rechner",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
+        "query": "Kinderzuschlag Wohngeld Plus 2026 Kombination Anrechnung Rechner",
+        "title": "Kinderzuschlag (292 €/Kind) & Wohngeld Plus 2026: Einkommensanrechnung & BuT-Paket Check",
+        "h1": "🇩🇪 Kinderzuschlag (292 €/Kind) & Wohngeld Plus 2026: Einkommensanrechnung & BuT-Paket Check",
+        "form_code": "Familienkasse KiZ + Wohngeld Plus Antrag",
+        "cap": "Bis zu 292 €/Monat pro Kind + Wohngeld Plus + BuT",
+        "deadline": "Antragsmonat zählt (keine Rückwirkung — sofort einreichen)",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
+      }
+    },
+    {
+      "cc": "de",
       "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
       "seed_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
       "suggest_http": 200,
@@ -112,46 +137,21 @@
       }
     },
     {
-      "cc": "de",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-      "seed_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-        "query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
-        "title": "§35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
-        "h1": "🇩🇪 §35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
-        "form_code": "EStG §35a / §35c (Anlage Energetische Maßnahmen)",
-        "cap": "20 % über 3 Jahre (max. 40.000 € bei §35c) + 1.200 € Handwerker",
-        "deadline": "Zahlungsabfluss per Überweisung bis 31.12.2026",
-        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
-      }
-    },
-    {
       "cc": "us",
-      "slug": "b2c-us-form-8839-adoption-credit-2026",
-      "seed_query": "IRS Form 8839 adoption tax credit 2026 limit",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
+      "seed_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS Form 8839 adoption tax credit 2026 limit",
+      "best_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-form-8839-adoption-credit-2026",
-        "query": "IRS Form 8839 adoption tax credit 2026 limit",
-        "title": "2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
-        "h1": "🇺🇸 2026 IRS Form 8839 Adoption Tax Credit: Qualified Expenses & Carryforward Checklist",
-        "form_code": "IRS Form 8839 (Qualified Adoption Expenses)",
-        "cap": "Up to $16,810+ federal adoption tax credit",
-        "deadline": "Tax Year 2026 Form 1040 Filing",
+        "slug": "b2c-us-form-2441-childcare-credit-2026",
+        "query": "IRS Form 2441 child care tax credit 2026 calculator",
+        "title": "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "h1": "🇺🇸 2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "form_code": "IRS Form 2441 (Child and Dependent Care Expenses)",
+        "cap": "Up to $3,000 (1 child) / $6,000 (2+) expense base",
+        "deadline": "Dec 31, 2026 Care Expenses Paid",
         "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
         "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
@@ -165,6 +165,16 @@
   "agent3_critic_reviews": [
     {
       "cc": "DE",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "DE",
       "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
       "score": 100,
       "passed": true,
@@ -184,18 +194,8 @@
       ]
     },
     {
-      "cc": "DE",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
       "cc": "US",
-      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,6 +206,11 @@
   ],
   "agent4_compliance_verdicts": [
     {
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
       "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
@@ -216,21 +221,16 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-us-form-8839-adoption-credit-2026",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-bafa-tpb-id-einzelmassnahmen-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8839-adoption-credit-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-childcare-credit-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,10 +239,10 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 363,
-    "vh": 57,
-    "vh_b2c": 33,
-    "vh_inst": 24,
+    "views": 378,
+    "vh": 69,
+    "vh_b2c": 39,
+    "vh_inst": 30,
     "ai_human_clicks": 0,
     "calcs": 10,
     "cta_attempts": 0,
@@ -250,34 +250,34 @@
     "paid": 0,
     "by_country": {
       "JP": {
-        "views": 66,
-        "vh": 3,
-        "vh_b2c": 3,
+        "views": 71,
+        "vh": 4,
+        "vh_b2c": 4,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 151,
-        "vh": 21,
-        "vh_b2c": 8,
-        "vh_inst": 13,
+        "views": 155,
+        "vh": 30,
+        "vh_b2c": 11,
+        "vh_inst": 19,
         "calcs": 1,
         "checkouts": 0,
         "paid": 0
       },
       "DE": {
         "views": 39,
-        "vh": 14,
-        "vh_b2c": 14,
+        "vh": 16,
+        "vh_b2c": 16,
         "vh_inst": 0,
         "calcs": 2,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 33,
+        "views": 34,
         "vh": 17,
         "vh_b2c": 6,
         "vh_inst": 11,
@@ -286,7 +286,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 74,
+        "views": 79,
         "vh": 2,
         "vh_b2c": 2,
         "vh_inst": 0,
@@ -297,16 +297,16 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 776,
-    "mcp_calls": 24,
+    "agent_card_fetches": 938,
+    "mcp_calls": 25,
     "mcp_real_calls": 15,
-    "mcp_probe_calls": 9,
-    "a2a_msgs": 11,
-    "widget_loads": 19,
+    "mcp_probe_calls": 10,
+    "a2a_msgs": 14,
+    "widget_loads": 24,
     "by_country": {
       "GITH": 2,
-      "US": 8,
-      "DE": 4,
+      "US": 10,
+      "DE": 5,
       "PROBE_OR_OTHER": 1,
       "JP": 1,
       "AU": 1,
@@ -321,27 +321,27 @@
     "target_country": "de",
     "slot_allocation": "3/4 (75%+ 饱和追投)",
     "saturated": true,
-    "top_share": 0.418,
+    "top_share": 0.405,
     "price_test_recommended": false,
-    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇩🇪德国热度占比达 42%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
+    "boss_explain": "处于冷启动爬坡期（测算 10 次），检测到🇩🇪德国热度占比达 40%，已自动将追投配额拉升至 75%(3/4篇) 饱和猛攻该国截止日词",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 10,
-      "vh": 33,
+      "vh": 39,
       "heat": {
-        "de": 142.0,
-        "us": 81.0,
+        "de": 162.0,
+        "us": 111.0,
         "au": 63.0,
-        "jp": 33.0,
+        "jp": 43.0,
         "uk": 21.0
       }
     },
-    "updated_at": "2026-12-19T13:23:52Z",
+    "updated_at": "2026-12-20T04:09:15Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
-    "checked_date": "2026-12-19",
+    "checked_date": "2026-12-20",
     "zero_expired_confirmed": true,
     "frozen_program_ids": [
       "us_obbba_sunset_ev_clean_energy_2025"
@@ -354,7 +354,7 @@
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 1,
-        "nearest_days": 12,
+        "nearest_days": 11,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
       },
       "JP": {
@@ -363,7 +363,7 @@
         "closure_signal": "",
         "active_programs": 3,
         "sunset_blocked": 0,
-        "nearest_days": 12,
+        "nearest_days": 11,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
       },
       "AU": {
@@ -372,7 +372,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 12,
+        "nearest_days": 11,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
       },
       "UK": {
@@ -381,7 +381,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 102,
+        "nearest_days": 101,
         "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
       },
       "DE": {
@@ -390,7 +390,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 12,
+        "nearest_days": 11,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
       }
     }
@@ -595,10 +595,10 @@
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "TRAFFIC_SURGE",
     "scores": {
-      "de": 142.1,
-      "us": 81.1,
+      "de": 162.1,
+      "us": 111.1,
       "au": 63.1,
-      "jp": 33.1,
+      "jp": 43.1,
       "uk": 21.1
     },
     "top2": [
@@ -607,17 +607,17 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "jp"
+    "explore": "au"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
-    "pain_point_insight": "距 12/31 仅 12 天（日本 1/10 特例 22 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
+    "pain_point_insight": "距 12/31 仅 11 天（日本 1/10 特例 21 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
     "breakthrough_play": "基于 state/evolution_memory.json 持久化记忆，自动扫描缺少 BreadcrumbList/FAQPage Schema 或 2027 年 1 月报税季新 PDF 的缺口并自动开 PR。",
     "conversion_lift_logic": "告别硬编码复读，直接把每个新发现的 B2C 市民流量缺口转化为可一键合并的真实代码升级。",
     "countdowns": {
-      "dec25": 6,
-      "dec31": 12,
-      "jan10": 22
+      "dec25": 5,
+      "dec31": 11,
+      "jan10": 21
     },
     "source": "memory_backed_agent8_handoff"
   },
@@ -683,14 +683,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 363,
+      "views": 378,
       "calcs": 10,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 203,
+      "views": 218,
       "calcs": 2,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -705,28 +705,28 @@
         "paid": 0
       },
       "JP": {
-        "views": 43,
+        "views": 48,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 95,
+        "views": 99,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 34,
+        "views": 39,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 17,
+        "views": 18,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -742,28 +742,28 @@
         "paid": 0
       },
       "JP": {
-        "views": 66,
+        "views": 71,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 151,
+        "views": 155,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 74,
+        "views": 79,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 33,
+        "views": 34,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -774,19 +774,53 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+203 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+203 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+14V/+0C/+0A) · JP(+43V/+1C/+0A) · US(+95V/+0C/+0A) · UK(+34V/+0C/+0A) · AU(+17V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+218 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+218 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+14V/+0C/+0A) · JP(+48V/+1C/+0A) · US(+99V/+0C/+0A) · UK(+39V/+0C/+0A) · AU(+18V/+1C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "WATERMARK_HEALTHY",
+    "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 63,
-    "added_today": 0,
-    "queue_after": 63,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 63 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
-    "sample_added": []
+    "queue_before": 56,
+    "added_today": 2,
+    "by_country": {
+      "US": 2,
+      "UK": 0,
+      "AU": 0,
+      "CA": 0
+    },
+    "queue_after": 58,
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 58 个社区/图书馆节点 (今日新筛 +2: US+2 · 日限≤10封)",
+    "sample_added": [
+      {
+        "country": "US",
+        "org_name": "Holocaust Museum Houston",
+        "domain": "hmh.org",
+        "email": "info@hmh.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T04:10:32Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Worcester Art Museum",
+        "domain": "worcesterart.org",
+        "email": "library@worcesterart.org",
+        "category": "community_family_center",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-20T04:10:52Z"
+      }
+    ]
   },
   "ntfy_http": 200
 }
