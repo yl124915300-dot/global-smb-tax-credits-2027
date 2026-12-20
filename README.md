@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-20`)** · **110 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-20`)** · **112 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -67,9 +67,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Georgia — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-georgia-eitc-hsa-family-credits-2026?ref=gh_authority) |
 | **Illinois — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-illinois-eitc-hsa-family-credits-2026?ref=gh_authority) |
 | **Massachusetts — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-massachusetts-eitc-hsa-family-credits-2026?ref=gh_authority) |
-| **Massachusetts — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-massachusetts-savers-credit-year-end-2026?ref=gh_authority) |
 | **Michigan — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-michigan-eitc-hsa-family-credits-2026?ref=gh_authority) |
-| **Michigan — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-michigan-savers-credit-year-end-2026?ref=gh_authority) |
 | **New York — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-new-york-eitc-hsa-family-credits-2026?ref=gh_authority) |
 | **North Carolina — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-north-carolina-eitc-hsa-family-credits-2026?ref=gh_authority) |
 | **Ohio — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-ohio-eitc-hsa-family-credits-2026?ref=gh_authority) |
@@ -78,7 +76,6 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **US 2026 Family Tax Credits, EITC & HSA Deductions** | $2,200/child CTC (Schedule 8812) + EITC (Schedule EIC) + $2,000 Saver's Credit (Form 8880) + HSA (Form 8889) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
 | **US 2026 IRS Section 179 & 100% Bonus Depreciation** | $2.56M Equipment Deduction Cap | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority) |
 | **Washington — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-washington-eitc-hsa-family-credits-2026?ref=gh_authority) |
-| **Washington — 2026 IRS Saver's Credit (Up to $2,000) & Self-Employed Deductions** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-washington-savers-credit-year-end-2026?ref=gh_authority) |
 | **B2C Au 3Day Childcare Subsidy 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-au-3day-childcare-subsidy-2026?ref=gh_authority) |
 | **B2C Jp Furusato Iryouhi Heiyou 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-iryouhi-heiyou-2026?ref=gh_authority) |
 | **B2C Jp Furusato Onestop Maniawanai 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-onestop-maniawanai-2026?ref=gh_authority) |
@@ -86,7 +83,10 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **B2C Us Ctc 2200 Income Limit 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-ctc-2200-income-limit-2026?ref=gh_authority) |
 | **B2C Us Irs Code 570 971 Refund Delay** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-irs-code-570-971-refund-delay?ref=gh_authority) |
 | **B2C Us Savers Credit 401K Match Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-savers-credit-401k-match-refund?ref=gh_authority) |
-| **Massachusetts — 2026 IRS $2,200 Child Tax Credit & Family Refund Deadline (Dec 31)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-massachusetts-child-tax-credit-dec31-2026?ref=gh_authority) |
+| **Policy Radar: Federal Scholarship Tax Credit: Federal Scholarship Tax Credit 2027** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-federal-scholarship-tax-credit?ref=gh_authority) |
+| **Us 2026 Child Dependent Care Credit Checklist** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-child-dependent-care-credit-checklist?ref=gh_authority) |
+| **Us 2026 Child Tax Credit 2200 Calculator** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-child-tax-credit-2200-calculator?ref=gh_authority) |
+| **Us 2026 Savers Credit Low Income Tax Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-savers-credit-low-income-tax-refund?ref=gh_authority) |
 
 ## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (16 Programs)
 
@@ -168,11 +168,13 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **神奈川県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-mirai-eco-housing-2026?ref=gh_authority) |
 | **福岡県 — 2026年12月31日締切 ふるさと納税上限＆住宅贈与非課税チェック** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-fukuoka-furusato-tax-dec31-2026?ref=gh_authority) |
 
-## 🌐 DE — Active 2026–2027 Deadlines (5 Programs)
+## 🌐 DE — Active 2026–2027 Deadlines (7 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
 | **Germany BAFA KMU Digitalisierung & KI 2027** | 50%–80% Advisory Subsidy | `Effective 2027-01-01` | [Check Eligibility →](https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority) |
+| **Bayern — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Bayern — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-kfw-458-heizung-80-2026?ref=gh_authority) |
 | **De Kfw 458 Heizungsfoerderung 80 Prozent** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-kfw-458-heizungsfoerderung-80-prozent?ref=gh_authority) |
 | **De Steuererklaerung 2026 Pauschalen Rueckerstattung** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-steuererklaerung-2026-pauschalen-rueckerstattung?ref=gh_authority) |
 | **De Wohngeld Plus Kinderzuschlag 2026 Check** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-wohngeld-plus-kinderzuschlag-2026-check?ref=gh_authority) |
