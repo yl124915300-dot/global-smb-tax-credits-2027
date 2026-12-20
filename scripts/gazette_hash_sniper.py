@@ -31,16 +31,16 @@ COMPLIANCE_DISCLAIMER = (
 
 GAZETTE_TARGETS = [
     {
-        "id": "us-irs-Schedule EIC / Form 8889-dec31-alert",
+        "id": "us-irs-eitc-hsa-dec31-alert",
         "cc": "us",
         "country": "United States",
         "flag": "🇺🇸",
         "agency": "IRS",
-        "official_url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+        "official_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
         "form_code": "IRS Schedule 8812 (CTC) & Schedule EIC (EITC)",
         "deadline": "2026-12-31",
         "headline": "US IRS Family Tax Credits (CTC/EITC/HSA) & Section 179 Year-End Cutoff Alert (Dec 31, 2026)",
-        "trap": "Omitting the 4-character Qualified Manufacturer (QM) PIN or physical Placed-in-Service date (<= 2026-12-31) triggers 60-120 day IRS CP05 refund freezes.",
+        "trap": "W-2 withholding mismatches or omitting Form 8862 recertification after a prior EITC/CTC disallowance trigger 60-120 day IRS CP05 refund freezes.",
         "cta_url": f"{MAIN_ORIGIN}/citizen/us?ref=gazette_sniper",
     },
     {

@@ -24,7 +24,7 @@
     "url": "https://civicpolicydesk.xyz"
   },
   "version": "1.0.0",
-  "updatedAt": "2026-12-19T13:24:10Z",
+  "updatedAt": "2026-12-20T04:06:28Z",
   "documentationUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/",
   "capabilities": {
     "streaming": false,
@@ -63,9 +63,9 @@
         "sg"
       ],
       "examples": [
-        "Check US 2026 Child Tax Credit and Heat Pump Form 5695 eligibility for a family of 4",
+        "Check US 2026 Child Tax Credit and Heat Pump Schedule EIC / Form 8889 (HSA) eligibility for a family of 4",
         "Check UK Attendance Allowance AA1A and Pension Credit backdating eligibility",
-        "Check Germany KfW 458 heating subsidy and 2026 E-Auto-Prämie eligibility"
+        "Check Germany KfW 458 heating subsidy and 2026 BAFA Einzelmaßnahmen eligibility"
       ]
     },
     {
@@ -81,7 +81,7 @@
         "compliance-checklist"
       ],
       "examples": [
-        "How do I rescue an IRS Notice CP05 / Code 570-971 refund freeze on Form 5695?",
+        "How do I rescue an IRS Notice CP05 / Code 570-971 refund freeze on Schedule EIC / Form 8889 (HSA)?",
         "How do I file DWP CRMR1 Mandatory Reconsideration after an AA1A refusal?",
         "How do I recover Japan Furusato Nozei after missing the 1/10 One-Stop deadline?"
       ]

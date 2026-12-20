@@ -1,13 +1,13 @@
 # CivicPolicyDesk — Global 2026–2027 Citizen Benefit & Tax Credit Knowledge Base
 
-> Zero-signup 3-second household benefit & tax-credit calculators, exact statutory form codes, #1 rejection-trap previews, and printable 1-page checklists across 7 countries (US, UK, DE, JP, AU, CA, SG). Updated 2026-12-19.
+> Zero-signup 3-second household benefit & tax-credit calculators, exact statutory form codes, #1 rejection-trap previews, and printable 1-page checklists across 7 countries (US, UK, DE, JP, AU, CA, SG). Updated 2026-12-20.
 > Compliance Notice: Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.
 
 ## Free 3-Second Citizen Calculators (Direct Links)
-- [United States — 2026 IRS Child Tax Credit ($2,200), Form 5695 Heat Pump/Solar & Saver's Credit](https://civicpolicydesk.xyz/citizen/us?ref=llms_txt)
+- [United States — 2026 IRS Child Tax Credit ($2,200), EITC (Schedule EIC), HSA (Form 8889) & Saver's Credit](https://civicpolicydesk.xyz/citizen/us?ref=llms_txt)
 - [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A](https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt)
 - [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付](https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt)
-- [Germany — KfW 458 Heizungsförderung (70% / 21.000 €) & E-Auto-Prämie 2026](https://civicpolicydesk.xyz/citizen/de?ref=llms_txt)
+- [Germany — KfW 458 Heizungsförderung (80% / 22.400 €) & BAFA Einzelmaßnahmen (TPB-ID)](https://civicpolicydesk.xyz/citizen/de?ref=llms_txt)
 - [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net](https://civicpolicydesk.xyz/citizen/au?ref=llms_txt)
 
 ## Printable 1-Page Citizen Checklist PDFs

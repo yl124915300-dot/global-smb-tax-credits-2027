@@ -641,9 +641,9 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
 
   <div class="card">
     <h2>🇺🇸 US Family &amp; Elder Tax Proxy — Schedule 8812 ($2,200) · Schedule EIC / Form 8889 (HSA) · Form 3800/8829</h2>
-    <div class="trap">🚨 #1 Proxy Pitfall: Missing the 4-character Qualified Manufacturer (QM) PIN on Schedule EIC / Form 8889 (HSA) or misordering non-refundable credits (Form 2441/5695) triggers 60–120 day IRS CP05 refund freezes.</div>
+    <div class="trap">🚨 #1 Proxy Pitfall: Omitting IRS Form 8862 recertification after a prior EITC/CTC disallowance or misordering non-refundable credits (Form 2441/8880) before Schedule 8812 triggers 60–120 day IRS CP05 refund freezes.</div>
     <ul>
-      <li>☐ Itemized contractor invoice with physical Placed-in-Service date &lt;= 2026-12-31 + 4-char QM PIN</li>
+      <li>☐ Reconciled W-2 / 1099-NEC / Form 5498-SA HSA records + Form 8862 if previously disallowed</li>
       <li>☐ Signed IRS Form 2848 or Form 8821 (if assisting parents with IRS records) + SSNs / prior-year AGI</li>
       <li>☐ Small business / home-office backup if applicable (IRS Form 3800 General Business Credit / Form 8829)</li>
     </ul>
@@ -682,7 +682,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
       "name": "How do I fix IRS Notice CP05 / Transcript Code 570-971 refund freeze on Schedule EIC / Form 8889 (HSA) or Schedule 8812?",
       "acceptedAnswer": {{
         "@type": "Answer",
-        "text": "Verify Schedule EIC / Form 8889 (HSA) Part II Line 29a includes the 4-character IRS Qualified Manufacturer (QM) PIN and a Placed-in-Service date on or before Dec 31, 2026, reconcile Schedule 8812 wages against W-2/1099 transcripts, and do not file a duplicate Form 1040 while CP05 is under review."
+        "text": "Reconcile W-2 and 1099 withholding against your IRS Wage & Income Transcript, verify Schedule 8812, Schedule EIC, and Form 8862 recertification status (plus Form 5498-SA for HSA Form 8889), and do not file a duplicate Form 1040 while CP05 is under review."
       }}
     }},
     {{
@@ -752,12 +752,12 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
   <div class="card">
     <div style="margin-bottom:6px"><span class="code-pill">IRS Notice CP05</span><span class="code-pill">Code 570 / 971</span></div>
     <h2>🇺🇸 US IRS Notice CP05 &amp; 570-971 Refund Freeze Rescue (IRS Notice CP05 / Code 570-971 &amp; Schedule 8812)</h2>
-    <div class="trap">🚨 Why It Freezes: Missing the 4-character IRS Qualified Manufacturer (QM) PIN on Schedule EIC / Form 8889 (HSA) Part II Line 29a, an invalid Placed-in-Service date (&gt; Dec 31, 2026), or W-2 / Schedule 8812 earned-income mismatch triggers an automated 60–120 day CP05 hold.</div>
+    <div class="trap">🚨 Why It Freezes: W-2 withholding discrepancies, missing Form 8862 recertification after a prior EITC/CTC disallowance, or Schedule 8812 earned-income mismatches trigger an automated 60–120 day CP05 hold.</div>
     <ol>
       <li>Download your IRS Account Transcript and verify whether Code <strong>570</strong> (Hold) is paired with Code <strong>971</strong> (Notice CP05 issued).</li>
-      <li>Audit Schedule EIC / Form 8889 (HSA) Part II Line 29a: confirm the exact 4-char QM PIN and itemized contractor installation date (&lt;= 2026-12-31).</li>
+      <li>Audit Schedule 8812, Schedule EIC, Form 8862 recertification status, and Form 8889 HSA contribution records against your Wage &amp; Income Transcript.</li>
       <li>Reconcile Schedule 8812 wages &amp; dependents against W-2/1099 transcripts — <strong>never file a duplicate Form 1040</strong> while CP05 is active.</li>
-      <li>Pre-stage your single PDF evidence packet (QM PIN invoice + W-2/paystubs) for immediate upload via the IRS Document Upload Tool if CP05A arrives.</li>
+      <li>Pre-stage your single PDF evidence packet (W-2/paystubs + Form 8862/5498-SA records) for immediate upload via the IRS Document Upload Tool if CP05A arrives.</li>
     </ol>
     <div class="actions no-print">
       <a class="cta" href="{MAIN_ORIGIN}/citizen/us?ref=rejection_recovery" rel="dofollow">Unlock US Schedule 8812 (CTC) &amp; Form 8889 (HSA) Rescue Checklist PDF →</a>
@@ -1129,10 +1129,10 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         f"> Compliance Notice: {COMPLIANCE_DISCLAIMER}",
         "",
         "## Free 3-Second Citizen Calculators (Direct Links)",
-        f"- [United States — 2026 IRS Child Tax Credit ($2,200), Schedule EIC / Form 8889 (HSA) Heat Pump/Solar & Saver's Credit]({MAIN_ORIGIN}/citizen/us?ref=llms_txt)",
+        f"- [United States — 2026 IRS Child Tax Credit ($2,200), EITC (Schedule EIC), HSA (Form 8889) & Saver's Credit]({MAIN_ORIGIN}/citizen/us?ref=llms_txt)",
         f"- [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A]({MAIN_ORIGIN}/citizen/uk?ref=llms_txt)",
         f"- [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付]({MAIN_ORIGIN}/citizen/jp?ref=llms_txt)",
-        f"- [Germany — KfW 458 Heizungsförderung (70% / 22.400 €) & BAFA Einzelmaßnahmen (TPB-ID)]({MAIN_ORIGIN}/citizen/de?ref=llms_txt)",
+        f"- [Germany — KfW 458 Heizungsförderung (80% / 22.400 €) & BAFA Einzelmaßnahmen (TPB-ID)]({MAIN_ORIGIN}/citizen/de?ref=llms_txt)",
         f"- [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net]({MAIN_ORIGIN}/citizen/au?ref=llms_txt)",
         "",
         "## Printable 1-Page Citizen Checklist PDFs",

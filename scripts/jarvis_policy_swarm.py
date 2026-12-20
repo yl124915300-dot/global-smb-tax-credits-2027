@@ -117,10 +117,10 @@ B2C_EMERGENCY_QUERIES = {
             "title": "IRS Transcript Code 570 & 971 (Notice CP05): How Long Refund Delayed & 60-Second Fix Checklist",
             "h1": "🇺🇸 IRS Code 570 + 971 Refund Delay: Why Your Tax Refund Is Frozen & Exact Recovery Steps",
             "form_code": "IRS Account Transcript (Code 570/971) · Notice CP05 · Schedule 8812 / Schedule EIC / Form 8862",
-            "cap": "Unfreeze $1,500–$6,000+ held federal family & clean-energy tax refunds faster",
+            "cap": "Unfreeze $1,500–$6,000+ held federal family, EITC & CTC tax refunds faster",
             "deadline": "60-day initial IRS CP05 review window (escalates to 120 days if unverified)",
-            "fatal_trap": "Filing a duplicate Form 1040 while Code 570/971 is open adds 16+ weeks of extra delay; most freezes are triggered by missing Schedule EIC / Form 8889 (HSA) 4-char QM PINs or unposted W-2 wage transcripts.",
-            "sample_wording": "CP05 / 570-971 Audit Check: Compare Wage & Income Transcript Line-by-Line against Form 1040 withholding + verify Schedule EIC / Form 8889 (HSA) Part II Line 29a 4-char QM PIN before uploading proof.",
+            "fatal_trap": "Filing a duplicate Form 1040 while Code 570/971 is open adds 16+ weeks of extra delay; most freezes are triggered by missing Form 8862 recertification or unposted W-2 wage transcripts.",
+            "sample_wording": "CP05 / 570-971 Audit Check: Compare Wage & Income Transcript Line-by-Line against Form 1040 withholding + verify Schedule 8812, Schedule EIC, and Form 8862 recertification before uploading proof.",
             "supporting_docs": [
                 "IRS Account Transcript & Wage and Income Transcript from irs.gov",
                 "Employer W-2 / final year-end paystub confirming federal tax withheld",

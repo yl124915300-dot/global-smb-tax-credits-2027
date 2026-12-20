@@ -19,26 +19,26 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [40 418 572 472] /Border [0 0 0] /A << /S /URI /URI (https://civicpolicydesk.xyz/citizen/us?ref=pdf_seo_organic) >> >>
 endobj
 7 0 obj
-<< /Length 2006 >>
+<< /Length 2045 >>
 stream
 0.06 0.09 0.16 rg 36 700 540 76 re f
 0.06 0.72 0.50 rg 36 696 540 4 re f
-1 1 1 rg BT /F2 14 Tf 48 750 Td (2026 IRS Form 5695 Heat Pump & Solar Credit \(30% / $2,000\) Checklist) Tj ET
-0.65 0.85 0.98 rg BT /F1 10 Tf 48 730 Td (Placed-in-Service Dec 31 Cutoff & 4-Char Manufacturer QM PIN Audit Sheet) Tj ET
-0.43 0.90 0.71 rg BT /F1 9 Tf 48 712 Td (Agency: IRS | Cap: Up to $2,000 Heat Pump / 30% Solar | Hard Cutoff: Dec 31, 2026) Tj ET
+1 1 1 rg BT /F2 14 Tf 48 750 Td (2026 IRS EITC \(Schedule EIC\) & HSA \(Form 8889\) Family Tax Credit Checklist) Tj ET
+0.65 0.85 0.98 rg BT /F1 10 Tf 48 730 Td (2026 Earned Income Credit, Form 8862 Recertification & HSA Deduction Audit Sheet) Tj ET
+0.43 0.90 0.71 rg BT /F1 9 Tf 48 712 Td (Agency: IRS | Cap: Up to $8,046 EITC + HSA Deduction | Tax-Year Cutoff: Dec 31, 2026) Tj ET
 0.08 0.15 0.28 rg BT /F2 12 Tf 44 668 Td (FREE 3-STEP PRE-FILING SELF-CHECK) Tj ET
-0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 646 Td (Step 1: Confirm physical installation \('Placed in Service'\) is completed on or) Tj ET
-0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 630 Td (before December 31, 2026.) Tj ET
-0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 606 Td (Step 2: Obtain the 4-character IRS Qualified Manufacturer \(QM\) PIN from your) Tj ET
-0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 590 Td (HVAC/solar contractor invoice.) Tj ET
-0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 566 Td (Step 3: Subtract utility point-of-sale rebates from gross invoice cost before) Tj ET
-0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 550 Td (computing the 30% credit.) Tj ET
+0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 646 Td (Step 1: Verify 2026 earned income and investment income stay within IRS Schedule EIC) Tj ET
+0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 630 Td (thresholds.) Tj ET
+0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 606 Td (Step 2: Attach IRS Form 8862 if EITC or Child Tax Credit was reduced or disallowed) Tj ET
+0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 590 Td (in a prior year.) Tj ET
+0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 566 Td (Step 3: Reconcile HSA contributions on Form 8889 against W-2 Box 12 Code W and Form) Tj ET
+0.12 0.16 0.22 rg BT /F1 10.5 Tf 48 550 Td (5498-SA.) Tj ET
 0.99 0.94 0.94 rg 40 478 532 56 re f
 0.86 0.15 0.15 RG 1.5 w 40 478 532 56 re S
-0.65 0.08 0.08 rg BT /F2 10.5 Tf 50 516 Td (TOP TRAP: A deposit paid in Dec 2026 with Jan 2027 installation does NOT qualify) Tj ET
-0.65 0.08 0.08 rg BT /F2 10.5 Tf 50 500 Td (for 2026 Form 5695.) Tj ET
+0.65 0.08 0.08 rg BT /F2 10.5 Tf 50 516 Td (TOP TRAP: Omitting Form 8862 after a prior EITC/CTC disallowance or mismatching) Tj ET
+0.65 0.08 0.08 rg BT /F2 10.5 Tf 50 500 Td (W-2 boxes triggers an automatic 6-16 week CP05 / Code 570 freeze.) Tj ET
 0.04 0.58 0.41 rg 40 418 532 54 re f
-1 1 1 rg BT /F2 11.5 Tf 54 450 Td (CLICK HERE: Verify Form 5695 Eligibility & Unlock Full Audit-Proof Checklist) Tj ET
+1 1 1 rg BT /F2 11.5 Tf 54 450 Td (CLICK HERE: Verify 2026 US Family Tax Credit Eligibility & Unlock Full Audit-Proof) Tj ET
 0.88 1 0.95 rg BT /F1 10 Tf 54 432 Td (https://civicpolicydesk.xyz/citizen/us?ref=pdf_seo_organic) Tj ET
 0.38 0.44 0.52 rg BT /F1 8.5 Tf 44 382 Td (Official government benefit & tax credit applications are always 100% FREE on official government portals.) Tj ET
 0.38 0.44 0.52 rg BT /F1 8.5 Tf 44 368 Td (CivicPolicyDesk is an independent self-check & checklist tool \(not a government agency, law firm, or CPA\).) Tj ET
@@ -57,5 +57,5 @@ xref
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-2646
+2685
 %%EOF

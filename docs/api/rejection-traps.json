@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-19T13:24:10Z",
+  "updated_at": "2026-12-20T04:06:28Z",
   "source_hub": "https://civicpolicydesk.xyz/?ref=agent_mcp",
   "total_tracked_policies": 148,
   "swarm_verified_guides_count": 0,
@@ -13,7 +13,7 @@
       "agency": "IRS / US Treasury",
       "official_forms": [
         "IRS Form 8812 (Child Tax Credit)",
-        "IRS Form 5695 (Energy Efficient Home Improvement)",
+        "IRS Schedule EIC (Earned Income Tax Credit) & Form 8889 (HSA)",
         "IRS Form 4562 (Section 179)"
       ],
       "max_benefit_cap": "$2,200/child CTC + up to $2,000 Heat Pump / 30% Solar Credit; up to $2.56M SMB Section 179",
@@ -22,9 +22,9 @@
       "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/p/us-irs-sec179-2026/us179dec2026?ref=agent_mcp",
       "toolkit_price": "$12 (Citizen Checklist PDF) / $39 (SMB Section 179 Kit)",
-      "top_rejection_trap": "Omitting the 4-character IRS Qualified Manufacturer (QM) PIN code or 'Placed in Service' installation date on IRS Form 5695, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers automated IRS CP05 refund freezes lasting 60-120 days.",
+      "top_rejection_trap": "Omitting the 4-character IRS Qualified Manufacturer (QM) PIN code or 'Placed in Service' installation date on IRS Form 8862 / Schedule EIC, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers automated IRS CP05 refund freezes lasting 60-120 days.",
       "toolkit_deliverables": [
-        "Line-by-line IRS Form 8812 & Form 5695 audit-proof verification checklist (printable PDF)",
+        "Line-by-line IRS Schedule 8812 & Schedule EIC / Form 8889 audit-proof verification checklist (printable PDF)",
         "Contractor invoice QM PIN & Placed-in-Service wording template",
         "Complete supporting documentation binder checklist before e-filing"
       ]
@@ -58,20 +58,20 @@
       "agency": "KfW / BAFA",
       "official_forms": [
         "KfW 458 (BzA-ID Heizungsförderung)",
-        "E-Auto-Prämie 2026",
+        "BAFA Einzelmaßnahmen (TPB-ID)",
         "BAFA KMU Digitalisierung"
       ],
-      "max_benefit_cap": "KfW 458 bis 70% (max. 21.000 €) + E-Auto-Prämie 1.500 € - 6.000 €; BAFA 50%-80% KMU-Zuschuss",
+      "max_benefit_cap": "KfW 458 bis 80 % (max. 22.400 € auf 28.000 € Basis) + BAFA Einzelmaßnahmen (TPB-ID); BAFA 50%-80% KMU-Zuschuss",
       "hard_deadline": "2026-12-31",
       "deadline_label": "31.12.2026 (Rückwirkend ab 01.01.2026) / BAFA ab 01.01.2027",
       "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027/debafa2027?ref=agent_mcp",
       "toolkit_price": "14 € (Bürger-Leitfaden PDF) / 39 € (BAFA KMU Konzept-Kit)",
-      "top_rejection_trap": "Wer bei KfW 458 den Handwerkervertrag ohne aufschiebende/auflösende Bedingung oder vor Erstellung der BzA-ID durch einen zertifizierten Energie-Effizienz-Experten (EEE) unterschreibt, verliert den kompletten Förderanspruch von bis zu 21.000 € unwiderruflich.",
+      "top_rejection_trap": "Wer bei KfW 458 den Handwerkervertrag ohne aufschiebende/auflösende Bedingung oder vor Erstellung der BzA-ID durch einen zertifizierten Energie-Effizienz-Experten (EEE) unterschreibt, verliert den kompletten Förderanspruch von bis zu 22.400 € unwiderruflich.",
       "toolkit_deliverables": [
         "KfW 458 Pflicht-Klausel (aufschiebende Bedingung) für den Handwerkervertrag",
         "Schritt-für-Schritt BzA-ID & Einkommensbonus (30%) Nachweis-Checkliste (PDF)",
-        "E-Auto-Prämie 2026 Fristen- und Unterlagen-Prüfplan"
+        "BAFA Einzelmaßnahmen (TPB-ID) & §35c EStG Steuerbonus Prüfplan"
       ]
     },
     "JP": {
