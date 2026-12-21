@@ -992,11 +992,11 @@ HERO_BENCHMARK_EST = {
 }
 
 HERO_CTA_COPY = {
-    "us": ("⚡ Free 3-Second US Eligibility Check & Filing Checklist ($12 Optional PDF)", "Official IRS filing is 100% free · Instant browser access · No signup"),
-    "jp": ("⚡ 登録不要・3秒無料試算＆併用不可トラップ確認（完全版PDF ¥980）", "※公式窓口の申請自体は無料です · スマホ即時確認 · 登録不要"),
-    "de": ("⚡ Gratis 3-Sek.-Fördercheck & KfW-458/BAFA Prüfliste (PDF 14 €)", "Offizieller Behördenantrag ist kostenlos · Sofortzugang ohne Login"),
-    "uk": ("⚡ Free 3-Second UK Eligibility Check & Claim Pack (£9.90 Optional PDF)", "Official DWP/GOV.UK filing is 100% free · Instant access · No signup"),
-    "au": ("⚡ Free 3-Second AU Eligibility Check & Claim Guide (A$15 Optional PDF)", "Official myGov/Services Australia filing is 100% free · Instant access"),
+    "us": ("⚡ Calculate Your 2026 MAGI Phase-Out & Preview Custom A4 Action Sheet ($12 Optional PDF)", "Official IRS filing is 100% free · Live A4 preview & free email snapshot · No signup"),
+    "jp": ("⚡ 年収別ふるさと納税上限・確定申告判定＆専用A4確認書プレビュー（完全版PDF ¥980）", "※公式窓口の申請自体は無料です · A4実物プレビュー＆無料メール保存対応 · 登録不要"),
+    "de": ("⚡ zvE-Förderquote (50–80 %) exakt berechnen & A4-Vertragsklausel live prüfen (PDF 14 €)", "Offizieller Behördenantrag ist kostenlos · Live A4-Vorschau & Gratis-E-Mail-Snapshot"),
+    "uk": ("⚡ Check Care Tier / £9k BUS Grant & Preview Custom A4 Claim Statement (£9.90 Optional PDF)", "Official DWP/GOV.UK filing is 100% free · Live A4 wording preview · No signup"),
+    "au": ("⚡ Calculate Dec 31 Safety Net & CCS Hours + Preview Custom A4 Sheet (A$15 Optional PDF)", "Official myGov/Services Australia filing is 100% free · Live A4 preview & free email save"),
 }
 
 
