@@ -1,7 +1,37 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T11:16:04Z",
+  "updated_at": "2026-12-21T11:19:21Z",
   "topics": [
+    {
+      "cc": "de",
+      "slug": "b2c-de-kfw458-warmepumpe-antrag",
+      "query": "KfW 458 Wärmepumpe 2026 Antrag Dokumente",
+      "title": "KfW 458 Heizungsförderung 80% Zuschuss Selbst-Antrag Toolkit",
+      "h1": "🇩🇪 KfW 458 Heizungsförderung 80% Zuschuss Selbst-Antrag Toolkit",
+      "form_code": "KfW 458 / BAFA TPB",
+      "cap": "22.400 €",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "德国DE在当前漏斗中访问热度高且计算活跃，针对KfW 458新规提供直接可填的PDF工具包能有效转化高意向家庭。",
+      "created_at": "2026-12-21T11:19:21Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-claim",
+      "query": "Medicare Safety Net threshold claim form 2026 2027",
+      "title": "2026/2027 Medicare Safety Net Concessional Threshold Claim Toolkit",
+      "h1": "🇦🇺 2026/2027 Medicare Safety Net Concessional Threshold Claim Toolkit",
+      "form_code": "Medicare Safety Net Claim",
+      "cap": "A$2,699.10",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
+      "rationale": "澳大利亚AU地区计算活跃度排名第一（6次计算），针对Safety Net阈值申报能直击医疗自付费用痛点。",
+      "created_at": "2026-12-21T11:19:21Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
     {
       "cc": "us",
       "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
