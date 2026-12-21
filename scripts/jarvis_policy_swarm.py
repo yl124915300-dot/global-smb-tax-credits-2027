@@ -1719,7 +1719,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
 
     syn_live = self_audit.get("syndication_liveness") or {}
     syn_online = int(syn_live.get("online", 0) or 0)
-    syn_total = int(syn_live.get("total", 10) or 10)
+    syn_total = int(syn_live.get("total", 11) or 11)
     syn_down = syn_live.get("down") or []
     syn_vh = f_snap.get("syndication_vh") or {}
     g_vh = int(syn_vh.get("gist", 0) or 0)

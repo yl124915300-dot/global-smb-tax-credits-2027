@@ -1,7 +1,7 @@
 {
   "ok": true,
   "syndication_alert": false,
-  "audited_at": "2026-12-21T05:49:51Z",
+  "audited_at": "2026-12-21T06:23:18Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -50,8 +50,8 @@
   "syndication_liveness": {
     "ok": true,
     "skipped": false,
-    "online": 10,
-    "total": 10,
+    "online": 11,
+    "total": 11,
     "down": [],
     "details": [
       {
@@ -121,6 +121,13 @@
         "label": "DevTo-AU-UK",
         "platform": "devto",
         "url": "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "PyPI-Pkg",
+        "platform": "pypi",
+        "url": "https://pypi.org/project/civic-policy-deadlines/",
         "http": "200",
         "ok": true
       }
