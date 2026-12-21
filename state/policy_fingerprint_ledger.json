@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "registry_version": "2026-12-18.1",
-  "updated_at": "2026-12-21T07:23:51Z",
+  "updated_at": "2026-12-21T13:24:08Z",
   "targets_monitored": 12,
   "targets": {
     "us_ctc_eitc_hsa_2026": {
@@ -26,7 +26,7 @@
         "business_hash": "5fc285cd704b6d555793"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null
     },
     "us-watcher-hub": {
@@ -48,7 +48,7 @@
         "business_hash": "494437ed9be2805b8feb"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null
     },
     "jp_furusato_zoyo_2026": {
@@ -69,7 +69,7 @@
         "business_hash": "b38b3964085ed462b60c"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null
     },
     "uk_bus_2026_2027": {
@@ -87,7 +87,7 @@
         "business_hash": "2741b2840285f97ba9a0"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null
     },
     "uk_dwp_aa1a_pc1_hicbc_2026": {
@@ -108,7 +108,7 @@
         "business_hash": "f3fb7fa3a1e872ad7723"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null
     },
     "de_kfw458_bafa_2026": {
@@ -150,7 +150,7 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -169,7 +169,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null
     },
     "de-watcher-hub": {
@@ -211,7 +211,7 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-21T07:23:51Z",
+      "last_checked_at": "2026-12-21T13:24:08Z",
       "last_changed_at": null,
       "last_probe_http": 0
     }
