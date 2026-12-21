@@ -9,18 +9,18 @@
     "sha256": "57f8152d29f32c0efc43a7ed",
     "http": 200,
     "title": "Heizungsförderung für Privatpersonen (458) | KfW",
-    "checked_at": "2026-12-20"
+    "checked_at": "2026-12-21"
   },
   "uk-dwp-aa1a-pc1-backdating-alert": {
     "sha256": "26fee45551a5af59ea158a1e",
     "http": 200,
     "title": "Attendance Allowance: Overview - GOV.UK",
-    "checked_at": "2026-12-20"
+    "checked_at": "2026-12-21"
   },
   "us-irs-eitc-hsa-dec31-alert": {
     "sha256": "7ac5356471052aac1a007255",
     "http": 200,
     "title": "Earned Income Tax Credit (EITC) | Internal Revenue Service",
-    "checked_at": "2026-12-20"
+    "checked_at": "2026-12-21"
   }
 }
