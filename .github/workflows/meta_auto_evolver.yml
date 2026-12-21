@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "Jarvis Agent 8 Evolution Brain"
           git config user.email "actions@github.com"
-          git add state/strategy_memory_ledger.json state/evolved_topics.json state/latest_ceo_proposal.json
+          git add state/strategy_memory_ledger.json state/evolved_topics.json state/latest_ceo_proposal.json state/jarvis_analytics.db
           if git diff --cached --quiet; then
             echo "No strategy state changes to commit."
           else

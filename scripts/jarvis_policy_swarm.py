@@ -1780,6 +1780,15 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         except Exception:
             brain_line = ""
 
+    # Read SQLite time-series warehouse for pure v2.1 incremental delta line
+    v21_delta_line = ""
+    try:
+        import analytics_db as adb
+        _sql_m = adb.build_agent8_sql_matrix(adb.default_db_path(Path(__file__).resolve().parent.parent))
+        v21_delta_line = str(_sql_m.get("ntfy_v21_delta_line") or "").strip()
+    except Exception:
+        v21_delta_line = ""
+
     lines = [
         *glama_banner,
         *flash_banners,
@@ -1788,6 +1797,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         *([self_audit_line] if self_audit_line else []),
         "",
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次 | 📩 留资锁客：{int(f_snap.get('quote_leads_total', 0) or 0)} 人",
+        *([v21_delta_line] if v21_delta_line else []),
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
         f"🤖 外部AI管道：目录发现 {card_fetches} 次 · 验活/业务调用 {mcp_calls} 次 + A2A对话 {a2a_msgs} 次（主要为目录验活机器人）｜ 真人经AI点击进站：{int(f_snap.get('ai_human_clicks', 0) or 0)} 人",
         syn_line,
@@ -1829,7 +1839,7 @@ def send_swarm_ntfy_brief(blackboard: dict) -> int:
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,
-            "-H", f"Title: 贾维斯经营日报 (新增{len(urls)}篇指南)",
+            "-H", f"Title: Jarvis Growth Brief (+{len(urls)} guides)",
             "-H", "Priority: default",
             "-H", "Tags: bar_chart,robot",
             "--data-binary", body,
@@ -1873,6 +1883,19 @@ def main():
     a_snap = fetch_a2a_mcp_radar_snapshot()
     blackboard["_funnel_snap"] = f_snap
     blackboard["_a2a_snap"] = a_snap
+    # Auto-ingest 6h time-series slice into zero-dependency SQLite warehouse (state/jarvis_analytics.db)
+    try:
+        import analytics_db as adb
+        import meta_auto_evolver as m8
+        _live_slice = m8.fetch_live_snapshot(now_iso)
+        if _live_slice.get("kv_live"):
+            blackboard["analytics_db_ingest"] = adb.ingest_snapshot(
+                adb.default_db_path(repo_dir),
+                _live_slice,
+                version_tag=adb.CURRENT_VERSION_TAG,
+            )
+    except Exception as exc:
+        blackboard["analytics_db_ingest"] = {"ok": False, "error": str(exc)[:100]}
     regime_state = evaluate_market_regime(f_snap, a_snap)
     regime_state["kv_persisted"] = _cf_kv_write_regime(regime_state)
     blackboard["market_regime"] = regime_state

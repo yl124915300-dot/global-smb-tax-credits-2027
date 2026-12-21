@@ -34,6 +34,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
+import analytics_db
 import jarvis_self_audit as self_audit
 
 GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
@@ -672,8 +673,14 @@ def main():
     else:
         ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
 
-    # Fetch live read-only telemetry snapshot
+    # Fetch live read-only telemetry snapshot & persist into SQLite time-series warehouse
     curr_snap = fetch_live_snapshot(now_iso)
+    db_path = analytics_db.default_db_path(repo_dir)
+    if not args.dry_run:
+        analytics_db.ingest_snapshot(
+            db_path, curr_snap, version_tag=analytics_db.CURRENT_VERSION_TAG, is_baseline=is_first_day0
+        )
+    sql_matrix = analytics_db.build_agent8_sql_matrix(db_path, version_tag=analytics_db.CURRENT_VERSION_TAG)
     prev_snap = (ledger.get("snapshots") or [None])[-1]
     deltas = compute_deltas(curr_snap, prev_snap)
 
@@ -744,6 +751,12 @@ def main():
         {
             "date_utc": today_str,
             "is_day0_baseline": is_first_day0,
+            "sql_comparison_matrix": {
+                "v21_pure_incremental": sql_matrix.get("v21_pure_incremental"),
+                "country_velocity_matrix": sql_matrix.get("country_velocity_matrix"),
+                "channel_efficiency_ranking": sql_matrix.get("channel_efficiency_ranking"),
+                "experiment_scoreboard": sql_matrix.get("experiment_scoreboard"),
+            },
             "funnel_ratios": funnel_ratios,
             "live_snapshot": curr_snap,
             "deltas_since_last_run": deltas,
@@ -752,7 +765,11 @@ def main():
             "failed_antipatterns": [x.get("hypothesis") for x in (ledger.get("failed_antipatterns") or [])[-8:]],
             "existing_slug_count": len(existing_slugs),
             "truth_registry": truth_brief,
-            "instruction": "Perform 4-step OODA analysis based on funnel_ratios and output 1-2 brand-new high-pain long-tail topics for the top-ranked engagement countries.",
+            "instruction": (
+                "Perform 4-step OODA analysis using `sql_comparison_matrix` (prioritizing pure v2.1 incremental "
+                "conversion rates stripped of v1.0 legacy drag, 6h/24h country velocity slopes, and channel "
+                "acquisition efficiency ranking) and output 1-2 brand-new high-pain long-tail topics."
+            ),
         },
         ensure_ascii=False,
     )
@@ -858,6 +875,19 @@ def main():
         ledger_path.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         evolved_path.write_text(json.dumps(evolved_store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         proposal_path.write_text(json.dumps(proposal, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        for exp in (ledger.get("active_experiments") or []):
+            analytics_db.upsert_experiment_evaluation(
+                db_path,
+                {
+                    "exp_id": exp.get("exp_id"),
+                    "started_at": exp.get("started_at"),
+                    "target_country": exp.get("target_country"),
+                    "target_channel": exp.get("target_channel"),
+                    "hypothesis": exp.get("hypothesis"),
+                    "verdict": "OBSERVING",
+                },
+                version_tag=analytics_db.CURRENT_VERSION_TAG,
+            )
 
     summary = {
         "ok": True,
