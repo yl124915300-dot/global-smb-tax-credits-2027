@@ -73,6 +73,87 @@ SUNSET_REDIRECT_EXEMPT = {
 
 LEGAL_FILENAME_RE = re.compile(r"^[a-zA-Z0-9._-]+$")
 
+SYNDICATION_UA = "Mozilla/5.0 (compatible; CivicPolicyDesk-LivenessAudit/1.0)"
+
+EXTERNAL_SYNDICATION_STATIC = [
+    ("Zenn-JP-1", "zenn", "https://zenn.dev/civicpolicy_jp/articles/2026-furusato-onestop-jan10-trap"),
+    ("Zenn-JP-2", "zenn", "https://zenn.dev/civicpolicy_jp/articles/2026-mirai-eco-gx-tokyo-zeroemi-trap"),
+    ("DevTo-US", "devto", "https://dev.to/yl124915300dot/2026-irs-tax-year-dec-31-cutoff-notice-cp05-code-570-971-freeze-prevention-checklist-5fg0"),
+    ("DevTo-DE", "devto", "https://dev.to/yl124915300dot/kfw-458-heizungsforderung-80-22400-eu-bafa-tpb-id-der-vorhabenbeginn--23e8"),
+    ("DevTo-AU-UK", "devto", "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im"),
+]
+
+DEFAULT_GIST_FALLBACK = [
+    ("Gist-US", "gist", "https://gist.github.com/yl124915300-dot/1718353fad2484d32990ef0c644ac65a"),
+    ("Gist-DE", "gist", "https://gist.github.com/yl124915300-dot/db8d5c071b1e356cfca130df0e7526bc"),
+    ("Gist-JP", "gist", "https://gist.github.com/yl124915300-dot/6ba08c76bb031d05a9a33c2e5fbb3f98"),
+    ("Gist-AU", "gist", "https://gist.github.com/yl124915300-dot/db7812a9865cf2060512d6647079c13b"),
+    ("Gist-UK", "gist", "https://gist.github.com/yl124915300-dot/c075d13b6b1fb1eec6cad44eb70e924d"),
+]
+
+
+def load_syndication_targets(repo_dir: Path) -> list:
+    targets = []
+    gist_path = repo_dir / "state" / "gist_registry.json"
+    if gist_path.exists():
+        try:
+            gdata = json.loads(gist_path.read_text(encoding="utf-8")).get("gists") or {}
+            for cc, info in gdata.items():
+                u = str((info or {}).get("url") or "").strip()
+                if u:
+                    targets.append((f"Gist-{str(cc).upper()}", "gist", u))
+        except Exception:
+            pass
+    if not targets:
+        targets.extend(DEFAULT_GIST_FALLBACK)
+    targets.extend(EXTERNAL_SYNDICATION_STATIC)
+    return targets
+
+
+def run_syndication_liveness_check(repo_dir: Path, skip_live: bool = False) -> dict:
+    """Strictly read-only cookie-less HTTP 200 liveness probe for all 10 external syndication URLs."""
+    targets = load_syndication_targets(repo_dir)
+    if skip_live:
+        return {
+            "ok": True,
+            "skipped": True,
+            "online": len(targets),
+            "total": len(targets),
+            "down": [],
+            "details": [],
+        }
+    online = 0
+    down = []
+    details = []
+    for label, platform, url in targets:
+        code = "000"
+        try:
+            cp = subprocess.run(
+                [
+                    "/usr/bin/curl", "-4", "-sS", "-L", "--max-time", "12",
+                    "-A", SYNDICATION_UA, "-o", "/dev/null", "-w", "%{http_code}", url,
+                ],
+                capture_output=True, text=True, timeout=16,
+            )
+            if cp.returncode == 0 and cp.stdout.strip().isdigit():
+                code = cp.stdout.strip()
+        except Exception:
+            code = "000"
+        is_ok = code == "200"
+        if is_ok:
+            online += 1
+        else:
+            down.append({"label": label, "platform": platform, "url": url, "http": code})
+        details.append({"label": label, "platform": platform, "url": url, "http": code, "ok": is_ok})
+    return {
+        "ok": len(down) == 0,
+        "skipped": False,
+        "online": online,
+        "total": len(targets),
+        "down": down,
+        "details": details,
+    }
+
 
 def load_registry_banlist(repo_dir: Path) -> list:
     reg_path = repo_dir / "state" / "policy_truth_registry.json"
@@ -270,7 +351,9 @@ def run_full_self_audit(repo_dir: Path, auto_heal: bool = False, skip_live: bool
     ga = run_gate_a_paths(repo_dir, auto_heal=auto_heal)
     gb = run_gate_b_truth(repo_dir, auto_heal=auto_heal)
     gc = run_gate_c_live(skip_live=skip_live)
+    syn = run_syndication_liveness_check(repo_dir, skip_live=skip_live)
     all_ok = ga["ok"] and gb["ok"] and gc["ok"]
+    syn_alert = not syn["ok"]
 
     fail_parts = []
     if not ga["ok"]:
@@ -290,11 +373,13 @@ def run_full_self_audit(repo_dir: Path, auto_heal: bool = False, skip_live: bool
 
     report = {
         "ok": all_ok,
+        "syndication_alert": syn_alert,
         "audited_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
         "ntfy_line": ntfy_line,
         "gate_a_paths": ga,
         "gate_b_truth": gb,
         "gate_c_live": gc,
+        "syndication_liveness": syn,
     }
     state_dir = repo_dir / "state"
     state_dir.mkdir(parents=True, exist_ok=True)

@@ -1,6 +1,7 @@
 {
   "ok": true,
-  "audited_at": "2026-12-21T01:25:36Z",
+  "syndication_alert": false,
+  "audited_at": "2026-12-21T04:35:20Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -45,5 +46,84 @@
         "errors": []
       }
     }
+  },
+  "syndication_liveness": {
+    "ok": true,
+    "skipped": false,
+    "online": 10,
+    "total": 10,
+    "down": [],
+    "details": [
+      {
+        "label": "Gist-US",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/1718353fad2484d32990ef0c644ac65a",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-DE",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/db8d5c071b1e356cfca130df0e7526bc",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-JP",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/6ba08c76bb031d05a9a33c2e5fbb3f98",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-AU",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/db7812a9865cf2060512d6647079c13b",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-UK",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/c075d13b6b1fb1eec6cad44eb70e924d",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Zenn-JP-1",
+        "platform": "zenn",
+        "url": "https://zenn.dev/civicpolicy_jp/articles/2026-furusato-onestop-jan10-trap",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Zenn-JP-2",
+        "platform": "zenn",
+        "url": "https://zenn.dev/civicpolicy_jp/articles/2026-mirai-eco-gx-tokyo-zeroemi-trap",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "DevTo-US",
+        "platform": "devto",
+        "url": "https://dev.to/yl124915300dot/2026-irs-tax-year-dec-31-cutoff-notice-cp05-code-570-971-freeze-prevention-checklist-5fg0",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "DevTo-DE",
+        "platform": "devto",
+        "url": "https://dev.to/yl124915300dot/kfw-458-heizungsforderung-80-22400-eu-bafa-tpb-id-der-vorhabenbeginn--23e8",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "DevTo-AU-UK",
+        "platform": "devto",
+        "url": "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im",
+        "http": "200",
+        "ok": true
+      }
+    ]
   }
 }

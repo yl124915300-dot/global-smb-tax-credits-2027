@@ -1488,6 +1488,7 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
         "vh_b2c": 0,
         "vh_inst": 0,
         "ai_human_clicks": 0,
+        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0},
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -1514,6 +1515,14 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
             tot["vh_b2c"] += vh
         if is_ai_ref:
             tot["ai_human_clicks"] += max(vh, v, c)
+        if "gist_cheatsheet" in src or "gist" in src:
+            tot["syndication_vh"]["gist"] += vh
+        elif "zenn_article" in src or "zenn" in src:
+            tot["syndication_vh"]["zenn"] += vh
+        elif "devto_article" in src or "devto" in src or "dev_to" in src:
+            tot["syndication_vh"]["devto"] += vh
+        elif "pdf_seo_organic" in src or "pdf_seo" in src or "pdf" in src:
+            tot["syndication_vh"]["pdf"] += vh
         tot["calcs"] += c
         tot["cta_attempts"] += cta
         tot["checkouts"] += ck
@@ -1599,6 +1608,11 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     price_audit = blackboard.get("price_consistency_audit")
     if isinstance(price_audit, dict) and not price_audit.get("ok", True):
         audit_alerts.append(f"五国价格重影告警：{', '.join(price_audit.get('mismatches') or [])}")
+
+    syn_down_alerts = ((blackboard.get("self_audit_gate") or {}).get("syndication_liveness") or {}).get("down") or []
+    if syn_down_alerts:
+        down_brief = "、".join(f"{x.get('label')}(HTTP {x.get('http')})" for x in syn_down_alerts[:3])
+        audit_alerts.append(f"外部借船文章非200告警：{down_brief}")
 
     watcher = blackboard.get("live_policy_watcher") or {}
     policy_ok = bool(watcher.get("zero_expired_confirmed", True))
@@ -1698,6 +1712,21 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     self_audit = blackboard.get("self_audit_gate") or {}
     self_audit_line = str(self_audit.get("ntfy_line") or "").strip()
 
+    syn_live = self_audit.get("syndication_liveness") or {}
+    syn_online = int(syn_live.get("online", 0) or 0)
+    syn_total = int(syn_live.get("total", 10) or 10)
+    syn_down = syn_live.get("down") or []
+    syn_vh = f_snap.get("syndication_vh") or {}
+    g_vh = int(syn_vh.get("gist", 0) or 0)
+    z_vh = int(syn_vh.get("zenn", 0) or 0)
+    d_vh = int(syn_vh.get("devto", 0) or 0)
+    p_vh = int(syn_vh.get("pdf", 0) or 0)
+    if syn_down:
+        down_labels = "、".join(f"{x.get('label')}(HTTP {x.get('http')})" for x in syn_down[:4])
+        syn_line = f"🚢 借船截流：🚨 {syn_online}/{syn_total} 在线（异常：{down_labels}）｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人"
+    else:
+        syn_line = f"🚢 借船截流：{syn_online}/{syn_total} 在线 ｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人"
+
     lines = [
         *glama_banner,
         f"📌【3秒老板结论】{boss_3sec_summary}",
@@ -1707,6 +1736,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
         f"🤖 外部AI管道：目录发现 {card_fetches} 次 · 验活/业务调用 {mcp_calls} 次 + A2A对话 {a2a_msgs} 次（主要为目录验活机器人）｜ 真人经AI点击进站：{int(f_snap.get('ai_human_clicks', 0) or 0)} 人",
+        syn_line,
         f"🌍 最活跃国家（按纯野生C端散户排）：{active_cc_str}",
         f"📝 本轮自动扩页：已针对热门痛点自动发布 {len(urls)} 篇新指南并秒推搜索引擎收录（{idx_status}）",
         f"🎯 自动扩流重仓（纯野生散户驱动）：本轮已剔除机构审阅流量，优先猛攻 {top2_cn}",
@@ -1848,7 +1878,8 @@ def main():
     rollover_alert = bool((blackboard.get("live_policy_watcher") or {}).get("action_cards"))
     glama_alert = bool((blackboard.get("glama_approval_probe") or {}).get("alert_needed"))
     audit_failed = not bool((blackboard.get("self_audit_gate") or {}).get("ok", True))
-    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed):
+    syn_alert = bool((blackboard.get("self_audit_gate") or {}).get("syndication_alert", False))
+    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed or syn_alert):
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
     else:
         blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"
