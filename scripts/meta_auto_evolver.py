@@ -36,7 +36,7 @@ if str(SCRIPT_DIR) not in sys.path:
 
 import jarvis_self_audit as self_audit
 
-GEMINI_MODELS = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
+GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
 COUNTRIES = ("US", "DE", "JP", "UK", "AU")
 CHANNELS = (
     "pypi_pkg",
@@ -260,7 +260,7 @@ def call_gemini_35_json(system_prompt: str, user_prompt: str) -> tuple:
         "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
         "generationConfig": {
             "temperature": 0.3,
-            "maxOutputTokens": 1800,
+            "maxOutputTokens": 3000,
             "responseMimeType": "application/json",
         },
     })
