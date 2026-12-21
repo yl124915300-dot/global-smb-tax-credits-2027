@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-21",
-  "run_ts": "2026-12-21T01:23:49Z",
+  "run_ts": "2026-12-21T07:23:49Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -31,7 +31,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました",
+      "live_signal": "古川大臣記者会見（令和8年12月18日）要旨を掲載しました",
       "form_code": "みらいエコ住宅2026（GX125万円・予算81%）· 東京ゼロエミ（2027/3/31締切）· ワンストップ特例（1/10必着）",
       "cap": "制度別上限目安：みらいエコ住宅GX125万円（東京ゼロエミ満額併用不可・注文ZEH 9/30終了済）・東京ゼロエミ最大240万円・贈与非課税1,000万円(12/31)",
       "deadline": "2026年12月31日（ワンストップ特例は2027年1月10日必着・東京ゼロエミは2027年3月31日）",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+      "live_signal": "PM: A route off the streets for everyone who needs it this Christmas",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -61,31 +61,6 @@
     }
   ],
   "agent2_snipers": [
-    {
-      "cc": "de",
-      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
-      "seed_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
-        "query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
-        "title": "KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
-        "h1": "🇩🇪 KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
-        "form_code": "KfW 458 (BzA-ID · max. 28.000 € Basis × 80 %)",
-        "cap": "Bis zu 22.400 € Zuschuss (Neuregelung ab 21.07.2026)",
-        "deadline": "31.12.2026 (Antrag & aufschiebende Klausel VOR Baubeginn)",
-        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
-      }
-    },
     {
       "cc": "de",
       "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
@@ -112,67 +87,82 @@
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-ctc-2200-income-limit-2026",
-      "seed_query": "2026 child tax credit $2200 income limit calculator",
+      "cc": "de",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
+      "seed_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "2026 child tax credit $2200 income limit calculator",
+      "best_query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-ctc-2200-income-limit-2026",
-        "query": "2026 child tax credit $2200 income limit calculator",
-        "title": "2026 Child Tax Credit $2,200 Income Limit Calculator & Schedule 8812 Checklist",
-        "h1": "🇺🇸 2026 Child Tax Credit ($2,200/Child): Income Limit Calculator & Schedule 8812 Pitfall Guide",
-        "form_code": "IRS Schedule 8812 (Credits for Qualifying Children)",
-        "cap": "Up to $2,200 per qualifying child under age 17 (MAGI phase-out $200k Single / $400k MFJ)",
-        "deadline": "December 31, 2026 (Tax Year 2026 Qualifying Status)",
-        "fatal_trap": "Misordering non-refundable credits (Form 2441 Child Care & Form 8880 Saver's Credit) before Schedule 8812 Worksheet B or missing a valid work-authorized SSN before the filing deadline forfeits up to $2,200/child.",
-        "sample_wording": "Schedule 8812 Pre-Check: Confirm each child is under 17 on Dec 31, 2026, lived with you >6 months, holds a valid SSN, and check MAGI against $200,000 ($400,000 MFJ) phase-out.",
+        "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
+        "query": "§35a §35c EStG Steuerbonus Handwerker energetische Sanierung 2026",
+        "title": "§35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
+        "h1": "🇩🇪 §35a & §35c EStG Steuerbonus 2026: 20 % Steuerabzug (max. 40.000 €) ohne KfW-Doppelförderung",
+        "form_code": "EStG §35a / §35c (Anlage Energetische Maßnahmen)",
+        "cap": "20 % über 3 Jahre (max. 40.000 € bei §35c) + 1.200 € Handwerker",
+        "deadline": "Zahlungsabfluss per Überweisung bis 31.12.2026",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
         "supporting_docs": [
-          "Valid Social Security Cards for all qualifying children under age 17",
-          "2026 W-2 / 1099-NEC wage statements to verify $2,500+ earned income for refundable ACTC",
-          "Form 2441 & Form 8880 totals to run Schedule 8812 Credit Limit Worksheet B in the right order"
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ]
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
-      "seed_query": "ふるさと納税 6自治体以上 ワンストップ 無効 対処",
+      "cc": "us",
+      "slug": "b2c-us-irs-code-570-971-refund-delay",
+      "seed_query": "IRS code 570 971 how long refund delayed",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "ふるさと納税 6自治体以上 ワンストップ 無効 対処",
+      "best_query": "IRS code 570 971 how long refund delayed",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-us-irs-code-570-971-refund-delay",
+        "query": "IRS code 570 971 how long refund delayed",
+        "title": "IRS Transcript Code 570 & 971 (Notice CP05): How Long Refund Delayed & 60-Second Fix Checklist",
+        "h1": "🇺🇸 IRS Code 570 + 971 Refund Delay: Why Your Tax Refund Is Frozen & Exact Recovery Steps",
+        "form_code": "IRS Account Transcript (Code 570/971) · Notice CP05 · Schedule 8812 / Schedule EIC / Form 8862",
+        "cap": "Unfreeze $1,500–$6,000+ held federal family, EITC & CTC tax refunds faster",
+        "deadline": "60-day initial IRS CP05 review window (escalates to 120 days if unverified)",
+        "fatal_trap": "Filing a duplicate Form 1040 while Code 570/971 is open adds 16+ weeks of extra delay; most freezes are triggered by missing Form 8862 recertification or unposted W-2 wage transcripts.",
+        "sample_wording": "CP05 / 570-971 Audit Check: Compare Wage & Income Transcript Line-by-Line against Form 1040 withholding + verify Schedule 8812, Schedule EIC, and Form 8862 recertification before uploading proof.",
+        "supporting_docs": [
+          "IRS Account Transcript & Wage and Income Transcript from irs.gov",
+          "Employer W-2 / final year-end paystub confirming federal tax withheld",
+          "W-2 / 1099-NEC / Form 5498-SA records & Form 8862 if previously disallowed for EITC/CTC"
+        ]
+      }
+    },
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-council-tax-reduction-pensioners",
+      "seed_query": "100% Council Tax Reduction UK pension credit eligibility",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "100% Council Tax Reduction UK pension credit eligibility",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
-        "query": "ふるさと納税 6自治体以上 ワンストップ 無効 対処",
-        "title": "ふるさと納税6自治体以上でワンストップ特例が無効になった時の確定申告対処法",
-        "h1": "🇯🇵 ふるさと納税6自治体以上でワンストップ特例が無効になった時の確定申告対処法",
-        "form_code": "確定申告書 第一表・第二表（寄附金控除）",
-        "cap": "6自治体以上でも確定申告で全額控除復活",
-        "deadline": "2027年2/16〜3/15（還付申告5年有効）",
-        "fatal_trap": "みらいエコ住宅2026のGX志向型125万円（第2期予算81%・注文ZEH枠は9/30終了済）と東京ゼロエミ住宅（最大240万円）は満額併用不可。またワンストップ特例（1/10必着）は6自治体以上や確定申告併用で全件無効化します。",
-        "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
+        "slug": "b2c-uk-council-tax-reduction-pensioners",
+        "query": "100% Council Tax Reduction UK pension credit eligibility",
+        "title": "UK 100% Council Tax Reduction for Pensioners & Low-Income Households (2026 Guide)",
+        "h1": "🇬🇧 UK 100% Council Tax Reduction for Pensioners & Low-Income Households (2026 Guide)",
+        "form_code": "Local Council CTR + DWP PC1 Linkage",
+        "cap": "Up to 100% Council Tax Reduction (£1,500–£2,200/yr)",
+        "deadline": "Claim immediately upon Pension Credit award",
+        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused by listing diagnoses instead of day/night care frequency, while off-gas-grid heat pump buyers miss the £9,000 Boiler Upgrade Scheme boost (21 Jul 2026 – 31 Mar 2027) or HMRC HICBC thresholds.",
+        "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
         "supporting_docs": [
-          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
         ]
       }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "DE",
-      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "DE",
       "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
@@ -184,8 +174,8 @@
       ]
     },
     {
-      "cc": "US",
-      "slug": "b2c-us-ctc-2200-income-limit-2026",
+      "cc": "DE",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -194,8 +184,18 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
+      "cc": "US",
+      "slug": "b2c-us-irs-code-570-971-refund-delay",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "UK",
+      "slug": "b2c-uk-council-tax-reduction-pensioners",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,31 +206,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
       "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-ctc-2200-income-limit-2026",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-dec31",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-jp-furusato-6jichitai-invalid-fix",
+      "slug": "b2c-us-irs-code-570-971-refund-delay",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-uk-council-tax-reduction-pensioners",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-bafa-tpb-id-einzelmassnahmen-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-ctc-2200-income-limit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-furusato-6jichitai-invalid-fix.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-dec31.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-code-570-971-refund-delay.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-council-tax-reduction-pensioners.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -239,27 +239,34 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 443,
-    "vh": 78,
-    "vh_b2c": 45,
+    "views": 483,
+    "vh": 79,
+    "vh_b2c": 46,
     "vh_inst": 33,
     "ai_human_clicks": 0,
-    "calcs": 10,
+    "syndication_vh": {
+      "gist": 0,
+      "zenn": 0,
+      "devto": 0,
+      "pdf": 0,
+      "oss": 0
+    },
+    "calcs": 12,
     "cta_attempts": 0,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 187,
-        "vh": 36,
-        "vh_b2c": 15,
+        "views": 203,
+        "vh": 37,
+        "vh_b2c": 16,
         "vh_inst": 21,
-        "calcs": 1,
+        "calcs": 2,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 80,
+        "views": 90,
         "vh": 5,
         "vh_b2c": 5,
         "vh_inst": 0,
@@ -268,7 +275,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 54,
+        "views": 65,
         "vh": 17,
         "vh_b2c": 17,
         "vh_inst": 0,
@@ -277,16 +284,16 @@
         "paid": 0
       },
       "AU": {
-        "views": 38,
+        "views": 39,
         "vh": 18,
         "vh_b2c": 6,
         "vh_inst": 12,
-        "calcs": 3,
+        "calcs": 4,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 84,
+        "views": 86,
         "vh": 2,
         "vh_b2c": 2,
         "vh_inst": 0,
@@ -297,16 +304,16 @@
     }
   },
   "_a2a_snap": {
-    "agent_card_fetches": 1234,
-    "mcp_calls": 29,
+    "agent_card_fetches": 1335,
+    "mcp_calls": 30,
     "mcp_real_calls": 18,
-    "mcp_probe_calls": 11,
-    "a2a_msgs": 20,
+    "mcp_probe_calls": 12,
+    "a2a_msgs": 22,
     "widget_loads": 29,
     "by_country": {
       "GITH": 2,
-      "US": 15,
-      "DE": 6,
+      "US": 16,
+      "DE": 7,
       "PROBE_OR_OTHER": 2,
       "JP": 1,
       "AU": 1,
@@ -321,23 +328,23 @@
     "target_country": "de",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.374,
+    "top_share": 0.364,
     "price_test_recommended": false,
-    "boss_explain": "处于自然流量爬坡期（测算 10 次），已自动按 70/30 热度配额优先猛攻前 2 热门国并保持标准高信任促付卡",
+    "boss_explain": "处于自然流量爬坡期（测算 12 次），已自动按 70/30 热度配额优先猛攻前 2 热门国并保持标准高信任促付卡",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
-      "calcs": 10,
-      "vh": 45,
+      "calcs": 12,
+      "vh": 46,
       "heat": {
         "de": 172.0,
-        "us": 151.0,
-        "au": 63.0,
+        "us": 162.0,
+        "au": 64.0,
         "jp": 53.0,
         "uk": 21.0
       }
     },
-    "updated_at": "2026-12-21T01:23:50Z",
+    "updated_at": "2026-12-21T07:23:49Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -591,13 +598,27 @@
       }
     }
   },
+  "policy_diff_flash": {
+    "ok": true,
+    "checked_at": "2026-12-21T07:23:51Z",
+    "targets_monitored": 12,
+    "baseline_initialized": 0,
+    "unchanged": 8,
+    "unreachable_skipped": 4,
+    "flashes_published": 0,
+    "flashes": [],
+    "ntfy_banners": [],
+    "indexnow": {
+      "skipped": true
+    }
+  },
   "winner_takes_all": {
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "TRAFFIC_SURGE",
     "scores": {
       "de": 172.1,
-      "us": 151.1,
-      "au": 63.1,
+      "us": 162.1,
+      "au": 64.1,
       "jp": 53.1,
       "uk": 21.1
     },
@@ -607,7 +628,7 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "jp"
+    "explore": "uk"
   },
   "agent6_l5_proposal": {
     "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
@@ -629,7 +650,8 @@
   },
   "self_audit_gate": {
     "ok": true,
-    "audited_at": "2026-12-21T01:23:57Z",
+    "syndication_alert": false,
+    "audited_at": "2026-12-21T07:24:03Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -674,6 +696,92 @@
           "errors": []
         }
       }
+    },
+    "syndication_liveness": {
+      "ok": true,
+      "skipped": false,
+      "online": 11,
+      "total": 11,
+      "down": [],
+      "details": [
+        {
+          "label": "Gist-US",
+          "platform": "gist",
+          "url": "https://gist.github.com/yl124915300-dot/1718353fad2484d32990ef0c644ac65a",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "Gist-DE",
+          "platform": "gist",
+          "url": "https://gist.github.com/yl124915300-dot/db8d5c071b1e356cfca130df0e7526bc",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "Gist-JP",
+          "platform": "gist",
+          "url": "https://gist.github.com/yl124915300-dot/6ba08c76bb031d05a9a33c2e5fbb3f98",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "Gist-AU",
+          "platform": "gist",
+          "url": "https://gist.github.com/yl124915300-dot/db7812a9865cf2060512d6647079c13b",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "Gist-UK",
+          "platform": "gist",
+          "url": "https://gist.github.com/yl124915300-dot/c075d13b6b1fb1eec6cad44eb70e924d",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "Zenn-JP-1",
+          "platform": "zenn",
+          "url": "https://zenn.dev/civicpolicy_jp/articles/2026-furusato-onestop-jan10-trap",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "Zenn-JP-2",
+          "platform": "zenn",
+          "url": "https://zenn.dev/civicpolicy_jp/articles/2026-mirai-eco-gx-tokyo-zeroemi-trap",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "DevTo-US",
+          "platform": "devto",
+          "url": "https://dev.to/yl124915300dot/2026-irs-tax-year-dec-31-cutoff-notice-cp05-code-570-971-freeze-prevention-checklist-5fg0",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "DevTo-DE",
+          "platform": "devto",
+          "url": "https://dev.to/yl124915300dot/kfw-458-heizungsforderung-80-22400-eu-bafa-tpb-id-der-vorhabenbeginn--23e8",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "DevTo-AU-UK",
+          "platform": "devto",
+          "url": "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "PyPI-Pkg",
+          "platform": "pypi",
+          "url": "https://pypi.org/project/civic-policy-deadlines/",
+          "http": "200",
+          "ok": true
+        }
+      ]
     }
   },
   "glama_approval_probe": {
@@ -732,51 +840,51 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 443,
-      "calcs": 10,
+      "views": 483,
+      "calcs": 12,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 283,
-      "calcs": 2,
+      "views": 323,
+      "calcs": 4,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_by_country": {
       "DE": {
-        "views": 29,
+        "views": 40,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 57,
+        "views": 67,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 131,
-        "calcs": 0,
+        "views": 147,
+        "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 44,
+        "views": 46,
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 22,
-        "calcs": 1,
+        "views": 23,
+        "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
@@ -784,36 +892,36 @@
     },
     "by_country": {
       "DE": {
-        "views": 54,
+        "views": 65,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 80,
+        "views": 90,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 187,
-        "calcs": 1,
+        "views": 203,
+        "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 84,
+        "views": 86,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 38,
-        "calcs": 3,
+        "views": 39,
+        "calcs": 4,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
@@ -823,26 +931,40 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+283 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+283 | ΔCalcs=+2/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+29V/+0C/+0A) · JP(+57V/+1C/+0A) · US(+131V/+0C/+0A) · UK(+44V/+0C/+0A) · AU(+22V/+1C/+0A) (Stage-2B/2C 待触发)"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+323 | ΔCalcs=+4/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+323 | ΔCalcs=+4/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+40V/+0C/+0A) · JP(+67V/+1C/+0A) · US(+147V/+1C/+0A) · UK(+46V/+0C/+0A) · AU(+23V/+2C/+0A) (Stage-2B/2C 待触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "NO_NEW_VERIFIED",
+    "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
     "queue_before": 24,
-    "added_today": 0,
+    "added_today": 1,
     "by_country": {
-      "US": 0,
+      "US": 1,
       "UK": 0,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 24,
-    "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 24 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
-    "sample_added": []
+    "queue_after": 25,
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 25 个社区/图书馆节点 (今日新筛 +1: US+1 · 日限≤10封)",
+    "sample_added": [
+      {
+        "country": "US",
+        "org_name": "New Rochelle Public Library",
+        "domain": "nrpl.org",
+        "email": "info@nrpl.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 10,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-21T07:24:32Z"
+      }
+    ]
   },
   "ntfy_http": 200
 }
