@@ -1488,7 +1488,7 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
         "vh_b2c": 0,
         "vh_inst": 0,
         "ai_human_clicks": 0,
-        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0},
+        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0, "oss": 0},
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -1523,6 +1523,8 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
             tot["syndication_vh"]["devto"] += vh
         elif "pdf_seo_organic" in src or "pdf_seo" in src or "pdf" in src:
             tot["syndication_vh"]["pdf"] += vh
+        elif "npm_pkg" in src or "pypi_pkg" in src or "hf_dataset" in src:
+            tot["syndication_vh"]["oss"] += vh
         tot["calcs"] += c
         tot["cta_attempts"] += cta
         tot["checkouts"] += ck
@@ -1709,6 +1711,9 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
             f"【🚀 Glama 已过审！可一键提交 99k⭐ punkpeye 总榜 PR】收录页：{glama_probe.get('live_url')}"
         )
 
+    diff_flash = blackboard.get("policy_diff_flash") or {}
+    flash_banners = list(diff_flash.get("ntfy_banners") or [])
+
     self_audit = blackboard.get("self_audit_gate") or {}
     self_audit_line = str(self_audit.get("ntfy_line") or "").strip()
 
@@ -1721,14 +1726,17 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     z_vh = int(syn_vh.get("zenn", 0) or 0)
     d_vh = int(syn_vh.get("devto", 0) or 0)
     p_vh = int(syn_vh.get("pdf", 0) or 0)
+    o_vh = int(syn_vh.get("oss", 0) or 0)
+    oss_tail = f" · 开源包 {o_vh}人" if o_vh > 0 else ""
     if syn_down:
         down_labels = "、".join(f"{x.get('label')}(HTTP {x.get('http')})" for x in syn_down[:4])
-        syn_line = f"🚢 借船截流：🚨 {syn_online}/{syn_total} 在线（异常：{down_labels}）｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人"
+        syn_line = f"🚢 借船截流：🚨 {syn_online}/{syn_total} 在线（异常：{down_labels}）｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人{oss_tail}"
     else:
-        syn_line = f"🚢 借船截流：{syn_online}/{syn_total} 在线 ｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人"
+        syn_line = f"🚢 借船截流：{syn_online}/{syn_total} 在线 ｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人{oss_tail}"
 
     lines = [
         *glama_banner,
+        *flash_banners,
         f"📌【3秒老板结论】{boss_3sec_summary}",
         regime_line,
         *([self_audit_line] if self_audit_line else []),
@@ -1826,6 +1834,15 @@ def main():
     except Exception as exc:
         blackboard["live_policy_watcher"] = {"ok": False, "error": str(exc)[:120]}
 
+    # 0-Hour Official Dynamic Policy Diff Flash Engine (baseline-first, zero-spam, Gate A/B pre-validated)
+    try:
+        import policy_diff_flash as pdf_engine
+        blackboard["policy_diff_flash"] = pdf_engine.run_policy_diff_flash(
+            repo_dir, gh_user=args.gh_user, gh_repo=args.gh_repo, do_indexnow=args.push_indexnow
+        )
+    except Exception as exc:
+        blackboard["policy_diff_flash"] = {"ok": False, "flashes_published": 0, "error": str(exc)[:120]}
+
     run_agent1_scouts(blackboard)
     run_agent2_sniper(blackboard, repo_dir=repo_dir)
     approved = run_agent3_critic(blackboard)
@@ -1879,7 +1896,8 @@ def main():
     glama_alert = bool((blackboard.get("glama_approval_probe") or {}).get("alert_needed"))
     audit_failed = not bool((blackboard.get("self_audit_gate") or {}).get("ok", True))
     syn_alert = bool((blackboard.get("self_audit_gate") or {}).get("syndication_alert", False))
-    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed or syn_alert):
+    flash_alert = int((blackboard.get("policy_diff_flash") or {}).get("flashes_published", 0) or 0) > 0
+    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed or syn_alert or flash_alert):
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
     else:
         blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"

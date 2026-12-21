@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "registry_version": "2026-12-18.1",
+  "updated_at": "2026-12-21T05:49:03Z",
+  "targets_monitored": 12,
+  "targets": {
+    "us_ctc_eitc_hsa_2026": {
+      "target_id": "us_ctc_eitc_hsa_2026",
+      "cc": "US",
+      "official_url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+      "http": 200,
+      "features": {
+        "title": "Child Tax Credit and Credit for Other Dependents | Internal Revenue Service",
+        "percentages": [],
+        "amounts": [
+          "$1,700",
+          "$2,200",
+          "$2,500",
+          "$200,000",
+          "$400,000",
+          "$500"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "37f803ee2bde60a4",
+        "business_hash": "5fc285cd704b6d555793"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null
+    },
+    "us-watcher-hub": {
+      "target_id": "us-watcher-hub",
+      "cc": "US",
+      "official_url": "https://www.irs.gov/credits-and-deductions-for-individuals",
+      "http": 200,
+      "features": {
+        "title": "Credits and deductions for individuals | Internal Revenue Service",
+        "percentages": [],
+        "amounts": [
+          "$16,600",
+          "$24,925",
+          "$33,200"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "494437ed9be2805b8feb"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null
+    },
+    "jp_furusato_zoyo_2026": {
+      "target_id": "jp_furusato_zoyo_2026",
+      "cc": "JP",
+      "official_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4508.htm",
+      "http": 200,
+      "features": {
+        "title": "No.4508 直系尊属から住宅取得等資金の贈与を受けた場合の非課税｜国税庁",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [
+          "令和8年12月31日",
+          "令和8年4月1日"
+        ],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "b38b3964085ed462b60c"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null
+    },
+    "uk_bus_2026_2027": {
+      "target_id": "uk_bus_2026_2027",
+      "cc": "UK",
+      "official_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "http": 200,
+      "features": {
+        "title": "Apply for the Boiler Upgrade Scheme: Overview - GOV.UK",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "97b9305e76324711",
+        "business_hash": "2741b2840285f97ba9a0"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null
+    },
+    "uk_dwp_aa1a_pc1_hicbc_2026": {
+      "target_id": "uk_dwp_aa1a_pc1_hicbc_2026",
+      "cc": "UK",
+      "official_url": "https://www.gov.uk/attendance-allowance",
+      "http": 200,
+      "features": {
+        "title": "Attendance Allowance: Overview - GOV.UK",
+        "percentages": [],
+        "amounts": [
+          "£114.60",
+          "£76.70"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "f3fb7fa3a1e872ad7723"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null
+    },
+    "de_kfw458_bafa_2026": {
+      "target_id": "de_kfw458_bafa_2026",
+      "cc": "DE",
+      "official_url": "https://www.kfw.de/458",
+      "http": 200,
+      "features": {
+        "title": "Heizungsförderung für Privatpersonen (458) | KfW",
+        "percentages": [
+          "10%",
+          "12%",
+          "15%",
+          "16%",
+          "26%",
+          "30%",
+          "40%",
+          "46%"
+        ],
+        "amounts": [
+          "000 Euro",
+          "10.000 Euro",
+          "11.200 Euro",
+          "111.000 Euro",
+          "12.300 Euro",
+          "13.320 Euro",
+          "140.000 Euro",
+          "15.000 Euro",
+          "15.580 Euro",
+          "15.857,14 Euro"
+        ],
+        "deadlines": [
+          "01.02.2027",
+          "17.12.2026",
+          "21.07.2026"
+        ],
+        "closures": [],
+        "clause_digest": "eb07ec7ee2607700",
+        "business_hash": "87620514d67cb13414ca"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null,
+      "last_probe_http": 0
+    },
+    "de_estg_kiz_wohngeld_2026": {
+      "target_id": "de_estg_kiz_wohngeld_2026",
+      "cc": "DE",
+      "official_url": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen",
+      "http": 200,
+      "features": {
+        "title": "Kinderzuschlag verstehen | Bundesagentur für Arbeit",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null
+    },
+    "de-watcher-hub": {
+      "target_id": "de-watcher-hub",
+      "cc": "DE",
+      "official_url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Heizungsf%C3%B6rderung-f%C3%BCr-Privatpersonen-Wohngeb%C3%A4ude-(458)/",
+      "http": 200,
+      "features": {
+        "title": "Heizungsförderung für Privatpersonen (458) | KfW",
+        "percentages": [
+          "10%",
+          "12%",
+          "15%",
+          "16%",
+          "26%",
+          "30%",
+          "40%",
+          "46%"
+        ],
+        "amounts": [
+          "000 Euro",
+          "10.000 Euro",
+          "11.200 Euro",
+          "111.000 Euro",
+          "12.300 Euro",
+          "13.320 Euro",
+          "140.000 Euro",
+          "15.000 Euro",
+          "15.580 Euro",
+          "15.857,14 Euro"
+        ],
+        "deadlines": [
+          "01.02.2027",
+          "17.12.2026",
+          "21.07.2026"
+        ],
+        "closures": [],
+        "clause_digest": "eb07ec7ee2607700",
+        "business_hash": "87620514d67cb13414ca"
+      },
+      "first_seen_at": "2026-12-21T05:48:16Z",
+      "last_checked_at": "2026-12-21T05:49:03Z",
+      "last_changed_at": null,
+      "last_probe_http": 0
+    }
+  }
+}
