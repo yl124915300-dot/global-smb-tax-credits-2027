@@ -1,4 +1,4 @@
-name: Agent 8 Sovereign Auto-PR Meta-Evolver & Canary Sentinel
+name: Agent 8 Gemini 3.5 Commercial Evolution Brain
 
 on:
   # Native GitHub schedule disabled (prone to silent drops on free tier).
@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run Agent 8 Canary Sentinel & Sovereign Auto-PR Evolver
+      - name: Run Agent 8 Gemini 3.5 Commercial Evolution Brain (4-Step OODA)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -35,4 +35,21 @@ jobs:
           CF_API_EMAIL: ${{ secrets.CF_API_EMAIL }}
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
         run: |
-          python3 scripts/agent8_auto_pr_evolver.py --repo-dir .
+          python3 scripts/meta_auto_evolver.py --repo-dir .
+
+      - name: Enforce Gate A/B/C Constitutional Self-Audit
+        run: |
+          python3 scripts/jarvis_self_audit.py --repo-dir . --strict
+
+      - name: Commit & Push Evolved Strategy Ledger and Topics
+        run: |
+          git config user.name "Jarvis Agent 8 Evolution Brain"
+          git config user.email "actions@github.com"
+          git add state/strategy_memory_ledger.json state/evolved_topics.json state/latest_ceo_proposal.json
+          if git diff --cached --quiet; then
+            echo "No strategy state changes to commit."
+          else
+            git commit -m "chore(agent8): daily Gemini 3.5 OODA evolution ledger & high-pain topic injection"
+            git pull --rebase origin main || true
+            git push origin main
+          fi

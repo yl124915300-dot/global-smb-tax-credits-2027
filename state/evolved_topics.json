@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-21T11:12:47Z",
+  "topics": [
+    {
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
+      "query": "KfW 458 Einkommensbonus 40000 Euro zvE Nachweis Steuerbescheid 2026",
+      "title": "KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
+      "h1": "🇩🇪 KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
+      "form_code": "KfW 458 (Einkommensbonus 30 % / bis 80 % max. 22.400 €)",
+      "cap": "bis 80 % / max. 22.400 €",
+      "deadline": "Vorhabenbeginn-Regel 2026/2027",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "德国纯野生 C 端活人排名第 1，zvE 40.000€ 收入加成是最痛的拒批/降档核验点。",
+      "created_at": "2026-12-21T11:12:47Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "consumed": false
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
+      "query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
+      "title": "KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
+      "h1": "🇩🇪 KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
+      "form_code": "KfW 458 Liefer-/Leistungsvertrag + Vorhabenbeginn-Prüfung",
+      "cap": "bis 80 % / max. 22.400 €",
+      "deadline": "Vor Vertragsunterschrift zwingend",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "德区签合同前最致命的 Vorhabenbeginn 全额作废坑，精准对接 v2.1 A4 合同条款样张。",
+      "created_at": "2026-12-21T11:12:47Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "consumed": false
+    }
+  ]
+}

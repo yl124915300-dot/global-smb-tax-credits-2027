@@ -339,6 +339,33 @@ for _cc, _slug, _q, _title, _form, _cap, _dl in _EXTRA_B2C_TOPICS:
         "supporting_docs": _sp["supporting_docs"],
     })
 
+# Priority-prepend Agent 8 autonomously evolved high-pain long-tail topics (state/evolved_topics.json)
+_EVOLVED_TOPICS_PATH = Path(__file__).resolve().parent.parent / "state" / "evolved_topics.json"
+if _EVOLVED_TOPICS_PATH.exists():
+    try:
+        _ev_data = json.loads(_EVOLVED_TOPICS_PATH.read_text(encoding="utf-8"))
+        for _et in reversed(_ev_data.get("topics") or []):
+            _ecc = str((_et or {}).get("cc") or "").lower()
+            _eslug = str((_et or {}).get("slug") or "").strip().lower()
+            if _ecc in OFFICIAL_COUNTRY_SPECS and _eslug and "/" not in _eslug and " " not in _eslug:
+                _esp = OFFICIAL_COUNTRY_SPECS[_ecc]
+                _existing_slugs = {x.get("slug") for x in B2C_EMERGENCY_QUERIES.get(_ecc, [])}
+                if _eslug not in _existing_slugs:
+                    B2C_EMERGENCY_QUERIES.setdefault(_ecc, []).insert(0, {
+                        "slug": _eslug,
+                        "query": str(_et.get("query") or _et.get("title") or _eslug),
+                        "title": str(_et.get("title") or _eslug),
+                        "h1": str(_et.get("h1") or f"{_esp['flag']} {_et.get('title') or _eslug}"),
+                        "form_code": str(_et.get("form_code") or _esp["form_code"]),
+                        "cap": str(_et.get("cap") or _esp["cap"]),
+                        "deadline": str(_et.get("deadline") or _esp["deadline"]),
+                        "fatal_trap": str(_et.get("fatal_trap") or _esp["fatal_trap"]),
+                        "sample_wording": _esp["sample_wording"],
+                        "supporting_docs": _esp["supporting_docs"],
+                    })
+    except Exception:
+        pass
+
 
 def http_get(url: str, timeout: int = 6) -> tuple:
     try:
@@ -363,7 +390,7 @@ def call_gemini_budgeted(prompt: str, blackboard: dict) -> str:
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.35, "maxOutputTokens": 480},
     })
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={api_key}"
     try:
         cp = subprocess.run(
             ["/usr/bin/curl", "-4", "-sS", "--max-time", "10", "-X", "POST", url, "-H", "Content-Type: application/json", "--data-binary", payload],
@@ -1488,7 +1515,7 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
         "vh_b2c": 0,
         "vh_inst": 0,
         "ai_human_clicks": 0,
-        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0, "oss": 0},
+        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0, "pypi": 0, "oss": 0},
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -1523,7 +1550,10 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
             tot["syndication_vh"]["devto"] += vh
         elif "pdf_seo_organic" in src or "pdf_seo" in src or "pdf" in src:
             tot["syndication_vh"]["pdf"] += vh
-        elif "npm_pkg" in src or "pypi_pkg" in src or "hf_dataset" in src:
+        elif "pypi_pkg" in src or "pypi" in src:
+            tot["syndication_vh"]["pypi"] += vh
+            tot["syndication_vh"]["oss"] += vh
+        elif "npm_pkg" in src or "hf_dataset" in src:
             tot["syndication_vh"]["oss"] += vh
         tot["calcs"] += c
         tot["cta_attempts"] += cta
@@ -1728,13 +1758,27 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     z_vh = int(syn_vh.get("zenn", 0) or 0)
     d_vh = int(syn_vh.get("devto", 0) or 0)
     p_vh = int(syn_vh.get("pdf", 0) or 0)
+    pypi_vh = int(syn_vh.get("pypi", 0) or 0)
     o_vh = int(syn_vh.get("oss", 0) or 0)
-    oss_tail = f" · 开源包 {o_vh}人" if o_vh > 0 else ""
+    other_oss = max(0, o_vh - pypi_vh)
+    oss_tail = f" · PyPI {pypi_vh}人" + (f" · 其余开源 {other_oss}人" if other_oss > 0 else "")
     if syn_down:
         down_labels = "、".join(f"{x.get('label')}(HTTP {x.get('http')})" for x in syn_down[:4])
         syn_line = f"🚢 借船截流：🚨 {syn_online}/{syn_total} 在线（异常：{down_labels}）｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人{oss_tail}"
     else:
         syn_line = f"🚢 借船截流：{syn_online}/{syn_total} 在线 ｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人{oss_tail}"
+
+    # Read Agent 8 latest commercial evolution proposal for the boss brief
+    brain_line = ""
+    ceo_prop_path = Path(__file__).resolve().parent.parent / "state" / "latest_ceo_proposal.json"
+    if ceo_prop_path.exists():
+        try:
+            cp_obj = json.loads(ceo_prop_path.read_text(encoding="utf-8"))
+            one_liner = str(cp_obj.get("ntfy_one_liner") or "").strip()
+            if one_liner:
+                brain_line = f"🧠 贾维斯进化脑：{one_liner}"
+        except Exception:
+            brain_line = ""
 
     lines = [
         *glama_banner,
@@ -1770,6 +1814,9 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         f"• 外部AI与挂件明细：外部AI发现次数 {card_fetches} | 查税工具调用 {mcp_calls} | "
         f"A2A对话 {a2a_msgs} | 外部网站挂件加载 {w_loads}（热门查询：{ai_cc_str}）"
     )
+    if brain_line:
+        lines.append("")
+        lines.append(brain_line)
     return "\n".join(lines)
 
 

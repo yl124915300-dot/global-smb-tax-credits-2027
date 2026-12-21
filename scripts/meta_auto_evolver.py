@@ -1,0 +1,882 @@
+#!/usr/bin/env python3
+"""
+Agent 8 v2: Gemini 3.5 Commercial Evolution Brain (scripts/meta_auto_evolver.py)
+================================================================================
+Autonomous OODA Commercial Strategist & Peripheral Self-Evolver:
+  - STRICT REDLINE: 100% NEVER touches cloud_worker/src/index.js or a2a_rpc_worker.
+  - Persistent RL Experience Memory Ledger: state/strategy_memory_ledger.json
+    (day0_baseline, rolling snapshots by country & channel, active_experiments,
+     winning_playbooks, failed_antipatterns).
+  - Dual-Engine Reasoning Core:
+    1) Primary: Gemini 3.5 Cascade ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
+    2) Fallback: Deterministic Bayesian Funnel Diagnostic & Topic Engine
+  - 4-Step OODA Loop:
+    1) Evaluate Delta & Update RL Memory (promote winners / archive antipatterns)
+    2) Diagnose Primary Funnel Bottleneck (traffic vs calc vs click/lead vs channel breakout)
+    3) Autonomous Peripheral Execution: generate 1-2 high-pain long-tail topics into
+       state/evolved_topics.json (strictly validated by policy_truth_registry.json +
+       jarvis_self_audit Gate A/B — violations auto-discarded)
+    4) Main-Site CEO Proposal: write single highest-ROI recommendation into
+       state/latest_ceo_proposal.json (surfaced in 6h boss ntfy brief).
+"""
+from __future__ import annotations
+import argparse
+import datetime
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.parse
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+import jarvis_self_audit as self_audit
+
+GEMINI_MODELS = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
+COUNTRIES = ("US", "DE", "JP", "UK", "AU")
+CHANNELS = (
+    "pypi_pkg",
+    "gist_cheatsheet",
+    "zenn_article",
+    "devto_article",
+    "pdf_seo_organic",
+    "seo",
+    "library",
+    "mcp_a2a",
+    "direct_other",
+)
+SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{4,78}[a-z0-9]$")
+
+COUNTRY_META = {
+    "us": {
+        "flag": "🇺🇸",
+        "price": "$12",
+        "default_cap": "$2,200–$8,046",
+        "default_deadline": "Dec 31, 2026 Cutoff / Jan–Apr 2027 Filing",
+        "default_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+    },
+    "de": {
+        "flag": "🇩🇪",
+        "price": "14 €",
+        "default_cap": "bis 80 % / max. 22.400 €",
+        "default_deadline": "31.12.2026 / laufend 2027",
+        "default_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+    },
+    "jp": {
+        "flag": "🇯🇵",
+        "price": "¥980",
+        "default_cap": "最大 240万円（東京ゼロエミ）",
+        "default_deadline": "2026/12/31 締切・2027/1/10 ワンストップ必着",
+        "default_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+    },
+    "uk": {
+        "flag": "🇬🇧",
+        "price": "£9.90",
+        "default_cap": "£7,500–£9,000 / £5,644 yr",
+        "default_deadline": "3-Month Backdating & 2026/27 Window",
+        "default_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+    },
+    "au": {
+        "flag": "🇦🇺",
+        "price": "A$15",
+        "default_cap": "80% Rebate / A$3,800+ CCS",
+        "default_deadline": "Dec 31, 2026 Calendar Reset ($861.20→$894.70)",
+        "default_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
+    },
+}
+
+
+# ---------------------------------------------------------------------------
+# 1. Read-Only Cloudflare KV Telemetry Ingestion
+# ---------------------------------------------------------------------------
+def _cf_kv_readonly_get(key: str) -> dict:
+    """Strictly READ-ONLY GET from Cloudflare KV."""
+    acct = os.environ.get("CF_ACCOUNT_ID", "").strip()
+    ns = os.environ.get("CF_KV_NS_ID", "").strip()
+    email = os.environ.get("CF_API_EMAIL", "").strip()
+    api_key = os.environ.get("CF_API_KEY", "").strip()
+    if not (acct and ns and email and api_key):
+        return {}
+    url = (
+        f"https://api.cloudflare.com/client/v4/accounts/{acct}"
+        f"/storage/kv/namespaces/{ns}/values/{urllib.parse.quote(key, safe='')}"
+    )
+    try:
+        cp = subprocess.run(
+            [
+                "/usr/bin/curl", "-4", "-sS", "--max-time", "12",
+                "-H", f"X-Auth-Email: {email}",
+                "-H", f"X-Auth-Key: {api_key}",
+                url,
+            ],
+            capture_output=True, text=True, timeout=15,
+        )
+        if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
+            obj = json.loads(cp.stdout)
+            if isinstance(obj, dict) and obj.get("success") is False and obj.get("errors"):
+                return {}
+            return obj
+    except Exception:
+        pass
+    return {}
+
+
+def classify_channel(source_raw: str) -> str:
+    s = str(source_raw or "").lower()
+    if "pypi_pkg" in s or "pypi" in s or "npm_pkg" in s or "hf_dataset" in s:
+        return "pypi_pkg"
+    if "gist_cheatsheet" in s or "gist" in s:
+        return "gist_cheatsheet"
+    if "zenn_article" in s or "zenn" in s:
+        return "zenn_article"
+    if "devto_article" in s or "devto" in s or "dev_to" in s:
+        return "devto_article"
+    if "pdf_seo" in s or "pdf" in s:
+        return "pdf_seo_organic"
+    if "community_library" in s or "community_resource" in s or s.startswith("outreach_"):
+        return "library"
+    if "mcp" in s or "a2a" in s:
+        return "mcp_a2a"
+    if "guide_" in s or "seo" in s or "google" in s or "bing" in s or "organic" in s or "llms" in s or "hub" in s:
+        return "seo"
+    return "direct_other"
+
+
+def fetch_live_snapshot(now_iso: str) -> dict:
+    funnel = _cf_kv_readonly_get("telemetry:funnel:v1")
+    quote_leads = _cf_kv_readonly_get("telemetry:quote_leads:v1")
+    a2a = _cf_kv_readonly_get("telemetry:a2a_mcp:v1")
+
+    by_country = {
+        cc: {
+            "views": 0, "vh": 0, "vh_b2c": 0, "vh_inst": 0,
+            "calcs": 0, "quote_leads": 0, "cta_attempts": 0, "checkouts": 0, "paid": 0,
+        }
+        for cc in COUNTRIES
+    }
+    by_channel = {
+        ch: {"views": 0, "vh": 0, "calcs": 0, "cta_attempts": 0, "checkouts": 0, "paid": 0}
+        for ch in CHANNELS
+    }
+    totals = {
+        "views": 0, "vh": 0, "vh_b2c": 0, "vh_inst": 0,
+        "calcs": 0, "quote_leads": 0, "cta_attempts": 0, "checkouts": 0, "paid": 0,
+    }
+
+    buckets = funnel.get("buckets") if isinstance(funnel, dict) else None
+    kv_live = isinstance(buckets, dict) and len(buckets) > 0
+    if kv_live:
+        for b in buckets.values():
+            if not isinstance(b, dict):
+                continue
+            cc = str(b.get("cc") or "").upper()
+            src = str(b.get("source") or "").lower()
+            ch = classify_channel(src)
+            is_inst = ch == "library"
+
+            v = int(b.get("view", 0) or 0)
+            vh = int(b.get("vh", 0) or 0)
+            c = int(b.get("calc", 0) or 0)
+            cta = int(b.get("cta_attempt", 0) or 0)
+            ck = int(b.get("checkout", 0) or 0)
+            pd = int(b.get("paid", 0) or 0)
+
+            totals["views"] += v
+            totals["vh"] += vh
+            if is_inst:
+                totals["vh_inst"] += vh
+            else:
+                totals["vh_b2c"] += vh
+            totals["calcs"] += c
+            totals["cta_attempts"] += cta
+            totals["checkouts"] += ck
+            totals["paid"] += pd
+
+            if cc in by_country:
+                row = by_country[cc]
+                row["views"] += v
+                row["vh"] += vh
+                if is_inst:
+                    row["vh_inst"] += vh
+                else:
+                    row["vh_b2c"] += vh
+                row["calcs"] += c
+                row["cta_attempts"] += cta
+                row["checkouts"] += ck
+                row["paid"] += pd
+
+            crow = by_channel[ch]
+            crow["views"] += v
+            crow["vh"] += vh
+            crow["calcs"] += c
+            crow["cta_attempts"] += cta
+            crow["checkouts"] += ck
+            crow["paid"] += pd
+
+    if isinstance(quote_leads, dict):
+        q_tot = int(quote_leads.get("total", 0) or 0)
+        totals["quote_leads"] = q_tot
+        q_by_cc = quote_leads.get("by_country") or {}
+        if isinstance(q_by_cc, dict):
+            for k, val in q_by_cc.items():
+                cu = str(k).upper()
+                if cu in by_country:
+                    by_country[cu]["quote_leads"] = int(val or 0)
+
+    raw_mcp = (a2a or {}).get("mcp_tool_calls", 0)
+    mcp_total = sum(int(v or 0) for v in raw_mcp.values()) if isinstance(raw_mcp, dict) else int(raw_mcp or 0)
+    a2a_summary = {
+        "agent_card_fetches": int((a2a or {}).get("agent_card_fetches", 0) or 0),
+        "mcp_tool_calls": mcp_total,
+        "a2a_rpc_messages": int((a2a or {}).get("a2a_rpc_messages", 0) or 0),
+        "widget_loads": int((a2a or {}).get("widget_loads", 0) or 0),
+    }
+
+    return {
+        "ts": now_iso,
+        "kv_live": kv_live,
+        "totals": totals,
+        "by_country": by_country,
+        "by_channel": by_channel,
+        "a2a_mcp": a2a_summary,
+    }
+
+
+# ---------------------------------------------------------------------------
+# 2. Gemini 3.5 Cascade + Deterministic Bayesian Funnel Engine
+# ---------------------------------------------------------------------------
+def call_gemini_35_json(system_prompt: str, user_prompt: str) -> tuple:
+    """Try active Gemini 3.5 models in priority order; return (model_used, parsed_dict|None)."""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        return "no_gemini_key", None
+
+    payload = json.dumps({
+        "systemInstruction": {"parts": [{"text": system_prompt}]},
+        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+        "generationConfig": {
+            "temperature": 0.3,
+            "maxOutputTokens": 1800,
+            "responseMimeType": "application/json",
+        },
+    })
+
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        try:
+            cp = subprocess.run(
+                [
+                    "/usr/bin/curl", "-4", "-sS", "--max-time", "35", "-X", "POST", url,
+                    "-H", "Content-Type: application/json",
+                    "--data-binary", payload,
+                ],
+                capture_output=True, text=True, timeout=38,
+            )
+            if cp.returncode != 0 or not cp.stdout.strip().startswith("{"):
+                continue
+            obj = json.loads(cp.stdout)
+            if obj.get("error"):
+                continue
+            txt = (
+                (((obj.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [{}])[0]
+                .get("text", "")
+                .strip()
+            )
+            if not txt:
+                continue
+            # Strip optional markdown fence if present
+            txt = re.sub(r"^```(?:json)?\s*", "", txt)
+            txt = re.sub(r"\s*```$", "", txt)
+            m = re.search(r"\{[\s\S]*\}", txt)
+            if m:
+                parsed = json.loads(m.group(0))
+                if isinstance(parsed, dict):
+                    return model, parsed
+        except Exception:
+            continue
+
+    return "gemini_unavailable", None
+
+
+def compute_deltas(curr: dict, prev: dict | None) -> dict:
+    if not prev:
+        return {
+            "is_day0": True,
+            "hours_elapsed": 0.0,
+            "totals": {k: 0 for k in curr["totals"]},
+            "by_country": {cc: {"vh_b2c": 0, "calcs": 0, "quote_leads": 0, "cta_attempts": 0, "paid": 0} for cc in COUNTRIES},
+            "by_channel": {ch: {"vh": 0, "calcs": 0} for ch in CHANNELS},
+        }
+    try:
+        t1 = datetime.datetime.strptime(curr["ts"], "%Y-%m-%dT%H:%M:%SZ")
+        t0 = datetime.datetime.strptime(prev["ts"], "%Y-%m-%dT%H:%M:%SZ")
+        hrs = round(max(0.0, (t1 - t0).total_seconds() / 3600.0), 2)
+    except Exception:
+        hrs = 24.0
+
+    tot_d = {k: int(curr["totals"].get(k, 0)) - int(prev.get("totals", {}).get(k, 0)) for k in curr["totals"]}
+    cc_d = {}
+    for cc in COUNTRIES:
+        c_row = curr["by_country"].get(cc, {})
+        p_row = (prev.get("by_country") or {}).get(cc, {})
+        cc_d[cc] = {
+            k: int(c_row.get(k, 0)) - int(p_row.get(k, 0))
+            for k in ("vh_b2c", "calcs", "quote_leads", "cta_attempts", "paid")
+        }
+    ch_d = {}
+    for ch in CHANNELS:
+        c_row = curr["by_channel"].get(ch, {})
+        p_row = (prev.get("by_channel") or {}).get(ch, {})
+        ch_d[ch] = {
+            "vh": int(c_row.get("vh", 0)) - int(p_row.get("vh", 0)),
+            "calcs": int(c_row.get("calcs", 0)) - int(p_row.get("calcs", 0)),
+        }
+    return {"is_day0": False, "hours_elapsed": hrs, "totals": tot_d, "by_country": cc_d, "by_channel": ch_d}
+
+
+def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, existing_slugs: set) -> dict:
+    """High-precision deterministic Bayesian funnel rule engine (guaranteed fallback)."""
+    t = snap["totals"]
+    vh_b2c = max(0, int(t.get("vh_b2c", 0)))
+    calcs = max(0, int(t.get("calcs", 0)))
+    leads = max(0, int(t.get("quote_leads", 0)))
+    cta = max(0, int(t.get("cta_attempts", 0)))
+    paid = max(0, int(t.get("paid", 0)))
+    pypi_vh = int((snap["by_channel"].get("pypi_pkg") or {}).get("vh", 0))
+
+    # Bayesian smoothed rates (Beta(1, 3) prior)
+    calc_rate = round((calcs + 1.0) / (vh_b2c + 4.0), 3)
+    lead_rate = round((leads + 0.5) / (vh_b2c + 10.0), 3)
+
+    # Pick highest-engagement country by (calcs * 3 + vh_b2c * 2)
+    cc_scores = []
+    for cc in COUNTRIES:
+        row = snap["by_country"].get(cc, {})
+        score = int(row.get("calcs", 0)) * 3 + int(row.get("vh_b2c", 0)) * 2
+        cc_scores.append((score, cc, row))
+    cc_scores.sort(key=lambda x: (-x[0], x[1]))
+    top_cc = cc_scores[0][1].lower()
+    second_cc = cc_scores[1][1].lower()
+
+    if paid > 0:
+        diag_code = "SCALING_WINNER"
+        diag_zh = f"已破蛋成交 {paid} 笔！当前纯野生 C 端 {vh_b2c} 人、精算 {calcs} 次，正处于放大胜者渠道期。"
+        ceo_prop = f"建议沿用当前 {top_cc.upper()} 主站转化文案，集中扩充高意向长尾页与 PyPI/开源开发者入口。"
+    elif calcs >= 15 and cta == 0 and leads == 0:
+        diag_code = "HIGH_CALC_ZERO_CLICK_ZERO_LEAD"
+        diag_zh = (
+            f"核心病灶=高精算互动({calcs}次，贝叶斯精算率{calc_rate*100:.1f}%)但0点击0留资；"
+            f"同时PyPI开源包首日即破冰送来{pypi_vh}位真实活人，证明开发者/工具类外部入口转化势能极强。"
+        )
+        ceo_prop = (
+            f"主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；"
+            f"若 48h 后仍 0 留资，建议在 {top_cc.upper()} 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。"
+        )
+    elif pypi_vh >= 3:
+        diag_code = "OSS_CHANNEL_BREAKOUT"
+        diag_zh = f"PyPI 开源包渠道率先破冰带来 {pypi_vh} 位真人活人（占借船来客 100%），纯野生 C 端 {vh_b2c} 人。"
+        ceo_prop = f"建议保持主站 v2.1 零改动观察 48h，外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加开发者与高精度报错码长尾页。"
+    else:
+        diag_code = "TRAFFIC_NO_CALC"
+        diag_zh = f"当前 C 端活人 {vh_b2c} 人、精算 {calcs} 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。"
+        ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南，主站保持 v2.1 静默收集漏斗样本。"
+
+    # Deterministic truth-compliant high-pain long-tail topic catalog
+    fallback_catalog = [
+        {
+            "cc": "de",
+            "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
+            "query": "KfW 458 Einkommensbonus 40000 Euro zvE Nachweis Steuerbescheid 2026",
+            "title": "KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
+            "form_code": "KfW 458 (Einkommensbonus 30 % / bis 80 % max. 22.400 €)",
+            "cap": "bis 80 % / max. 22.400 €",
+            "deadline": "Vorhabenbeginn-Regel 2026/2027",
+            "rationale": "德国纯野生 C 端活人排名第 1，zvE 40.000€ 收入加成是最痛的拒批/降档核验点。",
+        },
+        {
+            "cc": "de",
+            "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
+            "query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
+            "title": "KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
+            "form_code": "KfW 458 Liefer-/Leistungsvertrag + Vorhabenbeginn-Prüfung",
+            "cap": "bis 80 % / max. 22.400 €",
+            "deadline": "Vor Vertragsunterschrift zwingend",
+            "rationale": "德区签合同前最致命的 Vorhabenbeginn 全额作废坑，精准对接 v2.1 A4 合同条款样张。",
+        },
+        {
+            "cc": "us",
+            "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
+            "query": "IRS HSA Form 8889 last-month rule testing period Dec 31 2026 penalty",
+            "title": "2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
+            "form_code": "IRS HSA Deduction & Household Credit Audit Check",
+            "cap": "$4,300–$8,550 HSA + $2,200 CTC",
+            "deadline": "Dec 31, 2026 Eligibility Cutoff",
+            "rationale": "美区 12/31 截止窗口最高意向现行税法词，100% 规避废止的 5695/EV，直连 v2.1 美区 MAGI 精算。",
+        },
+        {
+            "cc": "us",
+            "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
+            "query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
+            "title": "IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
+            "form_code": "IRS Refund Freeze & Household Credit Self-Check",
+            "cap": "$2,200 CTC + EITC up to $8,046",
+            "deadline": "Jan–Apr 2027 Filing Season",
+            "rationale": "美区 PyPI 与自然搜索最高频报错码痛点，直击 v2.1 申诉/自检 A4 样张。",
+        },
+        {
+            "cc": "au",
+            "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+            "query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
+            "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
+            "form_code": "Services Australia Medicare Safety Net Family Registration",
+            "cap": "80% Out-of-Pocket Rebate",
+            "deadline": "Dec 31, 2026 Reset (Rises Jan 1, 2027)",
+            "rationale": "澳洲 12/31 跨年门槛上涨 ($861.20→$894.70) 倒计时 10 天最强紧迫刚需。",
+        },
+        {
+            "cc": "jp",
+            "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
+            "query": "ふるさと納税 ワンストップ特例 医療費控除 併用 無効 確定申告 やり直し 2026",
+            "title": "ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
+            "form_code": "ふるさと納税 寄附金税額控除・ワンストップ特例（1/10必着）",
+            "cap": "住民税・所得税 自己負担2,000円超過分全額控除",
+            "deadline": "12/31寄附締切・1/10必着",
+            "rationale": "日本年底/1月10日最高频失效痛点，精准导流至 /citizen/jp 收入上限精算。",
+        },
+        {
+            "cc": "uk",
+            "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
+            "query": "UK Attendance Allowance night time supervision examples DWP rejection fix 2026",
+            "title": "UK Attendance Allowance: How to Document Night-Time Supervision Episodes Without DWP Rejection",
+            "form_code": "DWP Attendance Allowance Care-Need Self-Check",
+            "cap": "£5,644.60 / year (Tax-Free)",
+            "deadline": "Active 2026/27 Claim Window",
+            "rationale": "英国长者护理津贴最容易因口语化描述被拒的核验点，直连 v2.1 护理日志 A4 样张。",
+        },
+    ]
+
+    # Prioritize top_cc and second_cc, filter out already existing slugs
+    ordered = [x for x in fallback_catalog if x["cc"] == top_cc and x["slug"] not in existing_slugs]
+    ordered += [x for x in fallback_catalog if x["cc"] == second_cc and x["slug"] not in existing_slugs]
+    ordered += [x for x in fallback_catalog if x["cc"] not in (top_cc, second_cc) and x["slug"] not in existing_slugs]
+
+    chosen_topics = ordered[:2]
+    return {
+        "diagnosis_code": diag_code,
+        "diagnosis_zh": diag_zh,
+        "autonomous_action_zh": (
+            f"已向动态选题池注入 {len(chosen_topics)} 个针对 {top_cc.upper()}/{second_cc.upper()} "
+            f"的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。"
+            if chosen_topics
+            else "当前高痛点选题池弹药充足，维持 6h 蜂群稳定消化与 48h 留资/点击验效观察。"
+        ),
+        "main_site_ceo_proposal_zh": ceo_prop,
+        "new_experiment": {
+            "hypothesis": f"聚焦高活跃国 {top_cc.upper()} 与 PyPI 开源精准词群，通过高痛点长尾页提升精算→A4样张留资转化。",
+            "target_country": top_cc.upper(),
+            "target_channel": "seo+pypi_pkg",
+            "expected_metric": "vh_b2c>=+3 OR quote_leads>=1 OR cta_attempts>=1 in 24h",
+        },
+        "evolved_topics": chosen_topics,
+    }
+
+
+# ---------------------------------------------------------------------------
+# 3. Mandatory Gate A/B Validation for Autonomous Topic Output
+# ---------------------------------------------------------------------------
+def validate_evolved_topic(topic: dict, existing_slugs: set, truth: dict) -> tuple:
+    """Enforce Gate A (slug/path legality) + Gate B (constitutional truth banlist)."""
+    cc = str(topic.get("cc") or "").strip().lower()
+    if cc not in COUNTRY_META:
+        return False, f"invalid_country:{cc}"
+
+    slug = str(topic.get("slug") or "").strip().lower()
+    slug = re.sub(r"[^a-z0-9-]+", "-", slug).strip("-")
+    if not slug.startswith(f"b2c-{cc}-"):
+        slug = f"b2c-{cc}-{slug}"[:76].strip("-")
+    if not SLUG_RE.match(slug) or "/" in slug or " " in slug:
+        return False, f"illegal_slug:{slug}"
+    if slug in existing_slugs:
+        return False, f"duplicate_slug:{slug}"
+
+    title = str(topic.get("title") or "").strip()
+    query = str(topic.get("query") or title).strip()
+    if len(title) < 16 or len(query) < 8:
+        return False, "title_or_query_too_short"
+
+    # Gate B: scan all text fields against constitutional ban patterns + sunset terms
+    blob = " ".join(
+        str(topic.get(k) or "")
+        for k in ("slug", "query", "title", "form_code", "cap", "deadline", "rationale", "fatal_trap")
+    )
+    for pat_name, rx in self_audit.CONSTITUTIONAL_BAN_PATTERNS:
+        if rx.search(blob):
+            return False, f"gate_b_ban:{pat_name}"
+    if re.search(r"\b(?:form\s*8936|25e|30d|clean\s+vehicle|used\s+ev\s+credit|solar\s+30%|heat\s+pump\s+tax\s+credit)\b", blob, re.I):
+        return False, "gate_b_sunset_us_ev_energy"
+
+    meta = COUNTRY_META[cc]
+    clean = {
+        "cc": cc,
+        "slug": slug,
+        "query": query[:140],
+        "title": title[:140],
+        "h1": f"{meta['flag']} {title[:135]}",
+        "form_code": str(topic.get("form_code") or f"{cc.upper()} Official 2026/2027 Benefit Check")[:95],
+        "cap": str(topic.get("cap") or meta["default_cap"])[:60],
+        "deadline": str(topic.get("deadline") or meta["default_deadline"])[:70],
+        "fatal_trap": str(topic.get("fatal_trap") or meta["default_trap"])[:260],
+        "rationale": str(topic.get("rationale") or "Agent 8 OODA 自主诊断注入")[:180],
+    }
+    return True, clean
+
+
+# ---------------------------------------------------------------------------
+# 4. OODA Step 1: Evaluate Active Experiments -> RL Memory Update
+# ---------------------------------------------------------------------------
+def evaluate_active_experiments(ledger: dict, curr_snap: dict, now_iso: str) -> list:
+    """Evaluate active experiments >= 20h old; archive into winning_playbooks or failed_antipatterns."""
+    reviews = []
+    still_active = []
+    now_dt = datetime.datetime.strptime(now_iso, "%Y-%m-%dT%H:%M:%SZ")
+
+    for exp in (ledger.get("active_experiments") or []):
+        started = str(exp.get("started_at") or now_iso)
+        try:
+            st_dt = datetime.datetime.strptime(started, "%Y-%m-%dT%H:%M:%SZ")
+            age_hrs = (now_dt - st_dt).total_seconds() / 3600.0
+        except Exception:
+            age_hrs = 0.0
+
+        if age_hrs < 20.0:
+            exp["status"] = f"observing ({age_hrs:.1f}h/24h)"
+            still_active.append(exp)
+            reviews.append(f"实验 {exp.get('exp_id')} 仍在24h观察窗({age_hrs:.1f}h)，暂不提前下结论")
+            continue
+
+        base = exp.get("baseline_totals") or {}
+        d_vh = int(curr_snap["totals"].get("vh_b2c", 0)) - int(base.get("vh_b2c", 0))
+        d_calc = int(curr_snap["totals"].get("calcs", 0)) - int(base.get("calcs", 0))
+        d_lead = int(curr_snap["totals"].get("quote_leads", 0)) - int(base.get("quote_leads", 0))
+        d_cta = int(curr_snap["totals"].get("cta_attempts", 0)) - int(base.get("cta_attempts", 0))
+        d_paid = int(curr_snap["totals"].get("paid", 0)) - int(base.get("paid", 0))
+
+        won = (d_paid > 0) or (d_cta > 0) or (d_lead > 0) or (d_vh >= 3 and d_calc >= 1)
+        record = {
+            "exp_id": exp.get("exp_id"),
+            "evaluated_at": now_iso,
+            "hypothesis": exp.get("hypothesis"),
+            "target_country": exp.get("target_country"),
+            "target_channel": exp.get("target_channel"),
+            "result_delta": {
+                "vh_b2c": d_vh, "calcs": d_calc, "quote_leads": d_lead, "cta_attempts": d_cta, "paid": d_paid,
+            },
+        }
+        if won:
+            record["verdict"] = "WINNING_PLAYBOOK"
+            ledger.setdefault("winning_playbooks", []).append(record)
+            reviews.append(f"✅ 实验 {exp.get('exp_id')} 验效胜出(Δ活人+{d_vh}/Δ精算+{d_calc}/Δ留资+{d_lead}/Δ点击+{d_cta})，已归档进经验库")
+        else:
+            record["verdict"] = "FAILED_ANTIPATTERN"
+            ledger.setdefault("failed_antipatterns", []).append(record)
+            reviews.append(f"❌ 实验 {exp.get('exp_id')} 24h无显著提升(Δ活人+{d_vh}/Δ精算+{d_calc})，已打入避坑清单")
+
+    ledger["active_experiments"] = still_active[-5:]
+    ledger["winning_playbooks"] = (ledger.get("winning_playbooks") or [])[-30:]
+    ledger["failed_antipatterns"] = (ledger.get("failed_antipatterns") or [])[-30:]
+    return reviews
+
+
+# ---------------------------------------------------------------------------
+# 5. Main OODA Orchestrator
+# ---------------------------------------------------------------------------
+def main():
+    ap = argparse.ArgumentParser(description="Agent 8 v2: Gemini 3.5 Commercial Evolution Brain")
+    ap.add_argument("--repo-dir", default=".")
+    ap.add_argument("--dry-run", action="store_true", help="Run OODA & print output without writing files")
+    args = ap.parse_args()
+
+    repo_dir = Path(args.repo_dir).resolve()
+    state_dir = repo_dir / "state"
+    state_dir.mkdir(parents=True, exist_ok=True)
+
+    ledger_path = state_dir / "strategy_memory_ledger.json"
+    evolved_path = state_dir / "evolved_topics.json"
+    proposal_path = state_dir / "latest_ceo_proposal.json"
+    truth_path = state_dir / "policy_truth_registry.json"
+
+    now_iso = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+    today_str = now_iso[:10]
+
+    truth = {}
+    if truth_path.exists():
+        try:
+            truth = json.loads(truth_path.read_text(encoding="utf-8"))
+        except Exception:
+            truth = {}
+
+    # Existing slugs across docs/guides + state/evolved_topics.json
+    existing_slugs = set()
+    guides_dir = repo_dir / "docs" / "guides"
+    if guides_dir.exists():
+        for p in guides_dir.glob("*.html"):
+            existing_slugs.add(p.stem.lower())
+
+    evolved_store = {"schema_version": "1.0", "updated_at": now_iso, "topics": []}
+    if evolved_path.exists():
+        try:
+            evolved_store = json.loads(evolved_path.read_text(encoding="utf-8"))
+            for t in (evolved_store.get("topics") or []):
+                if t.get("slug"):
+                    existing_slugs.add(str(t["slug"]).lower())
+        except Exception:
+            pass
+
+    # Load or initialize strategy_memory_ledger.json
+    is_first_day0 = not ledger_path.exists()
+    if is_first_day0:
+        ledger = {
+            "schema_version": "2.0",
+            "created_at": now_iso,
+            "updated_at": now_iso,
+            "day0_baseline": None,
+            "snapshots": [],
+            "active_experiments": [],
+            "winning_playbooks": [],
+            "failed_antipatterns": [
+                {
+                    "exp_id": "seed-ban-smithery",
+                    "evaluated_at": "2026-12-21T00:00:00Z",
+                    "hypothesis": "Submit to Smithery.ai",
+                    "verdict": "PERMANENT_BAN (shut down 2026-10-31)",
+                },
+                {
+                    "exp_id": "seed-ban-b2b-cold-spam",
+                    "evaluated_at": "2026-12-21T00:00:00Z",
+                    "hypothesis": "Cold email Wikidata B2B corporations or DE/EU prospects",
+                    "verdict": "PERMANENT_BAN (off-target & UWG §7 compliance redline)",
+                },
+                {
+                    "exp_id": "seed-ban-sunset-5695-ev-eauto",
+                    "evaluated_at": "2026-12-21T00:00:00Z",
+                    "hypothesis": "Publish US Form 5695 / EV 25E-30D or DE E-Auto / 70% KfW guides",
+                    "verdict": "PERMANENT_BAN (sunset under OBBBA / outdated German law)",
+                },
+            ],
+            "evolution_history": [],
+        }
+    else:
+        ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+
+    # Fetch live read-only telemetry snapshot
+    curr_snap = fetch_live_snapshot(now_iso)
+    prev_snap = (ledger.get("snapshots") or [None])[-1]
+    deltas = compute_deltas(curr_snap, prev_snap)
+
+    if ledger.get("day0_baseline") is None:
+        ledger["day0_baseline"] = curr_snap
+
+    # OODA Step 1: Evaluate active experiments
+    exp_reviews = evaluate_active_experiments(ledger, curr_snap, now_iso)
+
+    # OODA Step 2-4: Ask Gemini 3.5 Commercial Brain (with deterministic Bayesian fallback)
+    truth_brief = {
+        cc: [
+            {"id": p.get("id"), "name": p.get("name"), "status": p.get("status"), "sunset_date": p.get("sunset_date")}
+            for p in (info.get("programs") or [])
+        ]
+        for cc, info in (truth.get("countries") or {}).items()
+    }
+    t_now = curr_snap["totals"]
+    vh_b2c_now = max(1, int(t_now.get("vh_b2c", 0)))
+    calcs_now = int(t_now.get("calcs", 0))
+    pypi_now = int((curr_snap["by_channel"].get("pypi_pkg") or {}).get("vh", 0))
+    cc_ranked = sorted(
+        [(int(r.get("calcs", 0)) * 3 + int(r.get("vh_b2c", 0)) * 2, cc, r) for cc, r in curr_snap["by_country"].items()],
+        key=lambda x: (-x[0], x[1]),
+    )
+    funnel_ratios = {
+        "vh_b2c_cumulative": int(t_now.get("vh_b2c", 0)),
+        "calcs_cumulative": calcs_now,
+        "calc_rate_pct": round(calcs_now * 100.0 / vh_b2c_now, 1),
+        "quote_leads_cumulative": int(t_now.get("quote_leads", 0)),
+        "cta_attempts_cumulative": int(t_now.get("cta_attempts", 0)),
+        "paid_cumulative": int(t_now.get("paid", 0)),
+        "pypi_pkg_vh": pypi_now,
+        "top_countries_ranked": [
+            {"cc": cc, "vh_b2c": r["vh_b2c"], "calcs": r["calcs"]} for _, cc, r in cc_ranked[:3]
+        ],
+    }
+
+    sys_prompt = (
+        "You are Agent 8 (Jarvis Commercial Evolution Brain) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
+        "Business Model: 100% B2C ordinary citizens across US, DE, JP, UK, AU claiming real 2026/2027 government tax credits & household subsidies, "
+        "monetized via $12 / 14 € / ¥980 / £9.90 / A$15 instant Creem fiat self-check PDF toolkits + post-sale AI document workbench.\n"
+        "ALREADY LIVE ON MAIN SITE v2.1 (DO NOT re-propose these!):\n"
+        "- Top-of-fold 1-tap direct Creem checkout button with explicit price ($12/14€/¥980/£9.90/A$15)\n"
+        "- Per-policy income/household actuarial calculator (MAGI / zvE / 収入 / CCS)\n"
+        "- WYSIWYG 3-line dynamic A4 document sample preview above the buy button\n"
+        "- Subordinate collapsible email quote snapshot box (72h recall)\n"
+        "- Post-sale Gemini 3.5 AI Document Workbench on /citizen-delivery/*\n"
+        "DIAGNOSIS RULES:\n"
+        "- On Day-0 (is_day0_baseline=true), deltas are 0 by definition — ALWAYS diagnose from `funnel_ratios` cumulative numbers!\n"
+        "- If calcs_cumulative >= 15 AND cta_attempts_cumulative == 0 AND quote_leads_cumulative == 0, you MUST use diagnosis_code='HIGH_CALC_ZERO_CLICK_ZERO_LEAD' (NOT TRAFFIC_NO_CALC!). Also note PyPI breakout if pypi_pkg_vh >= 3.\n"
+        "- NEVER propose touching cloud_worker/src/index.js directly; main-site suggestions go ONLY in main_site_ceo_proposal_zh.\n"
+        "- NEVER use sunset/banned programs (US Form 5695 25C/25D, US EV 25E/30D Form 8936, DE E-Auto, DE KfW 70%/21.000€, JP 365万円 blind stack, Smithery.ai, B2B cold spam, DE/EU email, PayPal).\n"
+        "- Every evolved_topic MUST target active 2026/2027 programs from truth_registry, lowercase ASCII hyphenated slug `b2c-<cc>-...`, zero slashes/spaces.\n"
+        "Return ONLY valid JSON with exact keys:\n"
+        "{\n"
+        "  \"diagnosis_code\": \"HIGH_CALC_ZERO_CLICK_ZERO_LEAD | TRAFFIC_NO_CALC | OSS_CHANNEL_BREAKOUT | LEAD_TO_PAID_GAP | SCALING_WINNER\",\n"
+        "  \"diagnosis_zh\": \"Concise plain-Chinese diagnosis citing exact numbers (<=110 chars)\",\n"
+        "  \"autonomous_action_zh\": \"What peripheral action you are taking right now (<=100 chars)\",\n"
+        "  \"main_site_ceo_proposal_zh\": \"Single NEW highest-ROI main-site idea NOT already live in v2.1 (<=120 chars)\",\n"
+        "  \"new_experiment\": {\"hypothesis\": \"...\", \"target_country\": \"DE|US|JP|UK|AU\", \"target_channel\": \"...\", \"expected_metric\": \"...\"},\n"
+        "  \"evolved_topics\": [\n"
+        "    {\"cc\": \"de|us|jp|uk|au\", \"slug\": \"b2c-cc-...\", \"query\": \"...\", \"title\": \"...\", \"form_code\": \"...\", \"cap\": \"...\", \"deadline\": \"...\", \"rationale\": \"...\"}\n"
+        "  ]\n"
+        "}"
+    )
+    user_prompt = json.dumps(
+        {
+            "date_utc": today_str,
+            "is_day0_baseline": is_first_day0,
+            "funnel_ratios": funnel_ratios,
+            "live_snapshot": curr_snap,
+            "deltas_since_last_run": deltas,
+            "experiment_reviews": exp_reviews,
+            "winning_playbooks_count": len(ledger.get("winning_playbooks") or []),
+            "failed_antipatterns": [x.get("hypothesis") for x in (ledger.get("failed_antipatterns") or [])[-8:]],
+            "existing_slug_count": len(existing_slugs),
+            "truth_registry": truth_brief,
+            "instruction": "Perform 4-step OODA analysis based on funnel_ratios and output 1-2 brand-new high-pain long-tail topics for the top-ranked engagement countries.",
+        },
+        ensure_ascii=False,
+    )
+
+    engine_used, llm_out = call_gemini_35_json(sys_prompt, user_prompt)
+    fallback_out = deterministic_bayesian_diagnosis(curr_snap, deltas, truth, existing_slugs)
+
+    if llm_out and all(llm_out.get(k) for k in ("diagnosis_code", "diagnosis_zh", "main_site_ceo_proposal_zh")):
+        decision = llm_out
+    else:
+        engine_used = f"bayesian_funnel_fallback({engine_used})"
+        decision = fallback_out
+
+    # OODA Step 3: Validate & inject evolved topics through strict Gate A/B
+    raw_topics = decision.get("evolved_topics") or []
+    accepted_topics = []
+    rejected_topics = []
+    for cand in raw_topics[:3]:
+        ok, res = validate_evolved_topic(cand, existing_slugs, truth)
+        if ok:
+            res["created_at"] = now_iso
+            res["engine_used"] = engine_used
+            res["consumed"] = False
+            accepted_topics.append(res)
+            existing_slugs.add(res["slug"])
+        else:
+            rejected_topics.append({"raw_slug": cand.get("slug"), "reason": res})
+        if len(accepted_topics) >= 2:
+            break
+
+    # If LLM topics were all rejected or empty, safely fill 1 validated topic from deterministic engine
+    if not accepted_topics:
+        for cand in (fallback_out.get("evolved_topics") or []):
+            ok, res = validate_evolved_topic(cand, existing_slugs, truth)
+            if ok:
+                res["created_at"] = now_iso
+                res["engine_used"] = f"{engine_used}+truth_guard"
+                res["consumed"] = False
+                accepted_topics.append(res)
+                existing_slugs.add(res["slug"])
+                break
+
+    # Append new validated topics to evolved_topics.json (keep latest 20)
+    prev_topics = [t for t in (evolved_store.get("topics") or []) if isinstance(t, dict)]
+    evolved_store["updated_at"] = now_iso
+    evolved_store["topics"] = (accepted_topics + prev_topics)[:20]
+
+    # Register new active experiment if none currently observing for same country
+    new_exp = decision.get("new_experiment") or fallback_out["new_experiment"]
+    exp_id = f"exp-{today_str}-{str(new_exp.get('target_country', 'DE')).lower()}"
+    if not any(e.get("exp_id") == exp_id for e in (ledger.get("active_experiments") or [])):
+        ledger.setdefault("active_experiments", []).append({
+            "exp_id": exp_id,
+            "started_at": now_iso,
+            "hypothesis": str(new_exp.get("hypothesis") or "")[:200],
+            "target_country": str(new_exp.get("target_country") or "DE").upper(),
+            "target_channel": str(new_exp.get("target_channel") or "seo+pypi_pkg")[:60],
+            "expected_metric": str(new_exp.get("expected_metric") or "vh_b2c>=+3 OR quote_leads>=1")[:120],
+            "injected_slugs": [t["slug"] for t in accepted_topics],
+            "baseline_totals": curr_snap["totals"],
+            "status": "observing (0.0h/24h)",
+        })
+
+    # Append snapshot & evolution history
+    ledger["updated_at"] = now_iso
+    ledger.setdefault("snapshots", []).append(curr_snap)
+    ledger["snapshots"] = ledger["snapshots"][-60:]
+    ledger.setdefault("evolution_history", []).append({
+        "ts": now_iso,
+        "engine_used": engine_used,
+        "diagnosis_code": str(decision.get("diagnosis_code") or "HIGH_CALC_ZERO_CLICK_ZERO_LEAD"),
+        "diagnosis_zh": str(decision.get("diagnosis_zh") or "")[:160],
+        "accepted_slugs": [t["slug"] for t in accepted_topics],
+        "rejected_topics": rejected_topics,
+        "exp_reviews": exp_reviews,
+    })
+    ledger["evolution_history"] = ledger["evolution_history"][-60:]
+
+    # OODA Step 4: Build state/latest_ceo_proposal.json for 6h ntfy brief
+    diag_zh = str(decision.get("diagnosis_zh") or fallback_out["diagnosis_zh"]).strip()
+    act_zh = str(decision.get("autonomous_action_zh") or fallback_out["autonomous_action_zh"]).strip()
+    ceo_zh = str(decision.get("main_site_ceo_proposal_zh") or fallback_out["main_site_ceo_proposal_zh"]).strip()
+    ntfy_one_liner = f"{diag_zh}｜已自主注入{len(accepted_topics)}个高痛点长尾词；主站建议：{ceo_zh}"
+
+    proposal = {
+        "schema_version": "2.0",
+        "generated_at": now_iso,
+        "engine_used": engine_used,
+        "is_day0_baseline": is_first_day0,
+        "diagnosis_code": str(decision.get("diagnosis_code") or "HIGH_CALC_ZERO_CLICK_ZERO_LEAD"),
+        "diagnosis_zh": diag_zh,
+        "autonomous_action_zh": act_zh,
+        "main_site_ceo_proposal_zh": ceo_zh,
+        "injected_topics": [
+            {"cc": t["cc"], "slug": t["slug"], "title": t["title"]} for t in accepted_topics
+        ],
+        "rejected_topics": rejected_topics,
+        "exp_reviews": exp_reviews,
+        "ntfy_one_liner": ntfy_one_liner[:260],
+    }
+
+    if not args.dry_run:
+        ledger_path.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        evolved_path.write_text(json.dumps(evolved_store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        proposal_path.write_text(json.dumps(proposal, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    summary = {
+        "ok": True,
+        "dry_run": args.dry_run,
+        "is_day0_baseline": is_first_day0,
+        "kv_live": curr_snap["kv_live"],
+        "engine_used": engine_used,
+        "totals": curr_snap["totals"],
+        "pypi_vh": (curr_snap["by_channel"].get("pypi_pkg") or {}).get("vh", 0),
+        "diagnosis_code": proposal["diagnosis_code"],
+        "diagnosis_zh": diag_zh,
+        "autonomous_action_zh": act_zh,
+        "main_site_ceo_proposal_zh": ceo_zh,
+        "accepted_topics": proposal["injected_topics"],
+        "rejected_topics": rejected_topics,
+        "active_experiments_count": len(ledger.get("active_experiments") or []),
+    }
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

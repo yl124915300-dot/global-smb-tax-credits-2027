@@ -1,0 +1,372 @@
+{
+  "schema_version": "2.0",
+  "created_at": "2026-12-21T11:12:47Z",
+  "updated_at": "2026-12-21T11:12:47Z",
+  "day0_baseline": {
+    "ts": "2026-12-21T11:12:47Z",
+    "kv_live": true,
+    "totals": {
+      "views": 515,
+      "vh": 83,
+      "vh_b2c": 50,
+      "vh_inst": 33,
+      "calcs": 20,
+      "quote_leads": 0,
+      "cta_attempts": 0,
+      "checkouts": 0,
+      "paid": 0
+    },
+    "by_country": {
+      "US": {
+        "views": 212,
+        "vh": 38,
+        "vh_b2c": 17,
+        "vh_inst": 21,
+        "calcs": 3,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "DE": {
+        "views": 73,
+        "vh": 17,
+        "vh_b2c": 17,
+        "vh_inst": 0,
+        "calcs": 3,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "JP": {
+        "views": 93,
+        "vh": 6,
+        "vh_b2c": 6,
+        "vh_inst": 0,
+        "calcs": 5,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "UK": {
+        "views": 94,
+        "vh": 3,
+        "vh_b2c": 3,
+        "vh_inst": 0,
+        "calcs": 3,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "AU": {
+        "views": 43,
+        "vh": 19,
+        "vh_b2c": 7,
+        "vh_inst": 12,
+        "calcs": 6,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      }
+    },
+    "by_channel": {
+      "pypi_pkg": {
+        "views": 12,
+        "vh": 4,
+        "calcs": 10,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "gist_cheatsheet": {
+        "views": 0,
+        "vh": 0,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "zenn_article": {
+        "views": 0,
+        "vh": 0,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "devto_article": {
+        "views": 0,
+        "vh": 0,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "pdf_seo_organic": {
+        "views": 0,
+        "vh": 0,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "seo": {
+        "views": 7,
+        "vh": 0,
+        "calcs": 2,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "library": {
+        "views": 6,
+        "vh": 33,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "mcp_a2a": {
+        "views": 0,
+        "vh": 0,
+        "calcs": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "direct_other": {
+        "views": 490,
+        "vh": 46,
+        "calcs": 8,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      }
+    },
+    "a2a_mcp": {
+      "agent_card_fetches": 1392,
+      "mcp_tool_calls": 64,
+      "a2a_rpc_messages": 91,
+      "widget_loads": 31
+    }
+  },
+  "snapshots": [
+    {
+      "ts": "2026-12-21T11:12:47Z",
+      "kv_live": true,
+      "totals": {
+        "views": 515,
+        "vh": 83,
+        "vh_b2c": 50,
+        "vh_inst": 33,
+        "calcs": 20,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 212,
+          "vh": 38,
+          "vh_b2c": 17,
+          "vh_inst": 21,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 73,
+          "vh": 17,
+          "vh_b2c": 17,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 93,
+          "vh": 6,
+          "vh_b2c": 6,
+          "vh_inst": 0,
+          "calcs": 5,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 94,
+          "vh": 3,
+          "vh_b2c": 3,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 43,
+          "vh": 19,
+          "vh_b2c": 7,
+          "vh_inst": 12,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 12,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 7,
+          "vh": 0,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 6,
+          "vh": 33,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 490,
+          "vh": 46,
+          "calcs": 8,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 1392,
+        "mcp_tool_calls": 64,
+        "a2a_rpc_messages": 91,
+        "widget_loads": 31
+      }
+    }
+  ],
+  "active_experiments": [
+    {
+      "exp_id": "exp-2026-12-21-de",
+      "started_at": "2026-12-21T11:12:47Z",
+      "hypothesis": "聚焦高活跃国 DE 与 PyPI 开源精准词群，通过高痛点长尾页提升精算→A4样张留资转化。",
+      "target_country": "DE",
+      "target_channel": "seo+pypi_pkg",
+      "expected_metric": "vh_b2c>=+3 OR quote_leads>=1 OR cta_attempts>=1 in 24h",
+      "injected_slugs": [
+        "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
+        "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026"
+      ],
+      "baseline_totals": {
+        "views": 515,
+        "vh": 83,
+        "vh_b2c": 50,
+        "vh_inst": 33,
+        "calcs": 20,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "status": "observing (0.0h/24h)"
+    }
+  ],
+  "winning_playbooks": [],
+  "failed_antipatterns": [
+    {
+      "exp_id": "seed-ban-smithery",
+      "evaluated_at": "2026-12-21T00:00:00Z",
+      "hypothesis": "Submit to Smithery.ai",
+      "verdict": "PERMANENT_BAN (shut down 2026-10-31)"
+    },
+    {
+      "exp_id": "seed-ban-b2b-cold-spam",
+      "evaluated_at": "2026-12-21T00:00:00Z",
+      "hypothesis": "Cold email Wikidata B2B corporations or DE/EU prospects",
+      "verdict": "PERMANENT_BAN (off-target & UWG §7 compliance redline)"
+    },
+    {
+      "exp_id": "seed-ban-sunset-5695-ev-eauto",
+      "evaluated_at": "2026-12-21T00:00:00Z",
+      "hypothesis": "Publish US Form 5695 / EV 25E-30D or DE E-Auto / 70% KfW guides",
+      "verdict": "PERMANENT_BAN (sunset under OBBBA / outdated German law)"
+    }
+  ],
+  "evolution_history": [
+    {
+      "ts": "2026-12-21T11:12:47Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+      "diagnosis_zh": "核心病灶=高精算互动(20次，贝叶斯精算率38.9%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。",
+      "accepted_slugs": [
+        "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
+        "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": []
+    }
+  ]
+}

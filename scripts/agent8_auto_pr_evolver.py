@@ -67,7 +67,7 @@ def call_meta_llm(system_prompt: str, user_prompt: str) -> tuple:
             "contents": [{"parts": [{"text": system_prompt + "\n\n" + user_prompt}]}],
             "generationConfig": {"temperature": 0.25, "maxOutputTokens": 900},
         })
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={gem_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={gem_key}"
         cp = subprocess.run(
             ["/usr/bin/curl", "-4", "-sS", "--max-time", "20", "-X", "POST", url, "-H", "Content-Type: application/json", "--data-binary", payload],
             capture_output=True, text=True,
