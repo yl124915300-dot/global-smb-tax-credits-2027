@@ -1,7 +1,37 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T11:12:47Z",
+  "updated_at": "2026-12-21T11:16:04Z",
   "topics": [
+    {
+      "cc": "us",
+      "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
+      "query": "IRS HSA Form 8889 last-month rule testing period Dec 31 2026 penalty",
+      "title": "2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
+      "h1": "🇺🇸 2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
+      "form_code": "IRS HSA Deduction & Household Credit Audit Check",
+      "cap": "$4,300–$8,550 HSA + $2,200 CTC",
+      "deadline": "Dec 31, 2026 Eligibility Cutoff",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "美区 12/31 截止窗口最高意向现行税法词，100% 规避废止的 5695/EV，直连 v2.1 美区 MAGI 精算。",
+      "created_at": "2026-12-21T11:16:04Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "consumed": false
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
+      "query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
+      "title": "IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
+      "h1": "🇺🇸 IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
+      "form_code": "IRS Refund Freeze & Household Credit Self-Check",
+      "cap": "$2,200 CTC + EITC up to $8,046",
+      "deadline": "Jan–Apr 2027 Filing Season",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "美区 PyPI 与自然搜索最高频报错码痛点，直击 v2.1 申诉/自检 A4 样张。",
+      "created_at": "2026-12-21T11:16:04Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "consumed": false
+    },
     {
       "cc": "de",
       "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",

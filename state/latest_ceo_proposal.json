@@ -1,25 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-21T11:12:47Z",
+  "generated_at": "2026-12-21T11:16:04Z",
   "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
-  "is_day0_baseline": true,
+  "is_day0_baseline": false,
   "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
   "diagnosis_zh": "核心病灶=高精算互动(20次，贝叶斯精算率38.9%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。",
   "autonomous_action_zh": "已向动态选题池注入 2 个针对 DE/US 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
   "main_site_ceo_proposal_zh": "主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。",
   "injected_topics": [
     {
-      "cc": "de",
-      "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
-      "title": "KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen"
+      "cc": "us",
+      "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
+      "title": "2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap"
     },
     {
-      "cc": "de",
-      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
-      "title": "KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)"
+      "cc": "us",
+      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
+      "title": "IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)"
     }
   ],
   "rejected_topics": [],
-  "exp_reviews": [],
+  "exp_reviews": [
+    "实验 exp-2026-12-21-de 仍在24h观察窗(0.1h)，暂不提前下结论"
+  ],
   "ntfy_one_liner": "核心病灶=高精算互动(20次，贝叶斯精算率38.9%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。｜已自主注入2个高痛点长尾词；主站建议：主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2026-12-21T11:12:47Z",
+  "updated_at": "2026-12-21T11:16:04Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -306,6 +306,158 @@
         "a2a_rpc_messages": 91,
         "widget_loads": 31
       }
+    },
+    {
+      "ts": "2026-12-21T11:16:04Z",
+      "kv_live": true,
+      "totals": {
+        "views": 515,
+        "vh": 83,
+        "vh_b2c": 50,
+        "vh_inst": 33,
+        "calcs": 20,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 212,
+          "vh": 38,
+          "vh_b2c": 17,
+          "vh_inst": 21,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 73,
+          "vh": 17,
+          "vh_b2c": 17,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 93,
+          "vh": 6,
+          "vh_b2c": 6,
+          "vh_inst": 0,
+          "calcs": 5,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 94,
+          "vh": 3,
+          "vh_b2c": 3,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 43,
+          "vh": 19,
+          "vh_b2c": 7,
+          "vh_inst": 12,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 12,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 7,
+          "vh": 0,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 6,
+          "vh": 33,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 490,
+          "vh": 46,
+          "calcs": 8,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 1392,
+        "mcp_tool_calls": 64,
+        "a2a_rpc_messages": 92,
+        "widget_loads": 31
+      }
     }
   ],
   "active_experiments": [
@@ -331,7 +483,7 @@
         "checkouts": 0,
         "paid": 0
       },
-      "status": "observing (0.0h/24h)"
+      "status": "observing (0.1h/24h)"
     }
   ],
   "winning_playbooks": [],
@@ -367,6 +519,20 @@
       ],
       "rejected_topics": [],
       "exp_reviews": []
+    },
+    {
+      "ts": "2026-12-21T11:16:04Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+      "diagnosis_zh": "核心病灶=高精算互动(20次，贝叶斯精算率38.9%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。",
+      "accepted_slugs": [
+        "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
+        "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "实验 exp-2026-12-21-de 仍在24h观察窗(0.1h)，暂不提前下结论"
+      ]
     }
   ]
 }
