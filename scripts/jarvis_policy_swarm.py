@@ -1541,6 +1541,8 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
             row["checkouts"] += ck
             row["paid"] += pd
     tot["by_country"] = by_cc
+    ql = _cf_kv_readonly_get("telemetry:quote_leads:v1")
+    tot["quote_leads_total"] = int((ql or {}).get("total", 0) or 0) if isinstance(ql, dict) else 0
     return tot
 
 
@@ -1741,7 +1743,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         regime_line,
         *([self_audit_line] if self_audit_line else []),
         "",
-        f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次",
+        f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次 | 📩 留资锁客：{int(f_snap.get('quote_leads_total', 0) or 0)} 人",
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
         f"🤖 外部AI管道：目录发现 {card_fetches} 次 · 验活/业务调用 {mcp_calls} 次 + A2A对话 {a2a_msgs} 次（主要为目录验活机器人）｜ 真人经AI点击进站：{int(f_snap.get('ai_human_clicks', 0) or 0)} 人",
         syn_line,
