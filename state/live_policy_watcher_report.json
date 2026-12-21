@@ -26,7 +26,7 @@
     },
     "AU": {
       "flag": "🇦🇺",
-      "http": 403,
+      "http": 0,
       "closure_signal": "",
       "active_programs": 2,
       "sunset_blocked": 0,

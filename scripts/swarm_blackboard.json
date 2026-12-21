@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-21",
-  "run_ts": "2026-12-21T13:24:06Z",
+  "run_ts": "2026-12-21T19:23:51Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 4,
+  "llm_calls_used": 5,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "Covid loan fraudster caught out by gold scam in Ghana",
+      "live_signal": "PM call with the leader of Spain’s Peoples Party and future Prime Minister of Spain, Alberto Núñez Feijóo: 21 ",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -63,20 +63,20 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-kfw458-warmepumpe-antrag",
-      "seed_query": "KfW 458 Wärmepumpe 2026 Antrag Dokumente",
+      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
+      "seed_query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "KfW 458 Wärmepumpe 2026 Antrag Dokumente",
+      "best_query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-kfw458-warmepumpe-antrag",
-        "query": "KfW 458 Wärmepumpe 2026 Antrag Dokumente",
-        "title": "KfW 458 Heizungsförderung 80% Zuschuss Selbst-Antrag Toolkit",
-        "h1": "🇩🇪 KfW 458 Heizungsförderung 80% Zuschuss Selbst-Antrag Toolkit",
-        "form_code": "KfW 458 / BAFA TPB",
-        "cap": "22.400 €",
-        "deadline": "2026-12-31",
+        "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
+        "query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
+        "title": "KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
+        "h1": "🇩🇪 KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
+        "form_code": "KfW 458 Liefer-/Leistungsvertrag + Vorhabenbeginn-Prüfung",
+        "cap": "bis 80 % / max. 22.400 €",
+        "deadline": "Vor Vertragsunterschrift zwingend",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
         "supporting_docs": [
@@ -113,20 +113,20 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
-      "seed_query": "IRS HSA Form 8889 last-month rule testing period Dec 31 2026 penalty",
+      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
+      "seed_query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS HSA Form 8889 last-month rule testing period Dec 31 2026 penalty",
+      "best_query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
-        "query": "IRS HSA Form 8889 last-month rule testing period Dec 31 2026 penalty",
-        "title": "2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
-        "h1": "🇺🇸 2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
-        "form_code": "IRS HSA Deduction & Household Credit Audit Check",
-        "cap": "$4,300–$8,550 HSA + $2,200 CTC",
-        "deadline": "Dec 31, 2026 Eligibility Cutoff",
+        "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
+        "query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
+        "title": "IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
+        "h1": "🇺🇸 IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
+        "form_code": "IRS Refund Freeze & Household Credit Self-Check",
+        "cap": "$2,200 CTC + EITC up to $8,046",
+        "deadline": "Jan–Apr 2027 Filing Season",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
@@ -137,27 +137,27 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-claim",
-      "seed_query": "Medicare Safety Net threshold claim form 2026 2027",
+      "cc": "jp",
+      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
+      "seed_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Medicare Safety Net threshold claim form 2026 2027",
+      "best_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-au-medicare-safety-net-claim",
-        "query": "Medicare Safety Net threshold claim form 2026 2027",
-        "title": "2026/2027 Medicare Safety Net Concessional Threshold Claim Toolkit",
-        "h1": "🇦🇺 2026/2027 Medicare Safety Net Concessional Threshold Claim Toolkit",
-        "form_code": "Medicare Safety Net Claim",
-        "cap": "A$2,699.10",
-        "deadline": "2026-12-31",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
+        "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
+        "query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+        "title": "親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
+        "h1": "🇯🇵 親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
+        "form_code": "贈与税申告書＋登記事項証明書",
+        "cap": "省エネ住宅最大1,000万円＋基礎控除110万円",
+        "deadline": "2026年12/31贈与（申告は翌年3/15）",
+        "fatal_trap": "みらいエコ住宅2026のGX志向型125万円（第2期予算81%・注文ZEH枠は9/30終了済）と東京ゼロエミ住宅（最大240万円）は満額併用不可。またワンストップ特例（1/10必着）は6自治体以上や確定申告併用で全件無効化します。",
+        "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
         "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ]
       }
     }
@@ -165,7 +165,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "DE",
-      "slug": "b2c-de-kfw458-warmepumpe-antrag",
+      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -185,7 +185,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
+      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -194,19 +194,19 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-medicare-safety-net-claim",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
+      "cc": "JP",
+      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-kfw458-warmepumpe-antrag",
+      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
@@ -216,33 +216,27 @@
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-medicare-safety-net-claim",
+      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw458-warmepumpe-antrag.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026.html",
     "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-claim.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 4
+    "submitted": 3
   },
   "_funnel_snap": {
-    "views": 521,
-    "vh": 83,
+    "views": 531,
+    "vh": 85,
     "vh_b2c": 50,
-    "vh_inst": 33,
+    "vh_inst": 35,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -258,16 +252,16 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 213,
-        "vh": 38,
+        "views": 218,
+        "vh": 40,
         "vh_b2c": 17,
-        "vh_inst": 21,
+        "vh_inst": 23,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "DE": {
-        "views": 74,
+        "views": 75,
         "vh": 17,
         "vh_b2c": 17,
         "vh_inst": 0,
@@ -276,7 +270,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 96,
+        "views": 97,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -285,7 +279,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 43,
+        "views": 44,
         "vh": 19,
         "vh_b2c": 7,
         "vh_inst": 12,
@@ -294,7 +288,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 95,
+        "views": 97,
         "vh": 3,
         "vh_b2c": 3,
         "vh_inst": 0,
@@ -306,15 +300,15 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 1422,
+    "agent_card_fetches": 1502,
     "mcp_calls": 33,
     "mcp_real_calls": 20,
     "mcp_probe_calls": 13,
-    "a2a_msgs": 174,
+    "a2a_msgs": 328,
     "widget_loads": 31,
     "by_country": {
       "GITH": 2,
-      "US": 169,
+      "US": 323,
       "DE": 8,
       "PROBE_OR_OTHER": 2,
       "JP": 1,
@@ -322,6 +316,12 @@
       "UK": 1
     },
     "ready": true
+  },
+  "analytics_db_ingest": {
+    "ok": true,
+    "inserted": true,
+    "ts_utc": "2026-12-21T19:23:51Z",
+    "is_baseline": false
   },
   "market_regime": {
     "regime": "HOOK_INTENSIFY",
@@ -346,7 +346,7 @@
         "uk": 33.0
       }
     },
-    "updated_at": "2026-12-21T13:24:07Z",
+    "updated_at": "2026-12-21T19:23:52Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -377,7 +377,7 @@
       },
       "AU": {
         "flag": "🇦🇺",
-        "http": 403,
+        "http": 0,
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
@@ -602,7 +602,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-21T13:24:08Z",
+    "checked_at": "2026-12-21T19:23:54Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -630,19 +630,19 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "au"
+    "explore": "jp"
   },
   "agent6_l5_proposal": {
-    "title": "交由 Agent 8 自主自检并提交 Auto-PR（已记住 13 项已上线能力，零重复）",
-    "pain_point_insight": "距 12/31 仅 10 天（日本 1/10 特例 20 天），当前优先由 Agent 8 每日 01:30 UTC 结合真实活人漏斗与 SEO 缺口直接提代码 PR。",
-    "breakthrough_play": "基于 state/evolution_memory.json 持久化记忆，自动扫描缺少 BreadcrumbList/FAQPage Schema 或 2027 年 1 月报税季新 PDF 的缺口并自动开 PR。",
-    "conversion_lift_logic": "告别硬编码复读，直接把每个新发现的 B2C 市民流量缺口转化为可一键合并的真实代码升级。",
+    "title": "Jan2027公民税收新政Schema微件集群",
+    "pain_point_insight": "距离2027年1月申报季仅剩10-20天，普通市民面临复杂的税收抵免新规，急需零点击、开箱即用的合规解答。",
+    "breakthrough_play": "利用纯静态JSON-LD与Schema.org微数据协议，构建嵌入式“2027公民福利计算器”微件，实现搜索引擎结果页（SERP）直接渲染。",
+    "conversion_lift_logic": "免去跳转门槛，在搜索结果页直接展示精准福利金额，激发强烈首触信任，大幅提升B2C自然流量转化率。",
     "countdowns": {
       "dec25": 4,
       "dec31": 10,
       "jan10": 20
     },
-    "source": "memory_backed_agent8_handoff"
+    "source": "gemini_2_0_flash"
   },
   "price_consistency_audit": {
     "ok": true,
@@ -653,7 +653,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-21T13:24:37Z",
+    "audited_at": "2026-12-21T19:24:19Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -842,14 +842,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 521,
+      "views": 531,
       "calcs": 20,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 361,
+      "views": 371,
       "calcs": 12,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -857,35 +857,35 @@
     },
     "delta_by_country": {
       "DE": {
-        "views": 49,
+        "views": 50,
         "calcs": 1,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 73,
+        "views": 74,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 157,
+        "views": 162,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 55,
+        "views": 57,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 27,
+        "views": 28,
         "calcs": 4,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -894,35 +894,35 @@
     },
     "by_country": {
       "DE": {
-        "views": 74,
+        "views": 75,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 96,
+        "views": 97,
         "calcs": 5,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 213,
+        "views": 218,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 95,
+        "views": 97,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 43,
+        "views": 44,
         "calcs": 6,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -936,7 +936,7 @@
         "code": "STAGE-2B READY: EMAIL_DEADLINE_CAPTURE",
         "emoji": "🚨",
         "delta": {
-          "views": 361,
+          "views": 371,
           "calcs": 12,
           "cta_attempts": 0,
           "checkouts": 0,
@@ -946,15 +946,15 @@
       }
     ],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+361 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📈 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+361 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n🚨 [STAGE-2B READY: EMAIL_DEADLINE_CAPTURE] Stage-2A 后净增量 ΔCalcs=12/10, ΔCTA_Attempt=0/3, Paid=0 -> 一键激活 stage2_arsenal/deadline_reminder_capture（未付款 72h 截止提醒捕获框）！"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+371 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📈 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+371 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n🚨 [STAGE-2B READY: EMAIL_DEADLINE_CAPTURE] Stage-2A 后净增量 ΔCalcs=12/10, ΔCTA_Attempt=0/3, Paid=0 -> 一键激活 stage2_arsenal/deadline_reminder_capture（未付款 72h 截止提醒捕获框）！"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 25,
+    "queue_before": 16,
     "added_today": 0,
     "by_country": {
       "US": 0,
@@ -962,9 +962,9 @@
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 25,
+    "queue_after": 16,
     "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 25 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 16 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
