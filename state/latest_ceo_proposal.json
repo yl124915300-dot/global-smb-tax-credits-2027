@@ -1,27 +1,28 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-21T11:19:21Z",
-  "engine_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-22T01:47:52Z",
+  "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
   "is_day0_baseline": false,
   "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
-  "diagnosis_zh": "累积20次计算但点击与线索均为0，用户完成计算后在支付关卡前流失，PyPI包贡献4次高价值访问。",
-  "autonomous_action_zh": "检测到计算器高活但零点击，正在优化支付按钮前置信任徽章与合规提示。",
-  "main_site_ceo_proposal_zh": "在计算结果页首屏直接展示带水印的A4申报表局部预览图，消除购买前的不确定性。",
+  "diagnosis_zh": "核心病灶=高精算互动(20次，贝叶斯精算率38.9%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。",
+  "autonomous_action_zh": "已向动态选题池注入 2 个针对 DE/US 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
+  "main_site_ceo_proposal_zh": "主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。",
   "injected_topics": [
     {
-      "cc": "de",
-      "slug": "b2c-de-kfw458-warmepumpe-antrag",
-      "title": "KfW 458 Heizungsförderung 80% Zuschuss Selbst-Antrag Toolkit"
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+      "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70"
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-claim",
-      "title": "2026/2027 Medicare Safety Net Concessional Threshold Claim Toolkit"
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
+      "title": "ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "实验 exp-2026-12-21-de 仍在24h观察窗(0.1h)，暂不提前下结论"
+    "实验 exp-2026-12-21-de 仍在24h观察窗(14.6h)，暂不提前下结论",
+    "实验 exp-2026-12-21-us 仍在24h观察窗(14.5h)，暂不提前下结论"
   ],
-  "ntfy_one_liner": "累积20次计算但点击与线索均为0，用户完成计算后在支付关卡前流失，PyPI包贡献4次高价值访问。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页首屏直接展示带水印的A4申报表局部预览图，消除购买前的不确定性。"
+  "ntfy_one_liner": "核心病灶=高精算互动(20次，贝叶斯精算率38.9%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。｜已自主注入2个高痛点长尾词；主站建议：主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。"
 }

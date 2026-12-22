@@ -1,7 +1,37 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T11:19:21Z",
+  "updated_at": "2026-12-22T01:47:52Z",
   "topics": [
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+      "query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
+      "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
+      "h1": "🇦🇺 Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
+      "form_code": "Services Australia Medicare Safety Net Family Registration",
+      "cap": "80% Out-of-Pocket Rebate",
+      "deadline": "Dec 31, 2026 Reset (Rises Jan 1, 2027)",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
+      "rationale": "澳洲 12/31 跨年门槛上涨 ($861.20→$894.70) 倒计时 10 天最强紧迫刚需。",
+      "created_at": "2026-12-22T01:47:52Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "consumed": false
+    },
+    {
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
+      "query": "ふるさと納税 ワンストップ特例 医療費控除 併用 無効 確定申告 やり直し 2026",
+      "title": "ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
+      "h1": "🇯🇵 ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
+      "form_code": "ふるさと納税 寄附金税額控除・ワンストップ特例（1/10必着）",
+      "cap": "住民税・所得税 自己負担2,000円超過分全額控除",
+      "deadline": "12/31寄附締切・1/10必着",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "日本年底/1月10日最高频失效痛点，精准导流至 /citizen/jp 收入上限精算。",
+      "created_at": "2026-12-22T01:47:52Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "consumed": false
+    },
     {
       "cc": "de",
       "slug": "b2c-de-kfw458-warmepumpe-antrag",
