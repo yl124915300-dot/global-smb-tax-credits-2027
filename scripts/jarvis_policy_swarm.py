@@ -1237,7 +1237,7 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
   <div class="box" data-sample-lock="v2.1">
     <div style="color:#38bdf8;font-weight:800;font-size:13.5px;margin-bottom:6px">📄 Line-by-Line Wording &amp; Pre-Audit Sample (Opening Hook)</div>
     <pre style="margin:0 0 10px;color:#e2e8f0">{html.escape(OFFICIAL_COUNTRY_SPECS.get(d['cc'], OFFICIAL_COUNTRY_SPECS['us'])['sample_wording'])}</pre>
-    <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_sample_lock&amp;est={est_default}" rel="dofollow" style="display:inline-block;color:#34d399;font-weight:800;font-size:13px;text-decoration:none">{SAMPLE_LOCK_CTA.get(d['cc'], SAMPLE_LOCK_CTA['us'])}</a>
+    <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_sample_lock&amp;est={hero_est}" rel="dofollow" style="display:inline-block;color:#34d399;font-weight:800;font-size:13px;text-decoration:none">{SAMPLE_LOCK_CTA.get(d['cc'], SAMPLE_LOCK_CTA['us'])}</a>
   </div>
 
   <div class="box">
