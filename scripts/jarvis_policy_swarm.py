@@ -242,7 +242,7 @@ OFFICIAL_COUNTRY_SPECS = {
         "deadline": "December 31, 2026",
         "seed_query": "2026 child tax credit schedule 8812 eitc hsa checklist",
         "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
-        "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
+        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
             "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
             "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
@@ -260,7 +260,7 @@ OFFICIAL_COUNTRY_SPECS = {
         "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
         "seed_query": "attendance allowance form aa1a boiler upgrade scheme 9000",
         "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused by listing diagnoses instead of day/night care frequency, while off-gas-grid heat pump buyers miss the £9,000 Boiler Upgrade Scheme boost (21 Jul 2026 – 31 Mar 2027) or HMRC HICBC thresholds.",
-        "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
+        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
         "supporting_docs": [
             "7-day care & supervision frequency log documenting both daytime and night-time assistance",
             "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
@@ -278,7 +278,7 @@ OFFICIAL_COUNTRY_SPECS = {
         "deadline": "December 31, 2026 Medicare Safety Net Reset (Manual Family Registration Required)",
         "seed_query": "medicare safety net 2026 threshold family registration ccs",
         "fatal_trap": "2026 Medicare Safety Net thresholds ($861.20 Concessional/FTB-A · $2,699.10 General) reset Dec 31 and rise to $894.70 / $2,804.30 on Jan 1, 2027 — unregistered families fail to pool costs, while CCS activity omissions lose A$1,200–A$3,800/year.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
         "supporting_docs": [
             "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
             "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
@@ -296,7 +296,7 @@ OFFICIAL_COUNTRY_SPECS = {
         "deadline": "31.12.2026 (Neuregelung seit 21.07.2026)",
         "seed_query": "kfw 458 80 prozent 22400 bafa tpb id checkliste 2026",
         "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
             "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
             "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
@@ -314,7 +314,7 @@ OFFICIAL_COUNTRY_SPECS = {
         "deadline": "2026年12月31日（ワンストップ特例は2027年1月10日必着・東京ゼロエミは2027年3月31日）",
         "seed_query": "みらいエコ住宅2026 GX 東京ゼロエミ 併用不可 ふるさと納税 1月10日",
         "fatal_trap": "みらいエコ住宅2026のGX志向型125万円（第2期予算81%・注文ZEH枠は9/30終了済）と東京ゼロエミ住宅（最大240万円）は満額併用不可。またワンストップ特例（1/10必着）は6自治体以上や確定申告併用で全件無効化します。",
-        "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
             "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
             "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
@@ -1121,6 +1121,14 @@ HERO_BENCHMARK_EST = {
     "au": 3800,
 }
 
+SAMPLE_LOCK_CTA = {
+    "de": "🔒 Nach Ihrem Haushaltseinkommen (zvE) Förderquote berechnen &amp; individuelle A4-Klausel live vorschauen →",
+    "jp": "🔒 世帯年収から控除上限を精密試算＆個別A4チェックリストをリアルタイムプレビュー →",
+    "uk": "🔒 Estimate Your Exact UK Care Rate / £9,000 BUS Grant &amp; Live-Preview Your A4 Wording Sheet →",
+    "au": "🔒 Calculate Your Exact Medicare Safety Net Rebate &amp; Live-Preview Your Personalized A4 Sheet →",
+    "us": "🔒 Calculate Your Exact MAGI Phase-Out &amp; Live-Preview Your Personalized A4 Action Sheet →",
+}
+
 HERO_CTA_COPY = {
     "us": ("⚡ Calculate Your 2026 MAGI Phase-Out & Preview Custom A4 Action Sheet ($12 Optional PDF)", "Official IRS filing is 100% free · Live A4 preview & free email snapshot · No signup"),
     "jp": ("⚡ 年収別ふるさと納税上限・確定申告判定＆専用A4確認書プレビュー（完全版PDF ¥980）", "※公式窓口の申請自体は無料です · A4実物プレビュー＆無料メール保存対応 · 登録不要"),
@@ -1226,9 +1234,10 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
     <div style="font-size:13.5px;color:#f8fafc">{html.escape(d['fatal_trap'])}</div>
   </div>
 
-  <div class="box">
-    <div style="color:#38bdf8;font-weight:800;font-size:13.5px;margin-bottom:6px">📄 Line-by-Line Wording &amp; Pre-Audit Sample</div>
-    <pre style="margin:0;color:#e2e8f0">{html.escape(d['sample_wording'])}</pre>
+  <div class="box" data-sample-lock="v2.1">
+    <div style="color:#38bdf8;font-weight:800;font-size:13.5px;margin-bottom:6px">📄 Line-by-Line Wording &amp; Pre-Audit Sample (Opening Hook)</div>
+    <pre style="margin:0 0 10px;color:#e2e8f0">{html.escape(OFFICIAL_COUNTRY_SPECS.get(d['cc'], OFFICIAL_COUNTRY_SPECS['us'])['sample_wording'])}</pre>
+    <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_sample_lock&amp;est={est_default}" rel="dofollow" style="display:inline-block;color:#34d399;font-weight:800;font-size:13px;text-decoration:none">{SAMPLE_LOCK_CTA.get(d['cc'], SAMPLE_LOCK_CTA['us'])}</a>
   </div>
 
   <div class="box">
