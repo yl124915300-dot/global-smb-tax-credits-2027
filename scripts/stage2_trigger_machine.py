@@ -164,18 +164,8 @@ def evaluate_stage2_triggers(funnel_data: dict, drafts_dir: Path = None) -> dict
     signals = []
     drafts_written = []
 
-    # Trigger 2B: Email Deadline Capture (replaces already-mounted Stage-2A TRUST_AND_RETENTION)
-    if (delta_total["calcs"] >= 10 or delta_total["cta_attempts"] >= 3) and total_paid == 0:
-        signals.append({
-            "code": "STAGE-2B READY: EMAIL_DEADLINE_CAPTURE",
-            "emoji": "🚨",
-            "delta": delta_total,
-            "message": (
-                f"🚨 [STAGE-2B READY: EMAIL_DEADLINE_CAPTURE] Stage-2A 后净增量 ΔCalcs={delta_total['calcs']}/10, "
-                f"ΔCTA_Attempt={delta_total['cta_attempts']}/3, Paid=0 -> "
-                "一键激活 stage2_arsenal/deadline_reminder_capture（未付款 72h 截止提醒捕获框）！"
-            ),
-        })
+    # Stage-2B (Email Quote Snapshot + 72h Recall + Dynamic A4 Preview) is LIVE since 2026-12-21 (v2.1-trifecta).
+    # Only trigger Stage-2C when real paid orders arrive.
 
     # Trigger 2C: First-Order LTV Expansion
     if total_paid >= 1:
@@ -216,9 +206,9 @@ def evaluate_stage2_triggers(funnel_data: dict, drafts_dir: Path = None) -> dict
                 drafts_written.append(str(draft_file))
 
     delta_line = (
-        f"Stage-2A LIVE ({STAGE2A_DEPLOYED_AT}) · 净增量 "
-        f"ΔViews=+{delta_total['views']} | ΔCalcs=+{delta_total['calcs']}/10 | "
-        f"ΔCTA=+{delta_total['cta_attempts']}/3 | ΔCheckouts=+{delta_total['checkouts']} | Paid={total_paid}"
+        f"Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 "
+        f"ΔViews=+{delta_total['views']} | ΔCalcs=+{delta_total['calcs']} | "
+        f"ΔCTA=+{delta_total['cta_attempts']} | ΔCheckouts=+{delta_total['checkouts']} | Paid={total_paid}"
     )
     cc_delta_str = " · ".join(
         f"{cc}(+{delta_by_cc[cc]['views']}V/+{delta_by_cc[cc]['calcs']}C/+{delta_by_cc[cc]['cta_attempts']}A)"
@@ -228,7 +218,7 @@ def evaluate_stage2_triggers(funnel_data: dict, drafts_dir: Path = None) -> dict
     if signals:
         ntfy_block = "\n".join([f"📈 {delta_line}"] + [s["message"] for s in signals])
     else:
-        ntfy_block = f"📊 {delta_line}\n   分国净增: {cc_delta_str} (Stage-2B/2C 待触发)"
+        ntfy_block = f"📊 {delta_line}\n   分国净增: {cc_delta_str} (Stage-2C 待首单触发)"
 
     return {
         "ok": True,

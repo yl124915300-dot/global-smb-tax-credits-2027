@@ -651,18 +651,114 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
 
     guides_dir = (repo_dir / "docs" / "guides") if repo_dir else None
 
+    def _count_unbuilt() -> tuple:
+        existing_files = {p.stem.lower() for p in guides_dir.glob("*.html")} if (guides_dir and guides_dir.exists()) else set()
+        unbuilt_by_cc = {}
+        total_unbuilt = 0
+        for c_code in ("de", "us", "au", "jp", "uk"):
+            u_list = [x for x in (B2C_EMERGENCY_QUERIES.get(c_code) or []) if str(x.get("slug") or "").lower() not in existing_files]
+            unbuilt_by_cc[c_code] = u_list
+            total_unbuilt += len(u_list)
+        return total_unbuilt, unbuilt_by_cc, existing_files
+
+    def _auto_fission_topics_if_low(min_unbuilt: int = 8):
+        """Auto-fission brand-new long-tail topics via Gemini 3.5 + truth guard whenever unbuilt pool < 8."""
+        total_u, u_by_cc, existing_files = _count_unbuilt()
+        top_need = len(u_by_cc.get(winner_cc, [])) < 3 or len(u_by_cc.get(runner_cc, [])) < 2
+        if total_u >= min_unbuilt and not top_need:
+            return
+        try:
+            import meta_auto_evolver as m8
+            truth_path = (repo_dir / "state" / "policy_truth_registry.json") if repo_dir else Path()
+            truth = json.loads(truth_path.read_text(encoding="utf-8")) if truth_path.exists() else {}
+            existing_slugs = set(existing_files)
+            for c_list in B2C_EMERGENCY_QUERIES.values():
+                for item in c_list:
+                    if item.get("slug"):
+                        existing_slugs.add(str(item["slug"]).lower())
+
+            truth_brief = {
+                cc_k: [
+                    {"id": p.get("id"), "name": p.get("name"), "status": p.get("status"), "sunset_date": p.get("sunset_date")}
+                    for p in (info.get("programs") or []) if p.get("status") == "active"
+                ]
+                for cc_k, info in (truth.get("countries") or {}).items()
+            }
+            sys_p = (
+                "Generate 8 brand-new, ultra-specific B2C citizen long-tail SEO guide topics for CivicPolicyDesk "
+                f"(focus countries: {winner_cc.upper()}, {runner_cc.upper()}, {explore_cc.upper()}, plus JP/UK/AU).\n"
+                "STRICT RULES:\n"
+                "1. ONLY active 2026/2027 programs from truth_registry (ZERO Form 5695, ZERO 25C/25D/25E/30D EV, ZERO DE E-Auto, ZERO 70%/21.000€, ZERO JP 365万円 blind stack).\n"
+                "2. Slugs MUST be lowercase ASCII hyphenated `b2c-<cc>-...` and NOT in existing_slugs.\n"
+                "Return ONLY valid JSON: {\"topics\": [{\"cc\":\"de|us|jp|uk|au\",\"slug\":\"b2c-cc-...\",\"query\":\"...\",\"title\":\"...\",\"form_code\":\"...\",\"cap\":\"...\",\"deadline\":\"...\"}]}"
+            )
+            usr_p = json.dumps({
+                "date": datetime.datetime.utcnow().strftime("%Y-%m-%d"),
+                "priority_countries": [winner_cc, runner_cc, explore_cc],
+                "existing_slugs_sample": sorted(existing_slugs)[-40:],
+                "truth_registry": truth_brief,
+            }, ensure_ascii=False)
+            eng, parsed = m8.call_gemini_35_json(sys_p, usr_p)
+            cands = (parsed or {}).get("topics") if isinstance(parsed, dict) else []
+
+            # Deterministic truth-compliant overflow topics so fission NEVER stalls even if API throttles
+            overflow_seed = [
+                {"cc": "de", "slug": "b2c-de-kfw-458-klimageschwindigkeitsbonus-20-prozent-2026", "query": "KfW 458 Klimageschwindigkeitsbonus 20 Prozent Gasheizung 20 Jahre Regel 2026", "title": "KfW 458 Klimageschwindigkeitsbonus (20 %): Wann alte Gas- & Ölheizungen 2026/2027 zählen", "form_code": "KfW 458 Klimageschwindigkeitsbonus (20 %)", "cap": "bis 80 % / max. 22.400 €", "deadline": "Vorhabenbeginn-Regel 2026/2027"},
+                {"cc": "de", "slug": "b2c-de-bafa-einzelmassnahmen-fenster-daemmung-15-20-prozent-2026", "query": "BAFA Einzelmaßnahmen Fenster Dämmung 15 Prozent 20 Prozent iSFP Bonus 2026", "title": "BAFA Einzelmaßnahmen 2026/2027: 15 % + 5 % iSFP-Bonus für Fenster & Dämmung ohne Formfehler", "form_code": "BAFA BEG EM Einzelmaßnahmen (15–20 %)", "cap": "bis 12.000 € / Wohneinheit", "deadline": "Vor Auftragsvergabe 2026/2027"},
+                {"cc": "de", "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026", "query": "Kinderzuschlag 297 Euro und Wohngeld Plus gleichzeitig beantragen Einkommensgrenze 2026", "title": "Kinderzuschlag (bis 297 €) + Wohngeld Plus 2026/2027: So vermeiden Familien die Ablehnungsfalle", "form_code": "Familienkasse Kinderzuschlag + Wohngeld Plus", "cap": "bis 297 €/Kind + Wohngeld", "deadline": "Monatliche Antragsfrist"},
+                {"cc": "us", "slug": "b2c-us-eitc-form-8862-recertification-after-disallowance-2027", "query": "IRS EITC Form 8862 recertification after prior disallowance 2027 filing checklist", "title": "IRS EITC Disallowed Previously? Filing Season 2027 Recertification Checklist (Up to $8,046)", "form_code": "IRS EITC Recertification Self-Check", "cap": "Up to $8,046", "deadline": "Jan–Apr 15, 2027 Filing"},
+                {"cc": "us", "slug": "b2c-us-savers-credit-agi-cliff-401k-ira-dec31-2026", "query": "IRS Saver Credit AGI cliff 50 percent 20 percent 10 percent 2026 retirement contribution", "title": "2026 Saver's Credit AGI Cliff ($1,000/$2,000): Don't Lose 50% Rate by $1 Over Threshold", "form_code": "IRS Retirement Savings Contributions Credit", "cap": "Up to $1,000 / $2,000 MFJ", "deadline": "Dec 31 401(k) / Apr 15 IRA"},
+                {"cc": "us", "slug": "b2c-us-child-tax-credit-divorced-parents-tiebreaker-2026", "query": "IRS Child Tax Credit divorced parents residency tiebreaker Form 8332 CP05 freeze 2026", "title": "2026 Child Tax Credit ($2,200) Divorced Parents Tie-Breaker: Avoid IRS Dual-Claim Refund Freeze", "form_code": "IRS Child Tax Credit Residency & Release Check", "cap": "$2,200 / qualifying child", "deadline": "Jan–Apr 15, 2027 Filing"},
+                {"cc": "au", "slug": "b2c-au-ccs-activity-test-commute-study-hours-2026", "query": "Australia Child Care Subsidy CCS activity test commute travel unpaid family business hours 2026", "title": "Australia 3-Day CCS Guarantee & Activity Test: Count Commute & Study Hours to Avoid Losing A$3,800", "form_code": "Services Australia CCS Activity Test", "cap": "A$3,800+ / yr", "deadline": "2026-27 FY Balancing"},
+                {"cc": "jp", "slug": "b2c-jp-mirai-eco-chouki-yuryo-80man-tokyo-zeroemi-heiyou-2026", "query": "みらいエコ住宅2026 長期優良住宅 80万円 東京ゼロエミ住宅 併用 条件 比較", "title": "みらいエコ住宅2026（長期優良80万円）と東京ゼロエミ住宅の正しい併用判定ガイド（GX併用不可回避）", "form_code": "みらいエコ住宅2026×東京ゼロエミ併用判定", "cap": "最大 240万円＋国枠要件内", "deadline": "2026/12/31・2027/3/31締切"},
+                {"cc": "uk", "slug": "b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026", "query": "UK Pension Credit 3 month backdating Winter Fuel Payment eligibility calculator 2026 2027", "title": "UK Pension Credit 3-Month Backdating (£3,900/yr): Claim Checklist & Savings Threshold Trap", "form_code": "DWP Pension Credit Backdating Self-Check", "cap": "£3,900+ / year", "deadline": "3-Month Backdating Window"},
+            ]
+            all_cands = list(cands or []) + overflow_seed
+            added = []
+            ev_path = (repo_dir / "state" / "evolved_topics.json") if repo_dir else None
+            ev_store = {"schema_version": "1.0", "updated_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "topics": []}
+            if ev_path and ev_path.exists():
+                try:
+                    ev_store = json.loads(ev_path.read_text(encoding="utf-8"))
+                except Exception:
+                    pass
+            for cand in all_cands:
+                ok, clean = m8.validate_evolved_topic(cand, existing_slugs, truth)
+                if not ok:
+                    continue
+                ecc = clean["cc"]
+                esp = OFFICIAL_COUNTRY_SPECS[ecc]
+                clean["sample_wording"] = esp["sample_wording"]
+                clean["supporting_docs"] = esp["supporting_docs"]
+                clean["created_at"] = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+                clean["engine_used"] = f"swarm_fission({eng})"
+                B2C_EMERGENCY_QUERIES.setdefault(ecc, []).insert(0, clean)
+                existing_slugs.add(clean["slug"])
+                added.append(clean)
+                if len(added) >= 8:
+                    break
+            if added and ev_path:
+                ev_store["updated_at"] = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+                ev_store["topics"] = (added + list(ev_store.get("topics") or []))[:30]
+                ev_path.write_text(json.dumps(ev_store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            blackboard["topic_fission"] = {"triggered": True, "added_count": len(added), "slugs": [x["slug"] for x in added]}
+        except Exception as exc:
+            blackboard["topic_fission"] = {"triggered": True, "error": str(exc)[:120]}
+
+    _auto_fission_topics_if_low(min_unbuilt=8)
+
+    picked_slugs = set()
     def pick_fresh(cc: str, count: int) -> list:
+        """STRICT ZERO-OVERWRITE: ONLY pick slugs whose HTML file does NOT yet exist in docs/guides/."""
         pool = B2C_EMERGENCY_QUERIES.get(cc) or []
-        if not pool:
-            return []
-        unbuilt = [x for x in pool if not (guides_dir and (guides_dir / f"{x['slug']}.html").exists())]
-        if len(unbuilt) >= count:
-            return unbuilt[:count]
-        chosen = list(unbuilt)
-        rem = [x for x in pool if x not in chosen]
-        for i in range(count - len(chosen)):
-            if rem:
-                chosen.append(rem[(slot_idx + i) % len(rem)])
+        unbuilt = [
+            x for x in pool
+            if x["slug"] not in picked_slugs
+            and not (guides_dir and (guides_dir / f"{x['slug']}.html").exists())
+        ]
+        chosen = unbuilt[:count]
+        for x in chosen:
+            picked_slugs.add(x["slug"])
         return chosen
 
     if regime_code == "WINNER_SCALE":
@@ -675,6 +771,13 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
             + [(runner_cc, x) for x in pick_fresh(runner_cc, 1)]
             + [(explore_cc, x) for x in pick_fresh(explore_cc, 1)]
         )
+    # If primary countries had fewer than 4 unbuilt topics, top up strictly from other countries' UNBUILT pools (never overwrite!)
+    if len(picks) < 4:
+        for fallback_cc in ranked:
+            if len(picks) >= 4:
+                break
+            extra = pick_fresh(fallback_cc, 4 - len(picks))
+            picks.extend([(fallback_cc, x) for x in extra])
     selected = []
     for cc, item in picks:
         q = item["query"]
@@ -1321,31 +1424,23 @@ def run_l5_meta_strategist(blackboard: dict, repo_dir: Path) -> dict:
     banned = memory.get("deprecated_banlist") or []
     proposed = [p.get("task_id", "") for p in (memory.get("proposed_prs") or [])]
 
+    # Prefer Agent 8 v2 (Gemini 3.5 Commercial Evolution Brain) latest CEO proposal over legacy Agent 6
     parsed = None
-    try:
-        import agent8_auto_pr_evolver as a8
-        sys_p = (
-            "You are Agent 6 (Memory-Aware L5 Strategist) for CivicPolicyDesk (100% B2C ordinary citizen benefits & tax credits).\n"
-            f"STRICTLY FORBIDDEN (already shipped or permanently banned): completed={completed_ids}, banned={banned}, proposed_prs={proposed}.\n"
-            "Output ONLY valid JSON in concise Chinese: {\"title\":\"...\",\"pain_point_insight\":\"...\",\"breakthrough_play\":\"...\",\"conversion_lift_logic\":\"...\"}"
-        )
-        usr_p = f"Date: {today.isoformat()} (Dec31={d_dec31}d, JP Jan10={d_jan10}d). Propose 1 brand-new $0 B2C citizen SEO/protocol growth move not in completed/banned."
-        src, raw = a8.call_meta_llm(sys_p, usr_p)
-        if raw:
-            m = re.search(r"\{[\s\S]*\}", raw)
-            if m:
-                cand = json.loads(m.group(0))
-                if all(cand.get(k) for k in ("title", "pain_point_insight", "breakthrough_play", "conversion_lift_logic")):
-                    parsed = {
-                        "title": str(cand["title"]).strip()[:85],
-                        "pain_point_insight": str(cand["pain_point_insight"]).strip()[:220],
-                        "breakthrough_play": str(cand["breakthrough_play"]).strip()[:260],
-                        "conversion_lift_logic": str(cand["conversion_lift_logic"]).strip()[:220],
-                        "countdowns": {"dec25": d_dec25, "dec31": d_dec31, "jan10": d_jan10},
-                        "source": src,
-                    }
-    except Exception:
-        parsed = None
+    ceo_prop_path = (repo_dir / "state" / "latest_ceo_proposal.json") if repo_dir else None
+    if ceo_prop_path and ceo_prop_path.exists():
+        try:
+            cp_obj = json.loads(ceo_prop_path.read_text(encoding="utf-8"))
+            if cp_obj.get("main_site_ceo_proposal_zh"):
+                parsed = {
+                    "title": str(cp_obj["main_site_ceo_proposal_zh"]).strip()[:110],
+                    "pain_point_insight": str(cp_obj.get("diagnosis_zh") or "").strip()[:220],
+                    "breakthrough_play": str(cp_obj.get("autonomous_action_zh") or "").strip()[:220],
+                    "conversion_lift_logic": f"SQLite v2.1 进化脑 ({cp_obj.get('engine_used', 'gemini-3.5')})",
+                    "countdowns": {"dec25": d_dec25, "dec31": d_dec31, "jan10": d_jan10},
+                    "source": str(cp_obj.get("engine_used") or "agent8_v2"),
+                }
+        except Exception:
+            parsed = None
 
     if not parsed:
         parsed = {
@@ -1629,15 +1724,29 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     a2a_msgs = int(ai_snap.get("a2a_msgs", 0) or 0)
     w_loads = int(ai_snap.get("widget_loads", 0) or 0)
 
-    # Calibrated Commercial Audit Rule:
-    # /citizen/{cc} renders default estimate + blur preview immediately on load (calc only logs manual checkbox edits),
-    # and ref_community_library traffic is institutional reviewer traffic.
-    # Only trigger a funnel red alert when C-end potential buyers >= 35 with CTA == 0 (or price/policy anomalies).
+    # Calibrated v2.1 Commercial Audit Rule (SQLite Pure Incremental):
+    # Strip legacy v1.0 50-user historical drag! Only fire conversion red alert when
+    # v2.1 pure incremental C-end buyers >= 15 AND (v2.1 CTA + v2.1 quote_leads) == 0.
+    v21_delta_line = ""
+    v21_inc = {}
+    try:
+        import analytics_db as adb
+        _sql_m = adb.build_agent8_sql_matrix(adb.default_db_path(Path(__file__).resolve().parent.parent))
+        v21_delta_line = str(_sql_m.get("ntfy_v21_delta_line") or "").strip()
+        v21_inc = _sql_m.get("v21_pure_incremental") or {}
+    except Exception:
+        v21_delta_line = ""
+        v21_inc = {}
+
+    v21_vh = int(v21_inc.get("pure_delta_vh_b2c", 0) or 0)
+    v21_leads = int(v21_inc.get("pure_delta_quote_leads", 0) or 0)
+    v21_cta = int(v21_inc.get("pure_delta_cta_attempts", 0) or 0)
+
     audit_alerts = []
     cc_source = f_snap.get("by_country") or s2.get("by_country") or {}
     total_cta = int(f_snap.get("cta_attempts", s2_totals.get("cta_attempts", 0)) or 0)
-    if vh_b2c >= 35 and total_cta == 0 and checkouts == 0:
-        audit_alerts.append(f"C端潜在买家已达{vh_b2c}人但付款点击CTA仍为0（存在临门一脚促付断层）")
+    if v21_vh >= 15 and (v21_cta + v21_leads) == 0 and checkouts == 0:
+        audit_alerts.append(f"v2.1纯增量C端买家已达{v21_vh}人但点击+留资仍为0（存在临门一脚促付断层）")
 
     price_audit = blackboard.get("price_consistency_audit")
     if isinstance(price_audit, dict) and not price_audit.get("ok", True):
@@ -1661,8 +1770,8 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         boss_verdict = f"🎉 出现 {checkouts} 次真实结账跳转信号，请关注转化临门一脚！"
     elif audit_alerts:
         boss_verdict = "🚨 漏斗/商业巡检预警：" + "；".join(audit_alerts)
-    elif s2.get("triggered"):
-        boss_verdict = "⚡ 已触发二期自动进化阈值，系统运行健康，可按下方建议一键提效。"
+    elif v21_vh < 15:
+        boss_verdict = f"⏳ v2.1 冷启动样本收集中 ({v21_vh}/15人)，系统健康，无需人工操作。"
     else:
         boss_verdict = "自然流量与AI发现稳步爬坡中，系统健康，无需人工操作。"
     boss_3sec_summary = (
@@ -1780,14 +1889,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         except Exception:
             brain_line = ""
 
-    # Read SQLite time-series warehouse for pure v2.1 incremental delta line
-    v21_delta_line = ""
-    try:
-        import analytics_db as adb
-        _sql_m = adb.build_agent8_sql_matrix(adb.default_db_path(Path(__file__).resolve().parent.parent))
-        v21_delta_line = str(_sql_m.get("ntfy_v21_delta_line") or "").strip()
-    except Exception:
-        v21_delta_line = ""
+    # v21_delta_line already computed above from SQLite time-series warehouse
 
     lines = [
         *glama_banner,
