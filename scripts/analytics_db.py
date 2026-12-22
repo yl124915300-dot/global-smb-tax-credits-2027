@@ -30,6 +30,8 @@ CHANNELS = (
     "zenn_article",
     "devto_article",
     "pdf_seo_organic",
+    "email_quote_recall",
+    "policy_diff_flash",
     "seo",
     "library",
     "mcp_a2a",

@@ -770,7 +770,7 @@ Clean, RAG-ready structured dataset of active **2026–2027 statutory household 
 ```python
 import pandas as pd
 
-df = pd.read_json("hf://datasets/yl124915300-dot/{PACKAGE_NAME}/data/deadlines.jsonl", lines=True)
+df = pd.read_json("hf://datasets/civicpolicydesk/{PACKAGE_NAME}/data/deadlines.jsonl", lines=True)
 print(df[["country_code", "program_name", "statutory_deadline", "max_benefit_headline"]])
 ```
 

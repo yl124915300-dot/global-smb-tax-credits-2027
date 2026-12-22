@@ -80,8 +80,7 @@ jobs:
           git config user.name "Jarvis Open Policy Bot"
           git config user.email "bot@civicpolicydesk.xyz"
           git add README.md datapackage.json docs/ docs/.nojekyll docs/.well-known/ mcp-server/ scripts/*.py scripts/*.json state/*.json state/jarvis_analytics.db Dockerfile LICENSE server.json glama.json mcp-registry.json
-          git diff --cached --quiet || git commit -m "chore: 6h sync $(date -u +%Y-%m-%dT%H:00Z) citizen guides, PDFs & llms.txt"
-          git push
+          git diff --cached --quiet || (git commit -m "chore: 6h sync $(date -u +%Y-%m-%dT%H:00Z) citizen guides, PDFs & llms.txt" && git pull --rebase origin main || true && git push)
 
       - name: Post-Deploy IndexNow Batch Push (Bing / ChatGPT Search Instant Indexing — Non-Blocking)
         continue-on-error: true

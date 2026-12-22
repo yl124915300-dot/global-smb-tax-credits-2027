@@ -46,6 +46,8 @@ CHANNELS = (
     "zenn_article",
     "devto_article",
     "pdf_seo_organic",
+    "email_quote_recall",
+    "policy_diff_flash",
     "seo",
     "library",
     "mcp_a2a",
@@ -141,6 +143,10 @@ def classify_channel(source_raw: str) -> str:
         return "devto_article"
     if "pdf_seo" in s or "pdf" in s:
         return "pdf_seo_organic"
+    if "email_quote_recall" in s or "quote_recall" in s:
+        return "email_quote_recall"
+    if "policy_diff_flash" in s or "diff_flash" in s:
+        return "policy_diff_flash"
     if "community_library" in s or "community_resource" in s or s.startswith("outreach_"):
         return "library"
     if "mcp" in s or "a2a" in s:
