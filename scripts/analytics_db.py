@@ -25,6 +25,7 @@ CURRENT_VERSION_TAG = "v2.1-trifecta"
 COUNTRIES = ("US", "DE", "JP", "UK", "AU")
 CHANNELS = (
     "pypi_pkg",
+    "hf_dataset",
     "gist_cheatsheet",
     "zenn_article",
     "devto_article",

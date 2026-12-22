@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "syndication_alert": false,
-  "audited_at": "2026-12-22T03:50:27Z",
+  "syndication_alert": true,
+  "audited_at": "2026-12-22T04:50:25Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -48,11 +48,18 @@
     }
   },
   "syndication_liveness": {
-    "ok": true,
+    "ok": false,
     "skipped": false,
     "online": 11,
-    "total": 11,
-    "down": [],
+    "total": 12,
+    "down": [
+      {
+        "label": "HF-Dataset",
+        "platform": "huggingface",
+        "url": "https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines",
+        "http": "000"
+      }
+    ],
     "details": [
       {
         "label": "Gist-US",
@@ -130,6 +137,13 @@
         "url": "https://pypi.org/project/civic-policy-deadlines/",
         "http": "200",
         "ok": true
+      },
+      {
+        "label": "HF-Dataset",
+        "platform": "huggingface",
+        "url": "https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines",
+        "http": "000",
+        "ok": false
       }
     ]
   }

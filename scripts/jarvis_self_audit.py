@@ -82,6 +82,7 @@ EXTERNAL_SYNDICATION_STATIC = [
     ("DevTo-DE", "devto", "https://dev.to/yl124915300dot/kfw-458-heizungsforderung-80-22400-eu-bafa-tpb-id-der-vorhabenbeginn--23e8"),
     ("DevTo-AU-UK", "devto", "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im"),
     ("PyPI-Pkg", "pypi", "https://pypi.org/project/civic-policy-deadlines/"),
+    ("HF-Dataset", "huggingface", "https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines"),
 ]
 
 DEFAULT_GIST_FALLBACK = [
@@ -131,10 +132,10 @@ def run_syndication_liveness_check(repo_dir: Path, skip_live: bool = False) -> d
         try:
             cp = subprocess.run(
                 [
-                    "/usr/bin/curl", "-4", "-sS", "-L", "--max-time", "12",
+                    "/usr/bin/curl", "-4", "-sS", "-L", "--max-time", "18",
                     "-A", SYNDICATION_UA, "-o", "/dev/null", "-w", "%{http_code}", url,
                 ],
-                capture_output=True, text=True, timeout=16,
+                capture_output=True, text=True, timeout=22,
             )
             if cp.returncode == 0 and cp.stdout.strip().isdigit():
                 code = cp.stdout.strip()
