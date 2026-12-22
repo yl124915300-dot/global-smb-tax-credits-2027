@@ -1,7 +1,167 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T14:53:14Z",
+  "updated_at": "2026-12-22T19:24:00Z",
   "topics": [
+    {
+      "cc": "us",
+      "slug": "b2c-us-schedule-8812-additional-child-tax-credit-2026",
+      "query": "Schedule 8812 Additional Child Tax Credit limit calculation 2026",
+      "title": "Filing Schedule 8812 for the 2026 Child Tax Credit and Additional Child Tax Credit",
+      "h1": "🇺🇸 Filing Schedule 8812 for the 2026 Child Tax Credit and Additional Child Tax Credit",
+      "form_code": "Schedule 8812",
+      "cap": "$2,200 per child",
+      "deadline": "2026-12-31",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-boiler-upgrade-scheme-off-gas-grid-9000-2027",
+      "query": "Boiler Upgrade Scheme 9000 off gas grid boost 2027",
+      "title": "Claiming the £9,000 Off-Gas-Grid Boost Under the UK Boiler Upgrade Scheme",
+      "h1": "🇬🇧 Claiming the £9,000 Off-Gas-Grid Boost Under the UK Boiler Upgrade Scheme",
+      "form_code": "BUS Portal",
+      "cap": "£9,000",
+      "deadline": "2027-03-31",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "jp",
+      "slug": "b2c-jp-tokyo-zero-emi-jutaku-240man-2027",
+      "query": "東京ゼロエミ住宅 240万円 申請期限 2027",
+      "title": "Tokyo Zero-Emission Housing Grant Guide: Maximizing the 2,400,000 Yen Subsidy",
+      "h1": "🇯🇵 Tokyo Zero-Emission Housing Grant Guide: Maximizing the 2,400,000 Yen Subsidy",
+      "form_code": "Tokyo Zero-Emi Form",
+      "cap": "2,400,000 JPY",
+      "deadline": "2027-03-31",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+      "supporting_docs": [
+        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-estg-35a-handwerkerleistung-steuerbonus-2026",
+      "query": "Paragraph 35a EStG Handwerkerleistungen haushaltsnahe Dienste Steuerbonus 2026",
+      "title": "Optimizing Section 35a EStG Tax Deductions for Handyman and Household Services in Germany",
+      "h1": "🇩🇪 Optimizing Section 35a EStG Tax Deductions for Handyman and Household Services in Germany",
+      "form_code": "§35a EStG",
+      "cap": "€4,000",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-threshold-general-concessional-2026",
+      "query": "Medicare Safety Net threshold general concessional 2026 2027",
+      "title": "Navigating the 2026 Medicare Safety Net Thresholds Before January 2027 Increases",
+      "h1": "🇦🇺 Navigating the 2026 Medicare Safety Net Thresholds Before January 2027 Increases",
+      "form_code": "Medicare Claim",
+      "cap": "Variable",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-hicbc-high-income-child-benefit-charge-adjustment-2027",
+      "query": "High Income Child Benefit Charge HICBC threshold adjustment 2026 2027",
+      "title": "Managing the High Income Child Benefit Charge (HICBC) Self-Assessment Thresholds",
+      "h1": "🇬🇧 Managing the High Income Child Benefit Charge (HICBC) Self-Assessment Thresholds",
+      "form_code": "Form CH2 / SA100",
+      "cap": "Variable",
+      "deadline": "2027-04-05",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-form-8880-savers-credit-retirement-savings-2026",
+      "query": "Form 8880 Savers Credit retirement contributions tax credit income limits 2026",
+      "title": "Claiming the Retirement Savings Contributions Credit (Saver's Credit) Using Form 8880",
+      "h1": "🇺🇸 Claiming the Retirement Savings Contributions Credit (Saver's Credit) Using Form 8880",
+      "form_code": "Form 8880",
+      "cap": "$1,000 ($2,000 married)",
+      "deadline": "2026-12-31",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "jp",
+      "slug": "b2c-jp-jutaku-shikin-zoyo-hikazei-1231",
+      "query": "住宅取得資金贈与非課税 2026 12月31日 申告手続き",
+      "title": "Tax-Exempt Gift of Housing Acquisition Funds: Deadline and Requirements Guide",
+      "h1": "🇯🇵 Tax-Exempt Gift of Housing Acquisition Funds: Deadline and Requirements Guide",
+      "form_code": "Gift Tax Return Form 1",
+      "cap": "Variable",
+      "deadline": "2026-12-31",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+      "supporting_docs": [
+        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+      ],
+      "created_at": "2026-12-22T19:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "uk",
       "slug": "b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026",
