@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-21",
-  "run_ts": "2026-12-21T19:23:51Z",
+  "run_date": "2026-12-22",
+  "run_ts": "2026-12-22T01:23:50Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 5,
+  "llm_calls_used": 4,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "PM call with the leader of Spain’s Peoples Party and future Prime Minister of Spain, Alberto Núñez Feijóo: 21 ",
+      "live_signal": "Rayner brings aspiring first-time buyers one step closer to their dream home",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -63,21 +63,21 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
-      "seed_query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+      "seed_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
+      "best_query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
-        "query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
-        "title": "KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
-        "h1": "🇩🇪 KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
-        "form_code": "KfW 458 Liefer-/Leistungsvertrag + Vorhabenbeginn-Prüfung",
-        "cap": "bis 80 % / max. 22.400 €",
-        "deadline": "Vor Vertragsunterschrift zwingend",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
+        "query": "KfW 458 Heizungsförderung 80 Prozent 22400 Euro 2026 Rechner",
+        "title": "KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
+        "h1": "🇩🇪 KfW 458 Heizungsförderung (ab 21.07.2026): Bis zu 80 % Zuschuss (max. 22.400 €) & BzA-ID Check",
+        "form_code": "KfW 458 (BzA-ID · max. 28.000 € Basis × 80 %)",
+        "cap": "Bis zu 22.400 € Zuschuss (Neuregelung ab 21.07.2026)",
+        "deadline": "31.12.2026 (Antrag & aufschiebende Klausel VOR Baubeginn)",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
@@ -88,21 +88,21 @@
     },
     {
       "cc": "de",
-      "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
-      "seed_query": "KfW 458 Einkommensbonus 40000 Euro zvE Nachweis Steuerbescheid 2026",
+      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
+      "seed_query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "KfW 458 Einkommensbonus 40000 Euro zvE Nachweis Steuerbescheid 2026",
+      "best_query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
-        "query": "KfW 458 Einkommensbonus 40000 Euro zvE Nachweis Steuerbescheid 2026",
-        "title": "KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
-        "h1": "🇩🇪 KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
-        "form_code": "KfW 458 (Einkommensbonus 30 % / bis 80 % max. 22.400 €)",
-        "cap": "bis 80 % / max. 22.400 €",
-        "deadline": "Vorhabenbeginn-Regel 2026/2027",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
+        "query": "BAFA TPB-ID 2026 Einzelmaßnahmen BEG EM Antrag Checkliste",
+        "title": "BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
+        "h1": "🇩🇪 BAFA Einzelmaßnahmen 2026 (BEG EM): Pflicht zur TPB-ID ab 21.07.2026 & Ablehnungsfallen",
+        "form_code": "BAFA BEG EM (TPB-ID durch zertifizierten EEE)",
+        "cap": "15 %–20 % Zuschuss auf Dämmung, Fenster & Heizungsoptimierung",
+        "deadline": "Antrag mit TPB-ID zwingend VOR Vertragsschluss",
+        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
@@ -113,21 +113,21 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
-      "seed_query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
+      "seed_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
+      "best_query": "IRS Form 2441 child care tax credit 2026 calculator",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
-        "query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
-        "title": "IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
-        "h1": "🇺🇸 IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
-        "form_code": "IRS Refund Freeze & Household Credit Self-Check",
-        "cap": "$2,200 CTC + EITC up to $8,046",
-        "deadline": "Jan–Apr 2027 Filing Season",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "slug": "b2c-us-form-2441-childcare-credit-2026",
+        "query": "IRS Form 2441 child care tax credit 2026 calculator",
+        "title": "2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "h1": "🇺🇸 2026 Child & Dependent Care Credit (Form 2441): Provider EIN & FSA Stacking Guide",
+        "form_code": "IRS Form 2441 (Child and Dependent Care Expenses)",
+        "cap": "Up to $3,000 (1 child) / $6,000 (2+) expense base",
+        "deadline": "Dec 31, 2026 Care Expenses Paid",
+        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
         "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
@@ -137,27 +137,27 @@
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
-      "seed_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+      "cc": "uk",
+      "slug": "b2c-uk-carers-allowance-35-hours-rules",
+      "seed_query": "UK Carers Allowance 35 hours earnings limit 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
+      "best_query": "UK Carers Allowance 35 hours earnings limit 2026",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
-        "query": "住宅取得等資金 贈与税 非課税 1000万円 期限",
-        "title": "親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
-        "h1": "🇯🇵 親からの住宅資金贈与1,000万円非課税特例（2026年12/31締切＆申告必須）",
-        "form_code": "贈与税申告書＋登記事項証明書",
-        "cap": "省エネ住宅最大1,000万円＋基礎控除110万円",
-        "deadline": "2026年12/31贈与（申告は翌年3/15）",
-        "fatal_trap": "みらいエコ住宅2026のGX志向型125万円（第2期予算81%・注文ZEH枠は9/30終了済）と東京ゼロエミ住宅（最大240万円）は満額併用不可。またワンストップ特例（1/10必着）は6自治体以上や確定申告併用で全件無効化します。",
-        "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
+        "slug": "b2c-uk-carers-allowance-35-hours-rules",
+        "query": "UK Carers Allowance 35 hours earnings limit 2026",
+        "title": "UK Carer's Allowance 2026: 35-Hour Rule, Weekly Earnings Cap & Underlying Entitlement",
+        "h1": "🇬🇧 UK Carer's Allowance 2026: 35-Hour Rule, Weekly Earnings Cap & Underlying Entitlement",
+        "form_code": "DWP Form DS700 (Carer's Allowance)",
+        "cap": "£81.90+/wk + Carer Premium on Pension Credit",
+        "deadline": "3-Month Backdating Window",
+        "fatal_trap": "Over 40% of UK Attendance Allowance (AA1A) claims are delayed or refused by listing diagnoses instead of day/night care frequency, while off-gas-grid heat pump buyers miss the £9,000 Boiler Upgrade Scheme boost (21 Jul 2026 – 31 Mar 2027) or HMRC HICBC thresholds.",
+        "sample_wording": "DWP AA1A Section 12 Safe Phrasing Template: 'Due to [condition], I require verbal prompting and physical supervision [3] times daily for safe mobility, medication management, and washing, plus [2] night-time interventions lasting 20+ minutes.'",
         "supporting_docs": [
-          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
         ]
       }
     }
@@ -165,7 +165,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "DE",
-      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -175,7 +175,7 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
+      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -185,7 +185,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -194,46 +194,52 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-zoyozei-1000man-hikazei-dec31",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
+      "cc": "UK",
+      "slug": "b2c-uk-carers-allowance-35-hours-rules",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
+      "slug": "b2c-de-kfw-458-80-prozent-22400-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
+      "slug": "b2c-de-bafa-tpb-id-einzelmassnahmen-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
+      "slug": "b2c-us-form-2441-childcare-credit-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-uk-carers-allowance-35-hours-rules",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-80-prozent-22400-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-bafa-tpb-id-einzelmassnahmen-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-childcare-credit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-carers-allowance-35-hours-rules.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 4
   },
   "_funnel_snap": {
-    "views": 531,
+    "views": 548,
     "vh": 85,
     "vh_b2c": 50,
     "vh_inst": 35,
@@ -252,7 +258,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 218,
+        "views": 226,
         "vh": 40,
         "vh_b2c": 17,
         "vh_inst": 23,
@@ -270,7 +276,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 97,
+        "views": 102,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -288,7 +294,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 97,
+        "views": 101,
         "vh": 3,
         "vh_b2c": 3,
         "vh_inst": 0,
@@ -300,17 +306,17 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 1502,
-    "mcp_calls": 33,
-    "mcp_real_calls": 20,
+    "agent_card_fetches": 1598,
+    "mcp_calls": 35,
+    "mcp_real_calls": 22,
     "mcp_probe_calls": 13,
-    "a2a_msgs": 328,
-    "widget_loads": 31,
+    "a2a_msgs": 496,
+    "widget_loads": 32,
     "by_country": {
       "GITH": 2,
-      "US": 323,
-      "DE": 8,
-      "PROBE_OR_OTHER": 2,
+      "US": 490,
+      "DE": 9,
+      "PROBE_OR_OTHER": 3,
       "JP": 1,
       "AU": 1,
       "UK": 1
@@ -320,7 +326,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-21T19:23:51Z",
+    "ts_utc": "2026-12-22T01:23:50Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -346,11 +352,11 @@
         "uk": 33.0
       }
     },
-    "updated_at": "2026-12-21T19:23:52Z",
+    "updated_at": "2026-12-22T01:23:51Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
-    "checked_date": "2026-12-21",
+    "checked_date": "2026-12-22",
     "zero_expired_confirmed": true,
     "frozen_program_ids": [
       "us_obbba_sunset_ev_clean_energy_2025"
@@ -363,7 +369,7 @@
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 1,
-        "nearest_days": 10,
+        "nearest_days": 9,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
       },
       "JP": {
@@ -372,7 +378,7 @@
         "closure_signal": "",
         "active_programs": 3,
         "sunset_blocked": 0,
-        "nearest_days": 10,
+        "nearest_days": 9,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
       },
       "AU": {
@@ -381,7 +387,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 10,
+        "nearest_days": 9,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
       },
       "UK": {
@@ -390,7 +396,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 100,
+        "nearest_days": 99,
         "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
       },
       "DE": {
@@ -399,7 +405,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 10,
+        "nearest_days": 9,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
       }
     }
@@ -602,7 +608,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-21T19:23:54Z",
+    "checked_at": "2026-12-22T01:23:53Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -630,17 +636,17 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "jp"
+    "explore": "uk"
   },
   "agent6_l5_proposal": {
-    "title": "Jan2027公民税收新政Schema微件集群",
-    "pain_point_insight": "距离2027年1月申报季仅剩10-20天，普通市民面临复杂的税收抵免新规，急需零点击、开箱即用的合规解答。",
-    "breakthrough_play": "利用纯静态JSON-LD与Schema.org微数据协议，构建嵌入式“2027公民福利计算器”微件，实现搜索引擎结果页（SERP）直接渲染。",
-    "conversion_lift_logic": "免去跳转门槛，在搜索结果页直接展示精准福利金额，激发强烈首触信任，大幅提升B2C自然流量转化率。",
+    "title": "2027年全美公民福利与税收抵免Voice-to-JSON语音意图预检协议",
+    "pain_point_insight": "数百万普通美国公民在1月报税季前，通过Siri、Alexa或车载语音助手查询福利时，无法直接获取结构化的$0免费申领路径。",
+    "breakthrough_play": "推出公开的纯文本/JSON语音意图解析端点与Schema.org VoiceAction集成，使各大消费级语音助手能直接播报CivicPolicyDesk的1页版公民PDF指南。",
+    "conversion_lift_logic": "通过抢占日常语音查询的高频入口，实现零点击意图到本地离线PDF或预检工具的无缝流转，精准捕获传统SEO无法覆盖的长尾语音搜索流量。",
     "countdowns": {
-      "dec25": 4,
-      "dec31": 10,
-      "jan10": 20
+      "dec25": 3,
+      "dec31": 9,
+      "jan10": 19
     },
     "source": "gemini_2_0_flash"
   },
@@ -653,7 +659,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-21T19:24:19Z",
+    "audited_at": "2026-12-22T01:24:23Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -842,14 +848,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 531,
+      "views": 548,
       "calcs": 20,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 371,
+      "views": 388,
       "calcs": 12,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -864,21 +870,21 @@
         "paid": 0
       },
       "JP": {
-        "views": 74,
+        "views": 79,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 162,
+        "views": 170,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 57,
+        "views": 61,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -901,21 +907,21 @@
         "paid": 0
       },
       "JP": {
-        "views": 97,
+        "views": 102,
         "calcs": 5,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 218,
+        "views": 226,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 97,
+        "views": 101,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -936,7 +942,7 @@
         "code": "STAGE-2B READY: EMAIL_DEADLINE_CAPTURE",
         "emoji": "🚨",
         "delta": {
-          "views": 371,
+          "views": 388,
           "calcs": 12,
           "cta_attempts": 0,
           "checkouts": 0,
@@ -946,15 +952,15 @@
       }
     ],
     "drafts_written": [],
-    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+371 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📈 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+371 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n🚨 [STAGE-2B READY: EMAIL_DEADLINE_CAPTURE] Stage-2A 后净增量 ΔCalcs=12/10, ΔCTA_Attempt=0/3, Paid=0 -> 一键激活 stage2_arsenal/deadline_reminder_capture（未付款 72h 截止提醒捕获框）！"
+    "progress_line": "Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+388 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📈 Stage-2A LIVE (2026-12-13) · 净增量 ΔViews=+388 | ΔCalcs=+12/10 | ΔCTA=+0/3 | ΔCheckouts=+0 | Paid=0\n🚨 [STAGE-2B READY: EMAIL_DEADLINE_CAPTURE] Stage-2A 后净增量 ΔCalcs=12/10, ΔCTA_Attempt=0/3, Paid=0 -> 一键激活 stage2_arsenal/deadline_reminder_capture（未付款 72h 截止提醒捕获框）！"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 16,
+    "queue_before": 15,
     "added_today": 0,
     "by_country": {
       "US": 0,
@@ -962,9 +968,9 @@
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 16,
+    "queue_after": 15,
     "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 16 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 15 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
