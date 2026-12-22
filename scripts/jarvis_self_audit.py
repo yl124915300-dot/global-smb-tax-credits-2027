@@ -82,7 +82,7 @@ EXTERNAL_SYNDICATION_STATIC = [
     ("DevTo-DE", "devto", "https://dev.to/yl124915300dot/kfw-458-heizungsforderung-80-22400-eu-bafa-tpb-id-der-vorhabenbeginn--23e8"),
     ("DevTo-AU-UK", "devto", "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im"),
     ("PyPI-Pkg", "pypi", "https://pypi.org/project/civic-policy-deadlines/"),
-    ("HF-Dataset", "huggingface", "https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines"),
+    ("HF-Dataset", "huggingface", "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines"),
 ]
 
 DEFAULT_GIST_FALLBACK = [
