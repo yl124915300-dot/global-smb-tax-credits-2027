@@ -1,6 +1,6 @@
 # 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
 
-> **Auto-Synced Daily (`2026-12-23`)** · **2 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2026-12-23`)** · **126 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -52,11 +52,62 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 
 | Country | Key 2026–2027 Programs | Hard Window | GitHub Pages Index | Live 3s Calculator |
 | :--- | :--- | :---: | :---: | :---: |
-| 🇺🇸 **United States** (0) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
-| 🇬🇧 **United Kingdom** (0) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
+| 🇺🇸 **United States** (49) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
+| 🇬🇧 **United Kingdom** (16) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
 | 🇸🇬 **Singapore** (1) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
 | 🇨🇦 **Canada** (1) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_ca) |
-| 🇦🇺 **Australia** (0) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
+| 🇦🇺 **Australia** (12) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
+
+## 🇺🇸 United States — Active 2026–2027 Deadlines (49 Programs)
+
+| Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
+| :--- | :--- | :---: | :--- |
+| **California — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-california-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Florida — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-florida-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Georgia — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-georgia-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Illinois — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-illinois-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Massachusetts — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-massachusetts-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Michigan — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-michigan-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **New York — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-new-york-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **North Carolina — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-north-carolina-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Ohio — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-ohio-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Pennsylvania — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-pennsylvania-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **Texas — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-texas-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **US 2026 Family Tax Credits, EITC & HSA Deductions** | $2,200/child CTC (Schedule 8812) + EITC (Schedule EIC) + $2,000 Saver's Credit (Form 8880) + HSA (Form 8889) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
+| **US 2026 IRS Section 179 & 100% Bonus Depreciation** | $2.56M Equipment Deduction Cap | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority) |
+| **Washington — 2026 IRS EITC (Schedule EIC) & HSA Deduction (Form 8889) Checklist** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-washington-eitc-hsa-family-credits-2026?ref=gh_authority) |
+| **B2C Au 3Day Childcare Subsidy 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-au-3day-childcare-subsidy-2026?ref=gh_authority) |
+| **B2C Jp Furusato Iryouhi Heiyou 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-iryouhi-heiyou-2026?ref=gh_authority) |
+| **B2C Jp Furusato Onestop Maniawanai 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-onestop-maniawanai-2026?ref=gh_authority) |
+| **B2C Jp Teigaku Genzei Chousei Wasure 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-teigaku-genzei-chousei-wasure-2026?ref=gh_authority) |
+| **B2C Us Ctc 2200 Income Limit 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-ctc-2200-income-limit-2026?ref=gh_authority) |
+| **B2C Us Irs Code 570 971 Refund Delay** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-irs-code-570-971-refund-delay?ref=gh_authority) |
+| **B2C Us Savers Credit 401K Match Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-savers-credit-401k-match-refund?ref=gh_authority) |
+| **Policy Radar: Federal Scholarship Tax Credit: Federal Scholarship Tax Credit 2027** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-federal-scholarship-tax-credit?ref=gh_authority) |
+| **Us 2026 Child Dependent Care Credit Checklist** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-child-dependent-care-credit-checklist?ref=gh_authority) |
+| **Us 2026 Child Tax Credit 2200 Calculator** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-child-tax-credit-2200-calculator?ref=gh_authority) |
+| **Us 2026 Savers Credit Low Income Tax Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2026-savers-credit-low-income-tax-refund?ref=gh_authority) |
+
+## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (16 Programs)
+
+| Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
+| :--- | :--- | :---: | :--- |
+| **UK Shop Small Business Grants Programme 2027** | £10,000 Grant | `2027-02-21` | [Check Eligibility →](https://civicpolicydesk.xyz/p/uk-shop-small-grant-2027/ukshop2027?ref=gh_authority) |
+| **B2C Uk Aa1A Example Phrases 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-uk-aa1a-example-phrases-2026?ref=gh_authority) |
+| **B2C Uk Pension Credit Backdating 3M** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-uk-pension-credit-backdating-3m?ref=gh_authority) |
+| **Greater Manchester — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-manchester-pension-credit-winter-fuel-2026?ref=gh_authority) |
+| **London — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-london-pension-credit-winter-fuel-2026?ref=gh_authority) |
+| **Policy Radar: 2027 rate published as government saves from off-patent medicines** | Varies by income / business tier | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-2027-rate-published-as-government-saves-from-off?ref=gh_authority) |
+| **Policy Radar: UK secures £1.2 billion in fishing quota deals for 2027** | £1.2 billion | `2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-uk-secures-1-2-billion-in-fishing-quota-deals-fo?ref=gh_authority) |
+| **Scotland — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-scotland-pension-credit-winter-fuel-2026?ref=gh_authority) |
+| **UK 2026 Pension Credit, AA1A, HICBC & Boiler Upgrade Scheme** | £238–£363/wk Pension Credit + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 2027-03-31) | `Ongoing 2026–2027` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
+| **Uk Attendance Allowance 114 Week Eligibility** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-attendance-allowance-114-week-eligibility?ref=gh_authority) |
+| **Uk Child Benefit Marriage Allowance Tax Rebate** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-child-benefit-marriage-allowance-tax-rebate?ref=gh_authority) |
+| **Uk Cost Of Living Energy Council Tax Support 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-cost-of-living-energy-council-tax-support-2026?ref=gh_authority) |
+| **Uk Pension Credit Winter Fuel Payment 300 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-pension-credit-winter-fuel-payment-300-2026?ref=gh_authority) |
+| **Wales — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-wales-pension-credit-winter-fuel-2026?ref=gh_authority) |
+| **West Midlands — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-west-midlands-pension-credit-winter-fuel-2026?ref=gh_authority) |
+| **Yorkshire — 2026 DWP Pension Credit, £300 Winter Fuel & Attendance Allowance (£114.60/wk)** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/uk-yorkshire-pension-credit-winter-fuel-2026?ref=gh_authority) |
 
 ## 🇸🇬 Singapore — Active 2026–2027 Deadlines (1 Programs)
 
@@ -69,6 +120,79 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
 | **Canada CRA Small Business Tax Credits & Canada Child Benefit Indexation (2026–2027)** | Indexed Annual Tax-Free Family & Small Business Deduction Caps | `2026-12-31 / 2027 Filing Window` | [Check Eligibility →](https://civicpolicydesk.xyz/?ref=gh_authority_ca) |
+
+## 🇦🇺 Australia — Active 2026–2027 Deadlines (12 Programs)
+
+| Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
+| :--- | :--- | :---: | :--- |
+| **Australia QLD Construction Business Advancement Grant 2027** | Up to A$5,000 | `2027-05-06` | [Check Eligibility →](https://civicpolicydesk.xyz/p/au-qld-construction-grant-2027/auqld2027?ref=gh_authority) |
+| **ACT — 2026 3-Day Child Care Subsidy, State Energy Rebates & Unclaimed Medicare** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-act-childcare-energy-rebates-2026?ref=gh_authority) |
+| **Au 3 Day Child Care Subsidy 2026 Calculator** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-3-day-child-care-subsidy-2026-calculator?ref=gh_authority) |
+| **Au Qld Nsw Vic Energy Bill Rebate 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-qld-nsw-vic-energy-bill-rebate-2026?ref=gh_authority) |
+| **Au Rent Assistance Centrelink 2026 Eligibility** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-rent-assistance-centrelink-2026-eligibility?ref=gh_authority) |
+| **Au Unclaimed Medicare Rebates Mygov Check** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-unclaimed-medicare-rebates-mygov-check?ref=gh_authority) |
+| **Australia 2026 Child Care, Medicare Safety Net & Rebates** | 3-Day Child Care Guarantee + Medicare Safety Net ($861.20 Concessional / $2,699.10 General, resets Dec 31 → $894.70/$2,804.30 Jan 1, 2027) | `2026-12-31 Reset` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
+| **NSW — 2026 3-Day Child Care Subsidy, State Energy Rebates & Unclaimed Medicare** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-nsw-childcare-energy-rebates-2026?ref=gh_authority) |
+| **Queensland — 2026 3-Day Child Care Subsidy, State Energy Rebates & Unclaimed Medicare** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-qld-childcare-energy-rebates-2026?ref=gh_authority) |
+| **South Australia — 2026 3-Day Child Care Subsidy, State Energy Rebates & Unclaimed Medicare** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-sa-childcare-energy-rebates-2026?ref=gh_authority) |
+| **Victoria — 2026 3-Day Child Care Subsidy, State Energy Rebates & Unclaimed Medicare** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-vic-childcare-energy-rebates-2026?ref=gh_authority) |
+| **Western Australia — 2026 3-Day Child Care Subsidy, State Energy Rebates & Unclaimed Medicare** | Regional 2026 Program Cap | `Dec 31, 2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/au-wa-childcare-energy-rebates-2026?ref=gh_authority) |
+
+## 🌐 JP — Active 2026–2027 Deadlines (26 Programs)
+
+| Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
+| :--- | :--- | :---: | :--- |
+| **Japan Tokyo SME Business Succession Growth Grant** | Up to ¥8,000,000 | `2026-12-25` | [Check Eligibility →](https://civicpolicydesk.xyz/p/jp-jigyo-shokei-seicho-2026/eed969d0915e?ref=gh_authority) |
+| **Japan 2026 Housing, Childcare & Tax-Free Gift Calculator** | Program caps ¥2.4M (東京ゼロエミ, ends 2027-03-31) / ¥1.25M (みらいエコ住宅2026 GX, 81% budget; non-stackable at full cap with 東京ゼロエミ) / ¥10M Gift Tax (Dec 31) / Furusato (Jan 10) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/jp?ref=gh_authority) |
+| **Jp Aichi Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-aichi-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Chiba Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-chiba-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Fukuoka Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-fukuoka-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Furusato Nozei 2026 Limit Calculator** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-furusato-nozei-2026-limit-calculator?ref=gh_authority) |
+| **Jp Hokkaido Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hokkaido-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Hyogo Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hyogo-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Jutaku Zoyo Hikazei Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-jutaku-zoyo-hikazei-dec31-2026?ref=gh_authority) |
+| **Jp Kanagawa Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Kyoto Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kyoto-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Mirai Eco Jutaku 2026 Hojo 125Man** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-mirai-eco-jutaku-2026-hojo-125man?ref=gh_authority) |
+| **Jp Osaka Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-osaka-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Saitama Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-saitama-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Tokyo Furusato Tax Dec31 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-tokyo-furusato-tax-dec31-2026?ref=gh_authority) |
+| **Jp Tokyo Zero Emi Jutaku 240Man 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-tokyo-zero-emi-jutaku-240man-2026?ref=gh_authority) |
+| **京都府 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kyoto-mirai-eco-housing-2026?ref=gh_authority) |
+| **兵庫県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hyogo-mirai-eco-housing-2026?ref=gh_authority) |
+| **北海道 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-hokkaido-mirai-eco-housing-2026?ref=gh_authority) |
+| **千葉県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-chiba-mirai-eco-housing-2026?ref=gh_authority) |
+| **埼玉県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-saitama-mirai-eco-housing-2026?ref=gh_authority) |
+| **大阪府 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-osaka-mirai-eco-housing-2026?ref=gh_authority) |
+| **愛知県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-aichi-mirai-eco-housing-2026?ref=gh_authority) |
+| **東京都 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-tokyo-mirai-eco-housing-2026?ref=gh_authority) |
+| **神奈川県 — みらいエコ住宅2026・省エネ住宅補助金（最大125万〜240万円）** | Regional 2026 Program Cap | `12/25・12/31 締切` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/jp-kanagawa-mirai-eco-housing-2026?ref=gh_authority) |
+
+## 🌐 DE — Active 2026–2027 Deadlines (21 Programs)
+
+| Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
+| :--- | :--- | :---: | :--- |
+| **Germany BAFA KMU Digitalisierung & KI 2027** | 50%–80% Advisory Subsidy | `Effective 2027-01-01` | [Check Eligibility →](https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority) |
+| **Baden-Württemberg — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Baden-Württemberg — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-baden-wuerttemberg-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Bayern — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Bayern — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-bayern-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Berlin — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-berlin-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Berlin — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-berlin-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **De Kfw 458 Heizungsfoerderung 80 Prozent** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-kfw-458-heizungsfoerderung-80-prozent?ref=gh_authority) |
+| **De Steuererklaerung 2026 Pauschalen Rueckerstattung** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-steuererklaerung-2026-pauschalen-rueckerstattung?ref=gh_authority) |
+| **De Wohngeld Plus Kinderzuschlag 2026 Check** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-wohngeld-plus-kinderzuschlag-2026-check?ref=gh_authority) |
+| **Germany 2026 KfW 458, BAFA & Family Subsidies** | Up to 80% KfW 458 (max 22,400 € on 28,000 € base since 2026-07-21) + BAFA (TPB-ID) + §35a/§35c EStG + KiZ/Wohngeld | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/citizen/de?ref=gh_authority) |
+| **Hamburg — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hamburg-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Hamburg — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hamburg-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Hessen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hessen-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Hessen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-hessen-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Niedersachsen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-niedersachsen-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Niedersachsen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-niedersachsen-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Nordrhein-Westfalen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-nrw-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Nordrhein-Westfalen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-nrw-kfw-458-heizung-80-2026?ref=gh_authority) |
+| **Sachsen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-sachsen-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
+| **Sachsen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-sachsen-kfw-458-heizung-80-2026?ref=gh_authority) |
 
 ## 🧩 Embed Free 3-Second Tax Credit Calculator on Your Accounting / Advisory Blog
 

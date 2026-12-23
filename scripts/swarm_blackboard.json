@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-23",
-  "run_ts": "2026-12-23T01:23:52Z",
+  "run_ts": "2026-12-23T07:23:51Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 6,
+  "llm_calls_used": 5,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -31,7 +31,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "民間事業者向けのマイナンバーカード活用を検討するための基礎資料を更新しました",
+      "live_signal": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち全ての地方公共団体情報システムに共通して実装することができる機能の標準を定める命令第五条第二項の規定に基づき",
       "form_code": "みらいエコ住宅2026（GX125万円・予算81%）· 東京ゼロエミ（2027/3/31締切）· ワンストップ特例（1/10必着）",
       "cap": "制度別上限目安：みらいエコ住宅GX125万円（東京ゼロエミ満額併用不可・注文ZEH 9/30終了済）・東京ゼロエミ最大240万円・贈与非課税1,000万円(12/31)",
       "deadline": "2026年12月31日（ワンストップ特例は2027年1月10日必着・東京ゼロエミは2027年3月31日）",
@@ -63,79 +63,71 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-form-8880-retirement-savings-contributions-savers-credit-2026",
-      "seed_query": "Form 8880 savers credit retirement savings contributions maximum AGI 2026",
+      "slug": "b2c-us-2026-schedule-8812-child-tax-credit-calculator",
+      "seed_query": "2026 schedule 8812 child tax credit calculator IRS",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Form 8880 savers credit retirement savings contributions maximum AGI 2026",
+      "best_query": "2026 schedule 8812 child tax credit calculator IRS",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "slug": "b2c-us-form-8880-retirement-savings-contributions-savers-credit-2026",
-        "query": "Form 8880 savers credit retirement savings contributions maximum AGI 2026",
-        "title": "Maximizing the 2026 Retirement Savings Contributions Credit via IRS Form 8880",
-        "h1": "🇺🇸 Maximizing the 2026 Retirement Savings Contributions Credit via IRS Form 8880",
-        "form_code": "Form 8880",
-        "cap": "Up to $1,000 ($2,000 for married filing jointly)",
+        "slug": "b2c-us-2026-schedule-8812-child-tax-credit-calculator",
+        "query": "2026 schedule 8812 child tax credit calculator IRS",
+        "title": "2026 IRS Schedule 8812 Child Tax Credit ($2,200) Instant Calculator & A4 Toolkit",
+        "h1": "🇺🇸 2026 IRS Schedule 8812 Child Tax Credit ($2,200) Instant Calculator & A4 Toolkit",
+        "form_code": "Schedule 8812 / Form 1040",
+        "cap": "$2,200 refundable credit",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-23T01:24:00Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
       "cc": "us",
-      "slug": "b2c-us-form-2441-child-and-dependent-care-expenses-cap-2026",
-      "seed_query": "Form 2441 child and dependent care expenses maximum credit percentage 2026",
+      "slug": "b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026",
+      "seed_query": "Schedule EIC earned income tax credit investment income limit 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Form 2441 child and dependent care expenses maximum credit percentage 2026",
+      "best_query": "Schedule EIC earned income tax credit investment income limit 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "slug": "b2c-us-form-2441-child-and-dependent-care-expenses-cap-2026",
-        "query": "Form 2441 child and dependent care expenses maximum credit percentage 2026",
-        "title": "Claiming the 2026 Child and Dependent Care Credit Using IRS Form 2441",
-        "h1": "🇺🇸 Claiming the 2026 Child and Dependent Care Credit Using IRS Form 2441",
-        "form_code": "Form 2441",
-        "cap": "Up to $1,050 ($2,100 for two or more dependents)",
+        "slug": "b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026",
+        "query": "Schedule EIC earned income tax credit investment income limit 2026",
+        "title": "2026 Schedule EIC & EITC Disqualifying Investment Income Rules Explained",
+        "h1": "🇺🇸 2026 Schedule EIC & EITC Disqualifying Investment Income Rules Explained",
+        "form_code": "Schedule EIC / Form 1040",
+        "cap": "$11,610 investment income limit",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-23T01:24:00Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombination-antrag-2026",
-      "seed_query": "Kinderzuschlag Wohngeld Plus Kombination Einkommensanrechnung 2026",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026",
+      "seed_query": "Kinderzuschlag 297 Euro und Wohngeld Plus gleichzeitig beantragen Einkommensgrenze 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Kinderzuschlag Wohngeld Plus Kombination Einkommensanrechnung 2026",
+      "best_query": "Kinderzuschlag 297 Euro und Wohngeld Plus gleichzeitig beantragen Einkommensgrenze 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
-        "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombination-antrag-2026",
-        "query": "Kinderzuschlag Wohngeld Plus Kombination Einkommensanrechnung 2026",
-        "title": "Kinderzuschlag & Wohngeld Plus kombinieren: Voraussetzungen und Einkommensanrechnung",
-        "h1": "🇩🇪 Kinderzuschlag & Wohngeld Plus kombinieren: Voraussetzungen und Einkommensanrechnung",
-        "form_code": "KiZ / Wohngeldantrag",
-        "cap": "Individueller bedarfsorientierter Zuschlag",
-        "deadline": "2026-12-31",
+        "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026",
+        "query": "Kinderzuschlag 297 Euro und Wohngeld Plus gleichzeitig beantragen Einkommensgrenze 2026",
+        "title": "Kinderzuschlag (bis 297 €) + Wohngeld Plus 2026/2027: So vermeiden Familien die Ablehnungsfalle",
+        "h1": "🇩🇪 Kinderzuschlag (bis 297 €) + Wohngeld Plus 2026/2027: So vermeiden Familien die Ablehnungsfalle",
+        "form_code": "Familienkasse Kinderzuschlag + Wohngeld Plus",
+        "cap": "bis 297 €/Kind + Wohngeld",
+        "deadline": "Monatliche Antragsfrist",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
@@ -144,44 +136,40 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-23T01:24:00Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        "created_at": "2026-12-23T07:23:58Z",
+        "engine_used": "swarm_fission(gemini_unavailable)"
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-ccs-activity-test-exemption-study-parent-grace-period",
-      "seed_query": "Child Care Subsidy activity test exemption study parent grace period 2026",
+      "cc": "jp",
+      "slug": "b2c-jp-tokyo-zero-emi-jutaku-240man-2027",
+      "seed_query": "東京ゼロエミ住宅 240万円 申請期限 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Child Care Subsidy activity test exemption study parent grace period 2026",
+      "best_query": "東京ゼロエミ住宅 240万円 申請期限 2027",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "au",
-        "slug": "b2c-au-ccs-activity-test-exemption-study-parent-grace-period",
-        "query": "Child Care Subsidy activity test exemption study parent grace period 2026",
-        "title": "CCS Activity Test Exemptions & Study Grace Periods for Australian Parents in 2026",
-        "h1": "🇦🇺 CCS Activity Test Exemptions & Study Grace Periods for Australian Parents in 2026",
-        "form_code": "Centrelink / myGov CCS Claim",
-        "cap": "Up to 100 subsidized hours per fortnight",
-        "deadline": "2027-06-30",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "slug": "b2c-jp-tokyo-zero-emi-jutaku-240man-2027",
+        "query": "東京ゼロエミ住宅 240万円 申請期限 2027",
+        "title": "Tokyo Zero-Emission Housing Grant Guide: Maximizing the 2,400,000 Yen Subsidy",
+        "h1": "🇯🇵 Tokyo Zero-Emission Housing Grant Guide: Maximizing the 2,400,000 Yen Subsidy",
+        "form_code": "Tokyo Zero-Emi Form",
+        "cap": "2,400,000 JPY",
+        "deadline": "2027-03-31",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ],
-        "created_at": "2026-12-23T01:24:00Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+        ]
       }
     }
   ],
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-form-8880-retirement-savings-contributions-savers-credit-2026",
+      "slug": "b2c-us-2026-schedule-8812-child-tax-credit-calculator",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -191,7 +179,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-form-2441-child-and-dependent-care-expenses-cap-2026",
+      "slug": "b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -201,7 +189,7 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombination-antrag-2026",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026",
       "score": 100,
       "passed": true,
       "rewritten": true,
@@ -210,46 +198,52 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-ccs-activity-test-exemption-study-parent-grace-period",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
+      "cc": "JP",
+      "slug": "b2c-jp-tokyo-zero-emi-jutaku-240man-2027",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-8880-retirement-savings-contributions-savers-credit-2026",
+      "slug": "b2c-us-2026-schedule-8812-child-tax-credit-calculator",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-form-2441-child-and-dependent-care-expenses-cap-2026",
+      "slug": "b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombination-antrag-2026",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-jp-tokyo-zero-emi-jutaku-240man-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8880-retirement-savings-contributions-savers-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-child-and-dependent-care-expenses-cap-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-kombination-antrag-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-2026-schedule-8812-child-tax-credit-calculator.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-tokyo-zero-emi-jutaku-240man-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 4
   },
   "_funnel_snap": {
-    "views": 584,
+    "views": 589,
     "vh": 91,
     "vh_b2c": 53,
     "vh_inst": 38,
@@ -261,6 +255,7 @@
       "pdf": 0,
       "pypi": 4,
       "hf": 0,
+      "hf_space": 0,
       "oss": 4
     },
     "calcs": 20,
@@ -269,7 +264,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 244,
+        "views": 246,
         "vh": 44,
         "vh_b2c": 18,
         "vh_inst": 26,
@@ -278,7 +273,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 108,
+        "views": 111,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -317,15 +312,15 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 1973,
-    "mcp_calls": 37,
+    "agent_card_fetches": 2076,
+    "mcp_calls": 38,
     "mcp_real_calls": 22,
-    "mcp_probe_calls": 15,
-    "a2a_msgs": 1161,
-    "widget_loads": 35,
+    "mcp_probe_calls": 16,
+    "a2a_msgs": 1315,
+    "widget_loads": 41,
     "by_country": {
       "GITH": 2,
-      "US": 1154,
+      "US": 1308,
       "DE": 10,
       "PROBE_OR_OTHER": 3,
       "JP": 1,
@@ -337,7 +332,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-23T01:23:52Z",
+    "ts_utc": "2026-12-23T07:23:51Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -363,7 +358,7 @@
         "uk": 33.0
       }
     },
-    "updated_at": "2026-12-23T01:23:53Z",
+    "updated_at": "2026-12-23T07:23:52Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -619,7 +614,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-23T01:23:54Z",
+    "checked_at": "2026-12-23T07:23:54Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -647,33 +642,26 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "au"
+    "explore": "jp"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 8,
+    "added_count": 1,
     "slugs": [
-      "b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026",
-      "b2c-de-kfw-458-heizungsfoerderung-einkommensbonus-antrag",
-      "b2c-au-medicare-safety-net-threshold-reaches-general-concessional",
-      "b2c-de-paragraph-35a-estg-handwerkerleistungen-steuerbonus-2026",
-      "b2c-au-ccs-activity-test-exemption-study-parent-grace-period",
-      "b2c-us-form-2441-child-and-dependent-care-expenses-cap-2026",
-      "b2c-de-kinderzuschlag-wohngeld-plus-kombination-antrag-2026",
-      "b2c-us-form-8880-retirement-savings-contributions-savers-credit-2026"
+      "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026"
     ]
   },
   "agent6_l5_proposal": {
-    "title": "主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。",
-    "pain_point_insight": "核心病灶=高精算互动(20次，贝叶斯精算率38.9%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。",
-    "breakthrough_play": "已向动态选题池注入 2 个针对 DE/US 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
-    "conversion_lift_logic": "SQLite v2.1 进化脑 (bayesian_funnel_fallback(gemini_unavailable))",
+    "title": "在计算结果页引入10秒倒计时优惠锁定义码组件，显著提升CTA点击率。",
+    "pain_point_insight": "累积精算20次，PyPI贡献10次，但CTA与留资均为0，存在高精算无点击断层。",
+    "breakthrough_play": "优化计算结果页CTA文案与视觉锚点，增加即时解锁限时特惠引导。",
+    "conversion_lift_logic": "SQLite v2.1 进化脑 (gemini-3.5-flash-lite)",
     "countdowns": {
       "dec25": 2,
       "dec31": 8,
       "jan10": 18
     },
-    "source": "bayesian_funnel_fallback(gemini_unavailable)"
+    "source": "gemini-3.5-flash-lite"
   },
   "price_consistency_audit": {
     "ok": true,
@@ -684,7 +672,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-23T01:24:11Z",
+    "audited_at": "2026-12-23T07:24:15Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -733,8 +721,8 @@
     "syndication_liveness": {
       "ok": true,
       "skipped": false,
-      "online": 12,
-      "total": 12,
+      "online": 13,
+      "total": 13,
       "down": [],
       "details": [
         {
@@ -820,6 +808,13 @@
           "url": "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines",
           "http": "200",
           "ok": true
+        },
+        {
+          "label": "HF-Space-App",
+          "platform": "huggingface_space",
+          "url": "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026",
+          "http": "200",
+          "ok": true
         }
       ]
     }
@@ -880,14 +875,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 584,
+      "views": 589,
       "calcs": 20,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 424,
+      "views": 429,
       "calcs": 12,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -902,14 +897,14 @@
         "paid": 0
       },
       "JP": {
-        "views": 85,
+        "views": 88,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 188,
+        "views": 190,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -939,14 +934,14 @@
         "paid": 0
       },
       "JP": {
-        "views": 108,
+        "views": 111,
         "calcs": 5,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
       "US": {
-        "views": 244,
+        "views": 246,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -971,53 +966,25 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+424 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+424 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+50V/+1C/+0A) · JP(+85V/+3C/+0A) · US(+188V/+2C/+0A) · UK(+67V/+2C/+0A) · AU(+34V/+4C/+0A) (Stage-2C 待首单触发)"
+    "progress_line": "Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+429 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+429 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+50V/+1C/+0A) · JP(+88V/+3C/+0A) · US(+190V/+2C/+0A) · UK(+67V/+2C/+0A) · AU(+34V/+4C/+0A) (Stage-2C 待首单触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "REPLENISHED",
+    "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 32,
-    "added_today": 2,
+    "queue_before": 28,
+    "added_today": 0,
     "by_country": {
       "US": 0,
       "UK": 0,
-      "AU": 0,
-      "CA": 2
+      "AU": 0
     },
-    "queue_after": 34,
-    "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 34 个社区/图书馆节点 (今日新筛 +2: CA+2 · 日限≤10封)",
-    "sample_added": [
-      {
-        "country": "CA",
-        "org_name": "New Tecumseth Public Library",
-        "domain": "ntpl.ca",
-        "email": "adultservices@ntpl.ca",
-        "category": "ca_community_library",
-        "has_resource_page_signal": true,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-23T01:26:51Z"
-      },
-      {
-        "country": "CA",
-        "org_name": "Mohawks of Akwesasne First Nation Public Library",
-        "domain": "akwesasneculturalcenter.org",
-        "email": "info@akwesasneculturalcenter.org",
-        "category": "ca_community_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-23T01:26:55Z"
-      }
-    ]
+    "queue_after": 28,
+    "kv_written": false,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 28 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "sample_added": []
   },
   "ntfy_http": 200
 }
