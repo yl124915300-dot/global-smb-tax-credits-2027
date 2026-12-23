@@ -1,7 +1,22 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T01:24:00Z",
+  "updated_at": "2026-12-23T01:47:51Z",
   "topics": [
+    {
+      "cc": "us",
+      "slug": "b2c-us-2026-schedule-8812-child-tax-credit-calculator",
+      "query": "2026 schedule 8812 child tax credit calculator IRS",
+      "title": "2026 IRS Schedule 8812 Child Tax Credit ($2,200) Instant Calculator & A4 Toolkit",
+      "h1": "🇺🇸 2026 IRS Schedule 8812 Child Tax Credit ($2,200) Instant Calculator & A4 Toolkit",
+      "form_code": "Schedule 8812 / Form 1040",
+      "cap": "$2,200 refundable credit",
+      "deadline": "2026-12-31",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Target active US 2026 Child Tax Credit high-intent searchers with direct MAGI calculation.",
+      "created_at": "2026-12-23T01:47:51Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
     {
       "cc": "us",
       "slug": "b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026",
@@ -381,201 +396,6 @@
       ],
       "created_at": "2026-12-22T03:46:48Z",
       "engine_used": "swarm_fission(no_gemini_key)"
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026",
-      "query": "Kinderzuschlag 297 Euro und Wohngeld Plus gleichzeitig beantragen Einkommensgrenze 2026",
-      "title": "Kinderzuschlag (bis 297 €) + Wohngeld Plus 2026/2027: So vermeiden Familien die Ablehnungsfalle",
-      "h1": "🇩🇪 Kinderzuschlag (bis 297 €) + Wohngeld Plus 2026/2027: So vermeiden Familien die Ablehnungsfalle",
-      "form_code": "Familienkasse Kinderzuschlag + Wohngeld Plus",
-      "cap": "bis 297 €/Kind + Wohngeld",
-      "deadline": "Monatliche Antragsfrist",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Stand 21.07.2026): 'Dieser Vertrag steht unter der aufschiebenden Bedingung der schriftlichen KfW-Förderzusage (Programm 458, max. 80 % auf 28.000 €) nach Vorlage der BzA-ID bzw. BAFA TPB-ID.'",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-      ],
-      "created_at": "2026-12-22T03:46:48Z",
-      "engine_used": "swarm_fission(no_gemini_key)"
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-eitc-form-8862-recertification-after-disallowance-2027",
-      "query": "IRS EITC Form 8862 recertification after prior disallowance 2027 filing checklist",
-      "title": "IRS EITC Disallowed Previously? Filing Season 2027 Recertification Checklist (Up to $8,046)",
-      "h1": "🇺🇸 IRS EITC Disallowed Previously? Filing Season 2027 Recertification Checklist (Up to $8,046)",
-      "form_code": "IRS EITC Recertification Self-Check",
-      "cap": "Up to $8,046",
-      "deadline": "Jan–Apr 15, 2027 Filing",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
-      "supporting_docs": [
-        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-      ],
-      "created_at": "2026-12-22T03:46:48Z",
-      "engine_used": "swarm_fission(no_gemini_key)"
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-savers-credit-agi-cliff-401k-ira-dec31-2026",
-      "query": "IRS Saver Credit AGI cliff 50 percent 20 percent 10 percent 2026 retirement contribution",
-      "title": "2026 Saver's Credit AGI Cliff ($1,000/$2,000): Don't Lose 50% Rate by $1 Over Threshold",
-      "h1": "🇺🇸 2026 Saver's Credit AGI Cliff ($1,000/$2,000): Don't Lose 50% Rate by $1 Over Threshold",
-      "form_code": "IRS Retirement Savings Contributions Credit",
-      "cap": "Up to $1,000 / $2,000 MFJ",
-      "deadline": "Dec 31 401(k) / Apr 15 IRA",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
-      "supporting_docs": [
-        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-      ],
-      "created_at": "2026-12-22T03:46:48Z",
-      "engine_used": "swarm_fission(no_gemini_key)"
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-child-tax-credit-divorced-parents-tiebreaker-2026",
-      "query": "IRS Child Tax Credit divorced parents residency tiebreaker Form 8332 CP05 freeze 2026",
-      "title": "2026 Child Tax Credit ($2,200) Divorced Parents Tie-Breaker: Avoid IRS Dual-Claim Refund Freeze",
-      "h1": "🇺🇸 2026 Child Tax Credit ($2,200) Divorced Parents Tie-Breaker: Avoid IRS Dual-Claim Refund Freeze",
-      "form_code": "IRS Child Tax Credit Residency & Release Check",
-      "cap": "$2,200 / qualifying child",
-      "deadline": "Jan–Apr 15, 2027 Filing",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "Schedule 8812 & Schedule EIC Pre-Audit: Verify work-authorized child SSN issued before due date, W-2 Box 1 exact match against IRS Wage Transcript, Form 8862 prior-disallowance status, and Form 8889 HSA contribution cap.",
-      "supporting_docs": [
-        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-      ],
-      "created_at": "2026-12-22T03:46:48Z",
-      "engine_used": "swarm_fission(no_gemini_key)"
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-ccs-activity-test-commute-study-hours-2026",
-      "query": "Australia Child Care Subsidy CCS activity test commute travel unpaid family business hours 2026",
-      "title": "Australia 3-Day CCS Guarantee & Activity Test: Count Commute & Study Hours to Avoid Losing A$3,800",
-      "h1": "🇦🇺 Australia 3-Day CCS Guarantee & Activity Test: Count Commute & Study Hours to Avoid Losing A$3,800",
-      "form_code": "Services Australia CCS Activity Test",
-      "cap": "A$3,800+ / yr",
-      "deadline": "2026-27 FY Balancing",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit: 'Confirm manual Family Safety Net Registration on myGov before Dec 31 reset + log paid work [28h] + commute [6h] + study/unpaid family business [4h] = 38 hrs/fn for 100h CCS cap.'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2026-12-22T03:46:48Z",
-      "engine_used": "swarm_fission(no_gemini_key)"
-    },
-    {
-      "cc": "jp",
-      "slug": "b2c-jp-mirai-eco-chouki-yuryo-80man-tokyo-zeroemi-heiyou-2026",
-      "query": "みらいエコ住宅2026 長期優良住宅 80万円 東京ゼロエミ住宅 併用 条件 比較",
-      "title": "みらいエコ住宅2026（長期優良80万円）と東京ゼロエミ住宅の正しい併用判定ガイド（GX併用不可回避）",
-      "h1": "🇯🇵 みらいエコ住宅2026（長期優良80万円）と東京ゼロエミ住宅の正しい併用判定ガイド（GX併用不可回避）",
-      "form_code": "みらいエコ住宅2026×東京ゼロエミ併用判定",
-      "cap": "最大 240万円＋国枠要件内",
-      "deadline": "2026/12/31・2027/3/31締切",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェックメモ：「GX125万円×東京ゼロエミ満額併用不可を確認済（長期優良80万円等と比較）｜ ふるさと納税5自治体以内・1/10必着 ｜ 確定申告併用時は全寄附金を申告書へ再転記」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-22T03:46:48Z",
-      "engine_used": "swarm_fission(no_gemini_key)"
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
-      "query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
-      "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
-      "h1": "🇦🇺 Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
-      "form_code": "Services Australia Medicare Safety Net Family Registration",
-      "cap": "80% Out-of-Pocket Rebate",
-      "deadline": "Dec 31, 2026 Reset (Rises Jan 1, 2027)",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
-      "rationale": "澳洲 12/31 跨年门槛上涨 ($861.20→$894.70) 倒计时 10 天最强紧迫刚需。",
-      "created_at": "2026-12-22T01:47:52Z",
-      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
-      "consumed": false
-    },
-    {
-      "cc": "jp",
-      "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
-      "query": "ふるさと納税 ワンストップ特例 医療費控除 併用 無効 確定申告 やり直し 2026",
-      "title": "ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
-      "h1": "🇯🇵 ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
-      "form_code": "ふるさと納税 寄附金税額控除・ワンストップ特例（1/10必着）",
-      "cap": "住民税・所得税 自己負担2,000円超過分全額控除",
-      "deadline": "12/31寄附締切・1/10必着",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "日本年底/1月10日最高频失效痛点，精准导流至 /citizen/jp 收入上限精算。",
-      "created_at": "2026-12-22T01:47:52Z",
-      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
-      "consumed": false
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-kfw458-warmepumpe-antrag",
-      "query": "KfW 458 Wärmepumpe 2026 Antrag Dokumente",
-      "title": "KfW 458 Heizungsförderung 80% Zuschuss Selbst-Antrag Toolkit",
-      "h1": "🇩🇪 KfW 458 Heizungsförderung 80% Zuschuss Selbst-Antrag Toolkit",
-      "form_code": "KfW 458 / BAFA TPB",
-      "cap": "22.400 €",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "德国DE在当前漏斗中访问热度高且计算活跃，针对KfW 458新规提供直接可填的PDF工具包能有效转化高意向家庭。",
-      "created_at": "2026-12-21T11:19:21Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-claim",
-      "query": "Medicare Safety Net threshold claim form 2026 2027",
-      "title": "2026/2027 Medicare Safety Net Concessional Threshold Claim Toolkit",
-      "h1": "🇦🇺 2026/2027 Medicare Safety Net Concessional Threshold Claim Toolkit",
-      "form_code": "Medicare Safety Net Claim",
-      "cap": "A$2,699.10",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
-      "rationale": "澳大利亚AU地区计算活跃度排名第一（6次计算），针对Safety Net阈值申报能直击医疗自付费用痛点。",
-      "created_at": "2026-12-21T11:19:21Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
-      "query": "IRS HSA Form 8889 last-month rule testing period Dec 31 2026 penalty",
-      "title": "2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
-      "h1": "🇺🇸 2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
-      "form_code": "IRS HSA Deduction & Household Credit Audit Check",
-      "cap": "$4,300–$8,550 HSA + $2,200 CTC",
-      "deadline": "Dec 31, 2026 Eligibility Cutoff",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "美区 12/31 截止窗口最高意向现行税法词，100% 规避废止的 5695/EV，直连 v2.1 美区 MAGI 精算。",
-      "created_at": "2026-12-21T11:16:04Z",
-      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
-      "consumed": false
     }
   ]
 }
