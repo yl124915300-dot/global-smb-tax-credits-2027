@@ -1949,12 +1949,59 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     return "\n".join(lines)
 
 
+def _utf8_safe_truncate(text: str, max_bytes: int = 1600) -> str:
+    raw = text.encode("utf-8")
+    if len(raw) <= max_bytes:
+        return text
+    suffix = "\n…(已精简)"
+    limit = max(64, max_bytes - len(suffix.encode("utf-8")))
+    return raw[:limit].decode("utf-8", errors="ignore").rstrip() + suffix
+
+
+def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap: dict = None) -> str:
+    """Compact iOS-APNs-safe mobile brief strictly <= 1,600 UTF-8 bytes (full brief stays in logs)."""
+    full = render_boss_ntfy_brief(blackboard, funnel_snap=funnel_snap, a2a_snap=a2a_snap)
+    keep_prefixes = (
+        "【🚀 Glama",
+        "【⚡",
+        "📌【3秒老板结论】",
+        "🛡 贾维斯自检门禁：",
+        "💰 营收与结账：",
+        "📊 v2.1上线后纯增量",
+        "🧑 真人进店量：",
+        "🚢 借船截流：",
+        "🌍 最活跃国家",
+        "📝 本轮自动扩页：",
+        "🧠 贾维斯进化脑：",
+    )
+    compact = []
+    for ln in full.splitlines():
+        s = ln.strip()
+        if not s:
+            continue
+        if s.startswith("——————————"):
+            continue
+        if any(s.startswith(p) for p in keep_prefixes):
+            if s.startswith("📌【3秒老板结论】"):
+                s = s.replace("（ref_community_library）", "").replace("（全员首屏已默认出价）", "")
+            elif s.startswith("🧑 真人进店量："):
+                s = s.replace("（全员首屏已默认出价）", "")
+            elif s.startswith("🛡 贾维斯自检门禁："):
+                s = s.replace("（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）", "（5/5 收银防扒+12PDF 全绿）")
+            elif s.startswith("📝 本轮自动扩页："):
+                s = s.replace("已针对热门痛点自动发布", "新发").replace("并秒推搜索引擎收录", "·IndexNow")
+            elif s.startswith("🧠 贾维斯进化脑：") and len(s) > 120:
+                s = s[:118] + "…"
+            compact.append(s)
+    return _utf8_safe_truncate("\n".join(compact), 1600)
+
+
 def send_swarm_ntfy_brief(blackboard: dict) -> int:
     topic_url = os.environ.get("NTFY_TOPIC_URL", "").strip().strip('"').strip("'")
     if not topic_url or not topic_url.startswith("http"):
         return 0
     urls = blackboard.get("agent5_published_pages") or []
-    body = render_boss_ntfy_brief(blackboard)
+    body = render_mobile_ntfy_brief(blackboard)
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,
