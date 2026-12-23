@@ -1,7 +1,167 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T19:24:00Z",
+  "updated_at": "2026-12-23T01:24:00Z",
   "topics": [
+    {
+      "cc": "us",
+      "slug": "b2c-us-schedule-eic-eitc-disqualifying-investment-income-2026",
+      "query": "Schedule EIC earned income tax credit investment income limit 2026",
+      "title": "2026 Schedule EIC & EITC Disqualifying Investment Income Rules Explained",
+      "h1": "🇺🇸 2026 Schedule EIC & EITC Disqualifying Investment Income Rules Explained",
+      "form_code": "Schedule EIC / Form 1040",
+      "cap": "$11,610 investment income limit",
+      "deadline": "2026-12-31",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-heizungsfoerderung-einkommensbonus-antrag",
+      "query": "KfW 458 Heizungsförderung Einkommensbonus 30 bis 40 Prozent Antrag",
+      "title": "KfW 458 Heizungsförderung: Einkommensbonus & Klimageschwindigkeits-Bonus richtig beantragen",
+      "h1": "🇩🇪 KfW 458 Heizungsförderung: Einkommensbonus & Klimageschwindigkeits-Bonus richtig beantragen",
+      "form_code": "KfW 458",
+      "cap": "Bis zu 70% Gesamtförderung",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-threshold-reaches-general-concessional",
+      "query": "Medicare Safety Net threshold general concessional calculation 2026",
+      "title": "Navigating the 2026 Medicare Safety Net Thresholds for Concessional & General Families",
+      "h1": "🇦🇺 Navigating the 2026 Medicare Safety Net Thresholds for Concessional & General Families",
+      "form_code": "Medicare Claim / myGov",
+      "cap": "Threshold-dependent uncapped safety net benefits",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-paragraph-35a-estg-handwerkerleistungen-steuerbonus-2026",
+      "query": "Paragraph 35a EstG Handwerkerleistungen haushaltsnahe Dienste Steuerbonus",
+      "title": "Paragraf 35a EStG: Handwerkerleistungen & haushaltsnahe Dienstleistungen steuerlich absetzen",
+      "h1": "🇩🇪 Paragraf 35a EStG: Handwerkerleistungen & haushaltsnahe Dienstleistungen steuerlich absetzen",
+      "form_code": "EStG § 35a / Anlage Haushaltsnahe Aufwendungen",
+      "cap": "Max. 4.000 € Steuerermäßigung",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-ccs-activity-test-exemption-study-parent-grace-period",
+      "query": "Child Care Subsidy activity test exemption study parent grace period 2026",
+      "title": "CCS Activity Test Exemptions & Study Grace Periods for Australian Parents in 2026",
+      "h1": "🇦🇺 CCS Activity Test Exemptions & Study Grace Periods for Australian Parents in 2026",
+      "form_code": "Centrelink / myGov CCS Claim",
+      "cap": "Up to 100 subsidized hours per fortnight",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-form-2441-child-and-dependent-care-expenses-cap-2026",
+      "query": "Form 2441 child and dependent care expenses maximum credit percentage 2026",
+      "title": "Claiming the 2026 Child and Dependent Care Credit Using IRS Form 2441",
+      "h1": "🇺🇸 Claiming the 2026 Child and Dependent Care Credit Using IRS Form 2441",
+      "form_code": "Form 2441",
+      "cap": "Up to $1,050 ($2,100 for two or more dependents)",
+      "deadline": "2026-12-31",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombination-antrag-2026",
+      "query": "Kinderzuschlag Wohngeld Plus Kombination Einkommensanrechnung 2026",
+      "title": "Kinderzuschlag & Wohngeld Plus kombinieren: Voraussetzungen und Einkommensanrechnung",
+      "h1": "🇩🇪 Kinderzuschlag & Wohngeld Plus kombinieren: Voraussetzungen und Einkommensanrechnung",
+      "form_code": "KiZ / Wohngeldantrag",
+      "cap": "Individueller bedarfsorientierter Zuschlag",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-form-8880-retirement-savings-contributions-savers-credit-2026",
+      "query": "Form 8880 savers credit retirement savings contributions maximum AGI 2026",
+      "title": "Maximizing the 2026 Retirement Savings Contributions Credit via IRS Form 8880",
+      "h1": "🇺🇸 Maximizing the 2026 Retirement Savings Contributions Credit via IRS Form 8880",
+      "form_code": "Form 8880",
+      "cap": "Up to $1,000 ($2,000 for married filing jointly)",
+      "deadline": "2026-12-31",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2026-12-23T01:24:00Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "us",
       "slug": "b2c-us-schedule-8812-additional-child-tax-credit-2026",
@@ -414,51 +574,6 @@
       "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
       "rationale": "美区 12/31 截止窗口最高意向现行税法词，100% 规避废止的 5695/EV，直连 v2.1 美区 MAGI 精算。",
       "created_at": "2026-12-21T11:16:04Z",
-      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
-      "consumed": false
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
-      "query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
-      "title": "IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
-      "h1": "🇺🇸 IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
-      "form_code": "IRS Refund Freeze & Household Credit Self-Check",
-      "cap": "$2,200 CTC + EITC up to $8,046",
-      "deadline": "Jan–Apr 2027 Filing Season",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "美区 PyPI 与自然搜索最高频报错码痛点，直击 v2.1 申诉/自检 A4 样张。",
-      "created_at": "2026-12-21T11:16:04Z",
-      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
-      "consumed": false
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
-      "query": "KfW 458 Einkommensbonus 40000 Euro zvE Nachweis Steuerbescheid 2026",
-      "title": "KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
-      "h1": "🇩🇪 KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
-      "form_code": "KfW 458 (Einkommensbonus 30 % / bis 80 % max. 22.400 €)",
-      "cap": "bis 80 % / max. 22.400 €",
-      "deadline": "Vorhabenbeginn-Regel 2026/2027",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "德国纯野生 C 端活人排名第 1，zvE 40.000€ 收入加成是最痛的拒批/降档核验点。",
-      "created_at": "2026-12-21T11:12:47Z",
-      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
-      "consumed": false
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
-      "query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
-      "title": "KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
-      "h1": "🇩🇪 KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
-      "form_code": "KfW 458 Liefer-/Leistungsvertrag + Vorhabenbeginn-Prüfung",
-      "cap": "bis 80 % / max. 22.400 €",
-      "deadline": "Vor Vertragsunterschrift zwingend",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "德区签合同前最致命的 Vorhabenbeginn 全额作废坑，精准对接 v2.1 A4 合同条款样张。",
-      "created_at": "2026-12-21T11:12:47Z",
       "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
       "consumed": false
     }
