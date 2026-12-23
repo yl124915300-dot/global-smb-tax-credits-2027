@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "syndication_alert": false,
-  "audited_at": "2026-12-23T01:27:09Z",
+  "syndication_alert": true,
+  "audited_at": "2026-12-23T04:29:34Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -48,11 +48,18 @@
     }
   },
   "syndication_liveness": {
-    "ok": true,
+    "ok": false,
     "skipped": false,
-    "online": 12,
+    "online": 11,
     "total": 12,
-    "down": [],
+    "down": [
+      {
+        "label": "Gist-UK",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/c075d13b6b1fb1eec6cad44eb70e924d",
+        "http": "000"
+      }
+    ],
     "details": [
       {
         "label": "Gist-US",
@@ -86,8 +93,8 @@
         "label": "Gist-UK",
         "platform": "gist",
         "url": "https://gist.github.com/yl124915300-dot/c075d13b6b1fb1eec6cad44eb70e924d",
-        "http": "200",
-        "ok": true
+        "http": "000",
+        "ok": false
       },
       {
         "label": "Zenn-JP-1",
