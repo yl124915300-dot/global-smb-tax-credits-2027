@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-23",
-  "run_ts": "2026-12-23T13:24:07Z",
+  "run_ts": "2026-12-23T19:23:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 5,
   "agent1_scouts": [
@@ -42,7 +42,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "UK Armed Forces keeping us safe this Christmas",
+      "live_signal": "We are committed to continuing to work with Council members to ensure the legacy of the IRMCT as a cornerstone",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -63,20 +63,20 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-form-2441-child-dependent-care-expenses-credit-2026",
-      "seed_query": "form 2441 child and dependent care expenses credit limit 2026",
+      "slug": "b2c-us-form-2441-qualifying-person-disqualifying-income-2026",
+      "seed_query": "Form 2441 qualifying person care expense disqualifying income limits 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "form 2441 child and dependent care expenses credit limit 2026",
+      "best_query": "Form 2441 qualifying person care expense disqualifying income limits 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
-        "slug": "b2c-us-form-2441-child-dependent-care-expenses-credit-2026",
-        "query": "form 2441 child and dependent care expenses credit limit 2026",
-        "title": "Form 2441 Child and Dependent Care Expenses Credit Calculation Guide 2026",
-        "h1": "🇺🇸 Form 2441 Child and Dependent Care Expenses Credit Calculation Guide 2026",
+        "slug": "b2c-us-form-2441-qualifying-person-disqualifying-income-2026",
+        "query": "Form 2441 qualifying person care expense disqualifying income limits 2026",
+        "title": "Form 2441 Child and Dependent Care Expenses: Navigating Qualifying Person Rules and Income Limits for 2026",
+        "h1": "🇺🇸 Form 2441 Child and Dependent Care Expenses: Navigating Qualifying Person Rules and Income Limits for 2026",
         "form_code": "Form 2441",
-        "cap": "Max Allowance",
+        "cap": "$8,000 for two or more qualifying persons",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -86,55 +86,26 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2026-12-23T13:24:17Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-form-8880-savers-credit-retirement-matching-2026",
-      "seed_query": "form 8880 savers credit retirement savings contributions limits 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "form 8880 savers credit retirement savings contributions limits 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "cc": "us",
-        "slug": "b2c-us-form-8880-savers-credit-retirement-matching-2026",
-        "query": "form 8880 savers credit retirement savings contributions limits 2026",
-        "title": "Form 8880 Retirement Savings Contributions Credit (Saver's Credit) 2026 Rules",
-        "h1": "🇺🇸 Form 8880 Retirement Savings Contributions Credit (Saver's Credit) 2026 Rules",
-        "form_code": "Form 8880",
-        "cap": "Variable Credit",
-        "deadline": "2026-12-31",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-23T13:24:17Z",
+        "created_at": "2026-12-23T19:24:03Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-estg-35c-handwerkerleistungen-energetisch-sanieren-2026",
-      "seed_query": "estg 35c handwerkerleistungen steuerermäßigung energetische sanierung",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-2026",
+      "seed_query": "kinderzuschlag wohngeld plus anrechnung calculation rules 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "estg 35c handwerkerleistungen steuerermäßigung energetische sanierung",
+      "best_query": "kinderzuschlag wohngeld plus anrechnung calculation rules 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
-        "slug": "b2c-de-estg-35c-handwerkerleistungen-energetisch-sanieren-2026",
-        "query": "estg 35c handwerkerleistungen steuerermäßigung energetische sanierung",
-        "title": "§35c EStG Steuerbonus für energetische Sanierung & Handwerkerleistungen 2026",
-        "h1": "🇩🇪 §35c EStG Steuerbonus für energetische Sanierung & Handwerkerleistungen 2026",
-        "form_code": "Anlage Haustür / §35c EStG",
-        "cap": "Steuerbonus",
+        "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-2026",
+        "query": "kinderzuschlag wohngeld plus anrechnung calculation rules 2026",
+        "title": "Optimizing Kinderzuschlag and Wohngeld Plus Interaction: Avoiding Overpayment Traps in Family Benefits",
+        "h1": "🇩🇪 Optimizing Kinderzuschlag and Wohngeld Plus Interaction: Avoiding Overpayment Traps in Family Benefits",
+        "form_code": "KiZ / Wohngeld Application",
+        "cap": "Dynamic income-dependent monthly supplement",
         "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -144,36 +115,65 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-23T13:24:17Z",
+        "created_at": "2026-12-23T19:24:03Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-pension-credit-pc1-3-month-backdating-winter-fuel-2027",
-      "seed_query": "pension credit pc1 form 3 month backdating claim rules",
+      "cc": "au",
+      "slug": "b2c-au-ccs-activity-test-exemption-study-parent-2026",
+      "seed_query": "child care subsidy activity test exemptions approved study parenting 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "pension credit pc1 form 3 month backdating claim rules",
+      "best_query": "child care subsidy activity test exemptions approved study parenting 2026",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "uk",
-        "slug": "b2c-uk-pension-credit-pc1-3-month-backdating-winter-fuel-2027",
-        "query": "pension credit pc1 form 3 month backdating claim rules",
-        "title": "UK Pension Credit PC1 Form: 3-Month Backdating and Winter Fuel Eligibility",
-        "h1": "🇬🇧 UK Pension Credit PC1 Form: 3-Month Backdating and Winter Fuel Eligibility",
-        "form_code": "Form PC1",
-        "cap": "Full Backdate",
-        "deadline": "2027-04-05",
-        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+        "cc": "au",
+        "slug": "b2c-au-ccs-activity-test-exemption-study-parent-2026",
+        "query": "child care subsidy activity test exemptions approved study parenting 2026",
+        "title": "Navigating the 3-Day Child Care Subsidy (CCS) Activity Test Exemptions for Students and Special Circumstances",
+        "h1": "🇦🇺 Navigating the 3-Day Child Care Subsidy (CCS) Activity Test Exemptions for Students and Special Circumstances",
+        "form_code": "CCS Activity Test Form",
+        "cap": "100 hours per fortnight subsidized care",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
         "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
         "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
         ],
-        "created_at": "2026-12-23T13:24:17Z",
+        "created_at": "2026-12-23T19:24:03Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-estg-35c-energetische-modernisierung-handwerkerkosten",
+      "seed_query": "estg 35c energetische sanierung steuerbonus handwerkerkosten 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "estg 35c energetische sanierung steuerbonus handwerkerkosten 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "cc": "de",
+        "slug": "b2c-de-estg-35c-energetische-modernisierung-handwerkerkosten",
+        "query": "estg 35c energetische sanierung steuerbonus handwerkerkosten 2026",
+        "title": "Maximizing §35c EStG Energetische Sanierung: Tax Bonus Rules for Energy-Efficient Building Modernization",
+        "h1": "🇩🇪 Maximizing §35c EStG Energetische Sanierung: Tax Bonus Rules for Energy-Efficient Building Modernization",
+        "form_code": "EStG Anlage Steuerermäßigung",
+        "cap": "40,000 € tax deduction per property",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ],
+        "created_at": "2026-12-23T19:24:03Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
@@ -181,17 +181,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-form-2441-child-dependent-care-expenses-credit-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-form-8880-savers-credit-retirement-matching-2026",
+      "slug": "b2c-us-form-2441-qualifying-person-disqualifying-income-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -201,7 +191,7 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-estg-35c-handwerkerleistungen-energetisch-sanieren-2026",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-2026",
       "score": 100,
       "passed": true,
       "rewritten": true,
@@ -210,8 +200,18 @@
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-pension-credit-pc1-3-month-backdating-winter-fuel-2027",
+      "cc": "AU",
+      "slug": "b2c-au-ccs-activity-test-exemption-study-parent-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-estg-35c-energetische-modernisierung-handwerkerkosten",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -222,31 +222,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-2441-child-dependent-care-expenses-credit-2026",
+      "slug": "b2c-us-form-2441-qualifying-person-disqualifying-income-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-form-8880-savers-credit-retirement-matching-2026",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-estg-35c-handwerkerleistungen-energetisch-sanieren-2026",
+      "slug": "b2c-au-ccs-activity-test-exemption-study-parent-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-uk-pension-credit-pc1-3-month-backdating-winter-fuel-2027",
+      "slug": "b2c-de-estg-35c-energetische-modernisierung-handwerkerkosten",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-child-dependent-care-expenses-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8880-savers-credit-retirement-matching-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35c-handwerkerleistungen-energetisch-sanieren-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-pension-credit-pc1-3-month-backdating-winter-fuel-2027.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-qualifying-person-disqualifying-income-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ccs-activity-test-exemption-study-parent-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35c-energetische-modernisierung-handwerkerkosten.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -255,10 +255,10 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 590,
-    "vh": 91,
-    "vh_b2c": 53,
-    "vh_inst": 38,
+    "views": 592,
+    "vh": 98,
+    "vh_b2c": 56,
+    "vh_inst": 42,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -276,10 +276,10 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 246,
-        "vh": 44,
-        "vh_b2c": 18,
-        "vh_inst": 26,
+        "views": 248,
+        "vh": 50,
+        "vh_b2c": 20,
+        "vh_inst": 30,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
@@ -295,8 +295,8 @@
       },
       "DE": {
         "views": 75,
-        "vh": 17,
-        "vh_b2c": 17,
+        "vh": 18,
+        "vh_b2c": 18,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
@@ -324,17 +324,17 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2171,
-    "mcp_calls": 40,
-    "mcp_real_calls": 23,
+    "agent_card_fetches": 2261,
+    "mcp_calls": 42,
+    "mcp_real_calls": 25,
     "mcp_probe_calls": 17,
-    "a2a_msgs": 1525,
+    "a2a_msgs": 1653,
     "widget_loads": 41,
     "by_country": {
       "GITH": 2,
-      "US": 1517,
+      "US": 1645,
       "DE": 11,
-      "PROBE_OR_OTHER": 3,
+      "PROBE_OR_OTHER": 4,
       "JP": 1,
       "AU": 1,
       "UK": 1
@@ -344,7 +344,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-23T13:24:07Z",
+    "ts_utc": "2026-12-23T19:23:50Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -354,23 +354,23 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.333,
+    "top_share": 0.35,
     "price_test_recommended": false,
     "boss_explain": "免费测算已达 20 次但结账为 0，已自动强化外围卡片与外部AI的12/31与1/10截止倒计时及6–12周退税冻结损失预警",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 20,
-      "vh": 53,
+      "vh": 56,
       "heat": {
-        "de": 173.0,
-        "us": 183.0,
+        "de": 183.0,
+        "us": 203.0,
         "au": 96.0,
         "jp": 65.0,
         "uk": 33.0
       }
     },
-    "updated_at": "2026-12-23T13:24:08Z",
+    "updated_at": "2026-12-23T19:23:51Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -626,7 +626,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-23T13:24:09Z",
+    "checked_at": "2026-12-23T19:23:53Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -642,8 +642,8 @@
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "HOOK_INTENSIFY",
     "scores": {
-      "de": 173.1,
-      "us": 183.1,
+      "de": 183.1,
+      "us": 203.1,
       "au": 96.1,
       "jp": 65.1,
       "uk": 33.1
@@ -654,20 +654,20 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "uk"
+    "explore": "au"
   },
   "topic_fission": {
     "triggered": true,
     "added_count": 8,
     "slugs": [
-      "b2c-de-kfw-458-heizungsfoerderung-80-prozent-22400-euro-2026",
-      "b2c-de-estg-35c-handwerkerleistungen-energetisch-sanieren-2026",
-      "b2c-uk-boiler-upgrade-scheme-7500-standard-grant-2027",
-      "b2c-uk-pension-credit-pc1-3-month-backdating-winter-fuel-2027",
-      "b2c-us-form-8880-savers-credit-retirement-matching-2026",
-      "b2c-us-form-2441-child-dependent-care-expenses-credit-2026",
-      "b2c-jp-tokyo-zero-emi-jutaku-240-man-yen-2027",
-      "b2c-au-medicare-safety-net-threshold-calculator-2026"
+      "b2c-us-form-2441-qualifying-person-disqualifying-income-2026",
+      "b2c-au-medicare-safety-net-threshold-crossing-2026",
+      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-boost-2027",
+      "b2c-de-estg-35c-energetische-modernisierung-handwerkerkosten",
+      "b2c-jp-tokyo-zero-emi-jutaku-max-240-man-yen-2027",
+      "b2c-au-ccs-activity-test-exemption-study-parent-2026",
+      "b2c-jp-furusato-nozei-one-stop-special-deadline-january-2027",
+      "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-2026"
     ]
   },
   "agent6_l5_proposal": {
@@ -691,7 +691,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-23T13:24:35Z",
+    "audited_at": "2026-12-23T19:24:20Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -894,14 +894,14 @@
     },
     "source": "cloudflare_kv_readonly",
     "totals": {
-      "views": 590,
+      "views": 592,
       "calcs": 20,
       "cta_attempts": 0,
       "checkouts": 0,
       "paid": 0
     },
     "delta_since_stage2a": {
-      "views": 430,
+      "views": 432,
       "calcs": 12,
       "cta_attempts": 0,
       "checkouts": 0,
@@ -923,7 +923,7 @@
         "paid": 0
       },
       "US": {
-        "views": 190,
+        "views": 192,
         "calcs": 2,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -960,7 +960,7 @@
         "paid": 0
       },
       "US": {
-        "views": 246,
+        "views": 248,
         "calcs": 3,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -985,24 +985,24 @@
     "triggered": false,
     "signals": [],
     "drafts_written": [],
-    "progress_line": "Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+430 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+430 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+50V/+1C/+0A) · JP(+88V/+3C/+0A) · US(+190V/+2C/+0A) · UK(+68V/+2C/+0A) · AU(+34V/+4C/+0A) (Stage-2C 待首单触发)"
+    "progress_line": "Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+432 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0",
+    "ntfy_block": "📊 Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+432 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+50V/+1C/+0A) · JP(+88V/+3C/+0A) · US(+192V/+2C/+0A) · UK(+68V/+2C/+0A) · AU(+34V/+4C/+0A) (Stage-2C 待首单触发)"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 27,
+    "queue_before": 18,
     "added_today": 0,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0
     },
-    "queue_after": 27,
+    "queue_after": 18,
     "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 27 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 18 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
