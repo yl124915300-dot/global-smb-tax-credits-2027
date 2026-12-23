@@ -157,7 +157,7 @@ def is_safe_community_email(domain: str, email: str, country: str) -> bool:
     dom = (domain or "").strip().lower()
     em = (email or "").strip().lower()
     cc = (country or "").strip().upper()
-    if cc not in ("US", "UK", "AU", "CA"):
+    if cc not in ("US", "UK", "AU"):
         return False
     if not dom or not em or "@" not in em:
         return False
@@ -259,12 +259,6 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
   VALUES ?t { wd:Q28564 wd:Q77115 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 } LIMIT 120"""),
-        # 5. CA Public Libraries & Community Centres
-        ("CA", "ca_community_library", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 90"""),
     ]
     for cc, cat, q in queries:
         if len(cands) >= max_cands:
@@ -386,7 +380,7 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
     needed = max(1, target_fill - before_count)
     cands = harvest_community_candidates(sent_domains | q_domains, max_cands=min(240, needed * 5))
     added = []
-    by_cc = {"US": 0, "UK": 0, "AU": 0, "CA": 0}
+    by_cc = {"US": 0, "UK": 0, "AU": 0}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=14) as ex:
         futs = [ex.submit(verify_community_node, c) for c in cands]
