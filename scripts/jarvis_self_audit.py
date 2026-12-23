@@ -83,6 +83,7 @@ EXTERNAL_SYNDICATION_STATIC = [
     ("DevTo-AU-UK", "devto", "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im"),
     ("PyPI-Pkg", "pypi", "https://pypi.org/project/civic-policy-deadlines/"),
     ("HF-Dataset", "huggingface", "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines"),
+    ("HF-Space-App", "huggingface_space", "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026"),
 ]
 
 DEFAULT_GIST_FALLBACK = [

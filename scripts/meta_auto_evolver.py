@@ -41,6 +41,7 @@ GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
 COUNTRIES = ("US", "DE", "JP", "UK", "AU")
 CHANNELS = (
     "pypi_pkg",
+    "hf_space_app",
     "hf_dataset",
     "gist_cheatsheet",
     "zenn_article",
@@ -131,6 +132,8 @@ def _cf_kv_readonly_get(key: str) -> dict:
 
 def classify_channel(source_raw: str) -> str:
     s = str(source_raw or "").lower()
+    if "hf_space" in s:
+        return "hf_space_app"
     if "hf_dataset" in s or "huggingface" in s:
         return "hf_dataset"
     if "pypi_pkg" in s or "pypi" in s or "npm_pkg" in s:

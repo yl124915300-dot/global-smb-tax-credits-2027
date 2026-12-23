@@ -1619,7 +1619,7 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
         "vh_b2c": 0,
         "vh_inst": 0,
         "ai_human_clicks": 0,
-        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0, "pypi": 0, "hf": 0, "oss": 0},
+        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0, "pypi": 0, "hf": 0, "hf_space": 0, "oss": 0},
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -1654,6 +1654,9 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
             tot["syndication_vh"]["devto"] += vh
         elif "pdf_seo_organic" in src or "pdf_seo" in src or "pdf" in src:
             tot["syndication_vh"]["pdf"] += vh
+        elif "hf_space" in src:
+            tot["syndication_vh"]["hf_space"] += vh
+            tot["syndication_vh"]["oss"] += vh
         elif "hf_dataset" in src or "huggingface" in src:
             tot["syndication_vh"]["hf"] += vh
             tot["syndication_vh"]["oss"] += vh
@@ -1872,7 +1875,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
 
     syn_live = self_audit.get("syndication_liveness") or {}
     syn_online = int(syn_live.get("online", 0) or 0)
-    syn_total = int(syn_live.get("total", 12) or 12)
+    syn_total = int(syn_live.get("total", 13) or 13)
     syn_down = syn_live.get("down") or []
     syn_vh = f_snap.get("syndication_vh") or {}
     g_vh = int(syn_vh.get("gist", 0) or 0)
@@ -1881,9 +1884,10 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     p_vh = int(syn_vh.get("pdf", 0) or 0)
     pypi_vh = int(syn_vh.get("pypi", 0) or 0)
     hf_vh = int(syn_vh.get("hf", 0) or 0)
+    hfs_vh = int(syn_vh.get("hf_space", 0) or 0)
     o_vh = int(syn_vh.get("oss", 0) or 0)
-    other_oss = max(0, o_vh - pypi_vh - hf_vh)
-    oss_tail = f" · PyPI {pypi_vh}人 · HF {hf_vh}人" + (f" · 其余开源 {other_oss}人" if other_oss > 0 else "")
+    other_oss = max(0, o_vh - pypi_vh - hf_vh - hfs_vh)
+    oss_tail = f" · PyPI {pypi_vh}人 · HF {hf_vh}人 · Space {hfs_vh}人" + (f" · 其余开源 {other_oss}人" if other_oss > 0 else "")
     if syn_down:
         down_labels = "、".join(f"{x.get('label')}(HTTP {x.get('http')})" for x in syn_down[:4])
         syn_line = f"🚢 借船截流：🚨 {syn_online}/{syn_total} 在线（异常：{down_labels}）｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人{oss_tail}"
