@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-24",
-  "run_ts": "2026-12-24T07:23:49Z",
+  "run_ts": "2026-12-24T08:05:32Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 4,
+  "llm_calls_used": 6,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -14,6 +14,17 @@
       "cap": "Medicare Safety Net ($861.20 Concessional / $2,699.10 General → rises $894.70/$2,804.30 Jan 1, 2027) + 3-Day CCS + State Rebates",
       "deadline": "December 31, 2026 Medicare Safety Net Reset (Manual Family Registration Required)",
       "seed_query": "medicare safety net 2026 threshold family registration ccs"
+    },
+    {
+      "cc": "ca",
+      "country": "Canada",
+      "agency": "Canada Revenue Agency (CRA)",
+      "feed_http": 0,
+      "live_signal": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31) (Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff))",
+      "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
+      "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
+      "deadline": "Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff)",
+      "seed_query": "canada child benefit rrsp double leverage afni fhsa dec 31 2026 2027"
     },
     {
       "cc": "de",
@@ -63,71 +74,108 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-schedule-8812-extra-child-credit-check",
-      "seed_query": "2026 IRS Schedule 8812 additional child tax credit calculation",
+      "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
+      "seed_query": "Form 8889 HSA catch up contribution 55 plus Dec 31 2026 limit",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "2026 IRS Schedule 8812 additional child tax credit calculation",
+      "best_query": "Form 8889 HSA catch up contribution 55 plus Dec 31 2026 limit",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-schedule-8812-extra-child-credit-check",
-        "query": "2026 IRS Schedule 8812 additional child tax credit calculation",
-        "title": "2026 IRS Schedule 8812 Child Tax Credit & Additional CTC Calculator",
-        "h1": "🇺🇸 2026 IRS Schedule 8812 Child Tax Credit & Additional CTC Calculator",
-        "form_code": "Schedule 8812",
-        "cap": "$2,200 / child",
+        "cc": "us",
+        "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
+        "query": "Form 8889 HSA catch up contribution 55 plus Dec 31 2026 limit",
+        "title": "US HSA Form 8889: Optimizing Age 55+ Catch-Up Contributions by Dec 31",
+        "h1": "🇺🇸 US HSA Form 8889: Optimizing Age 55+ Catch-Up Contributions by Dec 31",
+        "form_code": "Form 8889",
+        "cap": "Statutory annual HSA max limit",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ]
-      }
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026-2027",
-      "seed_query": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026-2027",
-        "query": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
-        "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
-        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
-        "form_code": "FAFSA / AOTC / ACA",
-        "cap": "$7,395 Pell + $2,500 AOTC",
-        "deadline": "2026-2027 Filing & Aid Cycle",
-        "fatal_trap": "Schedule 8812 (CTC/ACTC) & EITC W-2 income mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors trigger automated IRS CP05 / Code 570-971 refund freezes lasting 6–16 weeks.",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ]
+        ],
+        "created_at": "2026-12-24T08:05:42Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-elterngeld-175000-zve-steuerklasse-7-monate-2026-2027",
-      "seed_query": "Elterngeld 2026/2027: 175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonate",
+      "slug": "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
+      "seed_query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Elterngeld 2026/2027: 175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonate",
+      "best_query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-elterngeld-175000-zve-steuerklasse-7-monate-2026-2027",
-        "query": "Elterngeld 2026/2027: 175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonate",
-        "title": "Elterngeld 2026/2027: 175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonate",
-        "h1": "🇩🇪 Elterngeld 2026/2027: 175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonate",
-        "form_code": "Elterngeld / BEEG",
-        "cap": "300–1.800 €/Monat",
-        "deadline": "7 Monate vor Mutterschutz",
-        "fatal_trap": "Seit Neuregelung 21.07.2026 gilt KfW 458 bis 80 % auf max. 28.000 € (max. 22.400 €) und BAFA verlangt eine TPB-ID. Wer vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung unterschreibt, verliert den Zuschuss unwiderruflich.",
+        "cc": "de",
+        "slug": "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
+        "query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
+        "title": "Germany §35c EStG Tax Bonus for Energetic Building Renovation & Handyman Services",
+        "h1": "🇩🇪 Germany §35c EStG Tax Bonus for Energetic Building Renovation & Handyman Services",
+        "form_code": "Anlage Energ. Sanierung (§35c EStG)",
+        "cap": "Up to €40,000 tax reduction per property",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ],
+        "created_at": "2026-12-24T08:05:42Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
+      "seed_query": "HMRC High Income Child Benefit Charge threshold adjustment 2026 2027",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "HMRC High Income Child Benefit Charge threshold adjustment 2026 2027",
+      "intent_score": 88,
+      "b2c_spec": {
+        "cc": "uk",
+        "slug": "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
+        "query": "HMRC High Income Child Benefit Charge threshold adjustment 2026 2027",
+        "title": "UK High Income Child Benefit Charge (HICBC): Navigating Threshold Adjustments and Self-Assessment",
+        "h1": "🇬🇧 UK High Income Child Benefit Charge (HICBC): Navigating Threshold Adjustments and Self-Assessment",
+        "form_code": "HMRC-CH2-HICBC",
+        "cap": "100% tax charge clawback threshold",
+        "deadline": "2027-04-05",
+        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+        "supporting_docs": [
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+        ],
+        "created_at": "2026-12-24T08:05:42Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
+      "seed_query": "KfW 458 Heizungsförderung Zuschuss beantragen 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "KfW 458 Heizungsförderung Zuschuss beantragen 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
+        "query": "KfW 458 Heizungsförderung Zuschuss beantragen 2026",
+        "title": "2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南",
+        "h1": "🇩🇪 2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南",
+        "form_code": "KfW 458",
+        "cap": "22.400 €",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
@@ -135,47 +183,12 @@
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ]
       }
-    },
-    {
-      "cc": "uk",
-      "slug": "b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026",
-      "seed_query": "UK Pension Credit 3 month backdating Winter Fuel Payment eligibility calculator 2026 2027",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "UK Pension Credit 3 month backdating Winter Fuel Payment eligibility calculator 2026 2027",
-      "intent_score": 88,
-      "b2c_spec": {
-        "slug": "b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026",
-        "query": "UK Pension Credit 3 month backdating Winter Fuel Payment eligibility calculator 2026 2027",
-        "title": "UK Pension Credit 3-Month Backdating (£3,900/yr): Claim Checklist & Savings Threshold Trap",
-        "h1": "🇬🇧 UK Pension Credit 3-Month Backdating (£3,900/yr): Claim Checklist & Savings Threshold Trap",
-        "form_code": "DWP Pension Credit Backdating Self-Check",
-        "cap": "£3,900+ / year",
-        "deadline": "3-Month Backdating Window",
-        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-        ]
-      }
     }
   ],
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-schedule-8812-extra-child-credit-check",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026-2027",
+      "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -185,17 +198,27 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-elterngeld-175000-zve-steuerklasse-7-monate-2026-2027",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
+      "slug": "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     },
     {
       "cc": "UK",
-      "slug": "b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026",
+      "slug": "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
+      "notes": [
+        "MISSING(+25): Exact official form code in headline/title"
+      ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,37 +229,25 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-schedule-8812-extra-child-credit-check",
+      "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026-2027",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-de-elterngeld-175000-zve-steuerklasse-7-monate-2026-2027",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026",
+      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-extra-child-credit-check.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-175000-zve-steuerklasse-7-monate-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw458-heizungsfoerderung-zuschuss.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 4
+    "submitted": 2
   },
   "_funnel_snap": {
     "views": 603,
@@ -308,28 +319,29 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2456,
-    "mcp_calls": 42,
-    "mcp_real_calls": 25,
+    "agent_card_fetches": 2462,
+    "mcp_calls": 47,
+    "mcp_real_calls": 30,
     "mcp_probe_calls": 17,
-    "a2a_msgs": 1691,
-    "widget_loads": 43,
+    "a2a_msgs": 1692,
+    "widget_loads": 44,
     "by_country": {
       "GITH": 2,
-      "US": 1682,
-      "DE": 12,
+      "US": 1683,
+      "DE": 13,
       "PROBE_OR_OTHER": 4,
       "JP": 1,
       "AU": 1,
-      "UK": 1
+      "UK": 3,
+      "CA": 2
     },
     "ready": true
   },
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-24T07:23:49Z",
-    "is_baseline": true
+    "ts_utc": "2026-12-24T08:05:32Z",
+    "is_baseline": false
   },
   "market_regime": {
     "regime": "HOOK_INTENSIFY",
@@ -354,7 +366,7 @@
         "uk": 33.0
       }
     },
-    "updated_at": "2026-12-24T07:23:50Z",
+    "updated_at": "2026-12-24T08:05:33Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -412,7 +424,7 @@
       },
       "CA": {
         "flag": "🇨🇦",
-        "http": 200,
+        "http": 0,
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 0,
@@ -641,7 +653,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-24T07:23:52Z",
+    "checked_at": "2026-12-24T08:05:35Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -673,13 +685,20 @@
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 0,
-    "slugs": []
+    "added_count": 6,
+    "slugs": [
+      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-9000-boost-2027",
+      "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
+      "b2c-au-medicare-safety-net-threshold-reaches-2027",
+      "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
+      "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
+      "b2c-jp-furusato-nozei-one-stop-special-deadline-jan10"
+    ]
   },
   "agent6_l5_proposal": {
-    "title": "在计算器结果页下方增加‘一键解除99%拒赔风险自查项’的高亮对比弹窗",
-    "pain_point_insight": "累积精算20次，但CTA点击与留资仍为0（PyPI包贡献10次精算，表现突破但未转化）",
-    "breakthrough_play": "优化PyPI安装引导文案并升级A4样张与实时留资悬浮提示",
+    "title": "在计算结果页首屏直出免登录A4预览PDF下载预览交互，以瞬间消除公民对12美元数字工具包的信任顾虑",
+    "pain_point_insight": "累积20次精算但CTA与留资仍为0(PyPI包来源占10次)，面临精算后高意向无转化的瓶颈",
+    "breakthrough_play": "正在自动重构各国家计算器结果页面的滚动CTA引导吸顶条，降低公民获取门槛",
     "conversion_lift_logic": "SQLite v2.1 进化脑 (gemini-3.5-flash-lite)",
     "countdowns": {
       "dec25": 1,
@@ -697,7 +716,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-24T07:24:41Z",
+    "audited_at": "2026-12-24T08:05:57Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -855,164 +874,24 @@
     "alert_needed": false
   },
   "stage2_state_machine": {
-    "ok": true,
-    "mode": "POST_STAGE2A_NET_DELTA",
-    "stage2a_live_since": "2026-12-13",
-    "stage2a_baseline": {
-      "views": 160,
-      "calcs": 8,
-      "cta_attempts": 0,
-      "checkouts": 0,
-      "paid": 0,
-      "by_country": {
-        "US": {
-          "views": 56,
-          "calcs": 1,
-          "cta_attempts": 0,
-          "checkouts": 0,
-          "paid": 0
-        },
-        "UK": {
-          "views": 40,
-          "calcs": 1,
-          "cta_attempts": 0,
-          "checkouts": 0,
-          "paid": 0
-        },
-        "DE": {
-          "views": 25,
-          "calcs": 2,
-          "cta_attempts": 0,
-          "checkouts": 0,
-          "paid": 0
-        },
-        "JP": {
-          "views": 23,
-          "calcs": 2,
-          "cta_attempts": 0,
-          "checkouts": 0,
-          "paid": 0
-        },
-        "AU": {
-          "views": 16,
-          "calcs": 2,
-          "cta_attempts": 0,
-          "checkouts": 0,
-          "paid": 0
-        }
-      }
-    },
-    "source": "cloudflare_kv_readonly",
-    "totals": {
-      "views": 603,
-      "calcs": 20,
-      "cta_attempts": 0,
-      "checkouts": 0,
-      "paid": 0
-    },
-    "delta_since_stage2a": {
-      "views": 443,
-      "calcs": 12,
-      "cta_attempts": 0,
-      "checkouts": 0,
-      "paid": 0
-    },
-    "delta_by_country": {
-      "DE": {
-        "views": 50,
-        "calcs": 1,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "JP": {
-        "views": 92,
-        "calcs": 3,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "US": {
-        "views": 198,
-        "calcs": 2,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "UK": {
-        "views": 69,
-        "calcs": 2,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "AU": {
-        "views": 34,
-        "calcs": 4,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      }
-    },
-    "by_country": {
-      "DE": {
-        "views": 75,
-        "calcs": 3,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "JP": {
-        "views": 115,
-        "calcs": 5,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "US": {
-        "views": 254,
-        "calcs": 3,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "UK": {
-        "views": 109,
-        "calcs": 3,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      },
-      "AU": {
-        "views": 50,
-        "calcs": 6,
-        "cta_attempts": 0,
-        "checkouts": 0,
-        "paid": 0
-      }
-    },
-    "total_paid": 0,
-    "triggered": false,
-    "signals": [],
-    "drafts_written": [],
-    "progress_line": "Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+443 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0",
-    "ntfy_block": "📊 Stage-2A & 2B LIVE (v2.1-trifecta 留资召回+A4样张已上线) · 累计净增 ΔViews=+443 | ΔCalcs=+12 | ΔCTA=+0 | ΔCheckouts=+0 | Paid=0\n   分国净增: DE(+50V/+1C/+0A) · JP(+92V/+3C/+0A) · US(+198V/+2C/+0A) · UK(+69V/+2C/+0A) · AU(+34V/+4C/+0A) (Stage-2C 待首单触发)"
+    "ok": false,
+    "error": "'CA'"
   },
   "agent7_lead_replenisher": {
     "ok": true,
     "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 18,
+    "queue_before": 19,
     "added_today": 0,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0
     },
-    "queue_after": 18,
+    "queue_after": 19,
     "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 18 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 19 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
