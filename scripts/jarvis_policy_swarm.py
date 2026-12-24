@@ -1141,7 +1141,12 @@ HERO_CTA_COPY = {
 
 def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> str:
     canonical = f"{pages_origin}/guides/{d['slug']}.html"
-    track_qs = "&track=life" if str(d.get("track") or "").lower() == "life" else ""
+    is_life_track = (
+        str(d.get("track") or "").lower() == "life"
+        or bool(re.search(r"(fafsa|elterngeld|dwp-pip|tedori-10wari|paid-parental-leave)", str(d.get("slug") or ""), re.I))
+    )
+    track_qs = "&track=life" if is_life_track else ""
+    track_qs_html = "&amp;track=life" if is_life_track else ""
     cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}{track_qs}"
     hero_est = HERO_BENCHMARK_EST.get(d['cc'], 2200)
     hero_cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=guide_hero_cta&est={hero_est}{track_qs}"
@@ -1239,7 +1244,7 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
   <div class="box" data-sample-lock="v2.1">
     <div style="color:#38bdf8;font-weight:800;font-size:13.5px;margin-bottom:6px">📄 Line-by-Line Wording &amp; Pre-Audit Sample (Opening Hook)</div>
     <pre style="margin:0 0 10px;color:#e2e8f0">{html.escape(OFFICIAL_COUNTRY_SPECS.get(d['cc'], OFFICIAL_COUNTRY_SPECS['us'])['sample_wording'])}</pre>
-    <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_sample_lock&amp;est={hero_est}" rel="dofollow" style="display:inline-block;color:#34d399;font-weight:800;font-size:13px;text-decoration:none">{SAMPLE_LOCK_CTA.get(d['cc'], SAMPLE_LOCK_CTA['us'])}</a>
+    <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=guide_sample_lock&amp;est={hero_est}{track_qs_html}" rel="dofollow" style="display:inline-block;color:#34d399;font-weight:800;font-size:13px;text-decoration:none">{SAMPLE_LOCK_CTA.get(d['cc'], SAMPLE_LOCK_CTA['us'])}</a>
   </div>
 
   <div class="box">
@@ -1250,7 +1255,7 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
   <div class="box" style="border-color:#38bdf8;background:#0c192c">
     <div style="color:#38bdf8;font-weight:800;font-size:13.5px;margin-bottom:4px">⚡ Cross-Policy Stacking Multiplier &amp; Conflict Prevention</div>
     <div style="font-size:13px;color:#e2e8f0;margin-bottom:8px">{html.escape(STACKING_GUIDE_HINTS.get(d['cc'], 'Stack eligible household & energy credits without triggering mutual-exclusion rules.'))}</div>
-    <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=stacking_combo" rel="dofollow" style="color:#34d399;font-weight:800;font-size:13px">Unlock Full Stacking &amp; Conflict-Proof Checklist PDF →</a>
+    <a href="{MAIN_ORIGIN}/citizen/{html.escape(d['cc'])}?ref=stacking_combo{track_qs_html}" rel="dofollow" style="color:#34d399;font-weight:800;font-size:13px">Unlock Full Stacking &amp; Conflict-Proof Checklist PDF →</a>
   </div>
 
   <div class="box" data-mistake-guard="v1" data-regime="{html.escape(card_mode)}" style="border:2px solid #f59e0b;background:linear-gradient(180deg,#111827,#0b1120);padding:18px 18px 16px">
