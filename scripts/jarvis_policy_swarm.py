@@ -321,6 +321,24 @@ OFFICIAL_COUNTRY_SPECS = {
             "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し",
         ],
     },
+    "ca": {
+        "name": "Canada",
+        "flag": "🇨🇦",
+        "locale": "en-CA",
+        "feed_url": "https://www.canada.ca/en/revenue-agency/news/newsroom.atom.xml",
+        "agency": "Canada Revenue Agency (CRA)",
+        "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
+        "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
+        "deadline": "Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff)",
+        "seed_query": "canada child benefit rrsp double leverage afni fhsa dec 31 2026 2027",
+        "fatal_trap": "Waiting until January to open a First Home Savings Account (FHSA) permanently forfeits CA$8,000 of 2026 room, and missing either spouse's tax return automatically suspends monthly Canada Child Benefit payments in July.",
+        "sample_wording": "CRA Household Pre-Filing Check (Opening Hook): \"1. Open qualifying FHSA before Dec 31 to lock CA$8,000 room & verify both spouses file on time... [██████████ — exact CRA schedule numbers, AFNI-to-CCB double-leverage table & review response templates unlock in A4 preview]\"",
+        "supporting_docs": [
+            "Latest CRA Notice of Assessment (NOA) verifying RRSP deduction limit and FHSA carryforward room",
+            "RRSP contribution receipts (first 60 days through March 1, 2027) and FHSA opening confirmation",
+            "Both spouses' T1 income slips & primary-caregiver proof (school/daycare letter or lease) for CCB continuity",
+        ],
+    },
 }
 
 
@@ -1119,6 +1137,7 @@ HERO_BENCHMARK_EST = {
     "de": 22400,
     "uk": 3800,
     "au": 3800,
+    "ca": 6800,
 }
 
 SAMPLE_LOCK_CTA = {
@@ -1127,6 +1146,7 @@ SAMPLE_LOCK_CTA = {
     "uk": "🔒 Estimate Your Exact UK Care Rate / £9,000 BUS Grant &amp; Live-Preview Your A4 Wording Sheet →",
     "au": "🔒 Calculate Your Exact Medicare Safety Net Rebate &amp; Live-Preview Your Personalized A4 Sheet →",
     "us": "🔒 Calculate Your Exact MAGI Phase-Out &amp; Live-Preview Your Personalized A4 Action Sheet →",
+    "ca": "🔒 Calculate Your CRA CCB &amp; RRSP Double-Leverage &amp; Live-Preview Your Personalized A4 Sheet →",
 }
 
 HERO_CTA_COPY = {
@@ -1418,6 +1438,7 @@ STACKING_GUIDE_HINTS = {
     "us": "US 2026 Family Stack Ordering: Schedule 8812 ($2,200 CTC) + Schedule EIC / Form 8862 (EITC) + Form 2441 (Child Care) + Form 8880 (Saver's) + Form 8889 (HSA) — wrong ordering or W-2 mismatch triggers CP05 freezes.",
     "de": "DE Förder- & Familien-Check (Stand 21.07.2026): KfW 458 bis 80 % auf max. 28.000 € (= max. 22.400 €) & BAFA (TPB-ID) — keine Doppelförderung mit §35c EStG; KiZ/Wohngeld-Anrechnung vorab prüfen!",
     "au": "AU Family & Medicare Combo: 2026 Medicare Safety Net ($861.20 / $2,699.10 — resets Dec 31, rises Jan 1, 2027 to $894.70 / $2,804.30; manual myGov family registration required) + 3-Day CCS Activity Hours.",
+    "ca": "CA CRA Double-Leverage Combo: Open FHSA before Dec 31 to lock CA$8,000 annual room + contribute RRSP before March 1, 2027 to lower 2026 AFNI (delivering BOTH immediate marginal tax refund AND 7%–23% extra tax-free CCB starting July 2027).",
 }
 
 
@@ -1853,7 +1874,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     watcher_lines = []
     if watcher.get("countries"):
         w_parts = []
-        for cc_code in ("US", "JP", "AU", "UK", "DE"):
+        for cc_code in ("US", "JP", "AU", "UK", "DE", "CA"):
             cw = (watcher.get("countries") or {}).get(cc_code)
             if not cw:
                 continue
