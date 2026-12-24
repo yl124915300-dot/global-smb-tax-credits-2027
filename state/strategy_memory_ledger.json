@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2026-12-24T01:47:50Z",
+  "updated_at": "2026-12-24T07:59:51Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -1122,6 +1122,209 @@
         "a2a_rpc_messages": 1689,
         "widget_loads": 41
       }
+    },
+    {
+      "ts": "2026-12-24T07:59:51Z",
+      "kv_live": true,
+      "totals": {
+        "views": 603,
+        "vh": 99,
+        "vh_b2c": 57,
+        "vh_inst": 42,
+        "calcs": 20,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 254,
+          "vh": 51,
+          "vh_b2c": 21,
+          "vh_inst": 30,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 75,
+          "vh": 18,
+          "vh_b2c": 18,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 115,
+          "vh": 6,
+          "vh_b2c": 6,
+          "vh_inst": 0,
+          "calcs": 5,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 109,
+          "vh": 3,
+          "vh_b2c": 3,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 50,
+          "vh": 21,
+          "vh_b2c": 9,
+          "vh_inst": 12,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "CA": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 18,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gh_release": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 8,
+          "vh": 0,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 7,
+          "vh": 42,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 570,
+          "vh": 53,
+          "calcs": 8,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 2462,
+        "mcp_tool_calls": 94,
+        "a2a_rpc_messages": 1692,
+        "widget_loads": 44
+      }
     }
   ],
   "active_experiments": [
@@ -1147,7 +1350,7 @@
         "checkouts": 0,
         "paid": 0
       },
-      "status": "observing (0.0h/24h)"
+      "status": "observing (6.2h/24h)"
     }
   ],
   "winning_playbooks": [],
@@ -1314,6 +1517,20 @@
       "rejected_topics": [],
       "exp_reviews": [
         "❌ 实验 exp-2026-12-23-us 24h无显著提升(Δ活人+4/Δ精算+0)，已打入避坑清单"
+      ]
+    },
+    {
+      "ts": "2026-12-24T07:59:51Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+      "diagnosis_zh": "累积20次精算但CTA与留资仍为0(PyPI包来源占10次)，面临精算后高意向无转化的瓶颈",
+      "accepted_slugs": [
+        "b2c-de-kfw458-heizungsfoerderung-zuschuss",
+        "b2c-jp-mirai-eco-jutaku-shinsei"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "实验 exp-2026-12-24-us 仍在24h观察窗(6.2h)，暂不提前下结论"
       ]
     }
   ]

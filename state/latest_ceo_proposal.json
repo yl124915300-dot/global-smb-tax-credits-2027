@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-24T01:47:50Z",
+  "generated_at": "2026-12-24T07:59:51Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
   "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
-  "diagnosis_zh": "累积精算20次，但CTA点击与留资仍为0（PyPI包贡献10次精算，表现突破但未转化）",
-  "autonomous_action_zh": "优化PyPI安装引导文案并升级A4样张与实时留资悬浮提示",
-  "main_site_ceo_proposal_zh": "在计算器结果页下方增加‘一键解除99%拒赔风险自查项’的高亮对比弹窗",
+  "diagnosis_zh": "累积20次精算但CTA与留资仍为0(PyPI包来源占10次)，面临精算后高意向无转化的瓶颈",
+  "autonomous_action_zh": "正在自动重构各国家计算器结果页面的滚动CTA引导吸顶条，降低公民获取门槛",
+  "main_site_ceo_proposal_zh": "在计算结果页首屏直出免登录A4预览PDF下载预览交互，以瞬间消除公民对12美元数字工具包的信任顾虑",
   "injected_topics": [
     {
-      "cc": "us",
-      "slug": "b2c-us-schedule-8812-extra-child-credit-check",
-      "title": "2026 IRS Schedule 8812 Child Tax Credit & Additional CTC Calculator"
+      "cc": "de",
+      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
+      "title": "2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南"
     },
     {
       "cc": "jp",
-      "slug": "b2c-jp-tokyo-zero-emi-jutaku-calc",
-      "title": "東京ゼロエミ住宅2026～2027年版 最大240万円助成金受給シミュレーター"
+      "slug": "b2c-jp-mirai-eco-jutaku-shinsei",
+      "title": "2026年日本みらいエコ住宅（GX志向型125万円）交付申请与预算核对指南"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "❌ 实验 exp-2026-12-23-us 24h无显著提升(Δ活人+4/Δ精算+0)，已打入避坑清单"
+    "实验 exp-2026-12-24-us 仍在24h观察窗(6.2h)，暂不提前下结论"
   ],
-  "ntfy_one_liner": "累积精算20次，但CTA点击与留资仍为0（PyPI包贡献10次精算，表现突破但未转化）｜已自主注入2个高痛点长尾词；主站建议：在计算器结果页下方增加‘一键解除99%拒赔风险自查项’的高亮对比弹窗"
+  "ntfy_one_liner": "累积20次精算但CTA与留资仍为0(PyPI包来源占10次)，面临精算后高意向无转化的瓶颈｜已自主注入2个高痛点长尾词；主站建议：在计算结果页首屏直出免登录A4预览PDF下载预览交互，以瞬间消除公民对12美元数字工具包的信任顾虑"
 }

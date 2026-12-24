@@ -1,7 +1,37 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T01:47:50Z",
+  "updated_at": "2026-12-24T07:59:51Z",
   "topics": [
+    {
+      "cc": "de",
+      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
+      "query": "KfW 458 Heizungsförderung Zuschuss beantragen 2026",
+      "title": "2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南",
+      "h1": "🇩🇪 2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南",
+      "form_code": "KfW 458",
+      "cap": "22.400 €",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "聚焦德国高热度KfW 458补贴政策，通过长尾检索精准引导居民进行合规申请",
+      "created_at": "2026-12-24T07:59:51Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
+    {
+      "cc": "jp",
+      "slug": "b2c-jp-mirai-eco-jutaku-shinsei",
+      "query": "みらいエコ住宅 125万円 2026 申請",
+      "title": "2026年日本みらいエコ住宅（GX志向型125万円）交付申请与预算核对指南",
+      "h1": "🇯🇵 2026年日本みらいエコ住宅（GX志向型125万円）交付申请与预算核对指南",
+      "form_code": "みらいエコ住宅2026",
+      "cap": "125万円",
+      "deadline": "2026-12-31",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "精准捕捉日本第2期预算剩余额度紧张的痛点，帮助公民快速核算获取最高补贴",
+      "created_at": "2026-12-24T07:59:51Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
     {
       "cc": "us",
       "slug": "b2c-us-schedule-8812-extra-child-credit-check",
@@ -351,100 +381,6 @@
       ],
       "created_at": "2026-12-23T13:24:17Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-threshold-calculator-2026",
-      "query": "medicare safety net threshold concessional general limit 2026",
-      "title": "2026 Medicare Safety Net Thresholds: Concessional and General Limits Guide",
-      "h1": "🇦🇺 2026 Medicare Safety Net Thresholds: Concessional and General Limits Guide",
-      "form_code": "Services Australia Claim",
-      "cap": "Threshold Based",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2026-12-23T13:24:17Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-kombi-einkommensgrenze-2026",
-      "query": "Kinderzuschlag 297 Euro und Wohngeld Plus gleichzeitig beantragen Einkommensgrenze 2026",
-      "title": "Kinderzuschlag (bis 297 €) + Wohngeld Plus 2026/2027: So vermeiden Familien die Ablehnungsfalle",
-      "h1": "🇩🇪 Kinderzuschlag (bis 297 €) + Wohngeld Plus 2026/2027: So vermeiden Familien die Ablehnungsfalle",
-      "form_code": "Familienkasse Kinderzuschlag + Wohngeld Plus",
-      "cap": "bis 297 €/Kind + Wohngeld",
-      "deadline": "Monatliche Antragsfrist",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-      ],
-      "created_at": "2026-12-23T07:23:58Z",
-      "engine_used": "swarm_fission(gemini_unavailable)"
-    },
-    {
-      "cc": "us",
-      "track": "life",
-      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026-2027",
-      "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
-      "form_code": "FAFSA / AOTC / ACA",
-      "cap": "$7,395 Pell + $2,500 AOTC",
-      "deadline": "2026-2027 Filing & Aid Cycle"
-    },
-    {
-      "cc": "de",
-      "track": "life",
-      "slug": "b2c-de-elterngeld-175000-zve-steuerklasse-7-monate-2026-2027",
-      "title": "Elterngeld 2026/2027: 175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonate",
-      "form_code": "Elterngeld / BEEG",
-      "cap": "300–1.800 €/Monat",
-      "deadline": "7 Monate vor Mutterschutz"
-    },
-    {
-      "cc": "uk",
-      "track": "life",
-      "slug": "b2c-uk-dwp-pip-daily-living-mobility-points-mr-2026-2027",
-      "title": "2026/27 UK DWP PIP Points Calculator (£187.45/wk · £9,747/yr) & Mandatory Reconsideration Guide",
-      "form_code": "DWP PIP",
-      "cap": "Up to £9,747/yr tax-free",
-      "deadline": "1-Month MR Window"
-    },
-    {
-      "cc": "jp",
-      "track": "life",
-      "slug": "b2c-jp-shussan-ikukyuu-tedori-10wari-14nichi-2026-2027",
-      "title": "2026/2027年 出生後休業支援給付金「手取り実質10割」両親14日要件＆育児時短10%給付ガイド",
-      "form_code": "出生後休業支援給付金",
-      "cap": "育休80%非課税＋時短10%＋10万円",
-      "deadline": "産後8週間・随時申請"
-    },
-    {
-      "cc": "au",
-      "track": "life",
-      "slug": "b2c-au-26-week-paid-parental-leave-12-super-ftb-2026-2027",
-      "title": "Australia 26-Week Paid Parental Leave (+12% Super from July 2026) & FTB A/B Balancing Check",
-      "form_code": "Services Australia PPL",
-      "cap": "26 Weeks + 12% Super",
-      "deadline": "Up to 3 Months Pre-Birth"
-    },
-    {
-      "cc": "ca",
-      "track": "core",
-      "slug": "b2c-ca-cra-ccb-rrsp-double-leverage-fhsa-dec31-2026-2027",
-      "title": "Canada 2026/2027 CRA CCB, RRSP Double-Leverage (Mar 1) & FHSA Dec 31 CA$8,000 Calculator",
-      "form_code": "CRA CCB / RRSP / FHSA",
-      "cap": "CA$7,997 CCB + CA$8,000 FHSA",
-      "deadline": "Dec 31 FHSA / Mar 1 RRSP"
     }
   ]
 }
