@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2026-12-23T01:47:51Z",
+  "updated_at": "2026-12-24T01:47:50Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -938,24 +938,209 @@
         "a2a_rpc_messages": 1165,
         "widget_loads": 35
       }
+    },
+    {
+      "ts": "2026-12-24T01:47:50Z",
+      "kv_live": true,
+      "totals": {
+        "views": 599,
+        "vh": 99,
+        "vh_b2c": 57,
+        "vh_inst": 42,
+        "calcs": 20,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 251,
+          "vh": 51,
+          "vh_b2c": 21,
+          "vh_inst": 30,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 75,
+          "vh": 18,
+          "vh_b2c": 18,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 114,
+          "vh": 6,
+          "vh_b2c": 6,
+          "vh_inst": 0,
+          "calcs": 5,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 109,
+          "vh": 3,
+          "vh_b2c": 3,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 50,
+          "vh": 21,
+          "vh_b2c": 9,
+          "vh_inst": 12,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 18,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 8,
+          "vh": 0,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 7,
+          "vh": 42,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 566,
+          "vh": 53,
+          "calcs": 8,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 2362,
+        "mcp_tool_calls": 84,
+        "a2a_rpc_messages": 1689,
+        "widget_loads": 41
+      }
     }
   ],
   "active_experiments": [
     {
-      "exp_id": "exp-2026-12-23-us",
-      "started_at": "2026-12-23T01:47:51Z",
-      "hypothesis": "在计算结果页引入10秒倒计时优惠锁定义码组件，可显著提升CTA点击与留资转化率",
+      "exp_id": "exp-2026-12-24-us",
+      "started_at": "2026-12-24T01:47:50Z",
+      "hypothesis": "在PyPI用户群体来源页面嵌入专属12美元限时解锁码通道，可有效打通从精算到付购的转化断层",
       "target_country": "US",
       "target_channel": "pypi_pkg",
       "expected_metric": "cta_attempts_cumulative",
       "injected_slugs": [
-        "b2c-us-2026-schedule-8812-child-tax-credit-calculator"
+        "b2c-us-schedule-8812-extra-child-credit-check",
+        "b2c-jp-tokyo-zero-emi-jutaku-calc"
       ],
       "baseline_totals": {
-        "views": 584,
-        "vh": 91,
-        "vh_b2c": 53,
-        "vh_inst": 38,
+        "views": 599,
+        "vh": 99,
+        "vh_b2c": 57,
+        "vh_inst": 42,
         "calcs": 20,
         "quote_leads": 0,
         "cta_attempts": 0,
@@ -1023,6 +1208,21 @@
       "target_channel": "seo+pypi_pkg",
       "result_delta": {
         "vh_b2c": 3,
+        "calcs": 0,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "paid": 0
+      },
+      "verdict": "FAILED_ANTIPATTERN"
+    },
+    {
+      "exp_id": "exp-2026-12-23-us",
+      "evaluated_at": "2026-12-24T01:47:50Z",
+      "hypothesis": "在计算结果页引入10秒倒计时优惠锁定义码组件，可显著提升CTA点击与留资转化率",
+      "target_country": "US",
+      "target_channel": "pypi_pkg",
+      "result_delta": {
+        "vh_b2c": 4,
         "calcs": 0,
         "quote_leads": 0,
         "cta_attempts": 0,
@@ -1100,6 +1300,20 @@
         "❌ 实验 exp-2026-12-21-de 24h无显著提升(Δ活人+3/Δ精算+0)，已打入避坑清单",
         "❌ 实验 exp-2026-12-21-us 24h无显著提升(Δ活人+3/Δ精算+0)，已打入避坑清单",
         "❌ 实验 exp-2026-12-22-de 24h无显著提升(Δ活人+3/Δ精算+0)，已打入避坑清单"
+      ]
+    },
+    {
+      "ts": "2026-12-24T01:47:50Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+      "diagnosis_zh": "累积精算20次，但CTA点击与留资仍为0（PyPI包贡献10次精算，表现突破但未转化）",
+      "accepted_slugs": [
+        "b2c-us-schedule-8812-extra-child-credit-check",
+        "b2c-jp-tokyo-zero-emi-jutaku-calc"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "❌ 实验 exp-2026-12-23-us 24h无显著提升(Δ活人+4/Δ精算+0)，已打入避坑清单"
       ]
     }
   ]
