@@ -1,7 +1,27 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T19:24:03Z",
+  "updated_at": "2026-12-24T01:24:27Z",
   "topics": [
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-pension-credit-3-month-backdating-winter-fuel-2026",
+      "query": "UK Pension Credit 3 month backdating Winter Fuel Payment eligibility calculator 2026 2027",
+      "title": "UK Pension Credit 3-Month Backdating (£3,900/yr): Claim Checklist & Savings Threshold Trap",
+      "h1": "🇬🇧 UK Pension Credit 3-Month Backdating (£3,900/yr): Claim Checklist & Savings Threshold Trap",
+      "form_code": "DWP Pension Credit Backdating Self-Check",
+      "cap": "£3,900+ / year",
+      "deadline": "3-Month Backdating Window",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2026-12-24T01:24:27Z",
+      "engine_used": "swarm_fission(gemini_unavailable)"
+    },
     {
       "cc": "us",
       "slug": "b2c-us-form-2441-qualifying-person-disqualifying-income-2026",
@@ -573,26 +593,6 @@
         "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
         "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
         "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-22T19:24:00Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-estg-35a-handwerkerleistung-steuerbonus-2026",
-      "query": "Paragraph 35a EStG Handwerkerleistungen haushaltsnahe Dienste Steuerbonus 2026",
-      "title": "Optimizing Section 35a EStG Tax Deductions for Handyman and Household Services in Germany",
-      "h1": "🇩🇪 Optimizing Section 35a EStG Tax Deductions for Handyman and Household Services in Germany",
-      "form_code": "§35a EStG",
-      "cap": "€4,000",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2026-12-22T19:24:00Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
