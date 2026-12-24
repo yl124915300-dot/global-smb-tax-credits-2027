@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-24",
-  "run_ts": "2026-12-24T08:05:32Z",
+  "run_ts": "2026-12-24T13:23:51Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 6,
   "agent1_scouts": [
@@ -19,7 +19,7 @@
       "cc": "ca",
       "country": "Canada",
       "agency": "Canada Revenue Agency (CRA)",
-      "feed_http": 0,
+      "feed_http": 200,
       "live_signal": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31) (Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff))",
       "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
       "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "PM Andy Burnham's Christmas Message 2026",
+      "live_signal": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -74,20 +74,20 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
-      "seed_query": "Form 8889 HSA catch up contribution 55 plus Dec 31 2026 limit",
+      "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
+      "seed_query": "Schedule EIC earned income tax credit income limits filing rules 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Form 8889 HSA catch up contribution 55 plus Dec 31 2026 limit",
+      "best_query": "Schedule EIC earned income tax credit income limits filing rules 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
-        "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
-        "query": "Form 8889 HSA catch up contribution 55 plus Dec 31 2026 limit",
-        "title": "US HSA Form 8889: Optimizing Age 55+ Catch-Up Contributions by Dec 31",
-        "h1": "🇺🇸 US HSA Form 8889: Optimizing Age 55+ Catch-Up Contributions by Dec 31",
-        "form_code": "Form 8889",
-        "cap": "Statutory annual HSA max limit",
+        "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
+        "query": "Schedule EIC earned income tax credit income limits filing rules 2026",
+        "title": "2026 Schedule EIC: Earned Income Tax Credit Income Limits & Rules",
+        "h1": "🇺🇸 2026 Schedule EIC: Earned Income Tax Credit Income Limits & Rules",
+        "form_code": "Schedule EIC",
+        "cap": "$7,830",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -97,7 +97,65 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2026-12-24T08:05:42Z",
+        "created_at": "2026-12-24T13:24:03Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
+      "seed_query": "KfW 458 Heizungsförderung 80 Prozent Antrag und BAFA TPB-ID",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "KfW 458 Heizungsförderung 80 Prozent Antrag und BAFA TPB-ID",
+      "intent_score": 96,
+      "b2c_spec": {
+        "cc": "de",
+        "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
+        "query": "KfW 458 Heizungsförderung 80 Prozent Antrag und BAFA TPB-ID",
+        "title": "KfW 458 Heizungsförderung: Bis zu 80 % Bonus & TPB-ID Antrag 2026",
+        "h1": "🇩🇪 KfW 458 Heizungsförderung: Bis zu 80 % Bonus & TPB-ID Antrag 2026",
+        "form_code": "KfW 458",
+        "cap": "22.400 €",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ],
+        "created_at": "2026-12-24T13:24:03Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-ccs-3day-guarantee-balancing-2026",
+      "seed_query": "3 day child care subsidy guarantee services australia balancing 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "3 day child care subsidy guarantee services australia balancing 2026",
+      "intent_score": 88,
+      "b2c_spec": {
+        "cc": "au",
+        "slug": "b2c-au-ccs-3day-guarantee-balancing-2026",
+        "query": "3 day child care subsidy guarantee services australia balancing 2026",
+        "title": "Australia 3-Day Child Care Subsidy Guarantee & ATO FTB Balancing",
+        "h1": "🇦🇺 Australia 3-Day Child Care Subsidy Guarantee & ATO FTB Balancing",
+        "form_code": "CCS-3Day",
+        "cap": "Subsidy-Based",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "supporting_docs": [
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ],
+        "created_at": "2026-12-24T13:24:03Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
@@ -110,70 +168,12 @@
       "best_query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "de",
         "slug": "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
         "query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
         "title": "Germany §35c EStG Tax Bonus for Energetic Building Renovation & Handyman Services",
         "h1": "🇩🇪 Germany §35c EStG Tax Bonus for Energetic Building Renovation & Handyman Services",
         "form_code": "Anlage Energ. Sanierung (§35c EStG)",
         "cap": "Up to €40,000 tax reduction per property",
-        "deadline": "2026-12-31",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ],
-        "created_at": "2026-12-24T08:05:42Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "uk",
-      "slug": "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
-      "seed_query": "HMRC High Income Child Benefit Charge threshold adjustment 2026 2027",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "HMRC High Income Child Benefit Charge threshold adjustment 2026 2027",
-      "intent_score": 88,
-      "b2c_spec": {
-        "cc": "uk",
-        "slug": "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
-        "query": "HMRC High Income Child Benefit Charge threshold adjustment 2026 2027",
-        "title": "UK High Income Child Benefit Charge (HICBC): Navigating Threshold Adjustments and Self-Assessment",
-        "h1": "🇬🇧 UK High Income Child Benefit Charge (HICBC): Navigating Threshold Adjustments and Self-Assessment",
-        "form_code": "HMRC-CH2-HICBC",
-        "cap": "100% tax charge clawback threshold",
-        "deadline": "2027-04-05",
-        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-        ],
-        "created_at": "2026-12-24T08:05:42Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
-      "seed_query": "KfW 458 Heizungsförderung Zuschuss beantragen 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "KfW 458 Heizungsförderung Zuschuss beantragen 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
-        "query": "KfW 458 Heizungsförderung Zuschuss beantragen 2026",
-        "title": "2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南",
-        "h1": "🇩🇪 2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南",
-        "form_code": "KfW 458",
-        "cap": "22.400 €",
         "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
@@ -188,12 +188,32 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
+      "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "AU",
+      "slug": "b2c-au-ccs-3day-guarantee-balancing-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
+      "notes": [
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     },
     {
@@ -205,43 +225,23 @@
       "notes": [
         "MISSING(+25): Exact official form code in headline/title"
       ]
-    },
-    {
-      "cc": "UK",
-      "slug": "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
-      "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
-      ]
-    },
-    {
-      "cc": "DE",
-      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
+      "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
+      "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw458-heizungsfoerderung-zuschuss.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-eic-earned-income-tax-credit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-heizungsfoerderung-bonus-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -250,7 +250,7 @@
     "submitted": 2
   },
   "_funnel_snap": {
-    "views": 603,
+    "views": 608,
     "vh": 99,
     "vh_b2c": 57,
     "vh_inst": 42,
@@ -271,7 +271,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 254,
+        "views": 258,
         "vh": 51,
         "vh_b2c": 21,
         "vh_inst": 30,
@@ -280,7 +280,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 115,
+        "views": 116,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -319,17 +319,17 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2462,
-    "mcp_calls": 47,
-    "mcp_real_calls": 30,
-    "mcp_probe_calls": 17,
+    "agent_card_fetches": 2551,
+    "mcp_calls": 50,
+    "mcp_real_calls": 32,
+    "mcp_probe_calls": 18,
     "a2a_msgs": 1692,
-    "widget_loads": 44,
+    "widget_loads": 47,
     "by_country": {
       "GITH": 2,
       "US": 1683,
       "DE": 13,
-      "PROBE_OR_OTHER": 4,
+      "PROBE_OR_OTHER": 5,
       "JP": 1,
       "AU": 1,
       "UK": 3,
@@ -340,7 +340,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-24T08:05:32Z",
+    "ts_utc": "2026-12-24T13:23:51Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -366,7 +366,7 @@
         "uk": 33.0
       }
     },
-    "updated_at": "2026-12-24T08:05:33Z",
+    "updated_at": "2026-12-24T13:23:53Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -424,7 +424,7 @@
       },
       "CA": {
         "flag": "🇨🇦",
-        "http": 0,
+        "http": 200,
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 0,
@@ -653,7 +653,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-24T08:05:35Z",
+    "checked_at": "2026-12-24T13:23:54Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -681,18 +681,19 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "uk"
+    "explore": "au"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 6,
+    "added_count": 7,
     "slugs": [
-      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-9000-boost-2027",
-      "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
-      "b2c-au-medicare-safety-net-threshold-reaches-2027",
-      "b2c-us-form-8889-hsa-catch-up-contribution-55-plus-2026",
-      "b2c-uk-hmrc-hicbc-high-income-child-benefit-charge-threshold-2027",
-      "b2c-jp-furusato-nozei-one-stop-special-deadline-jan10"
+      "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
+      "b2c-us-schedule-eic-earned-income-tax-credit-2026",
+      "b2c-au-medicare-safety-net-threshold-2026",
+      "b2c-uk-boiler-upgrade-scheme-7500-grant-2026",
+      "b2c-jp-tokyo-zero-emi-jutaku-2026",
+      "b2c-jp-furusato-zoyo-tax-exemption-2026",
+      "b2c-au-ccs-3day-guarantee-balancing-2026"
     ]
   },
   "agent6_l5_proposal": {
@@ -716,7 +717,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-24T08:05:57Z",
+    "audited_at": "2026-12-24T13:24:20Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -882,16 +883,16 @@
     "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 19,
+    "queue_before": 18,
     "added_today": 0,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0
     },
-    "queue_after": 19,
+    "queue_after": 18,
     "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 19 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 18 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
