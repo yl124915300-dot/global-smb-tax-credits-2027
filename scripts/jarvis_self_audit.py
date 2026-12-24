@@ -52,8 +52,8 @@ CONSTITUTIONAL_BAN_PATTERNS = [
 ]
 
 F12_LOCKED_CODES_RE = re.compile(
-    r"(?:Schedule\s*8812|Schedule\s*EIC|Form\s*8862|Form\s*8880|Form\s*2441|Form\s*8889|"
-    r"Notice\s*CP05|TC\s*570|BzA-ID|TPB-ID|§\s*35a|§\s*35c|\bAA1A\b|\bPC1\b|\bCRMR1\b|\bMS016\b|第55号の5)",
+    r"(?:Schedule\s*8812|Schedule\s*EIC|Schedule\s*7|Schedule\s*15|Form\s*8862|Form\s*8863|Form\s*8880|Form\s*2441|Form\s*8889|Form\s*8962|"
+    r"Notice\s*CP05|TC\s*570|BzA-ID|TPB-ID|§\s*35a|§\s*35c|\bAA1A\b|\bPIP2\b|\bPC1\b|\bCRMR1\b|\bMS016\b|\bRC66\b|\bRC725\b|第55号の5)",
     re.I,
 )
 
@@ -63,6 +63,7 @@ LIVE_PRICES = {
     "jp": ("¥980", ["¥680"]),
     "uk": ("£9.90", ["£6.90"]),
     "au": ("A$15", ["A$11"]),
+    "ca": ("CA$16", ["CA$11", "$29"]),
 }
 
 SUNSET_REDIRECT_EXEMPT = {
@@ -312,8 +313,9 @@ def run_gate_b_truth(repo_dir: Path, auto_heal: bool = False) -> dict:
 
 
 def run_gate_c_live(skip_live: bool = False) -> dict:
+    total_cc = len(LIVE_PRICES)
     if skip_live:
-        return {"ok": True, "skipped": True, "passed": 5, "total": 5, "issues": []}
+        return {"ok": True, "skipped": True, "passed": total_cc, "total": total_cc, "issues": []}
     issues = []
     passed = 0
     details = {}
@@ -334,7 +336,7 @@ def run_gate_c_live(skip_live: bool = False) -> dict:
         if price not in html:
             cc_errs.append(f"missing_price:{price}")
         for b in banned:
-            if b in html:
+            if re.search(re.escape(b) + r"(?!\d)", html):
                 cc_errs.append(f"legacy_price:{b}")
         leaks = list(dict.fromkeys(F12_LOCKED_CODES_RE.findall(html)))
         if leaks:
@@ -347,7 +349,7 @@ def run_gate_c_live(skip_live: bool = False) -> dict:
             passed += 1
         else:
             issues.append(f"{cc.upper()}({','.join(cc_errs)})")
-    return {"ok": len(issues) == 0, "skipped": False, "passed": passed, "total": 5, "issues": issues, "details": details}
+    return {"ok": len(issues) == 0, "skipped": False, "passed": passed, "total": total_cc, "issues": issues, "details": details}
 
 
 def run_full_self_audit(repo_dir: Path, auto_heal: bool = False, skip_live: bool = False) -> dict:
@@ -369,7 +371,7 @@ def run_full_self_audit(repo_dir: Path, auto_heal: bool = False, skip_live: bool
     if all_ok:
         ntfy_line = (
             f"🛡 贾维斯自检门禁：✅ 全链路契约通过"
-            f"（路径/真值/{gb['pdf_count']}份PDF/五国收银防扒 {gc['passed']}/{gc['total']} 100% 绿灯）"
+            f"（路径/真值/{gb['pdf_count']}份PDF/六国收银防扒 {gc['passed']}/{gc['total']} 100% 绿灯）"
         )
     else:
         ntfy_line = f"🛡 贾维斯自检门禁：🚨 发现异常 [{' | '.join(fail_parts)}]"

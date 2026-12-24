@@ -21,12 +21,13 @@ import json
 import sqlite3
 from pathlib import Path
 
-CURRENT_VERSION_TAG = "v2.1-trifecta"
-COUNTRIES = ("US", "DE", "JP", "UK", "AU")
+CURRENT_VERSION_TAG = "v3.0-lifecycle-6cc"
+COUNTRIES = ("US", "DE", "JP", "UK", "AU", "CA")
 CHANNELS = (
     "pypi_pkg",
     "hf_space_app",
     "hf_dataset",
+    "gh_release",
     "gist_cheatsheet",
     "zenn_article",
     "devto_article",

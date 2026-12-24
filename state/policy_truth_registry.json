@@ -167,6 +167,24 @@
           "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
         }
       ]
+    },
+    "ca": {
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "watcher_url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html",
+      "closure_signals": ["program closed", "no longer accepting", "discontinued"],
+      "programs": [
+        {
+          "id": "ca_ccb_rrsp_fhsa_2026_2027",
+          "name": "Canada Child Benefit (CCB), RRSP Double-Leverage (Mar 1, 2027) & FHSA (CA$8,000 Dec 31 Cutoff)",
+          "status": "active",
+          "sunset_date": "2027-03-01",
+          "official_url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html",
+          "budget_warning": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 deadline cuts 2026 AFNI to boost both tax refund and July 2027 tax-free CCB.",
+          "anti_rejection_trap": "Waiting until Jan to open FHSA forfeits CA$8,000 2026 room permanently; missing either spouse's T1 return suspends July CCB payments.",
+          "rollover_2027": "2027 CRA RRSP (Mar 1) Double-Leverage, CCB AFNI Recalculation & FHSA CA$8,000 Room"
+        }
+      ]
     }
   }
 }

@@ -1135,14 +1135,16 @@ HERO_CTA_COPY = {
     "de": ("⚡ zvE-Förderquote (50–80 %) exakt berechnen & A4-Vertragsklausel live prüfen (PDF 14 €)", "Offizieller Behördenantrag ist kostenlos · Live A4-Vorschau & Gratis-E-Mail-Snapshot"),
     "uk": ("⚡ Check Care Tier / £9k BUS Grant & Preview Custom A4 Claim Statement (£9.90 Optional PDF)", "Official DWP/GOV.UK filing is 100% free · Live A4 wording preview · No signup"),
     "au": ("⚡ Calculate Dec 31 Safety Net & CCS Hours + Preview Custom A4 Sheet (A$15 Optional PDF)", "Official myGov/Services Australia filing is 100% free · Live A4 preview & free email save"),
+    "ca": ("⚡ Calculate CRA CCB, RRSP Double-Leverage & FHSA + Preview A4 Sheet (CA$16 / $12 USD PDF)", "Official CRA NETFILE / My Account filing is 100% free · Live A4 preview · No signup"),
 }
 
 
 def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> str:
     canonical = f"{pages_origin}/guides/{d['slug']}.html"
-    cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}"
+    track_qs = "&track=life" if str(d.get("track") or "").lower() == "life" else ""
+    cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}{track_qs}"
     hero_est = HERO_BENCHMARK_EST.get(d['cc'], 2200)
-    hero_cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=guide_hero_cta&est={hero_est}"
+    hero_cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=guide_hero_cta&est={hero_est}{track_qs}"
     hero_btn_label, hero_sub_note = HERO_CTA_COPY.get(d['cc'], HERO_CTA_COPY["us"])
     schema = json.dumps({
         "@context": "https://schema.org",
@@ -1548,6 +1550,7 @@ def check_5country_price_consistency() -> dict:
         "de": ("14 €", ["9,90 €"]),
         "jp": ("¥980", ["¥680"]),
         "au": ("A$15", ["A$11"]),
+        "ca": ("CA$16", ["CA$11"]),
     }
     ok_n = 0
     mismatches = []
@@ -1560,12 +1563,12 @@ def check_5country_price_consistency() -> dict:
             mismatches.append(f"{cc.upper()}:fetch_err")
             continue
         body = cp.stdout
-        leaked = [b for b in banned if b in body]
+        leaked = [b for b in banned if re.search(re.escape(b) + r"(?!\d)", body)]
         if price in body and not leaked:
             ok_n += 1
         else:
             mismatches.append(f"{cc.upper()}(缺{price}/残留{leaked})")
-    return {"ok": len(mismatches) == 0, "passed": ok_n, "total": 5, "mismatches": mismatches}
+    return {"ok": len(mismatches) == 0, "passed": ok_n, "total": len(expected), "mismatches": mismatches}
 
 
 def check_glama_approval_status(repo_dir: Path = None) -> dict:

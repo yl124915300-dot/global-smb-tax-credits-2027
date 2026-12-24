@@ -259,6 +259,12 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
   VALUES ?t { wd:Q28564 wd:Q77115 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 } LIMIT 120"""),
+        # 5. Canada Public Libraries & Community Centres (/citizen/ca live HTTP 200!)
+        ("CA", "ca_public_library", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
+  VALUES ?t { wd:Q28564 wd:Q77115 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 120"""),
     ]
     for cc, cat, q in queries:
         if len(cands) >= max_cands:

@@ -38,11 +38,12 @@ import analytics_db
 import jarvis_self_audit as self_audit
 
 GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
-COUNTRIES = ("US", "DE", "JP", "UK", "AU")
+COUNTRIES = ("US", "DE", "JP", "UK", "AU", "CA")
 CHANNELS = (
     "pypi_pkg",
     "hf_space_app",
     "hf_dataset",
+    "gh_release",
     "gist_cheatsheet",
     "zenn_article",
     "devto_article",
@@ -88,9 +89,16 @@ COUNTRY_META = {
     "au": {
         "flag": "🇦🇺",
         "price": "A$15",
-        "default_cap": "80% Rebate / A$3,800+ CCS",
-        "default_deadline": "Dec 31, 2026 Calendar Reset ($861.20→$894.70)",
-        "default_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; CCS Activity Test transit/study omission loses thousands.",
+        "default_cap": "80% Rebate / A$3,800+ CCS / 26-Wk PPL",
+        "default_deadline": "Dec 31, 2026 Calendar Reset ($861.20→$894.70) & July 2026 26-Wk PPL",
+        "default_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+    },
+    "ca": {
+        "flag": "🇨🇦",
+        "price": "CA$16 ($12 USD)",
+        "default_cap": "CA$7,997 CCB + RRSP Double-Leverage + CA$8,000 FHSA",
+        "default_deadline": "Dec 31, 2026 (FHSA Open) / Mar 1, 2027 (RRSP)",
+        "default_trap": "Failing to open an FHSA before Dec 31 permanently forfeits CA$8,000 in 2026 room; missing either spouse's tax return halts July CCB payments.",
     },
 }
 
@@ -136,6 +144,8 @@ def classify_channel(source_raw: str) -> str:
         return "hf_space_app"
     if "hf_dataset" in s or "huggingface" in s:
         return "hf_dataset"
+    if "gh_release" in s:
+        return "gh_release"
     if "pypi_pkg" in s or "pypi" in s or "npm_pkg" in s:
         return "pypi_pkg"
     if "gist_cheatsheet" in s or "gist" in s:

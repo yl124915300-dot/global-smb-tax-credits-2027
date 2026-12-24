@@ -391,6 +391,60 @@
       ],
       "created_at": "2026-12-23T07:23:58Z",
       "engine_used": "swarm_fission(gemini_unavailable)"
+    },
+    {
+      "cc": "us",
+      "track": "life",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026-2027",
+      "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
+      "form_code": "FAFSA / AOTC / ACA",
+      "cap": "$7,395 Pell + $2,500 AOTC",
+      "deadline": "2026-2027 Filing & Aid Cycle"
+    },
+    {
+      "cc": "de",
+      "track": "life",
+      "slug": "b2c-de-elterngeld-175000-zve-steuerklasse-7-monate-2026-2027",
+      "title": "Elterngeld 2026/2027: 175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonate",
+      "form_code": "Elterngeld / BEEG",
+      "cap": "300–1.800 €/Monat",
+      "deadline": "7 Monate vor Mutterschutz"
+    },
+    {
+      "cc": "uk",
+      "track": "life",
+      "slug": "b2c-uk-dwp-pip-daily-living-mobility-points-mr-2026-2027",
+      "title": "2026/27 UK DWP PIP Points Calculator (£187.45/wk · £9,747/yr) & Mandatory Reconsideration Guide",
+      "form_code": "DWP PIP",
+      "cap": "Up to £9,747/yr tax-free",
+      "deadline": "1-Month MR Window"
+    },
+    {
+      "cc": "jp",
+      "track": "life",
+      "slug": "b2c-jp-shussan-ikukyuu-tedori-10wari-14nichi-2026-2027",
+      "title": "2026/2027年 出生後休業支援給付金「手取り実質10割」両親14日要件＆育児時短10%給付ガイド",
+      "form_code": "出生後休業支援給付金",
+      "cap": "育休80%非課税＋時短10%＋10万円",
+      "deadline": "産後8週間・随時申請"
+    },
+    {
+      "cc": "au",
+      "track": "life",
+      "slug": "b2c-au-26-week-paid-parental-leave-12-super-ftb-2026-2027",
+      "title": "Australia 26-Week Paid Parental Leave (+12% Super from July 2026) & FTB A/B Balancing Check",
+      "form_code": "Services Australia PPL",
+      "cap": "26 Weeks + 12% Super",
+      "deadline": "Up to 3 Months Pre-Birth"
+    },
+    {
+      "cc": "ca",
+      "track": "core",
+      "slug": "b2c-ca-cra-ccb-rrsp-double-leverage-fhsa-dec31-2026-2027",
+      "title": "Canada 2026/2027 CRA CCB, RRSP Double-Leverage (Mar 1) & FHSA Dec 31 CA$8,000 Calculator",
+      "form_code": "CRA CCB / RRSP / FHSA",
+      "cap": "CA$7,997 CCB + CA$8,000 FHSA",
+      "deadline": "Dec 31 FHSA / Mar 1 RRSP"
     }
   ]
 }
