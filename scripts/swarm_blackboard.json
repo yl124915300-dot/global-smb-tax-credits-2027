@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-24",
-  "run_ts": "2026-12-24T13:23:51Z",
+  "run_ts": "2026-12-24T19:23:50Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 6,
+  "llm_calls_used": 4,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
+      "live_signal": "Latest weekly winter virus surveillance data",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -74,20 +74,20 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
-      "seed_query": "Schedule EIC earned income tax credit income limits filing rules 2026",
+      "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
+      "seed_query": "Form 8862 EITC recertification rules after prior denial",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Schedule EIC earned income tax credit income limits filing rules 2026",
+      "best_query": "Form 8862 EITC recertification rules after prior denial",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
-        "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
-        "query": "Schedule EIC earned income tax credit income limits filing rules 2026",
-        "title": "2026 Schedule EIC: Earned Income Tax Credit Income Limits & Rules",
-        "h1": "🇺🇸 2026 Schedule EIC: Earned Income Tax Credit Income Limits & Rules",
-        "form_code": "Schedule EIC",
-        "cap": "$7,830",
+        "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
+        "query": "Form 8862 EITC recertification rules after prior denial",
+        "title": "Form 8862 Information to Claim Earned Income Tax Credit After Disallowance 2026",
+        "h1": "🇺🇸 Form 8862 Information to Claim Earned Income Tax Credit After Disallowance 2026",
+        "form_code": "Form 8862",
+        "cap": "Full EITC Restored",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -97,26 +97,55 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2026-12-24T13:24:03Z",
+        "created_at": "2026-12-24T19:23:58Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
+      "seed_query": "Form 2441 child care credit income phaseout limit 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Form 2441 child care credit income phaseout limit 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "cc": "us",
+        "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
+        "query": "Form 2441 child care credit income phaseout limit 2026",
+        "title": "Form 2441 Child and Dependent Care Expenses Credit Income Phaseout Guide 2026",
+        "h1": "🇺🇸 Form 2441 Child and Dependent Care Expenses Credit Income Phaseout Guide 2026",
+        "form_code": "Form 2441",
+        "cap": "$1,050 to $2,100",
+        "deadline": "2026-12-31",
+        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+        "supporting_docs": [
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+        ],
+        "created_at": "2026-12-24T19:23:58Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
-      "seed_query": "KfW 458 Heizungsförderung 80 Prozent Antrag und BAFA TPB-ID",
+      "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
+      "seed_query": "Paragraf 35c EStG energetische Sanierung Steuerbonus 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "KfW 458 Heizungsförderung 80 Prozent Antrag und BAFA TPB-ID",
+      "best_query": "Paragraf 35c EStG energetische Sanierung Steuerbonus 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
-        "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
-        "query": "KfW 458 Heizungsförderung 80 Prozent Antrag und BAFA TPB-ID",
-        "title": "KfW 458 Heizungsförderung: Bis zu 80 % Bonus & TPB-ID Antrag 2026",
-        "h1": "🇩🇪 KfW 458 Heizungsförderung: Bis zu 80 % Bonus & TPB-ID Antrag 2026",
-        "form_code": "KfW 458",
-        "cap": "22.400 €",
+        "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
+        "query": "Paragraf 35c EStG energetische Sanierung Steuerbonus 2026",
+        "title": "§35c EStG Energetische Sanierung Tax Bonus & KfW Integration Guide 2026",
+        "h1": "🇩🇪 §35c EStG Energetische Sanierung Tax Bonus & KfW Integration Guide 2026",
+        "form_code": "§35c EStG",
+        "cap": "€40,000 max deduction",
         "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -126,69 +155,54 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-24T13:24:03Z",
+        "created_at": "2026-12-24T19:23:58Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-ccs-3day-guarantee-balancing-2026",
-      "seed_query": "3 day child care subsidy guarantee services australia balancing 2026",
+      "cc": "jp",
+      "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
+      "seed_query": "Mirai Eco Housing GX 1250000 yen grant phase 2 budget limit",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "3 day child care subsidy guarantee services australia balancing 2026",
+      "best_query": "Mirai Eco Housing GX 1250000 yen grant phase 2 budget limit",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "au",
-        "slug": "b2c-au-ccs-3day-guarantee-balancing-2026",
-        "query": "3 day child care subsidy guarantee services australia balancing 2026",
-        "title": "Australia 3-Day Child Care Subsidy Guarantee & ATO FTB Balancing",
-        "h1": "🇦🇺 Australia 3-Day Child Care Subsidy Guarantee & ATO FTB Balancing",
-        "form_code": "CCS-3Day",
-        "cap": "Subsidy-Based",
-        "deadline": "2027-06-30",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-        "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ],
-        "created_at": "2026-12-24T13:24:03Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
-      "seed_query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
-        "query": "§35c EStG energetische Sanierung Steuerbonus Handwerkerleistungen 2026",
-        "title": "Germany §35c EStG Tax Bonus for Energetic Building Renovation & Handyman Services",
-        "h1": "🇩🇪 Germany §35c EStG Tax Bonus for Energetic Building Renovation & Handyman Services",
-        "form_code": "Anlage Energ. Sanierung (§35c EStG)",
-        "cap": "Up to €40,000 tax reduction per property",
+        "cc": "jp",
+        "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
+        "query": "Mirai Eco Housing GX 1250000 yen grant phase 2 budget limit",
+        "title": "Mirai Eco Housing GX-Oriented 1.25 Million Yen Grant Phase 2 Budget Guide",
+        "h1": "🇯🇵 Mirai Eco Housing GX-Oriented 1.25 Million Yen Grant Phase 2 Budget Guide",
+        "form_code": "Mirai Eco GX",
+        "cap": "¥1,250,000",
         "deadline": "2026-12-31",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+        ],
+        "created_at": "2026-12-24T19:23:58Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
   ],
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
+      "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "US",
+      "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -198,7 +212,7 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
+      "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -207,52 +221,54 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-ccs-3day-guarantee-balancing-2026",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
+      "cc": "JP",
+      "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
-      ]
-    },
-    {
-      "cc": "DE",
-      "slug": "b2c-de-estg-35c-energetische-sanierung-steuerbonus-2026",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
-      "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-schedule-eic-earned-income-tax-credit-2026",
+      "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
+      "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-eic-earned-income-tax-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-heizungsfoerderung-bonus-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8862-eitc-recertification-rules-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-child-care-credit-phaseout-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-mirai-eco-housing-gx-phase2-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 2
+    "submitted": 4
   },
   "_funnel_snap": {
-    "views": 608,
-    "vh": 99,
-    "vh_b2c": 57,
+    "views": 620,
+    "vh": 101,
+    "vh_b2c": 59,
     "vh_inst": 42,
     "ai_human_clicks": 0,
     "syndication_vh": {
@@ -271,16 +287,16 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 258,
-        "vh": 51,
-        "vh_b2c": 21,
+        "views": 263,
+        "vh": 53,
+        "vh_b2c": 23,
         "vh_inst": 30,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 116,
+        "views": 119,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -289,7 +305,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 75,
+        "views": 76,
         "vh": 18,
         "vh_b2c": 18,
         "vh_inst": 0,
@@ -298,7 +314,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 109,
+        "views": 110,
         "vh": 3,
         "vh_b2c": 3,
         "vh_inst": 0,
@@ -307,7 +323,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 50,
+        "views": 52,
         "vh": 21,
         "vh_b2c": 9,
         "vh_inst": 12,
@@ -319,15 +335,15 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2551,
-    "mcp_calls": 50,
-    "mcp_real_calls": 32,
-    "mcp_probe_calls": 18,
-    "a2a_msgs": 1692,
-    "widget_loads": 47,
+    "agent_card_fetches": 2650,
+    "mcp_calls": 53,
+    "mcp_real_calls": 34,
+    "mcp_probe_calls": 19,
+    "a2a_msgs": 1693,
+    "widget_loads": 48,
     "by_country": {
       "GITH": 2,
-      "US": 1683,
+      "US": 1684,
       "DE": 13,
       "PROBE_OR_OTHER": 5,
       "JP": 1,
@@ -340,7 +356,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-24T13:23:51Z",
+    "ts_utc": "2026-12-24T19:23:50Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -350,23 +366,23 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.361,
+    "top_share": 0.382,
     "price_test_recommended": false,
     "boss_explain": "免费测算已达 20 次但结账为 0，已自动强化外围卡片与外部AI的12/31与1/10截止倒计时及6–12周退税冻结损失预警",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 20,
-      "vh": 57,
+      "vh": 59,
       "heat": {
         "de": 183.0,
-        "us": 213.0,
+        "us": 233.0,
         "au": 96.0,
         "jp": 65.0,
         "uk": 33.0
       }
     },
-    "updated_at": "2026-12-24T13:23:53Z",
+    "updated_at": "2026-12-24T19:23:51Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -653,7 +669,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-24T13:23:54Z",
+    "checked_at": "2026-12-24T19:23:52Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -670,7 +686,7 @@
     "regime": "HOOK_INTENSIFY",
     "scores": {
       "de": 183.1,
-      "us": 213.1,
+      "us": 233.1,
       "au": 96.1,
       "jp": 65.1,
       "uk": 33.1
@@ -681,19 +697,20 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "au"
+    "explore": "jp"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 7,
+    "added_count": 8,
     "slugs": [
-      "b2c-de-kfw-458-heizungsfoerderung-bonus-2026",
-      "b2c-us-schedule-eic-earned-income-tax-credit-2026",
-      "b2c-au-medicare-safety-net-threshold-2026",
-      "b2c-uk-boiler-upgrade-scheme-7500-grant-2026",
-      "b2c-jp-tokyo-zero-emi-jutaku-2026",
-      "b2c-jp-furusato-zoyo-tax-exemption-2026",
-      "b2c-au-ccs-3day-guarantee-balancing-2026"
+      "b2c-us-form-2441-child-care-credit-phaseout-2026",
+      "b2c-us-form-8862-eitc-recertification-rules-2026",
+      "b2c-jp-tokyo-zero-emi-housing-subsidy-2027",
+      "b2c-jp-mirai-eco-housing-gx-phase2-2026",
+      "b2c-au-medicare-safety-net-threshold-2026-2027",
+      "b2c-au-ccs-3day-guarantee-ftb-balancing-2027",
+      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-2027",
+      "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026"
     ]
   },
   "agent6_l5_proposal": {
@@ -717,7 +734,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-24T13:24:20Z",
+    "audited_at": "2026-12-24T19:24:28Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -883,16 +900,16 @@
     "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 18,
+    "queue_before": 9,
     "added_today": 0,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0
     },
-    "queue_after": 18,
+    "queue_after": 9,
     "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 18 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 9 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
