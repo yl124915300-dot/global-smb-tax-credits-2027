@@ -50,6 +50,15 @@
       "sunset_blocked": 0,
       "nearest_days": 7,
       "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
+    },
+    "CA": {
+      "flag": "🇨🇦",
+      "http": 200,
+      "closure_signal": "",
+      "active_programs": 1,
+      "sunset_blocked": 0,
+      "nearest_days": 67,
+      "budget_note": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 dead"
     }
   }
 }
