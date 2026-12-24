@@ -19,7 +19,7 @@ import os
 import subprocess
 from pathlib import Path
 
-TARGET_COUNTRIES = ("DE", "JP", "US", "UK", "AU")
+TARGET_COUNTRIES = ("DE", "JP", "US", "UK", "AU", "CA")
 HIGH_LEVERAGE_HOOKS = (
     "stacking_combo",
     "ics_calendar_alarm",
