@@ -1191,8 +1191,8 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
             },
             {
                 "@type": "GovernmentService",
-                "name": f"{d['country_name']} {d['form_code']} Official Filing Preparation",
-                "serviceArea": {"@type": "Country", "name": d["country_name"]},
+                "name": f"{d.get('country_name') or d.get('country') or str(d.get('cc', '')).upper()} {d['form_code']} Official Filing Preparation",
+                "serviceArea": {"@type": "Country", "name": d.get("country_name") or d.get("country") or str(d.get("cc", "")).upper()},
                 "url": f"{MAIN_ORIGIN}/citizen/{d['cc']}{('?track=admin' if is_admin_track else ('?track=life' if is_life_track else ''))}",
                 "description": f"Statutory cap: {d['cap']}. Official window: {d['deadline']}. Key filing check: {d['fatal_trap']}",
             },
