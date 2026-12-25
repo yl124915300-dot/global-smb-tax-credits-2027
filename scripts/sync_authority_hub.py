@@ -50,7 +50,7 @@ COUNTRY_META = {
     "ca": {
         "name": "Canada",
         "flag": "🇨🇦",
-        "calc_url": f"{MAIN_ORIGIN}/citizen/us?ref=gh_authority_ca",
+        "calc_url": f"{MAIN_ORIGIN}/citizen/ca?ref=gh_authority_ca",
         "smb_url": f"{MAIN_ORIGIN}/?ref=gh_authority_ca",
         "headline": "2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines",
         "deadline": "2026-12-31",
@@ -444,10 +444,33 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     stacking_cards_data = [
         ("uk", "🇬🇧 UK Passported Benefits Domino", "£1/wk Pension Credit → £3,800+/yr (Winter Fuel £300 + Council Tax + TV Licence 75+ + NHS)", "uk-backdating-window.ics"),
         ("jp", "🇯🇵 JP 年末 3 大控除・補助金 防衝突コンボ", "ふるさと納税(12/31・1/10) × 住宅ローン控除 × みらいエコ住宅2026（確定申告切替の罠を回避）", "jp-furusato-dec31-jan10.ics"),
-        ("us", "🇺🇸 US Family & Clean Energy Triple Stack", "Schedule 8812 ($2,200) + Schedule EIC (EITC) + Form 8880 + Form 8889 (HSA) — Non-Refundable Credit Ordering Trap", "us-irs-dec31.ics"),
-        ("de", "🇩🇪 DE KfW 458 Dreifach-Boni Stack", "30% Basis + 20% Klima-Tempo + 30% Einkommensbonus = max. 80 % (22.400 €) mit BzA-ID-Reihenfolge", "de-kfw-dec31.ics"),
+        ("us", "🇺🇸 US Family Tax Credits, EITC & HSA Triple Stack", "Child Tax Credit ($2,200/child) + EITC + Saver's Credit + HSA — Refund-Freeze Prevention", "us-irs-dec31.ics"),
+        ("de", "🇩🇪 DE KfW 458 Dreifach-Boni Stack", "30% Basis + 20% Klima-Tempo + 30% Einkommensbonus = max. 80 % (22.400 €) mit Antrags-Reihenfolge", "de-kfw-dec31.ics"),
         ("au", "🇦🇺 AU Family, Energy & Medicare Combo", "3-Day CCS Activity Hours + State Energy Rebates + myGov Medicare Extended Safety Net Linking", "au-fy-check.ics"),
+        ("ca", "🇨🇦 CA CCB, RRSP Double-Leverage & FHSA", "Dec 31 FHSA CA$8,000 Room + Mar 1 RRSP Cutoff Boosting Tax-Free Canada Child Benefit", "ca-fhsa-rrsp-cutoff.ics"),
     ]
+    life_track_cards = [
+        ("us", "🇺🇸 US FAFSA Pell ($7,395), AOTC ($2,500) & ACA Cliff", "Check parent home/401(k) asset shelters & ACA MAGI subsidy repayment cliff"),
+        ("de", "🇩🇪 DE Elterngeld (bis 1.800 €/Monat) & Steuerklasse III/V", "175.000 € zvE-Grenze, 7-Monats-Steuerklassenwechsel & Partnermonat-Regel"),
+        ("uk", "🇬🇧 UK DWP PIP Disability Points (£9,747/yr)", "Daily Living & Mobility 8/12-point scoring + 1-Month Mandatory Reconsideration"),
+        ("jp", "🇯🇵 JP 出産・育児「手取り実質10割」給付金＆時短給付", "出生後休業支援給付金（67%+13%=80%非課税）・両親14日要件・月末社保免除"),
+        ("au", "🇦🇺 AU 26-Week Paid Parental Leave (+12% Super) & FTB", "July 2026 26-week PPL + 12% Superannuation, income test & FTB A/B balancing"),
+    ]
+    life_rows = "".join([
+        f"<tr><td><strong>{html.escape(title)}</strong><br><small style='color:#cbd5e1'>{html.escape(desc)}</small></td>"
+        f"<td><a class='cta' style='padding:7px 11px;font-size:12px;background:linear-gradient(135deg,#38bdf8,#0284c7);color:#020617' href='{MAIN_ORIGIN}/citizen/{cc}?track=life&amp;ref=gh_authority_life' rel='dofollow'>Launch Free Life-Track Calc →</a></td></tr>"
+        for cc, title, desc in life_track_cards
+    ])
+    life_track_html = f"""
+  <div class="hero" style="border-color:#10b981">
+    <span style="color:#34d399;font-weight:800;font-size:12px">👶🎓♿ DUAL-TRACK LIFE-EVENT CALCULATORS (5 COUNTRIES · DIRECT ?track=life)</span>
+    <h2 style="margin:6px 0 10px;font-size:19px">Year-Round Family, College Aid, Parental Leave &amp; Disability Benefit Calculators</h2>
+    <table>
+      <thead><tr><th>Life-Event Program &amp; Key Traps</th><th>Instant 3-Second Estimator</th></tr></thead>
+      <tbody>{life_rows}</tbody>
+    </table>
+  </div>
+"""
     stacking_rows = "".join([
         f"<tr><td><strong>{html.escape(title)}</strong><br><small style='color:#cbd5e1'>{html.escape(desc)}</small></td>"
         f"<td><a class='cta' style='padding:7px 11px;font-size:12px' href='{MAIN_ORIGIN}/citizen/{cc}?ref=stacking_combo' rel='dofollow'>Unlock Stacking PDF →</a></td>"
@@ -476,6 +499,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     </div>
   </div>
   {stacking_html}
+  {life_track_html}
   {smb_spotlight_html}
   {make_table(policies)}
 """
