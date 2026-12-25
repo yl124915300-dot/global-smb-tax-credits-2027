@@ -23,8 +23,8 @@ import subprocess
 import urllib.parse
 
 MIN_WATERMARK = 60
-TARGET_FILL = 90
-DAILY_OUTREACH_CAP = 10
+TARGET_FILL = 120
+DAILY_OUTREACH_CAP = 25
 
 PERSONAL_DOMAINS = {
     "gmail.com", "googlemail.com", "outlook.com", "hotmail.com", "live.com", "live.com.au",
@@ -406,12 +406,12 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
             "queue_before": before_count,
             "added_today": 0,
             "queue_after": before_count,
-            "ntfy_line": f"🎯 Agent-7 市民便民资源库: 待推荐 {before_count} 个社区/图书馆节点 (今日新筛 +0 · 日限≤10封)",
+            "ntfy_line": f"🎯 Agent-7 市民便民资源库: 待推荐 {before_count} 个社区/图书馆节点 (今日新筛 +0 · 日限≤{DAILY_OUTREACH_CAP}封)",
             "sample_added": [],
         }
 
     needed = max(1, target_fill - before_count)
-    cands = harvest_community_candidates(sent_domains | q_domains, max_cands=min(240, needed * 5))
+    cands = harvest_community_candidates(sent_domains | q_domains, max_cands=min(360, needed * 5))
     added = []
     by_cc = {"US": 0, "UK": 0, "AU": 0, "CA": 0}
 
@@ -442,7 +442,7 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
         "by_country": by_cc,
         "queue_after": len(final_queue),
         "kv_written": kv_written,
-        "ntfy_line": f"🎯 Agent-7 市民便民资源库: 待推荐 {len(final_queue)} 个社区/图书馆节点 (今日新筛 +{len(added)}: {cc_str} · 日限≤10封)",
+        "ntfy_line": f"🎯 Agent-7 市民便民资源库: 待推荐 {len(final_queue)} 个社区/图书馆节点 (今日新筛 +{len(added)}: {cc_str} · 日限≤{DAILY_OUTREACH_CAP}封)",
         "sample_added": added[:15],
     }
 
