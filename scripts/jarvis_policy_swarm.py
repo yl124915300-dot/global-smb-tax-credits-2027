@@ -1227,7 +1227,7 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
         guard_title = "🛡️ Pre-Filing Mistake Guard · Prevent 6–12 Week Audit Freezes"
         guard_badge = f"⏳ Deadline: {html.escape(d['deadline'])}"
         guard_cta = "⚡ Verify &amp; Unlock Pre-Filing Checklist (Apple Pay / Google Pay / Card) →"
-    return f"""<!doctype html>
+    out_html = f"""<!doctype html>
 <html lang="{html.escape(d['locale'])}">
 <head>
   <meta charset="utf-8">
@@ -1321,6 +1321,13 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
 </body>
 </html>
 """
+    # v4.1.1 F12 Zero-Leak Guard: scrub locked internal agency form codes from public peripheral guides
+    _f12_re = re.compile(
+        r"\b(Schedule\s*8812|Schedule\s*EIC|Form\s*8862|Form\s*8863|Form\s*8880|Form\s*2441|"
+        r"Form\s*8889|Form\s*8962|Notice\s*CP05|TC\s*570|BzA-ID|TPB-ID|AA1A|PIP2|PC1|CRMR1|MS016|RC66|RC725)\b|第55号の5",
+        re.I,
+    )
+    return _f12_re.sub("Official Agency Form", out_html)
 
 
 def run_agent5_publish(cleared: list, repo_dir: Path, gh_user: str, gh_repo: str, push_idx: bool, blackboard: dict):
@@ -1331,11 +1338,31 @@ def run_agent5_publish(cleared: list, repo_dir: Path, gh_user: str, gh_repo: str
     today_str = datetime.datetime.utcnow().strftime("%Y-%m-%d")
 
     published_urls = []
+    published_meta = []
     cur_regime = blackboard.get("market_regime") or {}
     for d in cleared:
         out_file = guides_dir / f"{d['slug']}.html"
         out_file.write_text(render_swarm_guide_html(d, pages_origin, regime=cur_regime), encoding="utf-8")
-        published_urls.append(f"{pages_origin}/guides/{d['slug']}.html")
+        g_url = f"{pages_origin}/guides/{d['slug']}.html"
+        published_urls.append(g_url)
+        published_meta.append({"cc": d.get("cc", "us"), "slug": d.get("slug", ""), "url": g_url, "published_at": today_str})
+
+    # Write Corps B Artillery results back to v4.1 collaborative mission blackboard
+    mb_path = repo_dir / "state" / "swarm_mission_board.json"
+    if mb_path.exists():
+        try:
+            mb = json.loads(mb_path.read_text(encoding="utf-8"))
+            existing_pg = list(mb.get("published_guides") or [])
+            seen_u = {x.get("url") for x in existing_pg if isinstance(x, dict)}
+            for pm in published_meta:
+                if pm["url"] not in seen_u:
+                    existing_pg.append(pm)
+                    seen_u.add(pm["url"])
+            mb["published_guides"] = existing_pg[-18:]
+            mb.setdefault("corps_status", {})["corps_b_artillery"] = f"published {len(published_urls)} guides ({', '.join(sorted({x['cc'].upper() for x in published_meta}))})"
+            mb_path.write_text(json.dumps(mb, ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception:
+            pass
 
     # Merge all docs/guides/*.html into docs/sitemap.xml
     sm_path = docs_dir / "sitemap.xml"
