@@ -42,6 +42,8 @@ GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
 COUNTRIES = ("US", "DE", "JP", "UK", "AU", "CA")
 CHANNELS = (
     "pypi_pkg",
+    "npm_pkg",
+    "openai_gpt_store",
     "hf_space_app",
     "hf_dataset",
     "gh_release",
@@ -279,7 +281,11 @@ def classify_channel(source_raw: str) -> str:
         return "hf_dataset"
     if "gh_release" in s:
         return "gh_release"
-    if "pypi_pkg" in s or "pypi" in s or "npm_pkg" in s:
+    if "openai_gpt" in s or "gpt_store" in s:
+        return "openai_gpt_store"
+    if "npm_pkg" in s or "npmjs" in s:
+        return "npm_pkg"
+    if "pypi_pkg" in s or "pypi" in s:
         return "pypi_pkg"
     if "gist_cheatsheet" in s or "gist" in s:
         return "gist_cheatsheet"

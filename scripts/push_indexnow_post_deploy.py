@@ -81,6 +81,30 @@ def submit_indexnow(host: str, key_location: str, url_list: list) -> list:
     return results
 
 
+MAIN_SITE_HOST = "civicpolicydesk.xyz"
+MAIN_SITE_CORE_URLS = [
+    "https://civicpolicydesk.xyz/",
+    "https://civicpolicydesk.xyz/citizen/us",
+    "https://civicpolicydesk.xyz/citizen/de",
+    "https://civicpolicydesk.xyz/citizen/jp",
+    "https://civicpolicydesk.xyz/citizen/uk",
+    "https://civicpolicydesk.xyz/citizen/au",
+    "https://civicpolicydesk.xyz/citizen/ca",
+    "https://civicpolicydesk.xyz/citizen/us?track=life",
+    "https://civicpolicydesk.xyz/citizen/de?track=life",
+    "https://civicpolicydesk.xyz/citizen/jp?track=life",
+    "https://civicpolicydesk.xyz/citizen/uk?track=life",
+    "https://civicpolicydesk.xyz/citizen/au?track=life",
+    "https://civicpolicydesk.xyz/p/us-irs-sec179-2026",
+    "https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027",
+    "https://civicpolicydesk.xyz/p/jp-jigyo-shokei-seicho-2026",
+    "https://civicpolicydesk.xyz/p/uk-shop-small-grant-2027",
+    "https://civicpolicydesk.xyz/p/au-qld-construction-grant-2027",
+    "https://civicpolicydesk.xyz/llms.txt",
+    "https://civicpolicydesk.xyz/sitemap.xml",
+]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo-dir", default=".")
@@ -99,12 +123,11 @@ def main():
         time.sleep(args.wait_sec)
 
     urls = collect_target_urls(repo_dir, pages_origin)
-    res = submit_indexnow(host, key_location, urls)
+    res_pages = submit_indexnow(host, key_location, urls)
+    res_main = submit_indexnow(MAIN_SITE_HOST, f"https://{MAIN_SITE_HOST}/{INDEXNOW_KEY}.txt", MAIN_SITE_CORE_URLS)
     print(json.dumps({
-        "key_location": key_location,
-        "urls_count": len(urls),
-        "sample_urls": urls[:5],
-        "results": res,
+        "pages": {"key_location": key_location, "urls_count": len(urls), "results": res_pages},
+        "main_site": {"host": MAIN_SITE_HOST, "urls_count": len(MAIN_SITE_CORE_URLS), "results": res_main},
     }, indent=2, ensure_ascii=False))
 
 
