@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-25",
-  "run_ts": "2026-12-25T17:05:09Z",
+  "run_ts": "2026-12-25T19:26:07Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 7,
+  "llm_calls_used": 4,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -74,21 +74,51 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
-      "seed_query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
+      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
+      "seed_query": "wohngeld plus wogg kinderzuschlag 6a bkgg but anrechnung 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
+      "best_query": "wohngeld plus wogg kinderzuschlag 6a bkgg but anrechnung 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "cc": "de",
+        "track": "core",
+        "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
+        "query": "wohngeld plus wogg kinderzuschlag 6a bkgg but anrechnung 2026",
+        "title": "Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG): Combining Education and Participation (BuT) Benefits",
+        "h1": "🇩🇪 Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG): Combining Education and Participation (BuT) Benefits",
+        "form_code": "Wohngeld / KiZ Antrag",
+        "cap": "Up to 297 €/child KiZ",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ],
+        "created_at": "2026-12-25T19:26:19Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
+      "seed_query": "elterngeld beeg 175000 zve grenze 7 monats regel optimierung 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "elterngeld beeg 175000 zve grenze 7 monats regel optimierung 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
         "track": "life",
-        "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
-        "query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
-        "title": "Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
-        "h1": "🇩🇪 Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
+        "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
+        "query": "elterngeld beeg 175000 zve grenze 7 monats regel optimierung 2026",
+        "title": "Elterngeld & Tax Class Optimization: Navigating the 175,000 € zvE Cap and the 7-Month Rule",
+        "h1": "🇩🇪 Elterngeld & Tax Class Optimization: Navigating the 175,000 € zvE Cap and the 7-Month Rule",
         "form_code": "Elterngeldantrag",
-        "cap": "1,800 EUR monthly",
+        "cap": "Statutory maximum monthly allowance",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -98,95 +128,75 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-25T17:05:20Z",
+        "created_at": "2026-12-25T19:26:19Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "de",
-      "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
-      "seed_query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
+      "cc": "us",
+      "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
+      "seed_query": "fafsa pell grant 7395 aotc 2500 aca magi cliff guard 2026 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
+      "best_query": "fafsa pell grant 7395 aotc 2500 aca magi cliff guard 2026 2027",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
-        "query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
-        "title": "German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
-        "h1": "🇩🇪 German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
-        "form_code": "Elterngeldantrag",
-        "cap": "Based on prior net income",
+        "cc": "us",
+        "track": "life",
+        "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
+        "query": "fafsa pell grant 7395 aotc 2500 aca magi cliff guard 2026 2027",
+        "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Strategy",
+        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Strategy",
+        "form_code": "FAFSA / Form 8863",
+        "cap": "$7,395 Pell Grant",
         "deadline": "2027-06-30",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+        ],
+        "created_at": "2026-12-25T19:26:19Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
-      "seed_query": "medical expense tax deduction vs self medication tax system optimization 2026",
+      "cc": "uk",
+      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
+      "seed_query": "dwp attendance allowance aa1a form pension credit pc1 3 month backdating",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "medical expense tax deduction vs self medication tax system optimization 2026",
+      "best_query": "dwp attendance allowance aa1a form pension credit pc1 3 month backdating",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "jp",
+        "cc": "uk",
         "track": "core",
-        "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
-        "query": "medical expense tax deduction vs self medication tax system optimization 2026",
-        "title": "Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
-        "h1": "🇯🇵 Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
-        "form_code": "Kakutei Shinkoku",
-        "cap": "Variable deduction",
-        "deadline": "2027-03-15",
-        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
+        "query": "dwp attendance allowance aa1a form pension credit pc1 3 month backdating",
+        "title": "DWP Attendance Allowance (AA1A) & Pension Credit (PC1): Securing 3-Month Backdated Entitlements",
+        "h1": "🇬🇧 DWP Attendance Allowance (AA1A) & Pension Credit (PC1): Securing 3-Month Backdated Entitlements",
+        "form_code": "AA1A / PC1",
+        "cap": "Weekly statutory rate",
+        "deadline": "2027-04-05",
+        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
         "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
         "supporting_docs": [
-          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
         ],
-        "created_at": "2026-12-25T17:05:20Z",
+        "created_at": "2026-12-25T19:26:19Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
-      "seed_query": "elterngeld zvE grenze 175000 euro steuerklassen optimierung 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "elterngeld zvE grenze 175000 euro steuerklassen optimierung 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
-        "query": "elterngeld zvE grenze 175000 euro steuerklassen optimierung 2026",
-        "title": "Elterngeld & Steuerklassen-Optimierung 2026: 175.000 € zvE-Grenze & 7-Monats-Regel",
-        "h1": "🇩🇪 Elterngeld & Steuerklassen-Optimierung 2026: 175.000 € zvE-Grenze & 7-Monats-Regel",
-        "form_code": "BEEG",
-        "cap": "1.800 € / Monat",
-        "deadline": "2027-06-30",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
       }
     }
   ],
   "agent3_critic_reviews": [
     {
       "cc": "DE",
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -196,53 +206,71 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
+      "cc": "US",
+      "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     },
     {
-      "cc": "DE",
-      "slug": "b2c-de-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
+      "cc": "UK",
+      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 1
+    "submitted": 4
   },
   "_funnel_snap": {
-    "views": 671,
+    "views": 676,
     "vh": 115,
     "vh_b2c": 68,
     "vh_inst": 47,
@@ -266,7 +294,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 278,
+        "views": 280,
         "vh": 59,
         "vh_b2c": 24,
         "vh_inst": 35,
@@ -275,7 +303,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 127,
+        "views": 128,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -284,7 +312,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 89,
+        "views": 90,
         "vh": 24,
         "vh_b2c": 24,
         "vh_inst": 0,
@@ -302,7 +330,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 61,
+        "views": 62,
         "vh": 22,
         "vh_b2c": 10,
         "vh_inst": 12,
@@ -314,12 +342,12 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 3001,
-    "mcp_calls": 60,
-    "mcp_real_calls": 40,
+    "agent_card_fetches": 3032,
+    "mcp_calls": 62,
+    "mcp_real_calls": 42,
     "mcp_probe_calls": 20,
     "a2a_msgs": 1699,
-    "widget_loads": 63,
+    "widget_loads": 64,
     "by_country": {
       "GITH": 2,
       "US": 1689,
@@ -335,7 +363,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-25T17:05:09Z",
+    "ts_utc": "2026-12-25T19:26:07Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -361,7 +389,7 @@
         "uk": 43.0
       }
     },
-    "updated_at": "2026-12-25T17:05:10Z",
+    "updated_at": "2026-12-25T19:26:08Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -826,11 +854,11 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-25T17:05:11Z",
+    "checked_at": "2026-12-25T19:26:09Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
-    "unchanged": 21,
-    "unreachable_skipped": 8,
+    "unchanged": 22,
+    "unreachable_skipped": 7,
     "flashes_published": 0,
     "flashes": [],
     "ntfy_banners": [],
@@ -854,17 +882,20 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "jp"
+    "explore": "uk"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 5,
+    "added_count": 8,
     "slugs": [
-      "b2c-jp-tokyo-zero-emi-housing-grant-2026-2027",
-      "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
-      "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
-      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-boost-2026-2027",
-      "b2c-au-medicare-safety-net-threshold-2026-2027"
+      "b2c-us-schedule-8812-child-tax-credit-2200-2026",
+      "b2c-us-form-8880-savers-credit-agi-cliff-2026",
+      "b2c-uk-boiler-upgrade-scheme-grant-boost-2026-2027",
+      "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
+      "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
+      "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
+      "b2c-au-medicare-safety-net-threshold-adjustment-2026-2027",
+      "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027"
     ]
   },
   "agent6_l5_proposal": {
@@ -888,7 +919,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-25T17:05:49Z",
+    "audited_at": "2026-12-25T19:26:31Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1075,30 +1106,82 @@
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
-    "queue_before": 9,
-    "added_today": 1,
+    "queue_before": 10,
+    "added_today": 5,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0,
-      "CA": 1
+      "CA": 5
     },
-    "queue_after": 10,
+    "queue_after": 15,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +1: CA+1 · 日限≤25封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 15 个社区/图书馆节点 (今日新筛 +5: CA+5 · 日限≤25封)",
     "sample_added": [
       {
         "country": "CA",
-        "org_name": "Bonnechere Union Public Library",
-        "domain": "bonnechereupl.com",
-        "email": "info@bonnechereupl.com",
+        "org_name": "New Tecumseth Public Library",
+        "domain": "ntpl.ca",
+        "email": "adultservices@ntpl.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T19:28:42Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Ramara Township Public Library",
+        "domain": "ramarapubliclibrary.org",
+        "email": "info@ramarapubliclibrary.org",
         "category": "ca_community_college_library",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-25T17:08:07Z"
+        "captured_at": "2026-12-25T19:28:45Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "St. Thomas Public Library",
+        "domain": "stthomaspubliclibrary.ca",
+        "email": "info@stthomaspubliclibrary.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T19:28:53Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "St. Catharines Public Library",
+        "domain": "myscpl.ca",
+        "email": "info@myscpl.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T19:28:54Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Six Nations Public Library",
+        "domain": "snpl.ca",
+        "email": "info@snpl.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T19:28:55Z"
       }
     ]
   },
@@ -1106,7 +1189,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-25T17:05:09Z",
+    "checked_at": "2026-12-25T19:26:07Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [

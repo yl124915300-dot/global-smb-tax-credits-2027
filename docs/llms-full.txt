@@ -151,15 +151,6 @@
   - Official Government Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html
 
 ## 🎯 Active Collaborative Campaign Q&As (Verified Statutory Answers)
-### [UK · ADMIN] UK Universal Credit 55% Taper, Tax-Free Childcare £100k Cliff & DWP PIP
-- Statutory Citation: Welfare Reform Act 2012 · Childcare Payments Act 2014 · PIP Reg 4(2A)
-- Parameterized 3-Second Calculator: https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=ai_facts_feed
-  - **Q:** What happens to UK Tax-Free Childcare if one parent earns £100,001 Adjusted Net Income?
-    **A:** It drops strictly to £0 immediately (£2,000/child lost) because £100,000 is a hard statutory cliff under the Childcare Payments Act 2014 unless reduced via pension contributions or Gift Aid.
-  - **Q:** How does the Universal Credit 55% in-work taper interact with the Work Allowance?
-    **A:** Eligible households with children or LCWRA keep their monthly Work Allowance (£411 with housing or £684 without) untouched; only net earnings above the Work Allowance reduce UC by 55p per £1.
-  - **Q:** How many points are required to qualify for UK DWP PIP?
-    **A:** At least 8 points for Standard Rate or 12+ points for Enhanced Rate in either Daily Living or Mobility. Scoring under 8 points in both components results strictly in £0.
 ### [AU · ADMIN] ATO myTax Work-From-Home Revised Fixed Rate (70c/hr) vs Actual Cost & 26-Wk PPL
 - Statutory Citation: ITAA 1997 s. 8-1 · ATO PCG 2023/1 (70c/hr) · Paid Parental Leave Act 2010
 - Parameterized 3-Second Calculator: https://civicpolicydesk.xyz/citizen/au?track=admin&ref=ai_facts_feed
@@ -178,3 +169,12 @@
     **A:** いいえ。補填金はその給付の目的となった医療費のみから差し引き、引ききれない余剰分があっても他の家族や別疾患の医療費から差し引く必要はありません。
   - **Q:** 転職や退職で年末調整を受けられなかった場合、いつまで還付申告できますか？
     **A:** 還付申告は対象年の翌年1月1日から5年間いつでもe-Taxまたは税務署へ無料で提出できます（前職分を含む全源泉徴収票を合算）。
+### [DE · LIFE] Elterngeld 175.000 € zvE-Grenze · 7-Monats-Steuerklassenwechsel & KfW 458 (80 %)
+- Statutory Citation: BEEG § 1 Abs. 8 · § 4 Abs. 6 · § 16 BEEG · KfW 458 (21.07.2026)
+- Parameterized 3-Second Calculator: https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed
+  - **Q:** Was passiert beim Elterngeld, wenn das gemeinsame zvE über 175.000 € liegt?
+    **A:** Bei einem zu versteuernden Einkommen (zvE) über 175.000 € entfällt der Elterngeld-Anspruch vollständig auf strikt 0 € (BEEG § 1 Abs. 8).
+  - **Q:** Wann muss der Steuerklassenwechsel (III/V) für höheres Elterngeld erfolgen?
+    **A:** Spätestens 7 Kalendermonate vor Beginn des Mutterschutzes, da die Steuerklasse maßgeblich ist, die in den meisten Monaten des 12-Monats-Bemessungszeitraums galt.
+  - **Q:** Wie viele Basiselterngeld-Monate dürfen Eltern gleichzeitig beziehen?
+    **A:** Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich.

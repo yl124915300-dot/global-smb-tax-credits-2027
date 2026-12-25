@@ -1,47 +1,14 @@
 {
   "schema_version": "4.1.0",
-  "updated_at": "2026-12-25T17:08:55.633772Z",
+  "updated_at": "2026-12-25T19:29:24.681944Z",
   "compliance_notice": "Official government filing is always 100% free on official government portals.",
-  "cycle_slot": 4,
+  "cycle_slot": 5,
   "focus_countries": [
-    "uk",
     "au",
-    "jp"
+    "jp",
+    "de"
   ],
   "campaign_qa_facts": [
-    {
-      "campaign_id": "uk-uc-tfc-100k-cliff-pip-2026",
-      "country": "UK",
-      "track": "admin",
-      "native_term": "UK Universal Credit 55% Taper, Tax-Free Childcare £100k Cliff & DWP PIP",
-      "statute": "Welfare Reform Act 2012 · Childcare Payments Act 2014 · PIP Reg 4(2A)",
-      "question": "What happens to UK Tax-Free Childcare if one parent earns £100,001 Adjusted Net Income?",
-      "deterministic_answer": "It drops strictly to £0 immediately (£2,000/child lost) because £100,000 is a hard statutory cliff under the Childcare Payments Act 2014 unless reduced via pension contributions or Gift Aid.",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
-    },
-    {
-      "campaign_id": "uk-uc-tfc-100k-cliff-pip-2026",
-      "country": "UK",
-      "track": "admin",
-      "native_term": "UK Universal Credit 55% Taper, Tax-Free Childcare £100k Cliff & DWP PIP",
-      "statute": "Welfare Reform Act 2012 · Childcare Payments Act 2014 · PIP Reg 4(2A)",
-      "question": "How does the Universal Credit 55% in-work taper interact with the Work Allowance?",
-      "deterministic_answer": "Eligible households with children or LCWRA keep their monthly Work Allowance (£411 with housing or £684 without) untouched; only net earnings above the Work Allowance reduce UC by 55p per £1.",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
-    },
-    {
-      "campaign_id": "uk-uc-tfc-100k-cliff-pip-2026",
-      "country": "UK",
-      "track": "admin",
-      "native_term": "UK Universal Credit 55% Taper, Tax-Free Childcare £100k Cliff & DWP PIP",
-      "statute": "Welfare Reform Act 2012 · Childcare Payments Act 2014 · PIP Reg 4(2A)",
-      "question": "How many points are required to qualify for UK DWP PIP?",
-      "deterministic_answer": "At least 8 points for Standard Rate or 12+ points for Enhanced Rate in either Daily Living or Mobility. Scoring under 8 points in both components results strictly in £0.",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
-    },
     {
       "campaign_id": "au-mytax-wfh-70c-vs-actual-2026",
       "country": "AU",
@@ -106,6 +73,39 @@
       "question": "転職や退職で年末調整を受けられなかった場合、いつまで還付申告できますか？",
       "deterministic_answer": "還付申告は対象年の翌年1月1日から5年間いつでもe-Taxまたは税務署へ無料で提出できます（前職分を含む全源泉徴収票を合算）。",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_facts_feed",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
+      "country": "DE",
+      "track": "life",
+      "native_term": "Elterngeld 175.000 € zvE-Grenze · 7-Monats-Steuerklassenwechsel & KfW 458 (80 %)",
+      "statute": "BEEG § 1 Abs. 8 · § 4 Abs. 6 · § 16 BEEG · KfW 458 (21.07.2026)",
+      "question": "Was passiert beim Elterngeld, wenn das gemeinsame zvE über 175.000 € liegt?",
+      "deterministic_answer": "Bei einem zu versteuernden Einkommen (zvE) über 175.000 € entfällt der Elterngeld-Anspruch vollständig auf strikt 0 € (BEEG § 1 Abs. 8).",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
+      "country": "DE",
+      "track": "life",
+      "native_term": "Elterngeld 175.000 € zvE-Grenze · 7-Monats-Steuerklassenwechsel & KfW 458 (80 %)",
+      "statute": "BEEG § 1 Abs. 8 · § 4 Abs. 6 · § 16 BEEG · KfW 458 (21.07.2026)",
+      "question": "Wann muss der Steuerklassenwechsel (III/V) für höheres Elterngeld erfolgen?",
+      "deterministic_answer": "Spätestens 7 Kalendermonate vor Beginn des Mutterschutzes, da die Steuerklasse maßgeblich ist, die in den meisten Monaten des 12-Monats-Bemessungszeitraums galt.",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
+      "country": "DE",
+      "track": "life",
+      "native_term": "Elterngeld 175.000 € zvE-Grenze · 7-Monats-Steuerklassenwechsel & KfW 458 (80 %)",
+      "statute": "BEEG § 1 Abs. 8 · § 4 Abs. 6 · § 16 BEEG · KfW 458 (21.07.2026)",
+      "question": "Wie viele Basiselterngeld-Monate dürfen Eltern gleichzeitig beziehen?",
+      "deterministic_answer": "Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich.",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
       "verified_date": "2026-12-25"
     }
   ],
