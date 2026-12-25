@@ -32,6 +32,16 @@ jobs:
         run: |
           python3 scripts/verify_gold_seal.py --repo-dir . --report-out state/gold_seal_report.json || true
 
+      - name: Run Agent-9 B2B2C Practitioner Widget Outreach (<=15/day Independent Cap)
+        continue-on-error: true
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+        run: |
+          python3 scripts/agent9_partner_outreach.py --repo-dir . --send || true
+
       - name: Run 7-Agent Winner-Takes-All B2C Citizen Swarm & Community Resource Hunter
         env:
           GH_USER: ${{ github.repository_owner }}
@@ -68,6 +78,7 @@ jobs:
           GH_REPO: ${{ github.event.repository.name }}
         run: |
           python3 scripts/build_agent_protocols.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
+          python3 scripts/agent10_ai_truth_sync.py --repo-dir .
 
       - name: Check Glama Listing & Auto-Inject Badge for punkpeye 99k PR
         env:

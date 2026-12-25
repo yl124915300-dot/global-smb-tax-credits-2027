@@ -102,7 +102,7 @@
           "name": "東京ゼロエミ住宅（最大240万円・2027/3/31締切）",
           "status": "active",
           "sunset_date": "2027-03-31",
-          "official_url": "https://www.tokyo-co2down.jp/subsidy/tokyo_zero_emi_house",
+          "official_url": "https://www.tokyo-co2down.jp/",
           "budget_warning": "現行受付期限 2027-03-31（着工前の事前設計確認が必須）",
           "anti_rejection_trap": "国GX125万円との満額併用不可トラップ、および着工後申請による失格。",
           "rollover_2027": "令和9年度（2027年度）東京都ゼロエミ住宅助成金改定版"
@@ -317,7 +317,7 @@
           "name": "Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG · bis 297 €/Kind) + BuT",
           "status": "active",
           "sunset_date": "2027-06-30",
-          "official_url": "https://www.bmwsb.bund.de/Webs/BMWSB/DE/themen/stadt-wohnen/wohnraumfoerderung/wohngeld/wohngeld-node.html",
+          "official_url": "https://www.bmwsb.bund.de/DE/wohnen/wohngeld/wohngeld_node.html",
           "budget_warning": "Wirkung ab dem 1. des Antragsmonats (keine rückwirkende Zahlung).",
           "anti_rejection_trap": "Heizkosten fälschlich in Bruttokaltmiete eingerechnet oder verspäteter Monatsantrag.",
           "rollover_2027": "2027 Wohngeld Plus & Kinderzuschlag Anpassung"

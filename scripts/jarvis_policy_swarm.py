@@ -1943,6 +1943,16 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     else:
         syn_line = f"🚢 借船截流：{syn_online}/{syn_total} 在线 ｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人{oss_tail}"
 
+    # Read Agent 9 B2B2C practitioner widget outreach ledger
+    a9_line = ""
+    a9_path = Path(__file__).resolve().parent.parent / "state" / "agent9_partner_ledger.json"
+    if a9_path.exists():
+        try:
+            a9_obj = json.loads(a9_path.read_text(encoding="utf-8"))
+            a9_line = str(a9_obj.get("ntfy_line") or "").strip()
+        except Exception:
+            a9_line = ""
+
     # Read Agent 8 latest commercial evolution proposal for the boss brief
     brain_line = ""
     ceo_prop_path = Path(__file__).resolve().parent.parent / "state" / "latest_ceo_proposal.json"
@@ -1969,6 +1979,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         f"🧑 真人进店量：{human_prefix}外围引流文章新增阅读 +{delta_views} 次（新增免费测算 +{delta_calcs} 次）",
         f"🤖 外部AI管道：目录发现 {card_fetches} 次 · 验活/业务调用 {mcp_calls} 次 + A2A对话 {a2a_msgs} 次（主要为目录验活机器人）｜ 真人经AI点击进站：{int(f_snap.get('ai_human_clicks', 0) or 0)} 人",
         syn_line,
+        *([a9_line] if a9_line else []),
         f"🌍 最活跃国家（按纯野生C端散户排）：{active_cc_str}",
         f"📝 本轮自动扩页：已针对热门痛点自动发布 {len(urls)} 篇新指南并秒推搜索引擎收录（{idx_status}）",
         f"🎯 自动扩流重仓（纯野生散户驱动）：本轮已剔除机构审阅流量，优先猛攻 {top2_cn}",
@@ -2041,6 +2052,7 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         "📊 v4.0上线后纯增量",
         "🧑 真人进店量：",
         "🚢 借船截流：",
+        "🤝 B2B2C 行业伙伴渗透：",
         "🌍 最活跃国家",
         "📝 本轮自动扩页：",
         "🧠 贾维斯进化脑：",

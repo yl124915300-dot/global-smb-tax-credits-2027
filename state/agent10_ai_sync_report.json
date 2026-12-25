@@ -1,0 +1,8 @@
+{
+  "updated_at": "2026-12-25T16:09:09.467472Z",
+  "countries": 6,
+  "active_entries_synced": 27,
+  "llms_full_bytes": 16177,
+  "schema_path": "docs/api/v4-truth-schema.json",
+  "hf_dataset_synced": true
+}

@@ -1,61 +1,151 @@
-# CivicPolicyDesk — Global 2026–2027 Citizen Tax Credit & Life-Event Benefit Knowledge Base (v3.6)
+# CivicPolicyDesk — Global 6-Country × 17-Citizen-Track Statutory Policy Fact Base (v4.0)
+> Last Verified: 2026-12-25 | Schema: 2026-12-25.4
+> Main Interactive Calculators: https://civicpolicydesk.xyz | Stateless OpenAPI/MCP Gateway: https://a2a.civicpolicydesk.xyz
+> Compliance Notice: Official government applications are always 100% FREE on official portals.
 
-> Zero-signup 3-second deterministic household calculators across 6 countries (US, CA, UK, DE, JP, AU) and 11 full-lifecycle tracks (Core Tax/Energy Subsidies + Life-Event College Aid, Parental Leave & Disability Benefits) with honest statutory caps and zero-eligibility boundaries. Updated 2026-12-25.
-> Compliance Notice: Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.
+## 🇺🇸 United States (US)
+- **[CORE] 2026 IRS Child Tax Credit ($2,200, official agency form), EITC (official agency form / official agency form), Saver's Credit (official agency form), Care Credit (official agency form) & HSA (official agency form)**
+  - Statutory Cutoff / Window: 2026-12-31 | Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)
+  - Key Accuracy Check: IRS official agency form / Code 570-971 6-16 week refund freeze triggered by W-2 Box 1 mismatch, missing official agency form recertification, or dependent SSN/residency tie-breaker errors.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/us?ref=ai_truth_sync
+  - Official Government Source: https://www.irs.gov/credits-deductions/individuals/child-tax-credit
+- **[LIFE] 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard**
+  - Statutory Cutoff / Window: 2027-06-30 | AOTC phases out $160k–$180k MFJ (strictly $0 above $180k); FAFSA excludes primary home equity & 401(k)/IRA.
+  - Key Accuracy Check: Misreporting exempt home/retirement assets inflates SAI; unadjusted MAGI above ACA cutoff triggers subsidy clawback.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/us?track=life&ref=ai_truth_sync
+  - Official Government Source: https://studentaid.gov/understand-aid/types/grants/pell
+- **[ADMIN] US 1099 / Schedule C Self-Employed Net Tax, 20% QBI (IRC § 199A) & Quarterly Safe Harbor (IRC § 6654)**
+  - Statutory Cutoff / Window: 2027-04-15 | Q4 estimated tax due Jan 15, 2027; 100%/110% prior-year Safe Harbor prevents underpayment penalties.
+  - Key Accuracy Check: Omitting the 1/2 SE tax deduction or 20% QBI (§ 199A) deduction overpays income tax.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/us?track=admin&ref=ai_truth_sync
+  - Official Government Source: https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center
+- **[B2B] US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation**
+  - Statutory Cutoff / Window: 2026-12-31 | Equipment must be placed in service on or before Dec 31 to qualify for current tax year.
+  - Key Accuracy Check: Claiming ordered equipment not yet delivered/placed in service fails IRS audit.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/?ref=ai_truth_sync
+  - Official Government Source: https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act
 
-## Free 3-Second Citizen Calculators — 6 Countries × 11 Full-Lifecycle Tracks (Direct Links)
-- [🇺🇸 US Track A — 2026 IRS Child Tax Credit ($2,200/child), EITC (up to $8,046), Saver's Credit ($2,000), Child Care Credit & HSA Dec 31 Cutoff](https://civicpolicydesk.xyz/citizen/us?ref=llms_txt)
-- [🇺🇸 US Track B (Life-Event) — 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500; $160k–$180k MFJ linear phase-out) & ACA 400% FPL Cliff](https://civicpolicydesk.xyz/citizen/us?track=life&ref=llms_txt)
-- [🇨🇦 Canada (CRA) — 2026/2027 Canada Child Benefit (CA$7,997/child) × RRSP Double-Leverage (18% / CA$32,490 cap) & Dec 31 FHSA (CA$8,000 room)](https://civicpolicydesk.xyz/citizen/ca?ref=llms_txt)
-- [🇩🇪 Germany Track A — KfW 458 Heizungsförderung (bis 80% / max. 22.400 € auf 28.000 €), BAFA Einzelmaßnahmen & Kinderzuschlag/Wohngeld](https://civicpolicydesk.xyz/citizen/de?ref=llms_txt)
-- [🇩🇪 Germany Track B (Life-Event) — Elterngeld / ElterngeldPlus (300–1.800 €/Monat; strikt 0 € über 175.000 € zvE) & 7-Monate Steuerklassen-Frist](https://civicpolicydesk.xyz/citizen/de?track=life&ref=llms_txt)
-- [🇯🇵 Japan Track A — ふるさと納税ワンストップ特例 (12/31決済・1/10必着)・みらいエコ住宅2026 (GX125万円/長期80万円)・東京ゼロエミ住宅 (最大240万円)](https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt)
-- [🇯🇵 Japan Track B (Life-Event) — 2026 出産・育児「手取り実質10割」（出生後休業支援給付金 +13%・賃金月額上限47.1万円・上限約37.6万円/月）](https://civicpolicydesk.xyz/citizen/jp?track=life&ref=llms_txt)
-- [🇬🇧 UK Track A — DWP Pension Credit (3-Month Backdating), Attendance Allowance (£5,644/yr) & Boiler Upgrade Scheme (£7,500 / £9,000 Off-Gas)](https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt)
-- [🇬🇧 UK Track B (Life-Event) — DWP Personal Independence Payment (PIP) 12-Descriptor Points (strictly £0 if <8 pts; up to £9,747/yr) & Mandatory Reconsideration](https://civicpolicydesk.xyz/citizen/uk?track=life&ref=llms_txt)
-- [🇦🇺 Australia Track A — Medicare Safety Net Dec 31 Reset ($861.20→$894.70 / $2,699.10→$2,804.30 Jan 1, 2027) & 3-Day Child Care Subsidy (CCS)](https://civicpolicydesk.xyz/citizen/au?ref=llms_txt)
-- [🇦🇺 Australia Track B (Life-Event) — 26-Week Paid Parental Leave (PPL) + 12% Superannuation (from July 2026; strictly A$0 above A$373,094 family cap)](https://civicpolicydesk.xyz/citizen/au?track=life&ref=llms_txt)
+## 🇯🇵 Japan (JP)
+- **[CORE] みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済**
+  - Statutory Cutoff / Window: 2026-12-31 | 第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済
+  - Key Accuracy Check: GX志向型125万円は東京ゼロエミ住宅（最大240万円）と満額併用不可（長期優良80万円等は要件内併用可）。
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/jp?ref=ai_truth_sync
+  - Official Government Source: https://mirai-eco-jutaku2026.mlit.go.jp/
+- **[CORE] 東京ゼロエミ住宅（最大240万円・2027/3/31締切）**
+  - Statutory Cutoff / Window: 2027-03-31 | 現行受付期限 2027-03-31（着工前の事前設計確認が必須）
+  - Key Accuracy Check: 国GX125万円との満額併用不可トラップ、および着工後申請による失格。
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/jp?ref=ai_truth_sync
+  - Official Government Source: https://www.tokyo-co2down.jp/
+- **[CORE] 住宅取得資金贈与非課税（12/31締切）＆ ふるさと納税ワンストップ特例（1/10必着）**
+  - Statutory Cutoff / Window: 2027-01-10 | 12/31寄附・贈与締切 → 1/10ワンストップ必着（逃したら2/16-3/15確定申告切替）
+  - Key Accuracy Check: 6自治体以上寄附・医療費控除・住宅ローン初年度確定申告併用によるワンストップ特例全件自動無効化。
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/jp?ref=ai_truth_sync
+  - Official Government Source: https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4508.htm
+- **[LIFE] 出生後休業支援給付金（手取り実質10割・賃金月額上限47.1万円）＆育児時短就業給付金（10%）**
+  - Statutory Cutoff / Window: 2027-06-30 | 雇用保険法の賃金月額上限（約47.1万円）封頂・両親それぞれ対象期間内14日以上取得要件。
+  - Key Accuracy Check: 両親14日要件の期間ズレや月末社保免除日の計算ミスで数十万円単位の減額が発生。
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/jp?track=life&ref=ai_truth_sync
+  - Official Government Source: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html
+- **[ADMIN] 確定申告「医療費控除（所得税法第73条）vs セルフメディケーション税制」最適自動判定×高額療養費差引×転職年末調整漏れ**
+  - Statutory Cutoff / Window: 2027-03-15 | 還付申告は対象年の翌年1月1日から5年間提出可能（医療費控除とセルフメディケーション税制は併用不可）。
+  - Key Accuracy Check: 両制度の重複申告や高額療養費・民間保険補填額の誤差引が還付遅延の原因。
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_truth_sync
+  - Official Government Source: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm
+- **[B2B] 東京都 中小企業 事業承継・省力化成長支援事業（最大800万円・2027年Q1公募）**
+  - Statutory Cutoff / Window: 2027-03-31 | 2027年Q1公募対応・事業計画書＆省力化投資準備。
+  - Key Accuracy Check: 交付決定前の発注・契約は対象外となるため事前審査スケジュール厳守が必須。
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/?ref=ai_truth_sync
+  - Official Government Source: https://www.tokyo-kosha.or.jp/
 
-## Printable 1-Page Citizen Checklist PDFs
-- [2026 US IRS Refund Freeze & Credit Self-Check PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)
-- [2026 US Child Tax Credit $2,200 Income Limit Worksheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-us-child-tax-credit-2200-worksheet.pdf)
-- [2026 UK Attendance Allowance Care-Diary Safe Phrases Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)
-- [2026 UK Pension Credit 3-Month Backdating Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-pension-credit-3month-backdating-sheet.pdf)
-- [2026 AU 3-Day Child Care Subsidy Activity Hours Checklist PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-au-3day-ccs-activity-hours-checklist.pdf)
-- [2026 Japan Furusato Nozei 1/10 One-Stop & Kakutei Shinkoku Rescue PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-jp-furusato-onestop-jan10-checklist.pdf)
+## 🇦🇺 Australia (AU)
+- **[CORE] 2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)**
+  - Statutory Cutoff / Window: 2026-12-31 | Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov
+  - Key Accuracy Check: Families are NOT automatically linked for Medicare Safety Net pooling — unregistered families miss 80% out-of-pocket rebates before Dec 31 reset.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/au?ref=ai_truth_sync
+  - Official Government Source: https://www.servicesaustralia.gov.au/medicare-safety-nets
+- **[CORE] 3-Day Child Care Subsidy (CCS) Guarantee & ATO FTB Balancing**
+  - Statutory Cutoff / Window: 2027-06-30 | Active 2026-2027 FY ongoing entitlement
+  - Key Accuracy Check: Omitting commute transit, study, or unpaid family business hours in CCS Activity Test loses A$1,200-A$3,800/yr.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/au?ref=ai_truth_sync
+  - Official Government Source: https://www.servicesaustralia.gov.au/child-care-subsidy
+- **[LIFE] Australia 26-Week Paid Parental Leave (+12% Superannuation from July 2026) & FTB Balancing**
+  - Statutory Cutoff / Window: 2027-06-30 | Strictly A$0 above A$373,094 family income cap; 10-of-13-month (330-hr) work test required.
+  - Key Accuracy Check: Exceeding the family cap or work-test gap >12 weeks disqualifies PPL entitlement.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/au?track=life&ref=ai_truth_sync
+  - Official Government Source: https://www.servicesaustralia.gov.au/parental-leave-pay
+- **[ADMIN] ATO myTax Work-From-Home Optimal Method (Revised Fixed Rate 70c/hr vs Actual Cost · PCG 2023/1)**
+  - Statutory Cutoff / Window: 2027-10-31 | Full-year actual WFH hours diary required (4-week estimates not accepted); zero double-dipping internet/mobile/energy under Fixed Rate.
+  - Key Accuracy Check: Separately claiming mobile/internet bills under 70c/hr Fixed Rate triggers ATO audit adjustments.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/au?track=admin&ref=ai_truth_sync
+  - Official Government Source: https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/working-from-home-expenses
+- **[B2B] QLD Construction Business Advancement Grant (Up to A$5,000)**
+  - Statutory Cutoff / Window: 2027-05-06 | Closes May 6, 2027; pre-approval supplier quotes mandatory.
+  - Key Accuracy Check: Purchasing tools/software before grant approval voids eligibility.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/?ref=ai_truth_sync
+  - Official Government Source: https://www.business.qld.gov.au/
 
-## Live Machine Protocols (Zero-Auth MCP & A2A)
-- Remote MCP (Streamable-HTTP, 6 Tools): https://a2a.civicpolicydesk.xyz/mcp
-- Live A2A JSON-RPC 2.0 (SendMessage / message/send): https://a2a.civicpolicydesk.xyz/a2a
-- A2A Agent Card: https://a2a.civicpolicydesk.xyz/.well-known/agent-card.json
-- OpenAPI 3.1 Spec: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json
-- PyPI Python Package (v3.6.0): https://pypi.org/project/civic-policy-deadlines/
-- HuggingFace Dataset (v3.6.0): https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines
-- Interactive 6-Country Calculator Space: https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026
-- Full Structured Knowledge Base (llms-full.txt): https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-full.txt
+## 🇬🇧 United Kingdom (UK)
+- **[CORE] UK Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid boost Jul 21, 2026 – Mar 31, 2027)**
+  - Statutory Cutoff / Window: 2027-03-31 | Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must apply)
+  - Key Accuracy Check: Hiring a non-MCS installer or missing EPC/off-gas-grid verification disqualifies the £7,500–£9,000 voucher.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/uk?ref=ai_truth_sync
+  - Official Government Source: https://www.gov.uk/apply-boiler-upgrade-scheme
+- **[CORE] DWP Attendance Allowance (official agency form), Pension Credit (official agency form 3-Month Backdating) & HMRC HICBC**
+  - Statutory Cutoff / Window: 2027-04-05 | Active 2026-2027 UK tax year (ends 2027-04-05)
+  - Key Accuracy Check: Over 40% of official agency form claims are delayed/refused by listing diagnoses instead of day/night care frequency; official agency form backdating box often left blank.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/uk?ref=ai_truth_sync
+  - Official Government Source: https://www.gov.uk/attendance-allowance
+- **[LIFE] UK DWP Personal Independence Payment (PIP) 12-Descriptor Scoring & Mandatory Reconsideration**
+  - Statutory Cutoff / Window: 2027-06-30 | Strictly £0 if both Daily Living and Mobility score <8 points; 1-calendar-month MR window.
+  - Key Accuracy Check: Listing diagnoses instead of Reg 4(2A) reliability criteria (>50% of days) drops points below 8.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/uk?track=life&ref=ai_truth_sync
+  - Official Government Source: https://www.gov.uk/pip
+- **[ADMIN] UK Universal Credit 55% In-Work Taper & Work Allowance × Tax-Free Childcare (£100,000 ANI Cliff)**
+  - Statutory Cutoff / Window: 2027-04-05 | Tax-Free Childcare is strictly £0 above £100,000 Adjusted Net Income; reconfirm every 3 months.
+  - Key Accuracy Check: Missing 3-month reconfirmation or crossing £100k ANI by £1 removes £2,000/child TFC.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=ai_truth_sync
+  - Official Government Source: https://www.gov.uk/tax-free-childcare
+- **[B2B] UK £10,000 Shop Small Business Grant**
+  - Statutory Cutoff / Window: 2027-02-21 | Closes Feb 21, 2027; community vitality evidence required.
+  - Key Accuracy Check: Generic statements without measurable local impact score low.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/?ref=ai_truth_sync
+  - Official Government Source: https://www.gov.uk/business-finance-support
 
-## Deterministic 6-Country × 11-Track Statutory Thresholds & Honest Zero-Eligibility Boundaries (v3.6)
+## 🇩🇪 Germany (DE)
+- **[CORE] KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (official agency form)**
+  - Statutory Cutoff / Window: 2026-12-31 | Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert official agency form
+  - Key Accuracy Check: Vertragsunterschrift vor official agency form/official agency form oder ohne aufschiebende Bedingung führt zur unwiderruflichen Vollablehnung.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/de?ref=ai_truth_sync
+  - Official Government Source: https://www.kfw.de/458
+- **[CORE] §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung**
+  - Statutory Cutoff / Window: 2026-12-31 | Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)
+  - Key Accuracy Check: Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/de?ref=ai_truth_sync
+  - Official Government Source: https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen
+- **[LIFE] Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel)**
+  - Statutory Cutoff / Window: 2027-06-30 | Strikt 0 € über 175.000 € zvE; max. 1 gemeinsamer Basiselterngeld-Monat.
+  - Key Accuracy Check: Zu später Steuerklassenwechsel (<7 Monate vor Mutterschutz) oder Überschreiten der 175.000 € Grenze.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_truth_sync
+  - Official Government Source: https://familienportal.de/familienportal/familienleistungen/elterngeld
+- **[ADMIN] Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG · bis 297 €/Kind) + BuT**
+  - Statutory Cutoff / Window: 2027-06-30 | Wirkung ab dem 1. des Antragsmonats (keine rückwirkende Zahlung).
+  - Key Accuracy Check: Heizkosten fälschlich in Bruttokaltmiete eingerechnet oder verspäteter Monatsantrag.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/de?track=admin&ref=ai_truth_sync
+  - Official Government Source: https://www.bmwsb.bund.de/DE/wohnen/wohngeld/wohngeld_node.html
+- **[B2B] BAFA KMU Digitalisierung & KI Beratungsförderung (50%–80% ab 01.01.2027)**
+  - Statutory Cutoff / Window: 2027-12-31 | Förderfähige Beratung bis 3.500 € · BundID & De-minimis-Erklärung erforderlich.
+  - Key Accuracy Check: Vertragsabschluss vor BAFA-Inaussichtstellung führt zur Ablehnung.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/?ref=ai_truth_sync
+  - Official Government Source: https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html
 
-### 1. 🇺🇸 United States — Core Credits (`?ref=llms_txt`) & College/ACA Life-Event (`?track=life&ref=llms_txt`)
-- **Track A (Core)**: Child Tax Credit up to $2,200/child (phase-out $200k Single / $400k MFJ), EITC up to $8,046, Saver's Credit up to $2,000 MFJ, HSA deduction (Dec 31 eligibility / Apr 15 contribution). Direct Check: https://civicpolicydesk.xyz/citizen/us?ref=llms_txt
-- **Track B (Life-Event)**: FAFSA Pell Grant up to $7,395/yr (excludes primary residence equity & qualified 401k/IRA), AOTC up to $2,500/student with linear phase-out $160k–$180k MFJ ($80k–$90k Single; strictly $0 at/above cap), ACA 400% FPL cliff guard. Direct Check: https://civicpolicydesk.xyz/citizen/us?track=life&ref=llms_txt
-
-### 2. 🇨🇦 Canada — CRA CCB × RRSP Double-Leverage & Dec 31 FHSA (`?ref=llms_txt`)
-- **Thresholds**: CCB up to CA$7,997/child (<6) & CA$6,748/child (6–17) reduced by AFNI above CA$37,487 / CA$81,222; RRSP statutory cap min(18% earned income, CA$32,490) lowers AFNI to unlock both tax refund and higher July CCB; FHSA CA$8,000 annual room requires opening account by **Dec 31, 2026** (RRSP cutoff **Mar 1, 2027**). Direct Check: https://civicpolicydesk.xyz/citizen/ca?ref=llms_txt
-
-### 3. 🇩🇪 Germany — KfW 458 / BAFA (`?ref=llms_txt`) & Elterngeld (`?track=life&ref=llms_txt`)
-- **Track A (Core)**: KfW 458 Heizungsförderung up to 80% (max. 22.400 € on 28.000 € cap; 30% base + 20% speed + 30% income bonus <=40.000 € zvE) + BAFA Einzelmaßnahmen + Kinderzuschlag/Wohngeld. Mandatory conditional effectiveness clause before signing contractor. Direct Check: https://civicpolicydesk.xyz/citizen/de?ref=llms_txt
-- **Track B (Life-Event)**: Elterngeld 300–1.800 €/month (65–67% net), strictly **0 €** when taxable income (zvE) > 175.000 €; max 1 simultaneous Basiselterngeld partner month; Steuerklasse III/V switch requires 7-month pre-birth window. Direct Check: https://civicpolicydesk.xyz/citizen/de?track=life&ref=llms_txt
-
-### 4. 🇯🇵 Japan — 住宅補助・ふるさと納税 (`?ref=llms_txt`) & 育休「手取り実質10割」 (`?track=life&ref=llms_txt`)
-- **Track A (Core)**: ふるさと納税 (12/31 決済・1/10 ワンストップ必着; 確定申告併用で全件無効化), みらいエコ住宅2026 (GX 125万円 / 長期80万円) & 東京ゼロエミ住宅 (最大240万円; GX125万円との満額重複不可). Direct Check: https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt
-- **Track B (Life-Event)**: 出生後休業支援給付金 (+13% × 最大28日、通常67%と合算80%＝手取り実質10割) は雇用保険法の賃金月額上限（約47.1万円）で厳格に封頂（67%上限約31.5万/月・80%上限約37.6万/月）。両親14日以上取得の期間要件厳守。 Direct Check: https://civicpolicydesk.xyz/citizen/jp?track=life&ref=llms_txt
-
-### 5. 🇬🇧 United Kingdom — DWP Care/Pension/BUS (`?ref=llms_txt`) & DWP PIP Points (`?track=life&ref=llms_txt`)
-- **Track A (Core)**: Boiler Upgrade Scheme £7,500 standard / £9,000 off-gas-grid heat pump, Attendance Allowance up to £114.60/wk (£5,644+/yr), Pension Credit 3-month backdating gateway. Direct Check: https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt
-- **Track B (Life-Event)**: DWP PIP (non-means-tested) Daily Living (£73.90 Std / £110.40 Enh per wk) & Mobility (£29.20 Std / £77.05 Enh per wk) — strictly **£0** when both components score <8 points; 1-month Mandatory Reconsideration deadline. Direct Check: https://civicpolicydesk.xyz/citizen/uk?track=life&ref=llms_txt
-
-### 6. 🇦🇺 Australia — Medicare/CCS (`?ref=llms_txt`) & 26-Week PPL (`?track=life&ref=llms_txt`)
-- **Track A (Core)**: Medicare Safety Net 80% rebate resets Dec 31, 2026 ($861.20→$894.70 Concessional / $2,699.10→$2,804.30 General on Jan 1, 2027); 3-Day Child Care Subsidy Guarantee (up to 90% / 72–100 hrs/fortnight). Direct Check: https://civicpolicydesk.xyz/citizen/au?ref=llms_txt
-- **Track B (Life-Event)**: 26-Week Paid Parental Leave + 12% Superannuation (effective July 2026) — strictly **A$0** above A$373,094 family income limit or if failing 10-of-13-month work test. Direct Check: https://civicpolicydesk.xyz/citizen/au?track=life&ref=llms_txt
-
+## 🇨🇦 Canada (CA)
+- **[CORE] Canada Child Benefit (CCB), RRSP Double-Leverage (Mar 1, 2027) & FHSA (CA$8,000 Dec 31 Cutoff)**
+  - Statutory Cutoff / Window: 2027-03-01 | FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 deadline cuts 2026 AFNI to boost both tax refund and July 2027 tax-free CCB.
+  - Key Accuracy Check: Waiting until Jan to open FHSA forfeits CA$8,000 2026 room permanently; missing either spouse's T1 return suspends July CCB payments.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/ca?ref=ai_truth_sync
+  - Official Government Source: https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html
+- **[ADMIN] Canada CRA T1 Medical Expense Tax Credit (ITA s. 118.2 · 3% Net-Income Lower-Spouse Split) & Home-Office**
+  - Statutory Cutoff / Window: 2027-04-30 | Pooling family medical receipts on lower-income spouse minimizes the 3% floor (max CA$2,759); any rolling 12-month window ending in tax year.
+  - Key Accuracy Check: Claiming medical receipts on the higher-income spouse forfeits hundreds in credits.
+  - Free 3-Second Calculator: https://civicpolicydesk.xyz/citizen/ca?track=admin&ref=ai_truth_sync
+  - Official Government Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html

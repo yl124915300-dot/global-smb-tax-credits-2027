@@ -423,10 +423,23 @@ def main():
                     if eb in st["bodyTxt"]:
                         ux_fails.append(f"{cc}_eng_leak:{eb}")
 
+        # 2c. v4.0.1 6-country ?track=admin&income=... URL prefill verification
+        for cc_p, inc_p, rid_p in [
+            ("jp", 45, "v4JpMed"), ("de", 2800, "v4DeGross"), ("uk", 1800, "v4UkUcNet"),
+            ("us", 88000, "v4Us1099"), ("ca", 110000, "v4CaHigh"), ("au", 1200, "v4AuWfh"),
+        ]:
+            cdp.goto(f"{MAIN_ORIGIN}/citizen/{cc_p}?track=admin&income={inc_p}")
+            pv = cdp.eval_js(
+                f"({{tr: window.__v3Track, rv: (document.getElementById('{rid_p}')||{{}}).value, "
+                f"nv: (document.querySelector('.v2-num-in[data-range-for=\"{rid_p}\"]')||{{}}).value}})"
+            )
+            if pv.get("tr") != "admin" or str(pv.get("nv")) != str(inc_p):
+                ux_fails.append(f"{cc_p}_admin_prefill:{pv}")
+
         record(
-            "2. 交互铁律 (85000精确输入 & Tab B零串台 & DE/JP纯母语)",
+            "2. 交互铁律 (85000精确输入 & 6国admin回填 & Tab B零串台 & DE/JP纯母语)",
             len(ux_fails) == 0,
-            "85000 blur 严守 $85,000 无闪跳 · 5国 Tab B 零 Tab A 串台 · DE/JP 零英文机器残余"
+            "85000 blur 严守 $85,000 · 6国 ?track=admin&income= 精确回填 · 5国 Tab B 零串台 · DE/JP 纯母语"
             if not ux_fails
             else f"Failures: {ux_fails}",
         )
