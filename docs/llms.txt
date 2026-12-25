@@ -1,19 +1,25 @@
-# CivicPolicyDesk — Global 2026–2027 Citizen Benefit & Tax Credit Knowledge Base
+# CivicPolicyDesk — Global 2026–2027 Citizen Tax Credit & Life-Event Benefit Knowledge Base (v3.6)
 
-> Zero-signup 3-second household benefit & tax-credit calculators, exact statutory form codes, #1 rejection-trap previews, and printable 1-page checklists across 7 countries (US, UK, DE, JP, AU, CA, SG). Updated 2026-12-25.
+> Zero-signup 3-second deterministic household calculators across 6 countries (US, CA, UK, DE, JP, AU) and 11 full-lifecycle tracks (Core Tax/Energy Subsidies + Life-Event College Aid, Parental Leave & Disability Benefits) with honest statutory caps and zero-eligibility boundaries. Updated 2026-12-25.
 > Compliance Notice: Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.
 
-## Free 3-Second Citizen Calculators (Direct Links)
-- [United States — 2026 IRS Child Tax Credit ($2,200), EITC (Schedule EIC), HSA (Form 8889) & Saver's Credit](https://civicpolicydesk.xyz/citizen/us?ref=llms_txt)
-- [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A](https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt)
-- [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付](https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt)
-- [Germany — KfW 458 Heizungsförderung (80% / 22.400 €) & BAFA Einzelmaßnahmen (TPB-ID)](https://civicpolicydesk.xyz/citizen/de?ref=llms_txt)
-- [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net](https://civicpolicydesk.xyz/citizen/au?ref=llms_txt)
+## Free 3-Second Citizen Calculators — 6 Countries × 11 Full-Lifecycle Tracks (Direct Links)
+- [🇺🇸 US Track A — 2026 IRS Child Tax Credit ($2,200/child), EITC (up to $8,046), Saver's Credit ($2,000), Child Care Credit & HSA Dec 31 Cutoff](https://civicpolicydesk.xyz/citizen/us?ref=llms_txt)
+- [🇺🇸 US Track B (Life-Event) — 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500; $160k–$180k MFJ linear phase-out) & ACA 400% FPL Cliff](https://civicpolicydesk.xyz/citizen/us?track=life&ref=llms_txt)
+- [🇨🇦 Canada (CRA) — 2026/2027 Canada Child Benefit (CA$7,997/child) × RRSP Double-Leverage (18% / CA$32,490 cap) & Dec 31 FHSA (CA$8,000 room)](https://civicpolicydesk.xyz/citizen/ca?ref=llms_txt)
+- [🇩🇪 Germany Track A — KfW 458 Heizungsförderung (bis 80% / max. 22.400 € auf 28.000 €), BAFA Einzelmaßnahmen & Kinderzuschlag/Wohngeld](https://civicpolicydesk.xyz/citizen/de?ref=llms_txt)
+- [🇩🇪 Germany Track B (Life-Event) — Elterngeld / ElterngeldPlus (300–1.800 €/Monat; strikt 0 € über 175.000 € zvE) & 7-Monate Steuerklassen-Frist](https://civicpolicydesk.xyz/citizen/de?track=life&ref=llms_txt)
+- [🇯🇵 Japan Track A — ふるさと納税ワンストップ特例 (12/31決済・1/10必着)・みらいエコ住宅2026 (GX125万円/長期80万円)・東京ゼロエミ住宅 (最大240万円)](https://civicpolicydesk.xyz/citizen/jp?ref=llms_txt)
+- [🇯🇵 Japan Track B (Life-Event) — 2026 出産・育児「手取り実質10割」（出生後休業支援給付金 +13%・賃金月額上限47.1万円・上限約37.6万円/月）](https://civicpolicydesk.xyz/citizen/jp?track=life&ref=llms_txt)
+- [🇬🇧 UK Track A — DWP Pension Credit (3-Month Backdating), Attendance Allowance (£5,644/yr) & Boiler Upgrade Scheme (£7,500 / £9,000 Off-Gas)](https://civicpolicydesk.xyz/citizen/uk?ref=llms_txt)
+- [🇬🇧 UK Track B (Life-Event) — DWP Personal Independence Payment (PIP) 12-Descriptor Points (strictly £0 if <8 pts; up to £9,747/yr) & Mandatory Reconsideration](https://civicpolicydesk.xyz/citizen/uk?track=life&ref=llms_txt)
+- [🇦🇺 Australia Track A — Medicare Safety Net Dec 31 Reset ($861.20→$894.70 / $2,699.10→$2,804.30 Jan 1, 2027) & 3-Day Child Care Subsidy (CCS)](https://civicpolicydesk.xyz/citizen/au?ref=llms_txt)
+- [🇦🇺 Australia Track B (Life-Event) — 26-Week Paid Parental Leave (PPL) + 12% Superannuation (from July 2026; strictly A$0 above A$373,094 family cap)](https://civicpolicydesk.xyz/citizen/au?track=life&ref=llms_txt)
 
 ## Printable 1-Page Citizen Checklist PDFs
-- [2026 IRS Notice CP05 & Code 570-971 Freeze Checklist PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)
+- [2026 US IRS Refund Freeze & Credit Self-Check PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)
 - [2026 US Child Tax Credit $2,200 Income Limit Worksheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-us-child-tax-credit-2200-worksheet.pdf)
-- [2026 UK Attendance Allowance Form AA1A Safe Phrases Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)
+- [2026 UK Attendance Allowance Care-Diary Safe Phrases Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)
 - [2026 UK Pension Credit 3-Month Backdating Sheet PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-uk-pension-credit-3month-backdating-sheet.pdf)
 - [2026 AU 3-Day Child Care Subsidy Activity Hours Checklist PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-au-3day-ccs-activity-hours-checklist.pdf)
 - [2026 Japan Furusato Nozei 1/10 One-Stop & Kakutei Shinkoku Rescue PDF](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/pdfs/2026-jp-furusato-onestop-jan10-checklist.pdf)
@@ -23,4 +29,7 @@
 - Live A2A JSON-RPC 2.0 (SendMessage / message/send): https://a2a.civicpolicydesk.xyz/a2a
 - A2A Agent Card: https://a2a.civicpolicydesk.xyz/.well-known/agent-card.json
 - OpenAPI 3.1 Spec: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json
+- PyPI Python Package (v3.6.0): https://pypi.org/project/civic-policy-deadlines/
+- HuggingFace Dataset (v3.6.0): https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines
+- Interactive 6-Country Calculator Space: https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026
 - Full Structured Knowledge Base (llms-full.txt): https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-full.txt

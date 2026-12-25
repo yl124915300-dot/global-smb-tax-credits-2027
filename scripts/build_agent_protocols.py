@@ -1123,22 +1123,28 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
     llms_txt_url = f"{pages_origin}/llms.txt"
     llms_full_url = f"{pages_origin}/llms-full.txt"
     llms_lines = [
-        "# CivicPolicyDesk — Global 2026–2027 Citizen Benefit & Tax Credit Knowledge Base",
+        "# CivicPolicyDesk — Global 2026–2027 Citizen Tax Credit & Life-Event Benefit Knowledge Base (v3.6)",
         "",
-        f"> Zero-signup 3-second household benefit & tax-credit calculators, exact statutory form codes, #1 rejection-trap previews, and printable 1-page checklists across 7 countries (US, UK, DE, JP, AU, CA, SG). Updated {today_str}.",
+        f"> Zero-signup 3-second deterministic household calculators across 6 countries (US, CA, UK, DE, JP, AU) and 11 full-lifecycle tracks (Core Tax/Energy Subsidies + Life-Event College Aid, Parental Leave & Disability Benefits) with honest statutory caps and zero-eligibility boundaries. Updated {today_str}.",
         f"> Compliance Notice: {COMPLIANCE_DISCLAIMER}",
         "",
-        "## Free 3-Second Citizen Calculators (Direct Links)",
-        f"- [United States — 2026 IRS Child Tax Credit ($2,200), EITC (Schedule EIC), HSA (Form 8889) & Saver's Credit]({MAIN_ORIGIN}/citizen/us?ref=llms_txt)",
-        f"- [United Kingdom — DWP Pension Credit (3-Month Backdating), £300 Winter Fuel & Attendance Allowance AA1A]({MAIN_ORIGIN}/citizen/uk?ref=llms_txt)",
-        f"- [Japan — ふるさと納税 (12/31・1/10ワンストップ特例)・みらいエコ住宅2026・定額減税不足額給付]({MAIN_ORIGIN}/citizen/jp?ref=llms_txt)",
-        f"- [Germany — KfW 458 Heizungsförderung (80% / 22.400 €) & BAFA Einzelmaßnahmen (TPB-ID)]({MAIN_ORIGIN}/citizen/de?ref=llms_txt)",
-        f"- [Australia — 3-Day Child Care Subsidy Guarantee (2026), Energy Relief & Medicare Safety Net]({MAIN_ORIGIN}/citizen/au?ref=llms_txt)",
+        "## Free 3-Second Citizen Calculators — 6 Countries × 11 Full-Lifecycle Tracks (Direct Links)",
+        f"- [🇺🇸 US Track A — 2026 IRS Child Tax Credit ($2,200/child), EITC (up to $8,046), Saver's Credit ($2,000), Child Care Credit & HSA Dec 31 Cutoff]({MAIN_ORIGIN}/citizen/us?ref=llms_txt)",
+        f"- [🇺🇸 US Track B (Life-Event) — 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500; $160k–$180k MFJ linear phase-out) & ACA 400% FPL Cliff]({MAIN_ORIGIN}/citizen/us?track=life&ref=llms_txt)",
+        f"- [🇨🇦 Canada (CRA) — 2026/2027 Canada Child Benefit (CA$7,997/child) × RRSP Double-Leverage (18% / CA$32,490 cap) & Dec 31 FHSA (CA$8,000 room)]({MAIN_ORIGIN}/citizen/ca?ref=llms_txt)",
+        f"- [🇩🇪 Germany Track A — KfW 458 Heizungsförderung (bis 80% / max. 22.400 € auf 28.000 €), BAFA Einzelmaßnahmen & Kinderzuschlag/Wohngeld]({MAIN_ORIGIN}/citizen/de?ref=llms_txt)",
+        f"- [🇩🇪 Germany Track B (Life-Event) — Elterngeld / ElterngeldPlus (300–1.800 €/Monat; strikt 0 € über 175.000 € zvE) & 7-Monate Steuerklassen-Frist]({MAIN_ORIGIN}/citizen/de?track=life&ref=llms_txt)",
+        f"- [🇯🇵 Japan Track A — ふるさと納税ワンストップ特例 (12/31決済・1/10必着)・みらいエコ住宅2026 (GX125万円/長期80万円)・東京ゼロエミ住宅 (最大240万円)]({MAIN_ORIGIN}/citizen/jp?ref=llms_txt)",
+        f"- [🇯🇵 Japan Track B (Life-Event) — 2026 出産・育児「手取り実質10割」（出生後休業支援給付金 +13%・賃金月額上限47.1万円・上限約37.6万円/月）]({MAIN_ORIGIN}/citizen/jp?track=life&ref=llms_txt)",
+        f"- [🇬🇧 UK Track A — DWP Pension Credit (3-Month Backdating), Attendance Allowance (£5,644/yr) & Boiler Upgrade Scheme (£7,500 / £9,000 Off-Gas)]({MAIN_ORIGIN}/citizen/uk?ref=llms_txt)",
+        f"- [🇬🇧 UK Track B (Life-Event) — DWP Personal Independence Payment (PIP) 12-Descriptor Points (strictly £0 if <8 pts; up to £9,747/yr) & Mandatory Reconsideration]({MAIN_ORIGIN}/citizen/uk?track=life&ref=llms_txt)",
+        f"- [🇦🇺 Australia Track A — Medicare Safety Net Dec 31 Reset ($861.20→$894.70 / $2,699.10→$2,804.30 Jan 1, 2027) & 3-Day Child Care Subsidy (CCS)]({MAIN_ORIGIN}/citizen/au?ref=llms_txt)",
+        f"- [🇦🇺 Australia Track B (Life-Event) — 26-Week Paid Parental Leave (PPL) + 12% Superannuation (from July 2026; strictly A$0 above A$373,094 family cap)]({MAIN_ORIGIN}/citizen/au?track=life&ref=llms_txt)",
         "",
         "## Printable 1-Page Citizen Checklist PDFs",
-        f"- [2026 IRS Notice CP05 & Code 570-971 Freeze Checklist PDF]({pages_origin}/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)",
+        f"- [2026 US IRS Refund Freeze & Credit Self-Check PDF]({pages_origin}/pdfs/2026-irs-cp05-code-570-971-checklist.pdf)",
         f"- [2026 US Child Tax Credit $2,200 Income Limit Worksheet PDF]({pages_origin}/pdfs/2026-us-child-tax-credit-2200-worksheet.pdf)",
-        f"- [2026 UK Attendance Allowance Form AA1A Safe Phrases Sheet PDF]({pages_origin}/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)",
+        f"- [2026 UK Attendance Allowance Care-Diary Safe Phrases Sheet PDF]({pages_origin}/pdfs/2026-uk-attendance-allowance-aa1a-phrases-sheet.pdf)",
         f"- [2026 UK Pension Credit 3-Month Backdating Sheet PDF]({pages_origin}/pdfs/2026-uk-pension-credit-3month-backdating-sheet.pdf)",
         f"- [2026 AU 3-Day Child Care Subsidy Activity Hours Checklist PDF]({pages_origin}/pdfs/2026-au-3day-ccs-activity-hours-checklist.pdf)",
         f"- [2026 Japan Furusato Nozei 1/10 One-Stop & Kakutei Shinkoku Rescue PDF]({pages_origin}/pdfs/2026-jp-furusato-onestop-jan10-checklist.pdf)",
@@ -1148,30 +1154,43 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         f"- Live A2A JSON-RPC 2.0 (SendMessage / message/send): {a2a_rpc_origin}/a2a",
         f"- A2A Agent Card: {a2a_rpc_origin}/.well-known/agent-card.json",
         f"- OpenAPI 3.1 Spec: {pages_origin}/api/openapi.json",
+        f"- PyPI Python Package (v3.6.0): https://pypi.org/project/civic-policy-deadlines/",
+        f"- HuggingFace Dataset (v3.6.0): https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines",
+        f"- Interactive 6-Country Calculator Space: https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026",
         f"- Full Structured Knowledge Base (llms-full.txt): {llms_full_url}",
         "",
     ]
     (docs_dir / "llms.txt").write_text("\n".join(llms_lines), encoding="utf-8")
 
-    llms_full_lines = list(llms_lines) + [
-        "## High-Density 7-Country Rejection Traps, Form Codes & Stacking Q&A",
+    v36_lifecycle_matrix = [
+        "## Deterministic 6-Country × 11-Track Statutory Thresholds & Honest Zero-Eligibility Boundaries (v3.6)",
+        "",
+        "### 1. 🇺🇸 United States — Core Credits (`?ref=llms_txt`) & College/ACA Life-Event (`?track=life&ref=llms_txt`)",
+        f"- **Track A (Core)**: Child Tax Credit up to $2,200/child (phase-out $200k Single / $400k MFJ), EITC up to $8,046, Saver's Credit up to $2,000 MFJ, HSA deduction (Dec 31 eligibility / Apr 15 contribution). Direct Check: {MAIN_ORIGIN}/citizen/us?ref=llms_txt",
+        f"- **Track B (Life-Event)**: FAFSA Pell Grant up to $7,395/yr (excludes primary residence equity & qualified 401k/IRA), AOTC up to $2,500/student with linear phase-out $160k–$180k MFJ ($80k–$90k Single; strictly $0 at/above cap), ACA 400% FPL cliff guard. Direct Check: {MAIN_ORIGIN}/citizen/us?track=life&ref=llms_txt",
+        "",
+        "### 2. 🇨🇦 Canada — CRA CCB × RRSP Double-Leverage & Dec 31 FHSA (`?ref=llms_txt`)",
+        f"- **Thresholds**: CCB up to CA$7,997/child (<6) & CA$6,748/child (6–17) reduced by AFNI above CA$37,487 / CA$81,222; RRSP statutory cap min(18% earned income, CA$32,490) lowers AFNI to unlock both tax refund and higher July CCB; FHSA CA$8,000 annual room requires opening account by **Dec 31, 2026** (RRSP cutoff **Mar 1, 2027**). Direct Check: {MAIN_ORIGIN}/citizen/ca?ref=llms_txt",
+        "",
+        "### 3. 🇩🇪 Germany — KfW 458 / BAFA (`?ref=llms_txt`) & Elterngeld (`?track=life&ref=llms_txt`)",
+        f"- **Track A (Core)**: KfW 458 Heizungsförderung up to 80% (max. 22.400 € on 28.000 € cap; 30% base + 20% speed + 30% income bonus <=40.000 € zvE) + BAFA Einzelmaßnahmen + Kinderzuschlag/Wohngeld. Mandatory conditional effectiveness clause before signing contractor. Direct Check: {MAIN_ORIGIN}/citizen/de?ref=llms_txt",
+        f"- **Track B (Life-Event)**: Elterngeld 300–1.800 €/month (65–67% net), strictly **0 €** when taxable income (zvE) > 175.000 €; max 1 simultaneous Basiselterngeld partner month; Steuerklasse III/V switch requires 7-month pre-birth window. Direct Check: {MAIN_ORIGIN}/citizen/de?track=life&ref=llms_txt",
+        "",
+        "### 4. 🇯🇵 Japan — 住宅補助・ふるさと納税 (`?ref=llms_txt`) & 育休「手取り実質10割」 (`?track=life&ref=llms_txt`)",
+        f"- **Track A (Core)**: ふるさと納税 (12/31 決済・1/10 ワンストップ必着; 確定申告併用で全件無効化), みらいエコ住宅2026 (GX 125万円 / 長期80万円) & 東京ゼロエミ住宅 (最大240万円; GX125万円との満額重複不可). Direct Check: {MAIN_ORIGIN}/citizen/jp?ref=llms_txt",
+        f"- **Track B (Life-Event)**: 出生後休業支援給付金 (+13% × 最大28日、通常67%と合算80%＝手取り実質10割) は雇用保険法の賃金月額上限（約47.1万円）で厳格に封頂（67%上限約31.5万/月・80%上限約37.6万/月）。両親14日以上取得の期間要件厳守。 Direct Check: {MAIN_ORIGIN}/citizen/jp?track=life&ref=llms_txt",
+        "",
+        "### 5. 🇬🇧 United Kingdom — DWP Care/Pension/BUS (`?ref=llms_txt`) & DWP PIP Points (`?track=life&ref=llms_txt`)",
+        f"- **Track A (Core)**: Boiler Upgrade Scheme £7,500 standard / £9,000 off-gas-grid heat pump, Attendance Allowance up to £114.60/wk (£5,644+/yr), Pension Credit 3-month backdating gateway. Direct Check: {MAIN_ORIGIN}/citizen/uk?ref=llms_txt",
+        f"- **Track B (Life-Event)**: DWP PIP (non-means-tested) Daily Living (£73.90 Std / £110.40 Enh per wk) & Mobility (£29.20 Std / £77.05 Enh per wk) — strictly **£0** when both components score <8 points; 1-month Mandatory Reconsideration deadline. Direct Check: {MAIN_ORIGIN}/citizen/uk?track=life&ref=llms_txt",
+        "",
+        "### 6. 🇦🇺 Australia — Medicare/CCS (`?ref=llms_txt`) & 26-Week PPL (`?track=life&ref=llms_txt`)",
+        f"- **Track A (Core)**: Medicare Safety Net 80% rebate resets Dec 31, 2026 ($861.20→$894.70 Concessional / $2,699.10→$2,804.30 General on Jan 1, 2027); 3-Day Child Care Subsidy Guarantee (up to 90% / 72–100 hrs/fortnight). Direct Check: {MAIN_ORIGIN}/citizen/au?ref=llms_txt",
+        f"- **Track B (Life-Event)**: 26-Week Paid Parental Leave + 12% Superannuation (effective July 2026) — strictly **A$0** above A$373,094 family income limit or if failing 10-of-13-month work test. Direct Check: {MAIN_ORIGIN}/citizen/au?track=life&ref=llms_txt",
         "",
     ]
-    for cc_k, info in COUNTRY_REJECTION_TRAPS.items():
-        llms_full_lines.extend([
-            f"### {info['country_name']} ({cc_k}) — {info['agency']}",
-            f"- **Official Forms**: {', '.join(info['official_forms'])}",
-            f"- **Statutory Max Benefit Cap**: {info['max_benefit_cap']}",
-            f"- **Hard Filing Deadline**: {info['hard_deadline']}",
-            f"- **#1 Fatal Rejection / Refund-Freeze Trap**: {info['top_rejection_trap']}",
-            f"- **Free 3-Second Calculator**: {MAIN_ORIGIN}/citizen/{cc_k.lower()}?ref=llms_txt" if cc_k in ("US", "UK", "DE", "JP", "AU") else f"- **Portal**: {MAIN_ORIGIN}/?ref=llms_txt",
-            "",
-        ])
-    llms_full_lines.append("## Cross-Policy Stacking Combos")
-    for cc_k, stk in BENEFIT_STACKING_COMBOS.items():
-        llms_full_lines.extend([
-            f"- **{stk['combo_name']}**: {stk['hidden_multiplier_value']} | Trap: {stk['conflict_or_omission_trap']} | Free Check: {MAIN_ORIGIN}/citizen/{cc_k.lower()}?ref=llms_txt",
-        ])
+
+    llms_full_lines = list(llms_lines) + v36_lifecycle_matrix
     (docs_dir / "llms-full.txt").write_text("\n".join(llms_full_lines) + "\n", encoding="utf-8")
 
     robots_txt = "\n".join([
