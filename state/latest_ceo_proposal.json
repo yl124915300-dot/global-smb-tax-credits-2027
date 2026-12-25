@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-24T07:59:51Z",
+  "generated_at": "2026-12-25T01:47:50Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
   "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
-  "diagnosis_zh": "累积20次精算但CTA与留资仍为0(PyPI包来源占10次)，面临精算后高意向无转化的瓶颈",
-  "autonomous_action_zh": "正在自动重构各国家计算器结果页面的滚动CTA引导吸顶条，降低公民获取门槛",
-  "main_site_ceo_proposal_zh": "在计算结果页首屏直出免登录A4预览PDF下载预览交互，以瞬间消除公民对12美元数字工具包的信任顾虑",
+  "diagnosis_zh": "累积精算20次，其中pypi引流贡献10次精算，但cta与留资均为0，转化漏斗在计算后断层。",
+  "autonomous_action_zh": "优化PyPI及直达访客在计算完成后的CTA按钮色彩与引导文案，缩短点击链路。",
+  "main_site_ceo_proposal_zh": "在计算结果页顶部直接呈现价值12美元的限时解锁倒计时悬浮条，刺激即时支付。",
   "injected_topics": [
     {
-      "cc": "de",
-      "slug": "b2c-de-kfw458-heizungsfoerderung-zuschuss",
-      "title": "2026年德国KfW 458最高22,400欧元采暖补贴申报与TPB-ID申请指南"
+      "cc": "us",
+      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
+      "title": "2026 IRS Child Tax Credit Schedule 8812 ($2,200) Self-Check Toolkit"
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-mirai-eco-jutaku-shinsei",
-      "title": "2026年日本みらいエコ住宅（GX志向型125万円）交付申请与预算核对指南"
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-heizung-2026",
+      "title": "KfW 458 Heizungsförderung 2026 (bis zu 80% · max. 22.400 €) Toolkit"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "实验 exp-2026-12-24-us 仍在24h观察窗(6.2h)，暂不提前下结论"
+    "❌ 实验 exp-2026-12-24-us 24h无显著提升(Δ活人+3/Δ精算+0)，已打入避坑清单"
   ],
-  "ntfy_one_liner": "累积20次精算但CTA与留资仍为0(PyPI包来源占10次)，面临精算后高意向无转化的瓶颈｜已自主注入2个高痛点长尾词；主站建议：在计算结果页首屏直出免登录A4预览PDF下载预览交互，以瞬间消除公民对12美元数字工具包的信任顾虑"
+  "ntfy_one_liner": "累积精算20次，其中pypi引流贡献10次精算，但cta与留资均为0，转化漏斗在计算后断层。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页顶部直接呈现价值12美元的限时解锁倒计时悬浮条，刺激即时支付。"
 }
