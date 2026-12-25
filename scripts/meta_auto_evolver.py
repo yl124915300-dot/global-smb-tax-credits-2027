@@ -21,6 +21,7 @@ Autonomous OODA Commercial Strategist & Peripheral Self-Evolver:
 """
 from __future__ import annotations
 import argparse
+import concurrent.futures
 import datetime
 import json
 import os
@@ -101,6 +102,138 @@ COUNTRY_META = {
         "default_trap": "Failing to open an FHSA before Dec 31 permanently forfeits CA$8,000 in 2026 room; missing either spouse's tax return halts July CCB payments.",
     },
 }
+
+
+# ---------------------------------------------------------------------------
+# 1B. Six-Country Google Autocomplete Real Pain-Code Probe (Timeout-Safe)
+# ---------------------------------------------------------------------------
+GOOGLE_AUTOCOMPLETE_SEEDS = [
+    ("us", "en", "us", "core", "IRS notice CP05 "),
+    ("us", "en", "us", "core", "IRS transcript code 570 "),
+    ("us", "en", "us", "life", "FAFSA parent asset "),
+    ("us", "en", "us", "life", "ACA premium tax credit cliff "),
+    ("ca", "en", "ca", "core", "CRA CCB review "),
+    ("ca", "en", "ca", "core", "FHSA Dec 31 deadline "),
+    ("uk", "en", "gb", "core", "Attendance Allowance rejected "),
+    ("uk", "en", "gb", "life", "DWP PIP mandatory reconsideration "),
+    ("de", "de", "de", "core", "KfW 458 Ablehnung "),
+    ("de", "de", "de", "life", "Elterngeld Steuerklasse Frist "),
+    ("au", "en", "au", "core", "Medicare Safety Net Dec 31 "),
+    ("au", "en", "au", "life", "Paid Parental Leave 26 weeks "),
+    ("jp", "ja", "jp", "core", "ふるさと納税 ワンストップ 出し忘れ "),
+    ("jp", "ja", "jp", "life", "育休 手取り10割 条件 "),
+]
+
+LIFE_TRACK_SIGNAL_RE = re.compile(
+    r"(fafsa|pell\s*grant|aotc|aca\s*premium|elterngeld|steuerklasse|pip\b|mandatory\s*reconsideration|"
+    r"育休|育児休業|出生後休業|手取り10割|paid\s*parental\s*leave|\bppl\b|26\s*week)",
+    re.I,
+)
+
+
+def _query_google_suggest_one(seed_tuple: tuple, timeout_s: int = 4, max_items: int = 4) -> tuple:
+    cc, hl, gl, track, q = seed_tuple
+    url = (
+        "https://suggestqueries.google.com/complete/search?client=firefox"
+        f"&hl={urllib.parse.quote(hl)}&gl={urllib.parse.quote(gl)}&q={urllib.parse.quote(q)}"
+    )
+    try:
+        cp = subprocess.run(
+            [
+                "/usr/bin/curl", "-4", "-sS", "--max-time", str(timeout_s),
+                "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+                url,
+            ],
+            capture_output=True, text=True, timeout=timeout_s + 2,
+        )
+        if cp.returncode == 0 and cp.stdout.strip().startswith("["):
+            arr = json.loads(cp.stdout)
+            if isinstance(arr, list) and len(arr) >= 2 and isinstance(arr[1], list):
+                cleaned = []
+                for item in arr[1]:
+                    s = str(item or "").strip()
+                    if not s or len(s) < 6:
+                        continue
+                    if any(rx.search(s) for _, rx in self_audit.CONSTITUTIONAL_BAN_PATTERNS):
+                        continue
+                    if re.search(r"\b(?:form\s*8936|25e|30d|clean\s+vehicle|solar\s+30%)\b", s, re.I):
+                        continue
+                    if s not in cleaned:
+                        cleaned.append(s)
+                    if len(cleaned) >= max_items:
+                        break
+                return cc, track, q.strip(), cleaned
+    except Exception:
+        pass
+    return cc, track, q.strip(), []
+
+
+def fetch_google_autocomplete_pain_queries(timeout_per_req: int = 4, max_per_seed: int = 4) -> dict:
+    """Query public Google Suggest across 6 countries (hl/gl) with graceful timeout fallback."""
+    by_cc = {cc.lower(): [] for cc in COUNTRIES}
+    total = 0
+    try:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+            futs = [ex.submit(_query_google_suggest_one, s, timeout_per_req, max_per_seed) for s in GOOGLE_AUTOCOMPLETE_SEEDS]
+            for fut in concurrent.futures.as_completed(futs, timeout=16):
+                try:
+                    cc, track, seed, items = fut.result()
+                    if items:
+                        by_cc[cc].append({"track": track, "seed": seed, "suggestions": items})
+                        total += len(items)
+                except Exception:
+                    pass
+    except Exception:
+        pass
+    return {"ok": total > 0, "total_suggestions": total, "by_country": by_cc}
+
+
+def _slugify_ascii(text: str, cc: str, track: str) -> str:
+    base = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    if len(base) < 6:
+        # Japanese / non-ASCII fallback token map
+        jp_map = [
+            ("ふるさと納税", "furusato"), ("ワンストップ", "onestop"), ("出し忘れ", "wasure"),
+            ("確定申告", "kakutei"), ("育休", "ikukyu"), ("手取り10割", "tedori-10wari"),
+            ("条件", "joken"), ("上限", "jogen"), ("申請", "shinsei"), ("期限", "kigen"),
+        ]
+        toks = [v for k, v in jp_map if k in text]
+        base = "-".join(toks) if toks else f"{track}-pain-check"
+    slug = f"b2c-{cc}-{base}-2026"
+    slug = re.sub(r"-{2,}", "-", slug)[:74].strip("-")
+    return slug
+
+
+def build_autocomplete_seed_topics(ac_data: dict, existing_slugs: set) -> list:
+    """Deterministically convert top live Google Suggest queries (1 per country) into validated topics."""
+    out = []
+    for cc in ("us", "ca", "uk", "de", "au", "jp"):
+        entries = (ac_data.get("by_country") or {}).get(cc) or []
+        # Prefer life-track or core-track first hit that is not yet in existing_slugs
+        for entry in entries:
+            track = entry.get("track") or "core"
+            for q in (entry.get("suggestions") or []):
+                slug = _slugify_ascii(q, cc, track)
+                if slug in existing_slugs:
+                    continue
+                if cc == "jp":
+                    title = f"【2026/2027実検索対策】{q} — 不備・対象外を防ぐ3秒シミュレーション"
+                elif cc == "de":
+                    title = f"{q}: 2026/2027 Ablehnung vermeiden & Anspruch in 3 Sekunden prüfen"
+                else:
+                    title = f"{q.title()}: 2026/2027 Official Threshold & Refusal-Proof Self-Check"
+                out.append({
+                    "cc": cc,
+                    "track": track,
+                    "slug": slug,
+                    "query": q,
+                    "title": title[:138],
+                    "rationale": f"Google Suggest ({cc.upper()}/{track}) 真实报错/痛点下拉词自动捕获",
+                })
+                break
+            if any(x["cc"] == cc for x in out):
+                break
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -543,8 +676,14 @@ def validate_evolved_topic(topic: dict, existing_slugs: set, truth: dict) -> tup
         return False, "gate_b_sunset_us_ev_energy"
 
     meta = COUNTRY_META[cc]
+    raw_track = str(topic.get("track") or "").strip().lower()
+    if raw_track not in ("core", "life"):
+        raw_track = "life" if (cc != "ca" and LIFE_TRACK_SIGNAL_RE.search(f"{title} {query} {slug}")) else "core"
+    if cc == "ca":
+        raw_track = "core"
     clean = {
         "cc": cc,
+        "track": raw_track,
         "slug": slug,
         "query": query[:140],
         "title": title[:140],
@@ -621,6 +760,7 @@ def main():
     ap = argparse.ArgumentParser(description="Agent 8 v2: Gemini 3.5 Commercial Evolution Brain")
     ap.add_argument("--repo-dir", default=".")
     ap.add_argument("--dry-run", action="store_true", help="Run OODA & print output without writing files")
+    ap.add_argument("--seed-autocomplete", action="store_true", help="Also inject 1 live Google Autocomplete pain topic per country (up to 6)")
     args = ap.parse_args()
 
     repo_dir = Path(args.repo_dir).resolve()
@@ -698,7 +838,7 @@ def main():
     # Fetch live read-only telemetry snapshot & persist into SQLite time-series warehouse
     curr_snap = fetch_live_snapshot(now_iso)
     db_path = analytics_db.default_db_path(repo_dir)
-    if not args.dry_run:
+    if not args.dry_run and curr_snap.get("kv_live"):
         analytics_db.ingest_snapshot(
             db_path, curr_snap, version_tag=analytics_db.CURRENT_VERSION_TAG, is_baseline=is_first_day0
         )
@@ -741,31 +881,36 @@ def main():
         ],
     }
 
+    # OODA Step 1B: Six-Country Google Autocomplete Real Pain-Code Probe (graceful timeout)
+    ac_pain_data = fetch_google_autocomplete_pain_queries(timeout_per_req=4, max_per_seed=4)
+
     sys_prompt = (
         "You are Agent 8 (Jarvis Commercial Evolution Brain) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "Business Model: 100% B2C ordinary citizens across US, DE, JP, UK, AU claiming real 2026/2027 government tax credits & household subsidies, "
-        "monetized via $12 / 14 € / ¥980 / £9.90 / A$15 instant Creem fiat self-check PDF toolkits + post-sale AI document workbench.\n"
-        "ALREADY LIVE ON MAIN SITE v2.1 (DO NOT re-propose these!):\n"
-        "- Top-of-fold 1-tap direct Creem checkout button with explicit price ($12/14€/¥980/£9.90/A$15)\n"
-        "- Per-policy income/household actuarial calculator (MAGI / zvE / 収入 / CCS)\n"
+        "Business Model: 100% B2C ordinary citizens across 6 countries (US, DE, JP, UK, AU, CA) claiming real 2026/2027 government tax credits & life-event benefits "
+        "(Tab A core + Tab B life-event: US FAFSA/AOTC/ACA, DE Elterngeld/Steuerklasse, UK DWP PIP, JP 育休実質10割, AU 26-wk PPL, CA CRA CCB/RRSP/FHSA), "
+        "monetized via $12 / 14 € / ¥980 / £9.90 / A$15 / CA$16 instant Creem fiat self-check PDF toolkits + post-sale AI document workbench.\n"
+        "ALREADY LIVE ON MAIN SITE v3.6 (DO NOT re-propose these!):\n"
+        "- Top-of-fold 1-tap direct Creem checkout button with explicit price ($12/14€/¥980/£9.90/A$15/CA$16)\n"
+        "- 6-country 11-track deterministic actuarial calculator with honest 0/statutory caps + two-way exact numeric input\n"
         "- WYSIWYG 3-line dynamic A4 document sample preview above the buy button\n"
-        "- Subordinate collapsible email quote snapshot box (72h recall)\n"
-        "- Post-sale Gemini 3.5 AI Document Workbench on /citizen-delivery/*\n"
+        "- Default-open email quote snapshot box (3 free tips + 72h recall)\n"
+        "- Post-sale Gemini AI Document Workbench on /citizen-delivery/*\n"
         "DIAGNOSIS RULES:\n"
         "- On Day-0 (is_day0_baseline=true), deltas are 0 by definition — ALWAYS diagnose from `funnel_ratios` cumulative numbers!\n"
         "- If calcs_cumulative >= 15 AND cta_attempts_cumulative == 0 AND quote_leads_cumulative == 0, you MUST use diagnosis_code='HIGH_CALC_ZERO_CLICK_ZERO_LEAD' (NOT TRAFFIC_NO_CALC!). Also note PyPI breakout if pypi_pkg_vh >= 3.\n"
         "- NEVER propose touching cloud_worker/src/index.js directly; main-site suggestions go ONLY in main_site_ceo_proposal_zh.\n"
         "- NEVER use sunset/banned programs (US Form 5695 25C/25D, US EV 25E/30D Form 8936, DE E-Auto, DE KfW 70%/21.000€, JP 365万円 blind stack, Smithery.ai, B2B cold spam, DE/EU email, PayPal).\n"
+        "- Prioritize real human high-intent error/rejection/deadline queries from `google_autocomplete_pain_queries`! Tag each evolved_topic with exact `cc` (us|de|jp|uk|au|ca) and `track` (core|life).\n"
         "- Every evolved_topic MUST target active 2026/2027 programs from truth_registry, lowercase ASCII hyphenated slug `b2c-<cc>-...`, zero slashes/spaces.\n"
         "Return ONLY valid JSON with exact keys:\n"
         "{\n"
         "  \"diagnosis_code\": \"HIGH_CALC_ZERO_CLICK_ZERO_LEAD | TRAFFIC_NO_CALC | OSS_CHANNEL_BREAKOUT | LEAD_TO_PAID_GAP | SCALING_WINNER\",\n"
         "  \"diagnosis_zh\": \"Concise plain-Chinese diagnosis citing exact numbers (<=110 chars)\",\n"
         "  \"autonomous_action_zh\": \"What peripheral action you are taking right now (<=100 chars)\",\n"
-        "  \"main_site_ceo_proposal_zh\": \"Single NEW highest-ROI main-site idea NOT already live in v2.1 (<=120 chars)\",\n"
-        "  \"new_experiment\": {\"hypothesis\": \"...\", \"target_country\": \"DE|US|JP|UK|AU\", \"target_channel\": \"...\", \"expected_metric\": \"...\"},\n"
+        "  \"main_site_ceo_proposal_zh\": \"Single NEW highest-ROI main-site idea NOT already live in v3.6 (<=120 chars)\",\n"
+        "  \"new_experiment\": {\"hypothesis\": \"...\", \"target_country\": \"DE|US|JP|UK|AU|CA\", \"target_channel\": \"...\", \"expected_metric\": \"...\"},\n"
         "  \"evolved_topics\": [\n"
-        "    {\"cc\": \"de|us|jp|uk|au\", \"slug\": \"b2c-cc-...\", \"query\": \"...\", \"title\": \"...\", \"form_code\": \"...\", \"cap\": \"...\", \"deadline\": \"...\", \"rationale\": \"...\"}\n"
+        "    {\"cc\": \"de|us|jp|uk|au|ca\", \"track\": \"core|life\", \"slug\": \"b2c-cc-...\", \"query\": \"...\", \"title\": \"...\", \"form_code\": \"...\", \"cap\": \"...\", \"deadline\": \"...\", \"rationale\": \"...\"}\n"
         "  ]\n"
         "}"
     )
@@ -786,11 +931,12 @@ def main():
             "winning_playbooks_count": len(ledger.get("winning_playbooks") or []),
             "failed_antipatterns": [x.get("hypothesis") for x in (ledger.get("failed_antipatterns") or [])[-8:]],
             "existing_slug_count": len(existing_slugs),
+            "google_autocomplete_pain_queries": ac_pain_data.get("by_country") or {},
             "truth_registry": truth_brief,
             "instruction": (
-                "Perform 4-step OODA analysis using `sql_comparison_matrix` (prioritizing pure v2.1 incremental "
-                "conversion rates stripped of v1.0 legacy drag, 6h/24h country velocity slopes, and channel "
-                "acquisition efficiency ranking) and output 1-2 brand-new high-pain long-tail topics."
+                "Perform 4-step OODA analysis using `sql_comparison_matrix` and `google_autocomplete_pain_queries` "
+                "(real human search error codes, appeal triggers, and cutoff queries across 6 countries) and output "
+                "1-2 brand-new high-pain long-tail topics tagged with accurate `cc` and `track` ('core'|'life')."
             ),
         },
         ensure_ascii=False,
@@ -834,10 +980,21 @@ def main():
                 existing_slugs.add(res["slug"])
                 break
 
-    # Append new validated topics to evolved_topics.json (keep latest 20)
+    # Optional --seed-autocomplete: inject 1 validated live Google Suggest topic per country (up to 6)
+    if args.seed_autocomplete and ac_pain_data.get("ok"):
+        for cand in build_autocomplete_seed_topics(ac_pain_data, existing_slugs):
+            ok, res = validate_evolved_topic(cand, existing_slugs, truth)
+            if ok:
+                res["created_at"] = now_iso
+                res["engine_used"] = "google_autocomplete_probe"
+                res["consumed"] = False
+                accepted_topics.append(res)
+                existing_slugs.add(res["slug"])
+
+    # Append new validated topics to evolved_topics.json (keep latest 24)
     prev_topics = [t for t in (evolved_store.get("topics") or []) if isinstance(t, dict)]
     evolved_store["updated_at"] = now_iso
-    evolved_store["topics"] = (accepted_topics + prev_topics)[:20]
+    evolved_store["topics"] = (accepted_topics + prev_topics)[:24]
 
     # Register new active experiment if none currently observing for same country
     new_exp = decision.get("new_experiment") or fallback_out["new_experiment"]

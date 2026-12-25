@@ -53,16 +53,19 @@ COMMUNITY_SIGNAL_RE = re.compile(
     r"\b(library|libraries|public library|community center|community centre|senior center|senior services|"
     r"citizens advice|carers centre|carers support|senior advice|neighbourhood centre|"
     r"neighborhood center|community action|family resource|tax help|free tax|vita|"
-    r"financial wellness|useful links|community resources|family support|family services|"
+    r"financial wellness|financial aid|fafsa|student aid|tuition assistance|disability|welfare advice|"
+    r"benefits advice|pip|independent living|useful links|community resources|family support|family services|"
     r"aging|elder|older adults|council on aging|housing assistance|legal aid|united way)\b",
     re.I,
 )
 ORG_WHITELIST_RE = re.compile(
     r"\b(library|libraries|public library|community action|community center|community centre|"
     r"neighbourhood centre|neighborhood center|senior center|senior services|council on aging|"
-    r"aging|elder|citizens advice|carers|family resource|family services|legal aid|tax help|"
+    r"aging|elder|citizens advice|carers|disability|disabled|independent living|welfare|advice centre|"
+    r"advice center|community college|technical college|college|financial aid|student aid|"
+    r"family resource|family services|legal aid|tax help|tax aid|"
     r"vita|financial wellness|housing authority|human services|united way|social services|"
-    r"civic center|welfare|support centre|support center|county library|city library|memorial library)\b",
+    r"civic center|support centre|support center|county library|city library|memorial library)\b",
     re.I,
 )
 ORG_BLACKLIST_RE = re.compile(
@@ -150,6 +153,8 @@ ALLOWED_GENERIC_PREFIXES = {
     "info", "contact", "reference", "ref", "ask", "help", "library", "director",
     "community", "resources", "outreach", "services", "general", "enquiries",
     "inquiries", "mail", "hello", "support", "circulation", "adultservices",
+    "finaid", "financialaid", "studentaid", "advice", "welfare", "benefits",
+    "disability", "taxaid", "vita",
 }
 
 
@@ -157,7 +162,7 @@ def is_safe_community_email(domain: str, email: str, country: str) -> bool:
     dom = (domain or "").strip().lower()
     em = (email or "").strip().lower()
     cc = (country or "").strip().upper()
-    if cc not in ("US", "UK", "AU"):
+    if cc not in ("US", "UK", "AU", "CA"):
         return False
     if not dom or not em or "@" not in em:
         return False
@@ -259,12 +264,25 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
   VALUES ?t { wd:Q28564 wd:Q77115 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 } LIMIT 120"""),
-        # 5. Canada Public Libraries & Community Centres (/citizen/ca live HTTP 200!)
-        ("CA", "ca_public_library", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 }
+        # 5. UK Citizens Advice & Disability Welfare Charities (.org.uk -> /citizen/uk?track=life PIP calculator)
+        ("UK", "uk_disability_pip_charity", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q145; wdt:P856 ?web; wdt:P31 ?t.
+  VALUES ?t { wd:Q708676 wd:Q163740 }
+  FILTER(CONTAINS(LCASE(STR(?web)), ".org.uk"))
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 120"""),
+} LIMIT 140"""),
+        # 6. US Public Community Colleges (Financial Aid / FAFSA / VITA -> /citizen/us?track=life)
+        ("US", "us_community_college_finaid", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q30; wdt:P31 wd:Q1371037; wdt:P856 ?web.
+  FILTER(CONTAINS(LCASE(STR(?web)), ".edu"))
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 140"""),
+        # 7. Canada Public Libraries, Community Centres & Community Colleges (/citizen/ca live HTTP 200!)
+        ("CA", "ca_community_college_library", """SELECT ?itemLabel ?web WHERE {
+  ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
+  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q1371037 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 140"""),
     ]
     for cc, cat, q in queries:
         if len(cands) >= max_cands:
@@ -276,6 +294,8 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
             web = str((row.get("web") or {}).get("value") or "").strip()
             dom = extract_domain(web)
             if not dom or dom in sent_domains or dom in seen:
+                continue
+            if cat == "uk_disability_pip_charity" and not dom.endswith(".org.uk"):
                 continue
             if not is_qualified_community_org(name, dom):
                 continue
@@ -323,23 +343,30 @@ def verify_community_node(cand: dict):
     if not found:
         return None
 
-    # Prefer reference/resources/info/contact/help/outreach institutional emails
-    found.sort(key=lambda x: (0 if x.startswith(("reference@", "resources@", "info@", "contact@", "help@", "outreach@", "library@", "ask@")) else 1, len(x)))
+    # Prefer financial-aid/advice/reference/resources/info/contact/help/outreach institutional emails
+    found.sort(key=lambda x: (0 if x.startswith(("finaid@", "financialaid@", "studentaid@", "advice@", "welfare@", "benefits@", "disability@", "vita@", "reference@", "resources@", "info@", "contact@", "help@", "outreach@", "library@", "ask@")) else 1, len(x)))
     email = found[0]
     if not check_mx_doh(email.split("@", 1)[1]):
         return None
 
-    has_tax_or_links = bool(re.search(r"(tax help|benefit calculator|useful links|community resources|senior|citizens advice)", txt, re.I))
+    has_tax_or_links = bool(re.search(r"(tax help|benefit calculator|useful links|community resources|senior|citizens advice|financial aid|fafsa|disability|pip)", txt, re.I))
+    cat = cand["category"]
+    if cc == "UK" and (cat == "uk_disability_pip_charity" or re.search(r"(citizens advice|disability|disabled|pip|welfare|carers)", cand["org_name"] + " " + dom, re.I)):
+        rec_url = "https://civicpolicydesk.xyz/citizen/uk?track=life&ref=community_resource_uk"
+    elif cc == "US" and (cat == "us_community_college_finaid" or email.startswith(("finaid@", "financialaid@", "studentaid@"))):
+        rec_url = "https://civicpolicydesk.xyz/citizen/us?track=life&ref=community_resource_us"
+    else:
+        rec_url = f"https://civicpolicydesk.xyz/citizen/{cc.lower()}?ref=community_resource_{cc.lower()}"
     return {
         "country": cc,
         "org_name": cand["org_name"],
         "domain": dom,
         "email": email,
-        "category": cand["category"],
+        "category": cat,
         "has_resource_page_signal": has_tax_or_links,
         "channel": "b2c_community_resource",
         "daily_cap_policy": DAILY_OUTREACH_CAP,
-        "recommended_free_tool": f"https://civicpolicydesk.xyz/citizen/{cc.lower()}?ref=community_resource_{cc.lower()}",
+        "recommended_free_tool": rec_url,
         "mx_verified": True,
         "captured_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
@@ -386,7 +413,7 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
     needed = max(1, target_fill - before_count)
     cands = harvest_community_candidates(sent_domains | q_domains, max_cands=min(240, needed * 5))
     added = []
-    by_cc = {"US": 0, "UK": 0, "AU": 0}
+    by_cc = {"US": 0, "UK": 0, "AU": 0, "CA": 0}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=14) as ex:
         futs = [ex.submit(verify_community_node, c) for c in cands]

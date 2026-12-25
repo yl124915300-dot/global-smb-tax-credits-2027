@@ -79,9 +79,12 @@ SYNDICATION_UA = "Mozilla/5.0 (compatible; CivicPolicyDesk-LivenessAudit/1.0)"
 EXTERNAL_SYNDICATION_STATIC = [
     ("Zenn-JP-1", "zenn", "https://zenn.dev/civicpolicy_jp/articles/2026-furusato-onestop-jan10-trap"),
     ("Zenn-JP-2", "zenn", "https://zenn.dev/civicpolicy_jp/articles/2026-mirai-eco-gx-tokyo-zeroemi-trap"),
+    ("Zenn-JP-3", "zenn", "https://zenn.dev/civicpolicy_jp/articles/2026-ikukyu-tedori-10wari-47man-cap"),
     ("DevTo-US", "devto", "https://dev.to/yl124915300dot/2026-irs-tax-year-dec-31-cutoff-notice-cp05-code-570-971-freeze-prevention-checklist-5fg0"),
     ("DevTo-DE", "devto", "https://dev.to/yl124915300dot/kfw-458-heizungsforderung-80-22400-eu-bafa-tpb-id-der-vorhabenbeginn--23e8"),
     ("DevTo-AU-UK", "devto", "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im"),
+    ("DevTo-CA", "devto", "https://dev.to/yl124915300dot/canada-20262027-cra-ccb-x-rrsp-double-leverage-dec-31-fhsa-math-engine-gkj"),
+    ("DevTo-US-UK-Life", "devto", "https://dev.to/yl124915300dot/20262027-us-fafsa-pellaotc-uk-dwp-pip-points-deterministic-eligibility-logic-33p2"),
     ("PyPI-Pkg", "pypi", "https://pypi.org/project/civic-policy-deadlines/"),
     ("HF-Dataset", "huggingface", "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines"),
     ("HF-Space-App", "huggingface_space", "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026"),
