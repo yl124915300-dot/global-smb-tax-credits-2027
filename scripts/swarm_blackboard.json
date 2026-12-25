@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-25",
-  "run_ts": "2026-12-25T16:46:50Z",
+  "run_ts": "2026-12-25T17:05:09Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 6,
+  "llm_calls_used": 7,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -74,21 +74,21 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
-      "seed_query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+      "seed_query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
+      "best_query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
         "track": "life",
-        "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
-        "query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
-        "title": "German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
-        "h1": "🇩🇪 German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
+        "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+        "query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
+        "title": "Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
+        "h1": "🇩🇪 Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
         "form_code": "Elterngeldantrag",
-        "cap": "Based on prior net income",
+        "cap": "1,800 EUR monthly",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -98,26 +98,26 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-25T16:47:00Z",
+        "created_at": "2026-12-25T17:05:20Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-de-kfw-458-heizung-foerderung-zuschuss-antrag-2026",
-      "seed_query": "kfw 458 heizungsfoerderung zuschuss beantragen 2026",
+      "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
+      "seed_query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "kfw 458 heizungsfoerderung zuschuss beantragen 2026",
+      "best_query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-de-kfw-458-heizung-foerderung-zuschuss-antrag-2026",
-        "query": "kfw 458 heizungsfoerderung zuschuss beantragen 2026",
-        "title": "KfW 458 Heizungsförderung 2026: Bis zu 80% Zuschuss (max. 22.400 €) & BAFA TPB-ID Leitfaden",
-        "h1": "🇩🇪 KfW 458 Heizungsförderung 2026: Bis zu 80% Zuschuss (max. 22.400 €) & BAFA TPB-ID Leitfaden",
-        "form_code": "KfW 458",
-        "cap": "22.400 €",
-        "deadline": "2026-12-31",
+        "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
+        "query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
+        "title": "German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
+        "h1": "🇩🇪 German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
+        "form_code": "Elterngeldantrag",
+        "cap": "Based on prior net income",
+        "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
@@ -128,53 +128,23 @@
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026",
-      "seed_query": "2026 fafsa pell grant aotc aca magi cliff guard strategy",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "2026 fafsa pell grant aotc aca magi cliff guard strategy",
-      "intent_score": 96,
-      "b2c_spec": {
-        "cc": "us",
-        "track": "life",
-        "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026",
-        "query": "2026 fafsa pell grant aotc aca magi cliff guard strategy",
-        "title": "2026/2027 FAFSA Pell Grant & AOTC Optimizer: Navigating the ACA MAGI Cliff",
-        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant & AOTC Optimizer: Navigating the ACA MAGI Cliff",
-        "form_code": "FAFSA / Form 8863",
-        "cap": "$7,395 Pell Grant",
-        "deadline": "2027-06-30",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-25T16:47:00Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
       "cc": "jp",
-      "slug": "b2c-jp-ikukyu-kyufu-wage-cap-2026",
-      "seed_query": "post birth childcare support grant wage limit 471000 yen japan 2026",
+      "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
+      "seed_query": "medical expense tax deduction vs self medication tax system optimization 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "post birth childcare support grant wage limit 471000 yen japan 2026",
+      "best_query": "medical expense tax deduction vs self medication tax system optimization 2026",
       "intent_score": 88,
       "b2c_spec": {
         "cc": "jp",
         "track": "core",
-        "slug": "b2c-jp-ikukyu-kyufu-wage-cap-2026",
-        "query": "post birth childcare support grant wage limit 471000 yen japan 2026",
-        "title": "Japan Post-Birth Childcare Support Grant: Net 100% Wage Replacement & Limits",
-        "h1": "🇯🇵 Japan Post-Birth Childcare Support Grant: Net 100% Wage Replacement & Limits",
-        "form_code": "Employment Insurance Form",
-        "cap": "¥471,000 monthly cap",
-        "deadline": "2027-06-30",
+        "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
+        "query": "medical expense tax deduction vs self medication tax system optimization 2026",
+        "title": "Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
+        "h1": "🇯🇵 Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
+        "form_code": "Kakutei Shinkoku",
+        "cap": "Variable deduction",
+        "deadline": "2027-03-15",
         "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
         "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
@@ -183,12 +153,47 @@
           "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
           "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ],
-        "created_at": "2026-12-25T16:47:00Z",
+        "created_at": "2026-12-25T17:05:20Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
+      "seed_query": "elterngeld zvE grenze 175000 euro steuerklassen optimierung 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "elterngeld zvE grenze 175000 euro steuerklassen optimierung 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-de-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
+        "query": "elterngeld zvE grenze 175000 euro steuerklassen optimierung 2026",
+        "title": "Elterngeld & Steuerklassen-Optimierung 2026: 175.000 € zvE-Grenze & 7-Monats-Regel",
+        "h1": "🇩🇪 Elterngeld & Steuerklassen-Optimierung 2026: 175.000 € zvE-Grenze & 7-Monats-Regel",
+        "form_code": "BEEG",
+        "cap": "1.800 € / Monat",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
       }
     }
   ],
   "agent3_critic_reviews": [
+    {
+      "cc": "DE",
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
     {
       "cc": "DE",
       "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
@@ -200,28 +205,18 @@
       ]
     },
     {
-      "cc": "DE",
-      "slug": "b2c-de-de-kfw-458-heizung-foerderung-zuschuss-antrag-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
       "cc": "JP",
-      "slug": "b2c-jp-ikukyu-kyufu-wage-cap-2026",
+      "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
+      "notes": [
+        "MISSING(+25): Exact official form code in headline/title"
+      ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
       "score": 75,
       "passed": false,
       "rewritten": true,
@@ -232,28 +227,22 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-de-kfw-458-heizung-foerderung-zuschuss-antrag-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026",
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-de-kfw-458-heizung-foerderung-zuschuss-antrag-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 2
+    "submitted": 1
   },
   "_funnel_snap": {
-    "views": 669,
+    "views": 671,
     "vh": 115,
     "vh_b2c": 68,
     "vh_inst": 47,
@@ -277,7 +266,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 277,
+        "views": 278,
         "vh": 59,
         "vh_b2c": 24,
         "vh_inst": 35,
@@ -313,7 +302,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 60,
+        "views": 61,
         "vh": 22,
         "vh_b2c": 10,
         "vh_inst": 12,
@@ -325,12 +314,12 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2996,
+    "agent_card_fetches": 3001,
     "mcp_calls": 60,
     "mcp_real_calls": 40,
     "mcp_probe_calls": 20,
     "a2a_msgs": 1699,
-    "widget_loads": 60,
+    "widget_loads": 63,
     "by_country": {
       "GITH": 2,
       "US": 1689,
@@ -346,7 +335,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-25T16:46:50Z",
+    "ts_utc": "2026-12-25T17:05:09Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -372,7 +361,7 @@
         "uk": 43.0
       }
     },
-    "updated_at": "2026-12-25T16:46:51Z",
+    "updated_at": "2026-12-25T17:05:10Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -837,11 +826,11 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-25T16:46:53Z",
+    "checked_at": "2026-12-25T17:05:11Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
-    "unchanged": 22,
-    "unreachable_skipped": 7,
+    "unchanged": 21,
+    "unreachable_skipped": 8,
     "flashes_published": 0,
     "flashes": [],
     "ntfy_banners": [],
@@ -869,15 +858,13 @@
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 7,
+    "added_count": 5,
     "slugs": [
-      "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026",
-      "b2c-jp-tokyo-zero-emi-housing-2027",
-      "b2c-jp-ikukyu-kyufu-wage-cap-2026",
-      "b2c-de-elterngeld-zve-limit-optimization-2026",
-      "b2c-uk-attendance-allowance-backdating-2026",
-      "b2c-au-medicare-safety-net-thresholds-2026",
-      "b2c-ca-ccb-rrsp-fhsa-strategy-2026"
+      "b2c-jp-tokyo-zero-emi-housing-grant-2026-2027",
+      "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
+      "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-boost-2026-2027",
+      "b2c-au-medicare-safety-net-threshold-2026-2027"
     ]
   },
   "agent6_l5_proposal": {
@@ -901,7 +888,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-25T16:47:17Z",
+    "audited_at": "2026-12-25T17:05:49Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1085,27 +1072,41 @@
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "NO_NEW_VERIFIED",
+    "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
-    "queue_before": 10,
-    "added_today": 0,
+    "queue_before": 9,
+    "added_today": 1,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0,
-      "CA": 0
+      "CA": 1
     },
     "queue_after": 10,
-    "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤25封)",
-    "sample_added": []
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +1: CA+1 · 日限≤25封)",
+    "sample_added": [
+      {
+        "country": "CA",
+        "org_name": "Bonnechere Union Public Library",
+        "domain": "bonnechereupl.com",
+        "email": "info@bonnechereupl.com",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T17:08:07Z"
+      }
+    ]
   },
   "gold_seal_report": {
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-25T16:46:49Z",
+    "checked_at": "2026-12-25T17:05:09Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [

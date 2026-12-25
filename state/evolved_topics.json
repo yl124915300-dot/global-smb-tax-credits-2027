@@ -1,7 +1,112 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T16:47:00Z",
+  "updated_at": "2026-12-25T17:05:20Z",
   "topics": [
+    {
+      "cc": "jp",
+      "track": "core",
+      "slug": "b2c-jp-tokyo-zero-emi-housing-grant-2026-2027",
+      "query": "tokyo zero emi housing grant subsidy maximum 2400000 yen 2027",
+      "title": "Tokyo Zero-Emission Housing Grant Maximum 2,400,000 Yen Subsidy Rules",
+      "h1": "🇯🇵 Tokyo Zero-Emission Housing Grant Maximum 2,400,000 Yen Subsidy Rules",
+      "form_code": "Tokyo Zero-Emi App",
+      "cap": "2,400,000 JPY",
+      "deadline": "2027-03-31",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+      "supporting_docs": [
+        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+      ],
+      "created_at": "2026-12-25T17:05:20Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "jp",
+      "track": "core",
+      "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
+      "query": "medical expense tax deduction vs self medication tax system optimization 2026",
+      "title": "Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
+      "h1": "🇯🇵 Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
+      "form_code": "Kakutei Shinkoku",
+      "cap": "Variable deduction",
+      "deadline": "2027-03-15",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+      "supporting_docs": [
+        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+      ],
+      "created_at": "2026-12-25T17:05:20Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "life",
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+      "query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
+      "title": "Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
+      "h1": "🇩🇪 Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
+      "form_code": "Elterngeldantrag",
+      "cap": "1,800 EUR monthly",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2026-12-25T17:05:20Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-boiler-upgrade-scheme-off-gas-grid-boost-2026-2027",
+      "query": "uk boiler upgrade scheme off gas grid boost 9000 pounds 2026 2027",
+      "title": "UK Boiler Upgrade Scheme £9,000 Off-Gas-Grid Boost Application Rules",
+      "h1": "🇬🇧 UK Boiler Upgrade Scheme £9,000 Off-Gas-Grid Boost Application Rules",
+      "form_code": "BUS Voucher",
+      "cap": "9,000 GBP",
+      "deadline": "2027-03-31",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2026-12-25T17:05:20Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "track": "core",
+      "slug": "b2c-au-medicare-safety-net-threshold-2026-2027",
+      "query": "medicare safety net threshold concessional general 2026 2027",
+      "title": "2026/2027 Medicare Safety Net Concessional and General Thresholds",
+      "h1": "🇦🇺 2026/2027 Medicare Safety Net Concessional and General Thresholds",
+      "form_code": "Medicare Claim",
+      "cap": "Variable threshold offset",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2026-12-25T17:05:20Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "us",
       "track": "life",
@@ -523,111 +628,6 @@
         "7-day care & supervision frequency log documenting both daytime and night-time assistance",
         "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
         "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-      ],
-      "created_at": "2026-12-25T07:35:59Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-furusato-no-tax-one-stop-jan10-deadline-2027",
-      "query": "ふるさと納税 ワンストップ特例 期限 1月10日 住宅取得資金贈与 非課税",
-      "title": "Japan Furusato No-Tax One-Stop Exception Jan 10 Deadline & Housing Gift Tax Exemption 2027",
-      "h1": "🇯🇵 Japan Furusato No-Tax One-Stop Exception Jan 10 Deadline & Housing Gift Tax Exemption 2027",
-      "form_code": "Form 203 (One-Stop Exception)",
-      "cap": "Full Resident Tax Deduction",
-      "deadline": "2027-01-10",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-25T07:35:59Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "uk",
-      "track": "core",
-      "slug": "b2c-uk-dwp-attendance-allowance-aa1a-pension-credit-pc1-2027",
-      "query": "DWP Attendance Allowance AA1A Pension Credit PC1 3-month backdating 2027",
-      "title": "UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide 2027",
-      "h1": "🇬🇧 UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide 2027",
-      "form_code": "AA1A / PC1",
-      "cap": "Statutory Weekly Rate",
-      "deadline": "2027-04-05",
-      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
-      "supporting_docs": [
-        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-      ],
-      "created_at": "2026-12-25T07:35:59Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "track": "core",
-      "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
-      "query": "3-day Child Care Subsidy CCS guarantee ATO FTB balancing 2027",
-      "title": "Australia 3-Day Child Care Subsidy (CCS) Guarantee & ATO Family Tax Benefit Balancing 2027",
-      "h1": "🇦🇺 Australia 3-Day Child Care Subsidy (CCS) Guarantee & ATO Family Tax Benefit Balancing 2027",
-      "form_code": "MyGov CCS Activity Test",
-      "cap": "100% Subsidy Caps",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2026-12-25T07:35:59Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-mirai-eco-housing-gx-1250000-2026",
-      "query": "みらいエコ住宅 2026 GX志向型 125万円 予算 残り",
-      "title": "Japan Mirai Eco-Housing GX-Type ¥1,250,000 Subsidy Budget Status & Final 2026 Rules",
-      "h1": "🇯🇵 Japan Mirai Eco-Housing GX-Type ¥1,250,000 Subsidy Budget Status & Final 2026 Rules",
-      "form_code": "Mirai Eco Grant Application Form",
-      "cap": "¥1,250,000",
-      "deadline": "2026-12-31",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-25T07:35:59Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "core",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
-      "query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
-      "title": "Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
-      "h1": "🇩🇪 Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
-      "form_code": "Anlage Haushaltsnahe Aufwendungen",
-      "cap": "€4,000 Tax Credit",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2026-12-25T07:35:59Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"

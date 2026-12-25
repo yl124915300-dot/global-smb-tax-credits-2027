@@ -1,6 +1,6 @@
 {
   "schema_version": "4.1.0",
-  "updated_at": "2026-12-25T16:44:39.157389Z",
+  "updated_at": "2026-12-25T17:02:55.010337Z",
   "cycle_slot": 4,
   "focus_countries": [
     "uk",
@@ -75,10 +75,17 @@
       ]
     }
   ],
-  "published_guides": [],
+  "published_guides": [
+    {
+      "cc": "de",
+      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027.html",
+      "published_at": "2026-12-25"
+    }
+  ],
   "corps_status": {
     "corps_a_recon": "locked 3 targets (UK, AU, JP)",
-    "corps_b_artillery": "pending",
+    "corps_b_artillery": "published 1 guides (DE)",
     "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=False)",
     "corps_d_outreach": "sent_today=1/15, queued=0, newly_queued=0"
   }

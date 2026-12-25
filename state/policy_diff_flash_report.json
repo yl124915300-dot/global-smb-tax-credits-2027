@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "checked_at": "2026-12-25T16:46:53Z",
+  "checked_at": "2026-12-25T17:05:11Z",
   "targets_monitored": 29,
   "baseline_initialized": 0,
-  "unchanged": 22,
-  "unreachable_skipped": 7,
+  "unchanged": 21,
+  "unreachable_skipped": 8,
   "flashes_published": 0,
   "flashes": [],
   "ntfy_banners": [],
