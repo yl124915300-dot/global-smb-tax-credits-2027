@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-25",
-  "run_ts": "2026-12-25T07:24:06Z",
+  "run_ts": "2026-12-25T07:35:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 6,
   "agent1_scouts": [
@@ -19,7 +19,7 @@
       "cc": "ca",
       "country": "Canada",
       "agency": "Canada Revenue Agency (CRA)",
-      "feed_http": 0,
+      "feed_http": 200,
       "live_signal": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31) (Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff))",
       "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
       "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
@@ -74,19 +74,19 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-irs-transcript-code-570-resolution-toolkit",
-      "seed_query": "irs transcript code 570 additional account action pending",
+      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
+      "seed_query": "2026 IRS Child Tax Credit Schedule 8812 maximum refund calculation",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "irs transcript code 570 additional account action pending",
+      "best_query": "2026 IRS Child Tax Credit Schedule 8812 maximum refund calculation",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-irs-transcript-code-570-resolution-toolkit",
-        "query": "irs transcript code 570 additional account action pending",
-        "title": "IRS Transcript Code 570 & Notice CP05 Resolution Toolkit 2026",
-        "h1": "🇺🇸 IRS Transcript Code 570 & Notice CP05 Resolution Toolkit 2026",
-        "form_code": "Form 1040 / Notice CP05",
-        "cap": "Statutory refund hold release",
+        "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
+        "query": "2026 IRS Child Tax Credit Schedule 8812 maximum refund calculation",
+        "title": "2026 IRS Child Tax Credit Schedule 8812 ($2,200) Self-Check Toolkit",
+        "h1": "🇺🇸 2026 IRS Child Tax Credit Schedule 8812 ($2,200) Self-Check Toolkit",
+        "form_code": "Schedule 8812",
+        "cap": "$2,200",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
@@ -98,46 +98,81 @@
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-fafsa-parent-asset-percentage-2026",
-      "seed_query": "fafsa parent asset percentage",
+      "cc": "de",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
+      "seed_query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "fafsa parent asset percentage",
+      "best_query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-fafsa-parent-asset-percentage-2026",
-        "query": "fafsa parent asset percentage",
-        "title": "Fafsa Parent Asset Percentage: 2026/2027 Official Threshold & Refusal-Proof Self-Check",
-        "h1": "🇺🇸 Fafsa Parent Asset Percentage: 2026/2027 Official Threshold & Refusal-Proof Self-Check",
-        "form_code": "US Official 2026/2027 Benefit Check",
-        "cap": "$2,200–$8,046",
-        "deadline": "Dec 31, 2026 Cutoff / Jan–Apr 2027 Filing",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+        "cc": "de",
+        "track": "core",
+        "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
+        "query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
+        "title": "Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
+        "h1": "🇩🇪 Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
+        "form_code": "Anlage Haushaltsnahe Aufwendungen",
+        "cap": "€4,000 Tax Credit",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ]
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ],
+        "created_at": "2026-12-25T07:35:59Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
+      "seed_query": "3-day Child Care Subsidy CCS guarantee ATO FTB balancing 2027",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "3-day Child Care Subsidy CCS guarantee ATO FTB balancing 2027",
+      "intent_score": 88,
+      "b2c_spec": {
+        "cc": "au",
+        "track": "core",
+        "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
+        "query": "3-day Child Care Subsidy CCS guarantee ATO FTB balancing 2027",
+        "title": "Australia 3-Day Child Care Subsidy (CCS) Guarantee & ATO Family Tax Benefit Balancing 2027",
+        "h1": "🇦🇺 Australia 3-Day Child Care Subsidy (CCS) Guarantee & ATO Family Tax Benefit Balancing 2027",
+        "form_code": "MyGov CCS Activity Test",
+        "cap": "100% Subsidy Caps",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "supporting_docs": [
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ],
+        "created_at": "2026-12-25T07:35:59Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-elterngeld-steuerklasse-wechseln-frist-2026",
-      "seed_query": "elterngeld steuerklasse wechseln frist",
+      "slug": "b2c-de-kfw-458-heizung-2026",
+      "seed_query": "KfW 458 Heizungsförderung 2026 Antrag maximaler Zuschuss",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "elterngeld steuerklasse wechseln frist",
+      "best_query": "KfW 458 Heizungsförderung 2026 Antrag maximaler Zuschuss",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-elterngeld-steuerklasse-wechseln-frist-2026",
-        "query": "elterngeld steuerklasse wechseln frist",
-        "title": "elterngeld steuerklasse wechseln frist: 2026/2027 Ablehnung vermeiden & Anspruch in 3 Sekunden prüfen",
-        "h1": "🇩🇪 elterngeld steuerklasse wechseln frist: 2026/2027 Ablehnung vermeiden & Anspruch in 3 Sekunden prüfen",
-        "form_code": "DE Official 2026/2027 Benefit Check",
-        "cap": "bis 80 % / max. 22.400 €",
-        "deadline": "31.12.2026 / laufend 2027",
+        "slug": "b2c-de-kfw-458-heizung-2026",
+        "query": "KfW 458 Heizungsförderung 2026 Antrag maximaler Zuschuss",
+        "title": "KfW 458 Heizungsförderung 2026 (bis zu 80% · max. 22.400 €) Toolkit",
+        "h1": "🇩🇪 KfW 458 Heizungsförderung 2026 (bis zu 80% · max. 22.400 €) Toolkit",
+        "form_code": "KfW 458",
+        "cap": "22.400 €",
+        "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
@@ -146,47 +181,12 @@
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ]
       }
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-paid-parental-leave-26-weeks-2026",
-      "seed_query": "paid parental leave 26 weeks",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "paid parental leave 26 weeks",
-      "intent_score": 88,
-      "b2c_spec": {
-        "slug": "b2c-au-paid-parental-leave-26-weeks-2026",
-        "query": "paid parental leave 26 weeks",
-        "title": "Paid Parental Leave 26 Weeks: 2026/2027 Official Threshold & Refusal-Proof Self-Check",
-        "h1": "🇦🇺 Paid Parental Leave 26 Weeks: 2026/2027 Official Threshold & Refusal-Proof Self-Check",
-        "form_code": "AU Official 2026/2027 Benefit Check",
-        "cap": "80% Rebate / A$3,800+ CCS / 26-Wk PPL",
-        "deadline": "Dec 31, 2026 Calendar Reset ($861.20→$894.70) & July 2026 26-Wk PPL",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-        "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ]
-      }
     }
   ],
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-irs-transcript-code-570-resolution-toolkit",
-      "score": 100,
-      "passed": true,
-      "rewritten": true,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-fafsa-parent-asset-percentage-2026",
+      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -196,20 +196,30 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-elterngeld-steuerklasse-wechseln-frist-2026",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
+      "notes": [
+        "MISSING(+25): Exact official form code in headline/title"
+      ]
+    },
+    {
+      "cc": "AU",
+      "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
       "score": 100,
       "passed": true,
-      "rewritten": false,
+      "rewritten": true,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-paid-parental-leave-26-weeks-2026",
+      "cc": "DE",
+      "slug": "b2c-de-kfw-458-heizung-2026",
       "score": 100,
       "passed": true,
-      "rewritten": true,
+      "rewritten": false,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
@@ -217,37 +227,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-irs-transcript-code-570-resolution-toolkit",
+      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-fafsa-parent-asset-percentage-2026",
+      "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-elterngeld-steuerklasse-wechseln-frist-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-paid-parental-leave-26-weeks-2026",
+      "slug": "b2c-de-kfw-458-heizung-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-transcript-code-570-resolution-toolkit.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-parent-asset-percentage-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-steuerklasse-wechseln-frist-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-paid-parental-leave-26-weeks-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-child-tax-credit-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-heizung-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 4
+    "submitted": 3
   },
   "_funnel_snap": {
     "views": 647,
@@ -319,7 +323,7 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2850,
+    "agent_card_fetches": 2856,
     "mcp_calls": 55,
     "mcp_real_calls": 36,
     "mcp_probe_calls": 19,
@@ -340,7 +344,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-25T07:24:06Z",
+    "ts_utc": "2026-12-25T07:35:50Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -366,7 +370,7 @@
         "uk": 43.0
       }
     },
-    "updated_at": "2026-12-25T07:24:07Z",
+    "updated_at": "2026-12-25T07:35:51Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -424,7 +428,7 @@
       },
       "CA": {
         "flag": "🇨🇦",
-        "http": 0,
+        "http": 200,
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 0,
@@ -653,7 +657,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-25T07:24:10Z",
+    "checked_at": "2026-12-25T07:35:53Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -683,6 +687,20 @@
     "runner_up": "de",
     "explore": "au"
   },
+  "topic_fission": {
+    "triggered": true,
+    "added_count": 8,
+    "slugs": [
+      "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
+      "b2c-au-medicare-safety-net-threshold-2027",
+      "b2c-uk-boiler-upgrade-scheme-7500-grant-2027",
+      "b2c-jp-furusato-no-tax-one-stop-jan10-deadline-2027",
+      "b2c-uk-dwp-attendance-allowance-aa1a-pension-credit-pc1-2027",
+      "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
+      "b2c-jp-mirai-eco-housing-gx-1250000-2026",
+      "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026"
+    ]
+  },
   "agent6_l5_proposal": {
     "title": "在计算结果页顶部直接呈现价值12美元的限时解锁倒计时悬浮条，刺激即时支付。",
     "pain_point_insight": "累积精算20次，其中pypi引流贡献10次精算，但cta与留资均为0，转化漏斗在计算后断层。",
@@ -704,7 +722,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-25T07:24:28Z",
+    "audited_at": "2026-12-25T07:36:10Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -891,32 +909,74 @@
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 8,
+    "queue_before": 9,
     "added_today": 1,
     "by_country": {
-      "US": 1,
-      "UK": 0,
+      "US": 0,
+      "UK": 1,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 9,
+    "queue_after": 10,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 9 个社区/图书馆节点 (今日新筛 +1: US+1 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +1: UK+1 · 日限≤10封)",
     "sample_added": [
       {
-        "country": "US",
-        "org_name": "Broward County Library",
-        "domain": "broward.org",
-        "email": "benefits@broward.org",
-        "category": "public_library",
-        "has_resource_page_signal": true,
+        "country": "UK",
+        "org_name": "Grays Library",
+        "domain": "thurrock.gov.uk",
+        "email": "benefits@thurrock.gov.uk",
+        "category": "uk_carers_senior_advice",
+        "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 10,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?ref=community_resource_uk",
         "mx_verified": true,
-        "captured_at": "2026-12-25T07:24:56Z"
+        "captured_at": "2026-12-25T07:37:26Z"
       }
     ]
+  },
+  "gold_seal_report": {
+    "ok": true,
+    "passed_count": 5,
+    "total_count": 5,
+    "checked_at": "2026-12-25T07:35:50Z",
+    "runner": "github_actions",
+    "chrome_bin": "/usr/bin/google-chrome",
+    "laws": [
+      {
+        "id": 1,
+        "name": "1. 排版铁律 (375px 零溢出 & 0 Console Error)",
+        "ok": true,
+        "detail": "Root / + 6国双Tab + docs/index.html 全部 scrollWidth=375px, 0 JS Error"
+      },
+      {
+        "id": 2,
+        "name": "2. 交互铁律 (85000精确输入 & Tab B零串台 & DE/JP纯母语)",
+        "ok": true,
+        "detail": "85000 blur 严守 $85,000 无闪跳 · 5国 Tab B 零 Tab A 串台 · DE/JP 零英文机器残余"
+      },
+      {
+        "id": 3,
+        "name": "3. 税法铁律 (11专案诚实归0 & JP47.1万封顶 & 0元救济按钮可点)",
+        "ok": true,
+        "detail": "DE/UK/AU/US/CA 全部超线/不足分诚实归 0 · JP 60万=47.1万封顶 · 结账按钮均保持可点"
+      },
+      {
+        "id": 4,
+        "name": "4. 收银与交付铁律 (6国B2C×3按钮 + 5国B2B 302直跳Creem + 6国.ics 200)",
+        "ok": true,
+        "detail": "11 B2C + 5 B2B 全部 302→Creem Live · 6/6 .ics 日历 HTTP 200"
+      },
+      {
+        "id": 5,
+        "name": "5. 生态门禁铁律 (F12零泄漏 & 16/16外部高权重资产200)",
+        "ok": true,
+        "detail": "Gate A/B/C 6/6 · 外部大船 16/16 HTTP 200 · 0 F12泄漏"
+      }
+    ],
+    "failed_summary": "",
+    "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
   "ntfy_http": 200
 }
