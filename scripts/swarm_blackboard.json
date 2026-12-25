@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-24",
-  "run_ts": "2026-12-24T19:23:50Z",
+  "run_date": "2026-12-25",
+  "run_ts": "2026-12-25T01:23:50Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 4,
   "agent1_scouts": [
@@ -74,20 +74,20 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
-      "seed_query": "Form 8862 EITC recertification rules after prior denial",
+      "slug": "b2c-us-hsa-form-8889-last-month-rule-dec31-2026",
+      "seed_query": "IRS Form 8889 HSA last month rule December 31 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Form 8862 EITC recertification rules after prior denial",
+      "best_query": "IRS Form 8889 HSA last month rule December 31 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
-        "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
-        "query": "Form 8862 EITC recertification rules after prior denial",
-        "title": "Form 8862 Information to Claim Earned Income Tax Credit After Disallowance 2026",
-        "h1": "🇺🇸 Form 8862 Information to Claim Earned Income Tax Credit After Disallowance 2026",
-        "form_code": "Form 8862",
-        "cap": "Full EITC Restored",
+        "slug": "b2c-us-hsa-form-8889-last-month-rule-dec31-2026",
+        "query": "IRS Form 8889 HSA last month rule December 31 2026",
+        "title": "IRS Form 8889 HSA Last-Month Rule & December 31 Testing Period Guide 2026",
+        "h1": "🇺🇸 IRS Form 8889 HSA Last-Month Rule & December 31 Testing Period Guide 2026",
+        "form_code": "Form 8889",
+        "cap": "Statutory HSA Limit",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -97,26 +97,26 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2026-12-24T19:23:58Z",
+        "created_at": "2026-12-25T01:24:00Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "us",
-      "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
-      "seed_query": "Form 2441 child care credit income phaseout limit 2026",
+      "slug": "b2c-us-form-2441-child-dependent-care-expenses-cap-2026",
+      "seed_query": "Form 2441 child and dependent care expenses credit cap 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Form 2441 child care credit income phaseout limit 2026",
+      "best_query": "Form 2441 child and dependent care expenses credit cap 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
-        "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
-        "query": "Form 2441 child care credit income phaseout limit 2026",
-        "title": "Form 2441 Child and Dependent Care Expenses Credit Income Phaseout Guide 2026",
-        "h1": "🇺🇸 Form 2441 Child and Dependent Care Expenses Credit Income Phaseout Guide 2026",
+        "slug": "b2c-us-form-2441-child-dependent-care-expenses-cap-2026",
+        "query": "Form 2441 child and dependent care expenses credit cap 2026",
+        "title": "IRS Form 2441 Child and Dependent Care Expenses Credit Caps & Limits 2026",
+        "h1": "🇺🇸 IRS Form 2441 Child and Dependent Care Expenses Credit Caps & Limits 2026",
         "form_code": "Form 2441",
-        "cap": "$1,050 to $2,100",
+        "cap": "35% of expenses",
         "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -126,26 +126,26 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2026-12-24T19:23:58Z",
+        "created_at": "2026-12-25T01:24:00Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
-      "seed_query": "Paragraf 35c EStG energetische Sanierung Steuerbonus 2026",
+      "slug": "b2c-de-estg-35a-35c-handwerker-haushaltsnahe-leistungen-2026",
+      "seed_query": "Paragraf 35a 35c EStG Steuerbonus Handwerkerleistungen Haushaltsnahe",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Paragraf 35c EStG energetische Sanierung Steuerbonus 2026",
+      "best_query": "Paragraf 35a 35c EStG Steuerbonus Handwerkerleistungen Haushaltsnahe",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
-        "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
-        "query": "Paragraf 35c EStG energetische Sanierung Steuerbonus 2026",
-        "title": "§35c EStG Energetische Sanierung Tax Bonus & KfW Integration Guide 2026",
-        "h1": "🇩🇪 §35c EStG Energetische Sanierung Tax Bonus & KfW Integration Guide 2026",
-        "form_code": "§35c EStG",
-        "cap": "€40,000 max deduction",
+        "slug": "b2c-de-estg-35a-35c-handwerker-haushaltsnahe-leistungen-2026",
+        "query": "Paragraf 35a 35c EStG Steuerbonus Handwerkerleistungen Haushaltsnahe",
+        "title": "§ 35a & § 35c EStG Steuerbonus: Handwerkerkosten & Haushaltsnahe Dienstleistungen 2026",
+        "h1": "🇩🇪 § 35a & § 35c EStG Steuerbonus: Handwerkerkosten & Haushaltsnahe Dienstleistungen 2026",
+        "form_code": "EStG Anlage Steuererklärung",
+        "cap": "Max. 4.000 € bis 1.200 € Steuerabzug",
         "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -155,36 +155,36 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-24T19:23:58Z",
+        "created_at": "2026-12-25T01:24:00Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
-      "seed_query": "Mirai Eco Housing GX 1250000 yen grant phase 2 budget limit",
+      "cc": "uk",
+      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-pc1-backdate-2027",
+      "seed_query": "Attendance Allowance AA1A Pension Credit PC1 3 month backdating 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Mirai Eco Housing GX 1250000 yen grant phase 2 budget limit",
+      "best_query": "Attendance Allowance AA1A Pension Credit PC1 3 month backdating 2027",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "jp",
-        "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
-        "query": "Mirai Eco Housing GX 1250000 yen grant phase 2 budget limit",
-        "title": "Mirai Eco Housing GX-Oriented 1.25 Million Yen Grant Phase 2 Budget Guide",
-        "h1": "🇯🇵 Mirai Eco Housing GX-Oriented 1.25 Million Yen Grant Phase 2 Budget Guide",
-        "form_code": "Mirai Eco GX",
-        "cap": "¥1,250,000",
-        "deadline": "2026-12-31",
-        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "cc": "uk",
+        "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-pc1-backdate-2027",
+        "query": "Attendance Allowance AA1A Pension Credit PC1 3 month backdating 2027",
+        "title": "DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
+        "h1": "🇬🇧 DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
+        "form_code": "AA1A / PC1",
+        "cap": "Statutory DWP Rate",
+        "deadline": "2027-04-05",
+        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
         "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
         "supporting_docs": [
-          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
         ],
-        "created_at": "2026-12-24T19:23:58Z",
+        "created_at": "2026-12-25T01:24:00Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
@@ -192,7 +192,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
+      "slug": "b2c-us-hsa-form-8889-last-month-rule-dec31-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -202,7 +202,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
+      "slug": "b2c-us-form-2441-child-dependent-care-expenses-cap-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -212,7 +212,7 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
+      "slug": "b2c-de-estg-35a-35c-handwerker-haushaltsnahe-leistungen-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
+      "cc": "UK",
+      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-pc1-backdate-2027",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -233,31 +233,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-form-8862-eitc-recertification-rules-2026",
+      "slug": "b2c-us-hsa-form-8889-last-month-rule-dec31-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-form-2441-child-care-credit-phaseout-2026",
+      "slug": "b2c-us-form-2441-child-dependent-care-expenses-cap-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026",
+      "slug": "b2c-de-estg-35a-35c-handwerker-haushaltsnahe-leistungen-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-jp-mirai-eco-housing-gx-phase2-2026",
+      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-pc1-backdate-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8862-eitc-recertification-rules-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-child-care-credit-phaseout-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-mirai-eco-housing-gx-phase2-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-hsa-form-8889-last-month-rule-dec31-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-2441-child-dependent-care-expenses-cap-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-handwerker-haushaltsnahe-leistungen-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-aa1a-pension-credit-pc1-backdate-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -266,10 +266,10 @@
     "submitted": 4
   },
   "_funnel_snap": {
-    "views": 620,
-    "vh": 101,
-    "vh_b2c": 59,
-    "vh_inst": 42,
+    "views": 632,
+    "vh": 103,
+    "vh_b2c": 60,
+    "vh_inst": 43,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -287,16 +287,16 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 263,
-        "vh": 53,
+        "views": 268,
+        "vh": 54,
         "vh_b2c": 23,
-        "vh_inst": 30,
+        "vh_inst": 31,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 119,
+        "views": 120,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -305,7 +305,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 76,
+        "views": 79,
         "vh": 18,
         "vh_b2c": 18,
         "vh_inst": 0,
@@ -314,16 +314,16 @@
         "paid": 0
       },
       "UK": {
-        "views": 110,
-        "vh": 3,
-        "vh_b2c": 3,
+        "views": 111,
+        "vh": 4,
+        "vh_b2c": 4,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 52,
+        "views": 54,
         "vh": 21,
         "vh_b2c": 9,
         "vh_inst": 12,
@@ -335,15 +335,15 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2650,
-    "mcp_calls": 53,
-    "mcp_real_calls": 34,
+    "agent_card_fetches": 2746,
+    "mcp_calls": 54,
+    "mcp_real_calls": 35,
     "mcp_probe_calls": 19,
-    "a2a_msgs": 1693,
-    "widget_loads": 48,
+    "a2a_msgs": 1694,
+    "widget_loads": 50,
     "by_country": {
       "GITH": 2,
-      "US": 1684,
+      "US": 1685,
       "DE": 13,
       "PROBE_OR_OTHER": 5,
       "JP": 1,
@@ -356,7 +356,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-24T19:23:50Z",
+    "ts_utc": "2026-12-25T01:23:50Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -366,27 +366,27 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.382,
+    "top_share": 0.376,
     "price_test_recommended": false,
     "boss_explain": "免费测算已达 20 次但结账为 0，已自动强化外围卡片与外部AI的12/31与1/10截止倒计时及6–12周退税冻结损失预警",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 20,
-      "vh": 59,
+      "vh": 60,
       "heat": {
         "de": 183.0,
         "us": 233.0,
         "au": 96.0,
         "jp": 65.0,
-        "uk": 33.0
+        "uk": 43.0
       }
     },
-    "updated_at": "2026-12-24T19:23:51Z",
+    "updated_at": "2026-12-25T01:23:51Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
-    "checked_date": "2026-12-24",
+    "checked_date": "2026-12-25",
     "zero_expired_confirmed": true,
     "frozen_program_ids": [
       "us_obbba_sunset_ev_clean_energy_2025"
@@ -399,7 +399,7 @@
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 1,
-        "nearest_days": 7,
+        "nearest_days": 6,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
       },
       "JP": {
@@ -408,7 +408,7 @@
         "closure_signal": "",
         "active_programs": 3,
         "sunset_blocked": 0,
-        "nearest_days": 7,
+        "nearest_days": 6,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
       },
       "AU": {
@@ -417,7 +417,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 7,
+        "nearest_days": 6,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
       },
       "UK": {
@@ -426,7 +426,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 97,
+        "nearest_days": 96,
         "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
       },
       "DE": {
@@ -435,7 +435,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 7,
+        "nearest_days": 6,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
       },
       "CA": {
@@ -444,7 +444,7 @@
         "closure_signal": "",
         "active_programs": 1,
         "sunset_blocked": 0,
-        "nearest_days": 67,
+        "nearest_days": 66,
         "budget_note": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 dead"
       }
     }
@@ -669,7 +669,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-24T19:23:52Z",
+    "checked_at": "2026-12-25T01:23:53Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -689,7 +689,7 @@
       "us": 233.1,
       "au": 96.1,
       "jp": 65.1,
-      "uk": 33.1
+      "uk": 43.1
     },
     "top2": [
       "us",
@@ -697,20 +697,19 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "jp"
+    "explore": "uk"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 8,
+    "added_count": 7,
     "slugs": [
-      "b2c-us-form-2441-child-care-credit-phaseout-2026",
-      "b2c-us-form-8862-eitc-recertification-rules-2026",
-      "b2c-jp-tokyo-zero-emi-housing-subsidy-2027",
-      "b2c-jp-mirai-eco-housing-gx-phase2-2026",
-      "b2c-au-medicare-safety-net-threshold-2026-2027",
-      "b2c-au-ccs-3day-guarantee-ftb-balancing-2027",
-      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-2027",
-      "b2c-de-estg-35c-energetische-sanierung-tax-bonus-2026"
+      "b2c-uk-attendance-allowance-aa1a-pension-credit-pc1-backdate-2027",
+      "b2c-us-form-2441-child-dependent-care-expenses-cap-2026",
+      "b2c-us-hsa-form-8889-last-month-rule-dec31-2026",
+      "b2c-au-medicare-safety-net-thresholds-january-2027",
+      "b2c-de-estg-35a-35c-handwerker-haushaltsnahe-leistungen-2026",
+      "b2c-jp-tokyo-zero-emi-jutaku-240-man-yen-2027",
+      "b2c-jp-furusato-nozei-oneshop-deadline-january-2027"
     ]
   },
   "agent6_l5_proposal": {
@@ -719,9 +718,9 @@
     "breakthrough_play": "正在自动重构各国家计算器结果页面的滚动CTA引导吸顶条，降低公民获取门槛",
     "conversion_lift_logic": "SQLite v2.1 进化脑 (gemini-3.5-flash-lite)",
     "countdowns": {
-      "dec25": 1,
-      "dec31": 7,
-      "jan10": 17
+      "dec25": 0,
+      "dec31": 6,
+      "jan10": 16
     },
     "source": "gemini-3.5-flash-lite"
   },
@@ -734,7 +733,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-24T19:24:28Z",
+    "audited_at": "2026-12-25T01:24:11Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -900,16 +899,16 @@
     "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 10,
-    "queue_before": 9,
+    "queue_before": 8,
     "added_today": 0,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0
     },
-    "queue_after": 9,
+    "queue_after": 8,
     "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 9 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 8 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤10封)",
     "sample_added": []
   },
   "ntfy_http": 200
