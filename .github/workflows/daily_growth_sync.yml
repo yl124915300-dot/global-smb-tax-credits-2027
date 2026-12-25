@@ -27,6 +27,11 @@ jobs:
         run: |
           python3 scripts/sync_authority_hub.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
+      - name: Run Cloud Headless Chrome 5/5 Gold-Seal Verification (Zero Telemetry Pollution)
+        continue-on-error: true
+        run: |
+          python3 scripts/verify_gold_seal.py --repo-dir . --report-out state/gold_seal_report.json || true
+
       - name: Run 7-Agent Winner-Takes-All B2C Citizen Swarm & Community Resource Hunter
         env:
           GH_USER: ${{ github.repository_owner }}

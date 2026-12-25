@@ -1987,9 +1987,29 @@ def _utf8_safe_truncate(text: str, max_bytes: int = 1600) -> str:
     return raw[:limit].decode("utf-8", errors="ignore").rstrip() + suffix
 
 
+def _load_gold_seal_report(repo_dir: Path) -> dict:
+    p = repo_dir / "state" / "gold_seal_report.json"
+    if not p.exists():
+        return {}
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
 def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap: dict = None) -> str:
     """Compact iOS-APNs-safe mobile brief strictly <= 1,600 UTF-8 bytes (full brief stays in logs)."""
     full = render_boss_ntfy_brief(blackboard, funnel_snap=funnel_snap, a2a_snap=a2a_snap)
+    gs = blackboard.get("gold_seal_report") or {}
+    gs_present = isinstance(gs, dict) and ("ok" in gs)
+    gs_ok = bool(gs.get("ok", True)) if gs_present else True
+    gs_badge = str(gs.get("ntfy_badge") or "").strip()
+    if gs_present and gs_ok and not gs_badge:
+        gs_badge = "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
+    elif gs_present and not gs_ok and not gs_badge:
+        gs_badge = f"🚨【黄金封条破损告警】{str(gs.get('failed_summary') or '存在铁律失败')[:160]}"
+
     keep_prefixes = (
         "【🚀 Glama",
         "【⚡",
@@ -2004,6 +2024,9 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         "🧠 贾维斯进化脑：",
     )
     compact = []
+    if gs_present and not gs_ok:
+        compact.append(gs_badge)
+    inserted_gs = False
     for ln in full.splitlines():
         s = ln.strip()
         if not s:
@@ -2016,12 +2039,18 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
             elif s.startswith("🧑 真人进店量："):
                 s = s.replace("（全员首屏已默认出价）", "")
             elif s.startswith("🛡 贾维斯自检门禁："):
-                s = s.replace("（路径/真值/12份PDF/五国收银防扒 5/5 100% 绿灯）", "（5/5 收银防扒+12PDF 全绿）")
+                if gs_present and gs_ok:
+                    compact.append(gs_badge)
+                    inserted_gs = True
+                    continue
+                s = s.replace("（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）", "（6/6 收银防扒+12PDF 全绿）")
             elif s.startswith("📝 本轮自动扩页："):
                 s = s.replace("已针对热门痛点自动发布", "新发").replace("并秒推搜索引擎收录", "·IndexNow")
             elif s.startswith("🧠 贾维斯进化脑：") and len(s) > 120:
                 s = s[:118] + "…"
             compact.append(s)
+    if gs_present and gs_ok and not inserted_gs:
+        compact.insert(1 if compact else 0, gs_badge)
     return _utf8_safe_truncate("\n".join(compact), 1600)
 
 
@@ -2030,13 +2059,18 @@ def send_swarm_ntfy_brief(blackboard: dict) -> int:
     if not topic_url or not topic_url.startswith("http"):
         return 0
     urls = blackboard.get("agent5_published_pages") or []
+    gs = blackboard.get("gold_seal_report") or {}
+    gs_failed = isinstance(gs, dict) and ("ok" in gs) and (not bool(gs.get("ok")))
     body = render_mobile_ntfy_brief(blackboard)
+    title = f"URGENT: Gold-Seal Check Failed! (+{len(urls)} guides)" if gs_failed else f"Jarvis Growth Brief (+{len(urls)} guides)"
+    priority = "urgent" if gs_failed else "default"
+    tags = "rotating_light,warning" if gs_failed else "bar_chart,robot"
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,
-            "-H", f"Title: Jarvis Growth Brief (+{len(urls)} guides)",
-            "-H", "Priority: default",
-            "-H", "Tags: bar_chart,robot",
+            "-H", f"Title: {title}",
+            "-H", f"Priority: {priority}",
+            "-H", f"Tags: {tags}",
             "--data-binary", body,
             "-w", "\n__CODE__:%{http_code}",
         ],
@@ -2156,7 +2190,12 @@ def main():
     except Exception as exc:
         blackboard["agent7_lead_replenisher"] = {"ok": False, "error": str(exc)[:120]}
 
-    # Smart ntfy throttle: send ONLY on main 01:00 UTC shift, manual --force-ntfy, Stage-2 trigger, or Policy Rollover Action Card!
+    # Load Cloud Headless Chrome 5/5 Gold-Seal report (if executed prior in workflow)
+    blackboard["gold_seal_report"] = _load_gold_seal_report(repo_dir)
+    gs_rep = blackboard["gold_seal_report"]
+    gold_seal_failed = isinstance(gs_rep, dict) and ("ok" in gs_rep) and (not bool(gs_rep.get("ok")))
+
+    # Smart ntfy throttle: send ONLY on main 01:00 UTC shift, manual --force-ntfy, Stage-2 trigger, Gold-Seal failure, or Policy Rollover Action Card!
     utc_hour = datetime.datetime.utcnow().hour
     s2_triggered = bool((blackboard.get("stage2_state_machine") or {}).get("triggered"))
     rollover_alert = bool((blackboard.get("live_policy_watcher") or {}).get("action_cards"))
@@ -2164,7 +2203,7 @@ def main():
     audit_failed = not bool((blackboard.get("self_audit_gate") or {}).get("ok", True))
     syn_alert = bool((blackboard.get("self_audit_gate") or {}).get("syndication_alert", False))
     flash_alert = int((blackboard.get("policy_diff_flash") or {}).get("flashes_published", 0) or 0) > 0
-    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed or syn_alert or flash_alert):
+    if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed or syn_alert or flash_alert or gold_seal_failed):
         blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
     else:
         blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"
