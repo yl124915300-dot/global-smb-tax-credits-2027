@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "registry_version": "2026-12-25.4",
-  "updated_at": "2026-12-25T16:13:33Z",
+  "updated_at": "2026-12-25T16:46:53Z",
   "targets_monitored": 29,
   "targets": {
     "us_ctc_eitc_hsa_2026": {
@@ -26,7 +26,7 @@
         "business_hash": "5fc285cd704b6d555793"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "us-watcher-hub": {
@@ -48,7 +48,7 @@
         "business_hash": "494437ed9be2805b8feb"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "jp_furusato_zoyo_2026": {
@@ -69,7 +69,7 @@
         "business_hash": "b38b3964085ed462b60c"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "uk_bus_2026_2027": {
@@ -87,7 +87,7 @@
         "business_hash": "2741b2840285f97ba9a0"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "uk_dwp_aa1a_pc1_hicbc_2026": {
@@ -108,7 +108,7 @@
         "business_hash": "f3fb7fa3a1e872ad7723"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "de_kfw458_bafa_2026": {
@@ -150,7 +150,7 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -169,7 +169,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "de-watcher-hub": {
@@ -211,7 +211,7 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -230,7 +230,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "us_1099_qbi_safeharbor_admin_2026": {
@@ -250,7 +250,7 @@
         "business_hash": "afb773b85b9fefb2dd2c"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "us_b2b_sec179_2026": {
@@ -272,7 +272,7 @@
         "business_hash": "d97e3366faa1903665ce"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "jp_ikukyu_10wari_life_2026": {
@@ -290,7 +290,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "jp_medical_selfmed_admin_2026": {
@@ -312,7 +312,7 @@
         "business_hash": "ae6bc464c7d7a1f665cc"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "jp_b2b_shokei_2027": {
@@ -330,7 +330,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "au_b2b_qld_construction_2027": {
@@ -348,7 +348,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "uk_dwp_pip_life_2026": {
@@ -366,7 +366,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "uk_uc_tfc_admin_2026": {
@@ -394,7 +394,7 @@
         "business_hash": "d9cbcf2b26d898679561"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "uk_b2b_shop_small_2027": {
@@ -418,7 +418,7 @@
         "business_hash": "74c70a026142e0828ec3"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "de_elterngeld_life_2026": {
@@ -436,7 +436,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "de_b2b_bafa_kmu_2027": {
@@ -459,7 +459,7 @@
         "business_hash": "aab280abcf2b4309be6a"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "ca_ccb_rrsp_fhsa_2026_2027": {
@@ -477,7 +477,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -507,7 +507,7 @@
         "business_hash": "832c019224d40fa69b87"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -526,7 +526,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T16:13:33Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     },
     "de_wohngeld_kiz_admin_2026": {
@@ -544,7 +544,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T16:13:33Z",
-      "last_checked_at": "2026-12-25T16:13:33Z",
+      "last_checked_at": "2026-12-25T16:46:53Z",
       "last_changed_at": null
     }
   }

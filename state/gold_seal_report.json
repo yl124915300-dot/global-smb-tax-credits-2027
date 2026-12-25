@@ -2,7 +2,7 @@
   "ok": true,
   "passed_count": 5,
   "total_count": 5,
-  "checked_at": "2026-12-25T16:13:26Z",
+  "checked_at": "2026-12-25T16:46:49Z",
   "runner": "github_actions",
   "chrome_bin": "/usr/bin/google-chrome",
   "laws": [

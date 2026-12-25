@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-25",
-  "updated_at": "2026-12-25T16:32:02Z",
+  "updated_at": "2026-12-25T16:44:38Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 130,
+  "total_policies": 132,
   "countries": [
     "AU",
     "CA",
@@ -15,6 +15,30 @@
     "US"
   ],
   "policies": [
+    {
+      "id": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026",
+      "country": "US",
+      "title": "2026 FAFSA, Pell Grant & Tax Credit Strategy Guide",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "$7,395 Pell Grant",
+      "eligibility": "FAFSA / Form 8863",
+      "deadline": "2027-06-30",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-de-de-kfw-458-heizung-foerderung-zuschuss-antrag-2026",
+      "country": "DE",
+      "title": "KfW 458 Heizungsförderung 2026: Zuschuss beantragen",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-de-kfw-458-heizung-foerderung-zuschuss-antrag-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "22.400 €",
+      "eligibility": "KfW 458",
+      "deadline": "2026-12-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
     {
       "id": "auqld2027",
       "country": "AU",
