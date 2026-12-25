@@ -1648,7 +1648,7 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
         "vh_b2c": 0,
         "vh_inst": 0,
         "ai_human_clicks": 0,
-        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0, "pypi": 0, "npm": 0, "gpt_store": 0, "hf": 0, "hf_space": 0, "oss": 0},
+        "syndication_vh": {"gist": 0, "zenn": 0, "devto": 0, "pdf": 0, "pypi": 0, "npm": 0, "gpt_store": 0, "gh_release": 0, "hf": 0, "hf_space": 0, "oss": 0},
         "calcs": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -1694,6 +1694,9 @@ def fetch_main_funnel_readonly_snapshot() -> dict:
             tot["syndication_vh"]["oss"] += vh
         elif "openai_gpt" in src or "gpt_store" in src:
             tot["syndication_vh"]["gpt_store"] += vh
+            tot["syndication_vh"]["oss"] += vh
+        elif "gh_release" in src:
+            tot["syndication_vh"]["gh_release"] += vh
             tot["syndication_vh"]["oss"] += vh
         elif "npm_pkg" in src:
             tot["syndication_vh"]["npm"] += vh
