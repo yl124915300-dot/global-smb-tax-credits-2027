@@ -27,12 +27,16 @@ jobs:
         run: |
           python3 scripts/sync_authority_hub.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
+      - name: Run Corps A Recon — Lock 6h Collaborative Mission Blackboard (swarm_mission_board.json)
+        run: |
+          python3 scripts/swarm_mission_coordinator.py --repo-dir . --targets 3
+
       - name: Run Cloud Headless Chrome 5/5 Gold-Seal Verification (Zero Telemetry Pollution)
         continue-on-error: true
         run: |
           python3 scripts/verify_gold_seal.py --repo-dir . --report-out state/gold_seal_report.json || true
 
-      - name: Run Agent-9 B2B2C Practitioner Widget Outreach (<=15/day Independent Cap)
+      - name: Run Corps D Outreach — Agent-9 B2B2C Practitioner Widget Outreach (<=15/day Independent Cap)
         continue-on-error: true
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -72,13 +76,14 @@ jobs:
         run: |
           python3 scripts/gazette_hash_sniper.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
-      - name: Refresh A2A Agent Card, OpenAPI 3.1, llms.txt & llms-full.txt (Channel B)
+      - name: Refresh A2A Agent Card, OpenAPI 3.1, llms.txt & Corps C AI Fact-Base Sync (Channel B)
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           python3 scripts/build_agent_protocols.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
-          python3 scripts/agent10_ai_truth_sync.py --repo-dir .
+          python3 scripts/agent10_ai_truth_sync.py --repo-dir . --push-hf
 
       - name: Check Glama Listing & Auto-Inject Badge for punkpeye 99k PR
         env:

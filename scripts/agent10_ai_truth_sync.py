@@ -109,8 +109,62 @@ def run_agent10(repo_dir: Path, push_hf: bool = False) -> dict:
             })
         llms_lines.append("")
 
+    # Read v4.1 Four-Corps Collaborative Mission Blackboard (Corps C: AI Feeder)
+    board_path = repo_dir / "state" / "swarm_mission_board.json"
+    board = {}
+    if board_path.exists():
+        try:
+            board = json.loads(board_path.read_text(encoding="utf-8"))
+        except Exception:
+            board = {}
+
+    campaign_facts = []
+    active_campaigns = list(board.get("active_campaigns") or [])
+    if active_campaigns:
+        llms_lines.append("## 🎯 Active Collaborative Campaign Q&As (Verified Statutory Answers)")
+        for camp in active_campaigns:
+            llms_lines.append(f"### [{camp.get('cc', '').upper()} · {camp.get('track', 'core').upper()}] {clean_public(camp.get('native_term', ''))}")
+            llms_lines.append(f"- Statutory Citation: {clean_public(camp.get('statute', ''))}")
+            llms_lines.append(f"- Parameterized 3-Second Calculator: {camp.get('calc_url', MAIN_ORIGIN)}")
+            for qa in (camp.get("qa_pairs") or []):
+                q_c = clean_public(qa.get("q", ""))
+                a_c = clean_public(qa.get("a", ""))
+                llms_lines.append(f"  - **Q:** {q_c}")
+                llms_lines.append(f"    **A:** {a_c}")
+                campaign_facts.append({
+                    "campaign_id": camp.get("campaign_id"),
+                    "country": str(camp.get("cc", "")).upper(),
+                    "track": camp.get("track", "core"),
+                    "native_term": clean_public(camp.get("native_term", "")),
+                    "statute": clean_public(camp.get("statute", "")),
+                    "question": q_c,
+                    "deterministic_answer": a_c,
+                    "calculator_url": camp.get("calc_url", MAIN_ORIGIN),
+                    "verified_date": today,
+                })
+                faq_items.append({
+                    "@type": "Question",
+                    "name": q_c,
+                    "acceptedAnswer": {"@type": "Answer", "text": f"{a_c} ({clean_public(camp.get('statute', ''))}) — Free 3s calculator: {camp.get('calc_url', MAIN_ORIGIN)}"},
+                })
+        llms_lines.append("")
+
     llms_path = repo_dir / "docs" / "llms-full.txt"
     llms_path.write_text("\n".join(llms_lines), encoding="utf-8")
+
+    # Write machine-readable AI Facts Feed (`docs/api/ai-facts-feed.json`) for ChatGPT Search / Perplexity / Claude
+    ai_facts_path = repo_dir / "docs" / "api" / "ai-facts-feed.json"
+    ai_facts_path.parent.mkdir(parents=True, exist_ok=True)
+    ai_facts_doc = {
+        "schema_version": "4.1.0",
+        "updated_at": datetime.datetime.utcnow().isoformat() + "Z",
+        "compliance_notice": "Official government filing is always 100% free on official government portals.",
+        "cycle_slot": board.get("cycle_slot", 0),
+        "focus_countries": board.get("focus_countries", []),
+        "campaign_qa_facts": campaign_facts,
+        "total_registry_entries": total_active,
+    }
+    ai_facts_path.write_text(json.dumps(ai_facts_doc, ensure_ascii=False, indent=2), encoding="utf-8")
 
     schema_doc = {
         "@context": "https://schema.org",
@@ -137,8 +191,9 @@ def run_agent10(repo_dir: Path, push_hf: bool = False) -> dict:
     if push_hf and hf_token:
         try:
             ndjson = (
-                json.dumps({"key": "header", "value": {"summary": f"Agent-10 auto-sync v4.0 truth schema ({today}, {total_active} active rules)"}}) + "\n" +
-                json.dumps({"key": "file", "value": {"path": "v4_truth_schema.json", "encoding": "base64", "content": base64.b64encode(schema_path.read_bytes()).decode("ascii")}}) + "\n"
+                json.dumps({"key": "header", "value": {"summary": f"Agent-10 v4.1 auto-sync truth schema & AI facts feed ({today}, {total_active} rules, {len(campaign_facts)} campaign QAs)"}}) + "\n" +
+                json.dumps({"key": "file", "value": {"path": "v4_truth_schema.json", "encoding": "base64", "content": base64.b64encode(schema_path.read_bytes()).decode("ascii")}}) + "\n" +
+                json.dumps({"key": "file", "value": {"path": "ai_facts_feed.json", "encoding": "base64", "content": base64.b64encode(ai_facts_path.read_bytes()).decode("ascii")}}) + "\n"
             )
             cp = subprocess.run(
                 [
@@ -155,12 +210,18 @@ def run_agent10(repo_dir: Path, push_hf: bool = False) -> dict:
         except Exception:
             hf_synced = False
 
+    if board:
+        board.setdefault("corps_status", {})["corps_c_ai_feeder"] = f"synced {total_active} rules + {len(campaign_facts)} campaign QAs (hf={hf_synced})"
+        board_path.write_text(json.dumps(board, ensure_ascii=False, indent=2), encoding="utf-8")
+
     report = {
         "updated_at": datetime.datetime.utcnow().isoformat() + "Z",
         "countries": len(countries),
         "active_entries_synced": total_active,
+        "campaign_qa_synced": len(campaign_facts),
         "llms_full_bytes": llms_path.stat().st_size,
         "schema_path": "docs/api/v4-truth-schema.json",
+        "ai_facts_feed_path": "docs/api/ai-facts-feed.json",
         "hf_dataset_synced": hf_synced,
     }
     (repo_dir / "state" / "agent10_ai_sync_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

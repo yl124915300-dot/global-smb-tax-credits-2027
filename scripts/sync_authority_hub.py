@@ -576,6 +576,50 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         encoding="utf-8",
     )
 
+    # 5B. Partner Free Embed Widget Guide (`docs/embed-partner.html` — 6-country B2B2C practitioner loop)
+    partner_html = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free 3-Second Statutory Benefit Estimator Widget — 6-Country Partner Embed Guide | CivicPolicyDesk</title>
+<meta name="description" content="Embed a free, zero-signup, ad-free 3-second tax credit & benefit estimator on your practice or community website (US, DE, JP, UK, CA, AU) with 1 line of HTML.">
+<link rel="canonical" href="{pages_origin}/embed-partner.html">
+<style>
+*{{box-sizing:border-box}}html,body{{max-width:100%;overflow-x:hidden}}
+body{{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN','Inter',sans-serif;background:#070d19;color:#f8fafc;margin:0;padding:18px 12px 56px;line-height:1.6}}
+.wrap{{max-width:860px;width:100%;margin:0 auto}}
+.card{{background:#0f172a;border:1px solid #1e293b;border-radius:16px;padding:18px 14px;margin:14px 0}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}}
+.cc-box{{background:#020617;border:1px solid #1e3a5f;border-radius:12px;padding:13px}}
+pre{{background:#0b1120;border:1px solid #334155;border-radius:8px;padding:10px;font-size:11.5px;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;color:#7dd3fc;margin:8px 0}}
+.btn{{display:inline-block;padding:8px 12px;background:#10b981;color:#022c22;font-weight:800;font-size:12px;border:none;border-radius:8px;cursor:pointer;text-decoration:none}}
+</style></head><body><div class="wrap">
+  <div class="card" style="border-color:#10b981">
+    <div style="color:#34d399;font-size:12px;font-weight:800">🤝 B2B2C FREE PRACTITIONER &amp; COMMUNITY WIDGET PARTNER GUIDE (6 COUNTRIES · 17 TRACKS)</div>
+    <h1 style="font-size:21px;margin:8px 0 8px;line-height:1.35">Embed Our Free 3-Second Statutory Benefit &amp; Tax Estimator in 1 Line</h1>
+    <p style="font-size:13.5px;color:#cbd5e1;margin:0">Zero development cost · Zero ads · Zero signup for your clients. Built for independent Energieberater, Japanese FP / 工務店 blogs, US Enrolled Agents &amp; bookkeepers, UK welfare advisers, Canadian tax preparers, Australian tax agents, and public libraries.</p>
+  </div>
+  <div class="card">
+    <h2 style="font-size:16px;margin:0 0 10px;color:#38bdf8">1. Copy Your Country’s 1-Line Embed Code (Shadow-DOM Isolated)</h2>
+    <div class="grid">
+      <div class="cc-box"><strong>🇩🇪 Deutschland (Energieberater · Heizungsbau)</strong><div style="font-size:12px;color:#94a3b8">KfW 458 (80 % / 22.400 €) · Elterngeld · Wohngeld Plus</div><pre id="codeDE">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="DE" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeDE',this)">📋 Code kopieren</button></div>
+      <div class="cc-box"><strong>🇯🇵 日本（独立系FP・工務店ブログ向け）</strong><div style="font-size:12px;color:#94a3b8">住宅補助・ふるさと納税・育休10割・医療費控除</div><pre id="codeJP">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="JP" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeJP',this)">📋 コードをコピー</button></div>
+      <div class="cc-box"><strong>🇺🇸 United States (Bookkeepers · Enrolled Agents)</strong><div style="font-size:12px;color:#94a3b8">CTC/EITC/HSA · FAFSA/AOTC · 1099 QBI Safe Harbor</div><pre id="codeUS">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="US" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeUS',this)">📋 Copy Embed Code</button></div>
+      <div class="cc-box"><strong>🇬🇧 United Kingdom (Welfare &amp; Benefits Advisers)</strong><div style="font-size:12px;color:#94a3b8">Pension Credit/BUS · DWP PIP · UC 55% Taper &amp; TFC</div><pre id="codeUK">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="UK" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeUK',this)">📋 Copy Embed Code</button></div>
+      <div class="cc-box"><strong>🇨🇦 Canada (Independent Tax Preparers)</strong><div style="font-size:12px;color:#94a3b8">CRA CCB × RRSP Double-Leverage · FHSA · T1 Medical 3%</div><pre id="codeCA">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="CA" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeCA',this)">📋 Copy Embed Code</button></div>
+      <div class="cc-box"><strong>🇦🇺 Australia (Tax Agents · Family Advisers)</strong><div style="font-size:12px;color:#94a3b8">Medicare Safety Net · 26-Wk PPL · ATO myTax WFH</div><pre id="codeAU">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="AU" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeAU',this)">📋 Copy Embed Code</button></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2 style="font-size:16px;margin:0 0 8px;color:#34d399">2. Live Widget Preview</h2>
+    <script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="US" data-mode="b2c" data-ref="partner_guide_preview"></script>
+    <p style="font-size:12px;color:#94a3b8;margin-top:12px">Official government filing is always 100% FREE on official portals. Partners incur zero fees and zero maintenance. <a href="index.html" style="color:#38bdf8">← Back to Global Citizen Policy Hub</a></p>
+  </div>
+</div>
+<script>function cp(id,btn){{var t=(document.getElementById(id)||{{}}).textContent||'';if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){{}});var o=btn.textContent;btn.textContent='✅ Copied!';setTimeout(function(){{btn.textContent=o;}},1800);}}</script>
+</body></html>"""
+    (docs_dir / "embed-partner.html").write_text(partner_html, encoding="utf-8")
+    if f"{pages_origin}/embed-partner.html" not in sitemap_urls:
+        sitemap_urls.append(f"{pages_origin}/embed-partner.html")
+
     # 6. GitHub Pages sitemap.xml, robots.txt & IndexNow key file
     sm_xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(
         f"  <url><loc>{u}</loc><lastmod>{today_str}</lastmod></url>" for u in sitemap_urls

@@ -1186,8 +1186,15 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
                 "name": f"CivicPolicyDesk {d['form_code']} 3-Second Estimator",
                 "applicationCategory": "FinanceApplication",
                 "operatingSystem": "Web",
-                "url": f"{MAIN_ORIGIN}/citizen/{d['cc']}",
+                "url": f"{MAIN_ORIGIN}/citizen/{d['cc']}{('?track=admin' if is_admin_track else ('?track=life' if is_life_track else ''))}",
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+            },
+            {
+                "@type": "GovernmentService",
+                "name": f"{d['country_name']} {d['form_code']} Official Filing Preparation",
+                "serviceArea": {"@type": "Country", "name": d["country_name"]},
+                "url": f"{MAIN_ORIGIN}/citizen/{d['cc']}{('?track=admin' if is_admin_track else ('?track=life' if is_life_track else ''))}",
+                "description": f"Statutory cap: {d['cap']}. Official window: {d['deadline']}. Key filing check: {d['fatal_trap']}",
             },
             {
                 "@type": "FAQPage",

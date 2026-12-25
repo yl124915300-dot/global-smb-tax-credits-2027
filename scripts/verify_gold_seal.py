@@ -330,13 +330,19 @@ def main():
             if sw_c != 375 or cdp.console_errors or not str(sb_c).strip():
                 layout_fails.append(f"{cc}_C_admin(sw={sw_c},statute={bool(sb_c)},err={cdp.console_errors})")
 
-        # Also check local docs/index.html in a clean file:// Chrome instance
+        # Also check local docs/index.html & docs/embed-partner.html in a clean file:// Chrome instance
         p2, t2, cdp2 = launch_chrome(9248, f"file://{DOCS_INDEX_FILE}")
         try:
             time.sleep(1.0)
             sw_docs = cdp2.eval_js("document.documentElement.scrollWidth")
             if sw_docs != 375 or cdp2.console_errors:
                 layout_fails.append(f"docs/index.html(sw={sw_docs},err={cdp2.console_errors})")
+            embed_file = PERIPH_DIR / "docs" / "embed-partner.html"
+            if embed_file.exists():
+                cdp2.goto(f"file://{embed_file}", wait_s=0.8)
+                sw_emb = cdp2.eval_js("document.documentElement.scrollWidth")
+                if sw_emb != 375 or cdp2.console_errors:
+                    layout_fails.append(f"docs/embed-partner.html(sw={sw_emb},err={cdp2.console_errors})")
         finally:
             cdp2.close()
             p2.terminate()

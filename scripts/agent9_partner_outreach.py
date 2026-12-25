@@ -36,6 +36,7 @@ from pathlib import Path
 DAILY_PARTNER_CAP = 15
 WIDGET_SRC = "https://a2a.civicpolicydesk.xyz/widget.js"
 MAIN_ORIGIN = "https://civicpolicydesk.xyz"
+PARTNER_GUIDE_URL = "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-partner.html"
 
 PERSONAL_DOMAINS = {
     "gmail.com", "googlemail.com", "outlook.com", "hotmail.com", "live.com", "live.com.au",
@@ -131,9 +132,10 @@ def extract_email_from_page(url: str) -> str:
     return ""
 
 
-def build_partner_widget_email(cc: str, domain: str) -> tuple[str, str]:
+def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tuple[str, str]:
     cc_u = cc.upper()
     snippet = f'<script src="{WIDGET_SRC}" data-country="{cc_u}" data-mode="b2c" data-ref="partner_{domain}"></script>'
+    guide_line = f"\n最新解説ガイド：{guide_url}" if (guide_url and cc == "jp") else (f"\nAktueller Leitfaden: {guide_url}" if (guide_url and cc == "de") else (f"\nLatest step-by-step guide: {guide_url}" if guide_url else ""))
     if cc == "jp":
         subj = "【無料ツール連携のご提案】貴社サイト向け 3秒公的給付・控除シミュレーター埋込ウィジェット"
         body = (
@@ -142,6 +144,7 @@ def build_partner_widget_email(cc: str, domain: str) -> tuple[str, str]:
             "住宅補助・ふるさと納税・育休手取り10割・医療費控除の3秒無料試算ウィジェットを、"
             "貴社ブログ・お客様向けページに1行で無料設置いただけます（登録不要・広告なし）：\n\n"
             f"  {snippet}\n\n"
+            f"パートナー設置ガイド（6か国語・プレビュー付）：{PARTNER_GUIDE_URL}{guide_line}\n"
             f"デモ確認：{MAIN_ORIGIN}/citizen/jp\n"
             "※公的窓口への申請自体はすべて100%無料です。今後このようなご案内が不要な場合は「配信停止」とご返信ください。"
         )
@@ -153,6 +156,7 @@ def build_partner_widget_email(cc: str, domain: str) -> tuple[str, str]:
             "für Ihre Kunden-Informationsseite bieten wir ein kostenfreies, werbefreies 3-Sekunden-Rechner-Widget "
             "(KfW 458 80 %/22.400 €, Elterngeld & Wohngeld Plus) zur einfachen Einbindung per 1-Zeilen-Code:\n\n"
             f"  {snippet}\n\n"
+            f"Partner-Einbindungsguide & Vorschau: {PARTNER_GUIDE_URL}{guide_line}\n"
             f"Live-Vorschau: {MAIN_ORIGIN}/citizen/de\n"
             "Hinweis: Offizielle Behördenanträge sind immer 100 % kostenlos. Für eine Abmeldung genügt eine kurze Antwort mit 'Abmelden'."
         )
@@ -163,7 +167,8 @@ def build_partner_widget_email(cc: str, domain: str) -> tuple[str, str]:
         f"We built a zero-signup, ad-free 3-second {cc_u} 2026/2027 statutory benefit & tax-credit estimator "
         f"(covering core credits, life-event programs & administrative filing) that independent practitioners can embed free with 1 line of HTML:\n\n"
         f"  {snippet}\n\n"
-        f"Live preview: {MAIN_ORIGIN}/citizen/{cc}\n"
+        f"Partner Embed Guide & Live Preview: {PARTNER_GUIDE_URL}{guide_line}\n"
+        f"Live calculator: {MAIN_ORIGIN}/citizen/{cc}\n"
         "Note: Official government filing is always 100% free. Reply 'Unsubscribe' anytime to opt out of future partnership notes."
     )
     return subj, body
@@ -188,10 +193,26 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) ->
     daily_sent = ledger.get("daily_sent") or {}
     sent_today = int(daily_sent.get(today, 0) or 0)
 
-    # 1. Harvest fresh practitioner business emails (fast bounded scan)
+    # Read v4.1 mission board to prioritize locked focus countries & attach fresh campaign guide URL
+    board_path = repo_dir / "state" / "swarm_mission_board.json"
+    board = {}
+    focus_ccs = []
+    guide_by_cc = {}
+    if board_path.exists():
+        try:
+            board = json.loads(board_path.read_text(encoding="utf-8"))
+            focus_ccs = [str(c).lower() for c in (board.get("focus_countries") or [])]
+            for g in (board.get("published_guides") or []):
+                if isinstance(g, dict) and g.get("cc") and g.get("url"):
+                    guide_by_cc[str(g["cc"]).lower()] = str(g["url"])
+        except Exception:
+            board = {}
+
+    # 1. Harvest fresh practitioner business emails (prioritize mission board focus countries)
+    ordered_queries = sorted(PARTNER_QUERIES, key=lambda x: (0 if x[0] in focus_ccs else 1))
     newly_queued = 0
     if len(queue) < 30:
-        for cc, q in PARTNER_QUERIES:
+        for cc, q in ordered_queries:
             if newly_queued >= max_harvest:
                 break
             for url in harvest_ddg_partner_urls(q, max_urls=2):
@@ -228,11 +249,13 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) ->
             with smtplib.SMTP_SSL(smtp_host, int(os.environ.get("SMTP_PORT", "465")), context=ctx, timeout=15) as srv:
                 srv.login(smtp_user, smtp_pass)
                 still_queued = []
+                # Prioritize mission board focus countries first when sending
+                queue.sort(key=lambda it: (0 if str(it.get("cc", "")).lower() in focus_ccs else 1))
                 for item in queue:
                     if sent_now >= remaining:
                         still_queued.append(item)
                         continue
-                    subj, body = build_partner_widget_email(item["cc"], item["domain"])
+                    subj, body = build_partner_widget_email(item["cc"], item["domain"], guide_by_cc.get(str(item["cc"]).lower(), ""))
                     msg = EmailMessage()
                     msg["From"] = smtp_user
                     msg["To"] = item["email"]
@@ -265,6 +288,9 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) ->
         "contacted_domains": sorted(set(contacted))[-500:],
         "queue": queue[:200],
     }
+    if board:
+        board.setdefault("corps_status", {})["corps_d_outreach"] = f"sent_today={sent_today}/{DAILY_PARTNER_CAP}, queued={len(queue)}, newly_queued={newly_queued}"
+        board_path.write_text(json.dumps(board, ensure_ascii=False, indent=2), encoding="utf-8")
     ledger_path.parent.mkdir(parents=True, exist_ok=True)
     ledger_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     return out
