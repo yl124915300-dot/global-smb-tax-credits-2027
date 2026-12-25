@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "checked_at": "2026-12-25T15:39:39Z",
+  "checked_at": "2026-12-25T16:13:33Z",
   "targets_monitored": 29,
-  "baseline_initialized": 14,
-  "unchanged": 8,
+  "baseline_initialized": 2,
+  "unchanged": 20,
   "unreachable_skipped": 7,
   "flashes_published": 0,
   "flashes": [],

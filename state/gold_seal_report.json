@@ -2,7 +2,7 @@
   "ok": true,
   "passed_count": 5,
   "total_count": 5,
-  "checked_at": "2026-12-25T15:39:36Z",
+  "checked_at": "2026-12-25T16:13:26Z",
   "runner": "github_actions",
   "chrome_bin": "/usr/bin/google-chrome",
   "laws": [
@@ -14,9 +14,9 @@
     },
     {
       "id": 2,
-      "name": "2. 交互铁律 (85000精确输入 & Tab B零串台 & DE/JP纯母语)",
+      "name": "2. 交互铁律 (85000精确输入 & 6国admin回填 & Tab B零串台 & DE/JP纯母语)",
       "ok": true,
-      "detail": "85000 blur 严守 $85,000 无闪跳 · 5国 Tab B 零 Tab A 串台 · DE/JP 零英文机器残余"
+      "detail": "85000 blur 严守 $85,000 · 6国 ?track=admin&income= 精确回填 · 5国 Tab B 零串台 · DE/JP 纯母语"
     },
     {
       "id": 3,

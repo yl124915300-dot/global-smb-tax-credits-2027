@@ -1,23 +1,17 @@
 {
-  "updated_at": "2026-12-25T16:09:03.079583Z",
+  "updated_at": "2026-12-25T16:13:30.353645Z",
   "daily_cap": 15,
-  "sent_today": 0,
-  "sent_this_run": 0,
-  "newly_queued": 1,
-  "total_contacted": 0,
-  "queue_size": 1,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 0 家（今日 0/15 · 待发池 1 家 · 本轮新掘 +1）",
+  "sent_today": 1,
+  "sent_this_run": 1,
+  "newly_queued": 0,
+  "total_contacted": 1,
+  "queue_size": 0,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 1 家（今日 1/15 · 待发池 0 家 · 本轮新掘 +0）",
   "daily_sent": {
-    "2026-12-25": 0
+    "2026-12-25": 1
   },
-  "contacted_domains": [],
-  "queue": [
-    {
-      "cc": "us",
-      "domain": "enrolledagent.com",
-      "email": "info@enrolledagent.com",
-      "source_url": "https://enrolledagent.com/contact",
-      "discovered_at": "2026-12-25"
-    }
-  ]
+  "contacted_domains": [
+    "enrolledagent.com"
+  ],
+  "queue": []
 }
