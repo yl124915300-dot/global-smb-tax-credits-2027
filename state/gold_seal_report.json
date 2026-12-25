@@ -2,7 +2,7 @@
   "ok": true,
   "passed_count": 5,
   "total_count": 5,
-  "checked_at": "2026-12-25T13:25:13Z",
+  "checked_at": "2026-12-25T15:39:36Z",
   "runner": "github_actions",
   "chrome_bin": "/usr/bin/google-chrome",
   "laws": [
@@ -28,7 +28,7 @@
       "id": 4,
       "name": "4. 收银与交付铁律 (6国B2C×3按钮 + 5国B2B 302直跳Creem + 6国.ics 200)",
       "ok": true,
-      "detail": "11 B2C + 5 B2B 全部 302→Creem Live · 6/6 .ics 日历 HTTP 200"
+      "detail": "17 B2C + 5 B2B 全部 302→Creem Live · 6/6 .ics 日历 HTTP 200"
     },
     {
       "id": 5,

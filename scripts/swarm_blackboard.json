@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-25",
-  "run_ts": "2026-12-25T13:25:13Z",
+  "run_ts": "2026-12-25T15:39:36Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 5,
   "agent1_scouts": [
@@ -73,140 +73,160 @@
   ],
   "agent2_snipers": [
     {
-      "cc": "de",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
-      "seed_query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
+      "cc": "us",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026",
+      "seed_query": "FAFSA Pell grant maximum 7395 AOTC 2500 ACA MAGI cliff guard 2026 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
+      "best_query": "FAFSA Pell grant maximum 7395 AOTC 2500 ACA MAGI cliff guard 2026 2027",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
-        "query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
-        "title": "Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
-        "h1": "🇩🇪 Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
-        "form_code": "Anlage Haushaltsnahe Aufwendungen",
-        "cap": "€4,000 Tax Credit",
-        "deadline": "2026-12-31",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "cc": "us",
+        "track": "life",
+        "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026",
+        "query": "FAFSA Pell grant maximum 7395 AOTC 2500 ACA MAGI cliff guard 2026 2027",
+        "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Optimization Strategy",
+        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Optimization Strategy",
+        "form_code": "FAFSA / Form 8863",
+        "cap": "$7,395 Pell / $2,500 AOTC",
+        "deadline": "2027-06-30",
+        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+        ],
+        "created_at": "2026-12-25T15:39:45Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-qbi-safeharbor-schedule-c-net-tax-2026",
+      "seed_query": "20% QBI deduction IRC 199A Schedule C net profit safe harbor 2026",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "20% QBI deduction IRC 199A Schedule C net profit safe harbor 2026",
+      "intent_score": 96,
+      "b2c_spec": {
+        "cc": "us",
+        "track": "core",
+        "slug": "b2c-us-qbi-safeharbor-schedule-c-net-tax-2026",
+        "query": "20% QBI deduction IRC 199A Schedule C net profit safe harbor 2026",
+        "title": "US 1099 & Schedule C Self-Employed Net Tax: 20% QBI (IRC § 199A) and Quarterly Safe Harbor Guide for 2026",
+        "h1": "🇺🇸 US 1099 & Schedule C Self-Employed Net Tax: 20% QBI (IRC § 199A) and Quarterly Safe Harbor Guide for 2026",
+        "form_code": "Schedule C / Form 1040",
+        "cap": "20% Business Income Deduction",
+        "deadline": "2027-04-15",
+        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+        "supporting_docs": [
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+        ],
+        "created_at": "2026-12-25T15:39:45Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "jp",
-      "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
-      "seed_query": "東京ゼロエミ住宅 補助金 240万円 申請期限 2027",
+      "slug": "b2c-jp-ikukyu-kyufukin-jitan-shugyo-2026",
+      "seed_query": "出生後休業支援給付金 賃金月額上限 育児時短就業給付金 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "東京ゼロエミ住宅 補助金 240万円 申請期限 2027",
+      "best_query": "出生後休業支援給付金 賃金月額上限 育児時短就業給付金 2026",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
-        "query": "東京ゼロエミ住宅 補助金 240万円 申請期限 2027",
-        "title": "Tokyo Zero-Emission Housing Grant 2027: Max ¥2,400,000 Application Requirements & Deadline",
-        "h1": "🇯🇵 Tokyo Zero-Emission Housing Grant 2027: Max ¥2,400,000 Application Requirements & Deadline",
-        "form_code": "Tokyo Zero-Emi Form A-2",
-        "cap": "¥2,400,000",
-        "deadline": "2027-03-31",
+        "cc": "jp",
+        "track": "life",
+        "slug": "b2c-jp-ikukyu-kyufukin-jitan-shugyo-2026",
+        "query": "出生後休業支援給付金 賃金月額上限 育児時短就業給付金 2026",
+        "title": "出生後休業支援給付金（手取り実質10割・賃金月額上限47.1万円）＆育児時短就業給付金の完全攻略ガイド",
+        "h1": "🇯🇵 出生後休業支援給付金（手取り実質10割・賃金月額上限47.1万円）＆育児時短就業給付金の完全攻略ガイド",
+        "form_code": "雇用保険給付申請書",
+        "cap": "100% Net Replacement Cap",
+        "deadline": "2027-06-30",
         "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
           "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
           "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
           "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-        ]
+        ],
+        "created_at": "2026-12-25T15:39:45Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-threshold-2027",
-      "seed_query": "Medicare safety net threshold increase January 2027 concession general",
+      "slug": "b2c-au-medicare-safety-net-threshold-2026",
+      "seed_query": "Medicare Safety Net thresholds concessional FTB-A general 2026 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Medicare safety net threshold increase January 2027 concession general",
+      "best_query": "Medicare Safety Net thresholds concessional FTB-A general 2026 2027",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-au-medicare-safety-net-threshold-2027",
-        "query": "Medicare safety net threshold increase January 2027 concession general",
-        "title": "Australia Medicare Safety Net Thresholds 2027: Concessional ($894.70) & General ($2,804.30) Caps Explained",
-        "h1": "🇦🇺 Australia Medicare Safety Net Thresholds 2027: Concessional ($894.70) & General ($2,804.30) Caps Explained",
-        "form_code": "Medicare Safety Net Registration Form",
-        "cap": "Dynamic Threshold",
-        "deadline": "2027-12-31",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-        "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ]
-      }
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
-      "seed_query": "Medicare Safety Net concessional threshold general threshold January 1 2027",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "Medicare Safety Net concessional threshold general threshold January 1 2027",
-      "intent_score": 88,
-      "b2c_spec": {
-        "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
-        "query": "Medicare Safety Net concessional threshold general threshold January 1 2027",
-        "title": "Australia Medicare Safety Net Thresholds & Concessional Adjustments 2027",
-        "h1": "🇦🇺 Australia Medicare Safety Net Thresholds & Concessional Adjustments 2027",
-        "form_code": "Medicare Claim",
-        "cap": "Dynamic Threshold",
+        "cc": "au",
+        "track": "core",
+        "slug": "b2c-au-medicare-safety-net-threshold-2026",
+        "query": "Medicare Safety Net thresholds concessional FTB-A general 2026 2027",
+        "title": "2026 Medicare Safety Net Thresholds: Concessional and General Out-of-Pocket Maximums Explained",
+        "h1": "🇦🇺 2026 Medicare Safety Net Thresholds: Concessional and General Out-of-Pocket Maximums Explained",
+        "form_code": "Medicare Claim Form",
+        "cap": "Variable Safety Net Cap",
         "deadline": "2026-12-31",
         "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
         "supporting_docs": [
           "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
           "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
           "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ]
+        ],
+        "created_at": "2026-12-25T15:39:45Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
   ],
   "agent3_critic_reviews": [
     {
-      "cc": "DE",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
+      "cc": "US",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026",
       "score": 100,
       "passed": true,
-      "rewritten": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "US",
+      "slug": "b2c-us-qbi-safeharbor-schedule-c-net-tax-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     },
     {
       "cc": "JP",
-      "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
+      "slug": "b2c-jp-ikukyu-kyufukin-jitan-shugyo-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     },
     {
       "cc": "AU",
-      "slug": "b2c-au-medicare-safety-net-threshold-2027",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "AU",
-      "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
+      "slug": "b2c-au-medicare-safety-net-threshold-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -217,43 +237,37 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
+      "slug": "b2c-us-qbi-safeharbor-schedule-c-net-tax-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-medicare-safety-net-threshold-2027",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
+      "slug": "b2c-au-medicare-safety-net-threshold-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-tokyo-zero-emi-2400000-subsidy-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-threshold-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-thresholds-january-2027.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-qbi-safeharbor-schedule-c-net-tax-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-threshold-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 4
+    "submitted": 3
   },
   "_funnel_snap": {
-    "views": 664,
-    "vh": 106,
-    "vh_b2c": 63,
-    "vh_inst": 43,
+    "views": 668,
+    "vh": 113,
+    "vh_b2c": 66,
+    "vh_inst": 47,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -274,16 +288,16 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 275,
-        "vh": 55,
+        "views": 276,
+        "vh": 59,
         "vh_b2c": 24,
-        "vh_inst": 31,
+        "vh_inst": 35,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 126,
+        "views": 127,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -292,9 +306,9 @@
         "paid": 0
       },
       "DE": {
-        "views": 88,
-        "vh": 20,
-        "vh_b2c": 20,
+        "views": 89,
+        "vh": 23,
+        "vh_b2c": 23,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
@@ -310,7 +324,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 59,
+        "views": 60,
         "vh": 21,
         "vh_b2c": 9,
         "vh_inst": 12,
@@ -322,15 +336,15 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2961,
+    "agent_card_fetches": 2986,
     "mcp_calls": 60,
     "mcp_real_calls": 40,
     "mcp_probe_calls": 20,
-    "a2a_msgs": 1698,
-    "widget_loads": 53,
+    "a2a_msgs": 1699,
+    "widget_loads": 57,
     "by_country": {
       "GITH": 2,
-      "US": 1688,
+      "US": 1689,
       "DE": 15,
       "PROBE_OR_OTHER": 5,
       "JP": 2,
@@ -343,33 +357,33 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-25T13:25:13Z",
+    "ts_utc": "2026-12-25T15:39:36Z",
     "is_baseline": false
   },
   "market_regime": {
-    "regime": "HOOK_INTENSIFY",
-    "regime_cn": "🧲 强痛点促付钩子档",
-    "card_mode": "hook_intensify",
+    "regime": "CIVIC_SERVICE_V4",
+    "regime_cn": "🏛️ v4.0 实打实政务服务档",
+    "card_mode": "civic_service_v4",
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.374,
+    "top_share": 0.357,
     "price_test_recommended": false,
-    "boss_explain": "免费测算已达 20 次但结账为 0，已自动强化外围卡片与外部AI的12/31与1/10截止倒计时及6–12周退税冻结损失预警",
+    "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 20 次），优先补齐高频办理步骤与官方变动快讯",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 20,
-      "vh": 63,
+      "vh": 66,
       "heat": {
-        "de": 203.0,
+        "de": 233.0,
         "us": 243.0,
         "au": 96.0,
         "jp": 65.0,
         "uk": 43.0
       }
     },
-    "updated_at": "2026-12-25T13:25:13Z",
+    "updated_at": "2026-12-25T15:39:37Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -384,7 +398,7 @@
         "flag": "🇺🇸",
         "http": 200,
         "closure_signal": "",
-        "active_programs": 1,
+        "active_programs": 4,
         "sunset_blocked": 1,
         "nearest_days": 6,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
@@ -393,7 +407,7 @@
         "flag": "🇯🇵",
         "http": 0,
         "closure_signal": "",
-        "active_programs": 3,
+        "active_programs": 6,
         "sunset_blocked": 0,
         "nearest_days": 6,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
@@ -402,7 +416,7 @@
         "flag": "🇦🇺",
         "http": 0,
         "closure_signal": "",
-        "active_programs": 2,
+        "active_programs": 5,
         "sunset_blocked": 0,
         "nearest_days": 6,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
@@ -411,16 +425,16 @@
         "flag": "🇬🇧",
         "http": 200,
         "closure_signal": "",
-        "active_programs": 2,
+        "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": 96,
+        "nearest_days": 58,
         "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
       },
       "DE": {
         "flag": "🇩🇪",
         "http": 200,
         "closure_signal": "",
-        "active_programs": 2,
+        "active_programs": 5,
         "sunset_blocked": 0,
         "nearest_days": 6,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
@@ -429,7 +443,7 @@
         "flag": "🇨🇦",
         "http": 200,
         "closure_signal": "",
-        "active_programs": 1,
+        "active_programs": 2,
         "sunset_blocked": 0,
         "nearest_days": 66,
         "budget_note": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 dead"
@@ -437,18 +451,20 @@
     }
   },
   "_policy_truth_registry": {
-    "schema_version": "2026-12-18.1",
-    "last_verified_date": "2026-12-18",
+    "schema_version": "2026-12-25.4",
+    "last_verified_date": "2026-12-25",
     "business_constitution": {
-      "mission": "Help ordinary citizens across US, JP, AU, UK, and DE claim 100% real, active 2026-2027 government tax credits and household subsidies without rejection traps, monetizing via $12 / £9.90 / 14 € / ¥980 / A$15 instant Creem fiat self-filing PDF checklists.",
+      "mission": "Serve ordinary citizens across 6 countries (US, CA, UK, DE, JP, AU — 17 citizen tracks + 5 B2B tracks) with 100% statutorily accurate, calm, high-completion administrative preparation tools and 6-hour rapid official-policy reaction.",
       "core_truth_laws": [
         "NEVER generate content or promote any program marked status='sunset', auto_frozen=true, or past its sunset_date.",
-        "NEVER blindly sum mutually exclusive or non-stackable subsidies (e.g., JP みらいエコ住宅2026 GX 125万円 cannot stack at full cap with 東京ゼロエミ住宅 240万円).",
-        "ALWAYS preserve exact Creem fiat settlement prices ($12 / £9.90 / 14 € / ¥980 / A$15) and clear independent third-party disclaimer (official government filing is always free).",
-        "AUTOMATICALLY freeze any policy within <=3 days of sunset_date or when official government pages announce closure/budget exhaustion, and emit a 【🔄 政策换季/调整行动卡】 for rollover_2027."
+        "NEVER blindly sum mutually exclusive or non-stackable subsidies (e.g., JP みらいエコ住宅2026 GX 125万円 vs 東京ゼロエミ住宅 240万円; JP 医療費控除 vs セルフメディケーション税制).",
+        "ALWAYS enforce honest statutory zero ($0/£0/0€/0万円) when income exceeds caps or criteria are unmet — ZERO artificial Math.max floors.",
+        "ALWAYS preserve exact Creem fiat settlement prices ($12 / CA$16 / £9.90 / 14 € / ¥980 / A$15) and calm official-free-filing compliance notice (zero scare tactics or fake urgency).",
+        "AUTOMATICALLY detect official policy changes every 6 hours and surface ⚡【官方政策变动快速反应预警】 at the top of the boss brief."
       ],
       "creem_prices": {
         "US": "$12",
+        "CA": "CA$16 ($12 USD)",
         "UK": "£9.90",
         "DE": "14 €",
         "JP": "¥980",
@@ -486,6 +502,39 @@
             "budget_warning": "TERMINATED under OBBBA (effective end of 2025) — STRICTLY FORBIDDEN for 2026 new-purchase claims",
             "anti_rejection_trap": "Filing Form 5695 (25C/25D) or Form 8936 (25E/30D) for 2026 purchases triggers automatic IRS disallowance.",
             "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889)."
+          },
+          {
+            "id": "us_fafsa_aotc_aca_life_2026",
+            "track": "life",
+            "name": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
+            "status": "active",
+            "sunset_date": "2027-06-30",
+            "official_url": "https://studentaid.gov/understand-aid/types/grants/pell",
+            "budget_warning": "AOTC phases out $160k–$180k MFJ (strictly $0 above $180k); FAFSA excludes primary home equity & 401(k)/IRA.",
+            "anti_rejection_trap": "Misreporting exempt home/retirement assets inflates SAI; unadjusted MAGI above ACA cutoff triggers subsidy clawback.",
+            "rollover_2027": "2027/2028 FAFSA SAI & AOTC/ACA Planning"
+          },
+          {
+            "id": "us_1099_qbi_safeharbor_admin_2026",
+            "track": "admin",
+            "name": "US 1099 / Schedule C Self-Employed Net Tax, 20% QBI (IRC § 199A) & Quarterly Safe Harbor (IRC § 6654)",
+            "status": "active",
+            "sunset_date": "2027-04-15",
+            "official_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+            "budget_warning": "Q4 estimated tax due Jan 15, 2027; 100%/110% prior-year Safe Harbor prevents underpayment penalties.",
+            "anti_rejection_trap": "Omitting the 1/2 SE tax deduction or 20% QBI (§ 199A) deduction overpays income tax.",
+            "rollover_2027": "2027 Quarterly Estimated Tax & Schedule C QBI Preparation"
+          },
+          {
+            "id": "us_b2b_sec179_2026",
+            "track": "b2b",
+            "name": "US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation",
+            "status": "active",
+            "sunset_date": "2026-12-31",
+            "official_url": "https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act",
+            "budget_warning": "Equipment must be placed in service on or before Dec 31 to qualify for current tax year.",
+            "anti_rejection_trap": "Claiming ordered equipment not yet delivered/placed in service fails IRS audit.",
+            "rollover_2027": "2027 Section 179 & Bonus Depreciation Equipment Planning"
           }
         ]
       },
@@ -529,6 +578,39 @@
             "budget_warning": "12/31寄附・贈与締切 → 1/10ワンストップ必着（逃したら2/16-3/15確定申告切替）",
             "anti_rejection_trap": "6自治体以上寄附・医療費控除・住宅ローン初年度確定申告併用によるワンストップ特例全件自動無効化。",
             "rollover_2027": "2027年2月16日〜3月15日 確定申告（寄附金控除・医療費控除・住宅ローン控除）リカバリー特集"
+          },
+          {
+            "id": "jp_ikukyu_10wari_life_2026",
+            "track": "life",
+            "name": "出生後休業支援給付金（手取り実質10割・賃金月額上限47.1万円）＆育児時短就業給付金（10%）",
+            "status": "active",
+            "sunset_date": "2027-06-30",
+            "official_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html",
+            "budget_warning": "雇用保険法の賃金月額上限（約47.1万円）封頂・両親それぞれ対象期間内14日以上取得要件。",
+            "anti_rejection_trap": "両親14日要件の期間ズレや月末社保免除日の計算ミスで数十万円単位の減額が発生。",
+            "rollover_2027": "2027年度 出生後休業支援給付金・賃金日額上限改定対応"
+          },
+          {
+            "id": "jp_medical_selfmed_admin_2026",
+            "track": "admin",
+            "name": "確定申告「医療費控除（所得税法第73条）vs セルフメディケーション税制」最適自動判定×高額療養費差引×転職年末調整漏れ",
+            "status": "active",
+            "sunset_date": "2027-03-15",
+            "official_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+            "budget_warning": "還付申告は対象年の翌年1月1日から5年間提出可能（医療費控除とセルフメディケーション税制は併用不可）。",
+            "anti_rejection_trap": "両制度の重複申告や高額療養費・民間保険補填額の誤差引が還付遅延の原因。",
+            "rollover_2027": "令和9年分 確定申告・医療費控除e-Tax準備ガイド"
+          },
+          {
+            "id": "jp_b2b_shokei_2027",
+            "track": "b2b",
+            "name": "東京都 中小企業 事業承継・省力化成長支援事業（最大800万円・2027年Q1公募）",
+            "status": "active",
+            "sunset_date": "2027-03-31",
+            "official_url": "https://www.tokyo-kosha.or.jp/",
+            "budget_warning": "2027年Q1公募対応・事業計画書＆省力化投資準備。",
+            "anti_rejection_trap": "交付決定前の発注・契約は対象外となるため事前審査スケジュール厳守が必須。",
+            "rollover_2027": "2027年度 中小企業省力化投資・事業承継補助金"
           }
         ]
       },
@@ -562,6 +644,39 @@
             "budget_warning": "Active 2026-2027 FY ongoing entitlement",
             "anti_rejection_trap": "Omitting commute transit, study, or unpaid family business hours in CCS Activity Test loses A$1,200-A$3,800/yr.",
             "rollover_2027": "2027-2028 FY CCS Balancing & Family Tax Benefit Reconciliation"
+          },
+          {
+            "id": "au_ppl_26wk_life_2026",
+            "track": "life",
+            "name": "Australia 26-Week Paid Parental Leave (+12% Superannuation from July 2026) & FTB Balancing",
+            "status": "active",
+            "sunset_date": "2027-06-30",
+            "official_url": "https://www.servicesaustralia.gov.au/parental-leave-pay",
+            "budget_warning": "Strictly A$0 above A$373,094 family income cap; 10-of-13-month (330-hr) work test required.",
+            "anti_rejection_trap": "Exceeding the family cap or work-test gap >12 weeks disqualifies PPL entitlement.",
+            "rollover_2027": "2027-2028 Paid Parental Leave + 12% Superannuation Guide"
+          },
+          {
+            "id": "au_mytax_wfh_admin_2026",
+            "track": "admin",
+            "name": "ATO myTax Work-From-Home Optimal Method (Revised Fixed Rate 70c/hr vs Actual Cost · PCG 2023/1)",
+            "status": "active",
+            "sunset_date": "2027-10-31",
+            "official_url": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/working-from-home-expenses",
+            "budget_warning": "Full-year actual WFH hours diary required (4-week estimates not accepted); zero double-dipping internet/mobile/energy under Fixed Rate.",
+            "anti_rejection_trap": "Separately claiming mobile/internet bills under 70c/hr Fixed Rate triggers ATO audit adjustments.",
+            "rollover_2027": "2027 ATO myTax WFH & Self-Education Substantiation"
+          },
+          {
+            "id": "au_b2b_qld_construction_2027",
+            "track": "b2b",
+            "name": "QLD Construction Business Advancement Grant (Up to A$5,000)",
+            "status": "active",
+            "sunset_date": "2027-05-06",
+            "official_url": "https://www.business.qld.gov.au/",
+            "budget_warning": "Closes May 6, 2027; pre-approval supplier quotes mandatory.",
+            "anti_rejection_trap": "Purchasing tools/software before grant approval voids eligibility.",
+            "rollover_2027": "2027-2028 QLD Small Business Grants"
           }
         ]
       },
@@ -594,6 +709,39 @@
             "budget_warning": "Active 2026-2027 UK tax year (ends 2027-04-05)",
             "anti_rejection_trap": "Over 40% of AA1A claims are delayed/refused by listing diagnoses instead of day/night care frequency; PC1 backdating box often left blank.",
             "rollover_2027": "2027-2028 UK Tax Year DWP Uprated Rates & HMRC Child Benefit HICBC"
+          },
+          {
+            "id": "uk_dwp_pip_life_2026",
+            "track": "life",
+            "name": "UK DWP Personal Independence Payment (PIP) 12-Descriptor Scoring & Mandatory Reconsideration",
+            "status": "active",
+            "sunset_date": "2027-06-30",
+            "official_url": "https://www.gov.uk/pip",
+            "budget_warning": "Strictly £0 if both Daily Living and Mobility score <8 points; 1-calendar-month MR window.",
+            "anti_rejection_trap": "Listing diagnoses instead of Reg 4(2A) reliability criteria (>50% of days) drops points below 8.",
+            "rollover_2027": "2027-2028 DWP PIP Uprated Rates & MR Guide"
+          },
+          {
+            "id": "uk_uc_tfc_admin_2026",
+            "track": "admin",
+            "name": "UK Universal Credit 55% In-Work Taper & Work Allowance × Tax-Free Childcare (£100,000 ANI Cliff)",
+            "status": "active",
+            "sunset_date": "2027-04-05",
+            "official_url": "https://www.gov.uk/tax-free-childcare",
+            "budget_warning": "Tax-Free Childcare is strictly £0 above £100,000 Adjusted Net Income; reconfirm every 3 months.",
+            "anti_rejection_trap": "Missing 3-month reconfirmation or crossing £100k ANI by £1 removes £2,000/child TFC.",
+            "rollover_2027": "2027-2028 UC Taper & Childcare Reconfirmation Guide"
+          },
+          {
+            "id": "uk_b2b_shop_small_2027",
+            "track": "b2b",
+            "name": "UK £10,000 Shop Small Business Grant",
+            "status": "active",
+            "sunset_date": "2027-02-21",
+            "official_url": "https://www.gov.uk/business-finance-support",
+            "budget_warning": "Closes Feb 21, 2027; community vitality evidence required.",
+            "anti_rejection_trap": "Generic statements without measurable local impact score low.",
+            "rollover_2027": "2027 UK SME Local Vitality Grants"
           }
         ]
       },
@@ -627,6 +775,39 @@
             "budget_warning": "Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)",
             "anti_rejection_trap": "Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.",
             "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
+          },
+          {
+            "id": "de_elterngeld_life_2026",
+            "track": "life",
+            "name": "Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel)",
+            "status": "active",
+            "sunset_date": "2027-06-30",
+            "official_url": "https://familienportal.de/familienportal/familienleistungen/elterngeld",
+            "budget_warning": "Strikt 0 € über 175.000 € zvE; max. 1 gemeinsamer Basiselterngeld-Monat.",
+            "anti_rejection_trap": "Zu später Steuerklassenwechsel (<7 Monate vor Mutterschutz) oder Überschreiten der 175.000 € Grenze.",
+            "rollover_2027": "2027 BEEG Elterngeld & Elternzeit-Leitfaden"
+          },
+          {
+            "id": "de_wohngeld_kiz_admin_2026",
+            "track": "admin",
+            "name": "Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG · bis 297 €/Kind) + BuT",
+            "status": "active",
+            "sunset_date": "2027-06-30",
+            "official_url": "https://www.bmwsb.bund.de/Webs/BMWSB/DE/themen/stadt-wohnen/wohnraumfoerderung/wohngeld/wohngeld-node.html",
+            "budget_warning": "Wirkung ab dem 1. des Antragsmonats (keine rückwirkende Zahlung).",
+            "anti_rejection_trap": "Heizkosten fälschlich in Bruttokaltmiete eingerechnet oder verspäteter Monatsantrag.",
+            "rollover_2027": "2027 Wohngeld Plus & Kinderzuschlag Anpassung"
+          },
+          {
+            "id": "de_b2b_bafa_kmu_2027",
+            "track": "b2b",
+            "name": "BAFA KMU Digitalisierung & KI Beratungsförderung (50%–80% ab 01.01.2027)",
+            "status": "active",
+            "sunset_date": "2027-12-31",
+            "official_url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html",
+            "budget_warning": "Förderfähige Beratung bis 3.500 € · BundID & De-minimis-Erklärung erforderlich.",
+            "anti_rejection_trap": "Vertragsabschluss vor BAFA-Inaussichtstellung führt zur Ablehnung.",
+            "rollover_2027": "2027 BAFA Unternehmensberatung für KMU"
           }
         ]
       },
@@ -649,6 +830,17 @@
             "budget_warning": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 deadline cuts 2026 AFNI to boost both tax refund and July 2027 tax-free CCB.",
             "anti_rejection_trap": "Waiting until Jan to open FHSA forfeits CA$8,000 2026 room permanently; missing either spouse's T1 return suspends July CCB payments.",
             "rollover_2027": "2027 CRA RRSP (Mar 1) Double-Leverage, CCB AFNI Recalculation & FHSA CA$8,000 Room"
+          },
+          {
+            "id": "ca_medical_split_admin_2026",
+            "track": "admin",
+            "name": "Canada CRA T1 Medical Expense Tax Credit (ITA s. 118.2 · 3% Net-Income Lower-Spouse Split) & Home-Office",
+            "status": "active",
+            "sunset_date": "2027-04-30",
+            "official_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+            "budget_warning": "Pooling family medical receipts on lower-income spouse minimizes the 3% floor (max CA$2,759); any rolling 12-month window ending in tax year.",
+            "anti_rejection_trap": "Claiming medical receipts on the higher-income spouse forfeits hundreds in credits.",
+            "rollover_2027": "2027 CRA T1 Medical Split & Home-Office Substantiation"
           }
         ]
       }
@@ -656,11 +848,11 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-25T13:25:15Z",
-    "targets_monitored": 12,
-    "baseline_initialized": 0,
+    "checked_at": "2026-12-25T15:39:39Z",
+    "targets_monitored": 29,
+    "baseline_initialized": 14,
     "unchanged": 8,
-    "unreachable_skipped": 4,
+    "unreachable_skipped": 7,
     "flashes_published": 0,
     "flashes": [],
     "ntfy_banners": [],
@@ -670,9 +862,9 @@
   },
   "winner_takes_all": {
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
-    "regime": "HOOK_INTENSIFY",
+    "regime": "CIVIC_SERVICE_V4",
     "scores": {
-      "de": 203.1,
+      "de": 233.1,
       "us": 243.1,
       "au": 96.1,
       "jp": 65.1,
@@ -688,8 +880,16 @@
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 0,
-    "slugs": []
+    "added_count": 7,
+    "slugs": [
+      "b2c-us-qbi-safeharbor-schedule-c-net-tax-2026",
+      "b2c-jp-tokyo-zero-emi-housing-grant-2026",
+      "b2c-au-medicare-safety-net-threshold-2026",
+      "b2c-uk-attendance-allowance-pension-credit-backdating-2026",
+      "b2c-jp-ikukyu-kyufukin-jitan-shugyo-2026",
+      "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026",
+      "b2c-uk-universal-credit-work-allowance-tax-free-childcare-2026"
+    ]
   },
   "agent6_l5_proposal": {
     "title": "在计算结果页顶部直接呈现价值12美元的限时解锁倒计时悬浮条，刺激即时支付。",
@@ -712,7 +912,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-25T13:26:10Z",
+    "audited_at": "2026-12-25T15:39:54Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -899,108 +1099,95 @@
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
-    "queue_before": 17,
-    "added_today": 7,
+    "queue_before": 10,
+    "added_today": 6,
     "by_country": {
-      "US": 3,
-      "UK": 2,
+      "US": 0,
+      "UK": 0,
       "AU": 0,
-      "CA": 2
+      "CA": 6
     },
-    "queue_after": 24,
+    "queue_after": 16,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 24 个社区/图书馆节点 (今日新筛 +7: US+3 / UK+2 / CA+2 · 日限≤25封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 16 个社区/图书馆节点 (今日新筛 +6: CA+6 · 日限≤25封)",
     "sample_added": [
       {
-        "country": "US",
-        "org_name": "Newport Public Library",
-        "domain": "newportlibraryri.org",
-        "email": "info@newportlibraryri.org",
-        "category": "public_library",
+        "country": "CA",
+        "org_name": "Hanover Public Library",
+        "domain": "hanoverlibrary.ca",
+        "email": "info@hanoverlibrary.ca",
+        "category": "ca_community_college_library",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-25T13:26:47Z"
+        "captured_at": "2026-12-25T15:41:50Z"
       },
       {
-        "country": "US",
-        "org_name": "Indiana Free Library",
-        "domain": "indianafreelibrary.org",
-        "email": "reference@indianafreelibrary.org",
-        "category": "public_library",
+        "country": "CA",
+        "org_name": "Huntsville Public Library",
+        "domain": "huntsvillelibrary.ca",
+        "email": "circulation@huntsvillelibrary.ca",
+        "category": "ca_community_college_library",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-25T13:26:48Z"
+        "captured_at": "2026-12-25T15:41:51Z"
       },
       {
-        "country": "UK",
-        "org_name": "Northwich Library",
-        "domain": "cheshirewestandchester.gov.uk",
-        "email": "benefits@cheshirewestandchester.gov.uk",
-        "category": "uk_carers_senior_advice",
+        "country": "CA",
+        "org_name": "Mohawks of Akwesasne First Nation Public Library",
+        "domain": "akwesasneculturalcenter.org",
+        "email": "info@akwesasneculturalcenter.org",
+        "category": "ca_community_college_library",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?ref=community_resource_uk",
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-25T13:27:41Z"
+        "captured_at": "2026-12-25T15:41:59Z"
       },
       {
-        "country": "UK",
-        "org_name": "Stoke Newington Library",
-        "domain": "hackney.gov.uk",
-        "email": "info@hackney.gov.uk",
-        "category": "uk_carers_senior_advice",
+        "country": "CA",
+        "org_name": "Nipigon Township Public Library",
+        "domain": "nipigon.net",
+        "email": "info@nipigon.net",
+        "category": "ca_community_college_library",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?ref=community_resource_uk",
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-25T13:27:52Z"
+        "captured_at": "2026-12-25T15:42:00Z"
       },
       {
-        "country": "US",
-        "org_name": "Coastal Pines Technical College",
-        "domain": "coastalpines.edu",
-        "email": "info@coastalpines.edu",
-        "category": "us_community_college_finaid",
+        "country": "CA",
+        "org_name": "Orillia Public Library",
+        "domain": "orilliapubliclibrary.ca",
+        "email": "info@orilliapubliclibrary.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T15:42:01Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Perth and District Union Public Library",
+        "domain": "perthunionlibrary.ca",
+        "email": "info@perthunionlibrary.ca",
+        "category": "ca_community_college_library",
         "has_resource_page_signal": true,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?track=life&ref=community_resource_us",
-        "mx_verified": true,
-        "captured_at": "2026-12-25T13:28:28Z"
-      },
-      {
-        "country": "CA",
-        "org_name": "Burk's Falls, Armour & Ryerson Union Public Library",
-        "domain": "burksfallslibrary.com",
-        "email": "info@burksfallslibrary.com",
-        "category": "ca_community_college_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 25,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-25T13:28:31Z"
-      },
-      {
-        "country": "CA",
-        "org_name": "Brock Township Public Library",
-        "domain": "brocklibraries.ca",
-        "email": "info@brocklibraries.ca",
-        "category": "ca_community_college_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-25T13:28:52Z"
+        "captured_at": "2026-12-25T15:42:02Z"
       }
     ]
   },
@@ -1008,7 +1195,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-25T13:25:13Z",
+    "checked_at": "2026-12-25T15:39:36Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1034,7 +1221,7 @@
         "id": 4,
         "name": "4. 收银与交付铁律 (6国B2C×3按钮 + 5国B2B 302直跳Creem + 6国.ics 200)",
         "ok": true,
-        "detail": "11 B2C + 5 B2B 全部 302→Creem Live · 6/6 .ics 日历 HTTP 200"
+        "detail": "17 B2C + 5 B2B 全部 302→Creem Live · 6/6 .ics 日历 HTTP 200"
       },
       {
         "id": 5,

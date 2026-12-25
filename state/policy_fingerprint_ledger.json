@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "registry_version": "2026-12-18.1",
-  "updated_at": "2026-12-25T13:25:15Z",
-  "targets_monitored": 12,
+  "registry_version": "2026-12-25.4",
+  "updated_at": "2026-12-25T15:39:39Z",
+  "targets_monitored": 29,
   "targets": {
     "us_ctc_eitc_hsa_2026": {
       "target_id": "us_ctc_eitc_hsa_2026",
@@ -26,7 +26,7 @@
         "business_hash": "5fc285cd704b6d555793"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null
     },
     "us-watcher-hub": {
@@ -48,7 +48,7 @@
         "business_hash": "494437ed9be2805b8feb"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null
     },
     "jp_furusato_zoyo_2026": {
@@ -69,7 +69,7 @@
         "business_hash": "b38b3964085ed462b60c"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null
     },
     "uk_bus_2026_2027": {
@@ -87,7 +87,7 @@
         "business_hash": "2741b2840285f97ba9a0"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null
     },
     "uk_dwp_aa1a_pc1_hicbc_2026": {
@@ -108,7 +108,7 @@
         "business_hash": "f3fb7fa3a1e872ad7723"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null
     },
     "de_kfw458_bafa_2026": {
@@ -150,7 +150,7 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -169,7 +169,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null
     },
     "de-watcher-hub": {
@@ -211,9 +211,303 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2026-12-25T13:25:15Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
       "last_changed_at": null,
       "last_probe_http": 0
+    },
+    "us_fafsa_aotc_aca_life_2026": {
+      "target_id": "us_fafsa_aotc_aca_life_2026",
+      "cc": "US",
+      "official_url": "https://studentaid.gov/understand-aid/types/grants/pell",
+      "http": 200,
+      "features": {
+        "title": "Federal Student Aid",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "us_1099_qbi_safeharbor_admin_2026": {
+      "target_id": "us_1099_qbi_safeharbor_admin_2026",
+      "cc": "US",
+      "official_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+      "http": 200,
+      "features": {
+        "title": "Self-employed individuals tax center | Internal Revenue Service",
+        "percentages": [],
+        "amounts": [
+          "$400"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "afb773b85b9fefb2dd2c"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "us_b2b_sec179_2026": {
+      "target_id": "us_b2b_sec179_2026",
+      "cc": "US",
+      "official_url": "https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act",
+      "http": 200,
+      "features": {
+        "title": "IRS issues guidance on Section 179 expenses and Section 168(g) depreciation under Tax Cuts and Jobs Act | Internal Revenue Service",
+        "percentages": [],
+        "amounts": [
+          "$1",
+          "$2",
+          "$500,000"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "2cecb8ee5b611fbc",
+        "business_hash": "d97e3366faa1903665ce"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "jp_ikukyu_10wari_life_2026": {
+      "target_id": "jp_ikukyu_10wari_life_2026",
+      "cc": "JP",
+      "official_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html",
+      "http": 200,
+      "features": {
+        "title": "育児休業等給付について｜厚生労働省",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "jp_medical_selfmed_admin_2026": {
+      "target_id": "jp_medical_selfmed_admin_2026",
+      "cc": "JP",
+      "official_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+      "http": 200,
+      "features": {
+        "title": "No.1120 医療費を支払ったとき（医療費控除）｜国税庁",
+        "percentages": [],
+        "amounts": [
+          "10万円"
+        ],
+        "deadlines": [
+          "令和8年4月1日"
+        ],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "ae6bc464c7d7a1f665cc"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "jp_b2b_shokei_2027": {
+      "target_id": "jp_b2b_shokei_2027",
+      "cc": "JP",
+      "official_url": "https://www.tokyo-kosha.or.jp/",
+      "http": 200,
+      "features": {
+        "title": "トップページ | 東京都中小企業振興公社",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "au_b2b_qld_construction_2027": {
+      "target_id": "au_b2b_qld_construction_2027",
+      "cc": "AU",
+      "official_url": "https://www.business.qld.gov.au/",
+      "http": 200,
+      "features": {
+        "title": "Business Queensland",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "uk_dwp_pip_life_2026": {
+      "target_id": "uk_dwp_pip_life_2026",
+      "cc": "UK",
+      "official_url": "https://www.gov.uk/pip",
+      "http": 200,
+      "features": {
+        "title": "Personal Independence Payment (PIP): What PIP is for - GOV.UK",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "uk_uc_tfc_admin_2026": {
+      "target_id": "uk_uc_tfc_admin_2026",
+      "cc": "UK",
+      "official_url": "https://www.gov.uk/tax-free-childcare",
+      "http": 200,
+      "features": {
+        "title": "Tax-Free Childcare: What Tax-Free Childcare is - GOV.UK",
+        "percentages": [],
+        "amounts": [
+          "£1,000",
+          "£2",
+          "£2,000",
+          "£200",
+          "£250",
+          "£4,000",
+          "£50",
+          "£500",
+          "£8"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "d9cbcf2b26d898679561"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "uk_b2b_shop_small_2027": {
+      "target_id": "uk_b2b_shop_small_2027",
+      "cc": "UK",
+      "official_url": "https://www.gov.uk/business-finance-support",
+      "http": 200,
+      "features": {
+        "title": "Finance and support for your business - GOV.UK",
+        "percentages": [],
+        "amounts": [
+          "£25,000",
+          "£5,000",
+          "£50,000",
+          "£500",
+          "£750"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "25351eef7f5fda6b",
+        "business_hash": "74c70a026142e0828ec3"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "de_elterngeld_life_2026": {
+      "target_id": "de_elterngeld_life_2026",
+      "cc": "DE",
+      "official_url": "https://familienportal.de/familienportal/familienleistungen/elterngeld",
+      "http": 200,
+      "features": {
+        "title": "Elterngeld | Familienportal des Bundes",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "de_b2b_bafa_kmu_2027": {
+      "target_id": "de_b2b_bafa_kmu_2027",
+      "cc": "DE",
+      "official_url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html",
+      "http": 200,
+      "features": {
+        "title": "BAFA - Unternehmensberatung",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [
+          "01.01.2027",
+          "15.06.2026",
+          "15.10.2026",
+          "30.04.2026"
+        ],
+        "closures": [],
+        "clause_digest": "999fb6d3b67933f4",
+        "business_hash": "aab280abcf2b4309be6a"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "ca_ccb_rrsp_fhsa_2026_2027": {
+      "target_id": "ca_ccb_rrsp_fhsa_2026_2027",
+      "cc": "CA",
+      "official_url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html",
+      "http": 200,
+      "features": {
+        "title": "Canada child benefit (CCB) - Canada.ca",
+        "percentages": [],
+        "amounts": [],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "e861d5876aaa3e4555a6"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
+    },
+    "ca_medical_split_admin_2026": {
+      "target_id": "ca_medical_split_admin_2026",
+      "cc": "CA",
+      "official_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+      "http": 200,
+      "features": {
+        "title": "Lines 33099 and 33199 – Eligible medical expenses you can claim on your tax return - Canada.ca",
+        "percentages": [],
+        "amounts": [
+          "$1,260",
+          "$1,300",
+          "$1,650",
+          "$1,800",
+          "$2,000",
+          "$2,500",
+          "$2,834",
+          "$4,650",
+          "$42,000",
+          "$5,040"
+        ],
+        "deadlines": [],
+        "closures": [],
+        "clause_digest": "e3b0c44298fc1c14",
+        "business_hash": "832c019224d40fa69b87"
+      },
+      "first_seen_at": "2026-12-25T15:39:39Z",
+      "last_checked_at": "2026-12-25T15:39:39Z",
+      "last_changed_at": null
     }
   }
 }
