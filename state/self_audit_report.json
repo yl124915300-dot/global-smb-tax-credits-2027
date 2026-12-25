@@ -1,7 +1,7 @@
 {
   "ok": true,
   "syndication_alert": false,
-  "audited_at": "2026-12-25T01:25:57Z",
+  "audited_at": "2026-12-25T07:26:44Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -54,8 +54,8 @@
   "syndication_liveness": {
     "ok": true,
     "skipped": false,
-    "online": 13,
-    "total": 13,
+    "online": 16,
+    "total": 16,
     "down": [],
     "details": [
       {
@@ -108,6 +108,13 @@
         "ok": true
       },
       {
+        "label": "Zenn-JP-3",
+        "platform": "zenn",
+        "url": "https://zenn.dev/civicpolicy_jp/articles/2026-ikukyu-tedori-10wari-47man-cap",
+        "http": "200",
+        "ok": true
+      },
+      {
         "label": "DevTo-US",
         "platform": "devto",
         "url": "https://dev.to/yl124915300dot/2026-irs-tax-year-dec-31-cutoff-notice-cp05-code-570-971-freeze-prevention-checklist-5fg0",
@@ -125,6 +132,20 @@
         "label": "DevTo-AU-UK",
         "platform": "devto",
         "url": "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "DevTo-CA",
+        "platform": "devto",
+        "url": "https://dev.to/yl124915300dot/canada-20262027-cra-ccb-x-rrsp-double-leverage-dec-31-fhsa-math-engine-gkj",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "DevTo-US-UK-Life",
+        "platform": "devto",
+        "url": "https://dev.to/yl124915300dot/20262027-us-fafsa-pellaotc-uk-dwp-pip-points-deterministic-eligibility-logic-33p2",
         "http": "200",
         "ok": true
       },
