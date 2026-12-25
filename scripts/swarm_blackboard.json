@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-25",
-  "run_ts": "2026-12-25T07:35:50Z",
+  "run_ts": "2026-12-25T13:25:13Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 6,
+  "llm_calls_used": 5,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -42,7 +42,7 @@
       "country": "Japan",
       "agency": "国税庁・国土交通省・東京都",
       "feed_http": 200,
-      "live_signal": "古川大臣記者会見（令和8年12月25日）動画を掲載しました",
+      "live_signal": "【国家資格のオンライン手続】システムメンテナンスに伴う計画停止のお知らせを掲載しました",
       "form_code": "みらいエコ住宅2026（GX125万円・予算81%）· 東京ゼロエミ（2027/3/31締切）· ワンストップ特例（1/10必着）",
       "cap": "制度別上限目安：みらいエコ住宅GX125万円（東京ゼロエミ満額併用不可・注文ZEH 9/30終了済）・東京ゼロエミ最大240万円・贈与非課税1,000万円(12/31)",
       "deadline": "2026年12月31日（ワンストップ特例は2027年1月10日必着・東京ゼロエミは2027年3月31日）",
@@ -73,31 +73,6 @@
   ],
   "agent2_snipers": [
     {
-      "cc": "us",
-      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
-      "seed_query": "2026 IRS Child Tax Credit Schedule 8812 maximum refund calculation",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "2026 IRS Child Tax Credit Schedule 8812 maximum refund calculation",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
-        "query": "2026 IRS Child Tax Credit Schedule 8812 maximum refund calculation",
-        "title": "2026 IRS Child Tax Credit Schedule 8812 ($2,200) Self-Check Toolkit",
-        "h1": "🇺🇸 2026 IRS Child Tax Credit Schedule 8812 ($2,200) Self-Check Toolkit",
-        "form_code": "Schedule 8812",
-        "cap": "$2,200",
-        "deadline": "2026-12-31",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ]
-      }
-    },
-    {
       "cc": "de",
       "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
       "seed_query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
@@ -106,72 +81,12 @@
       "best_query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "de",
-        "track": "core",
         "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
         "query": "35a 35c EStG Handwerkerleistungen Steuerbonus Wohngeld Plus Anrechnung 2026",
         "title": "Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
         "h1": "🇩🇪 Germany §35a/§35c EStG Tax Bonus & Wohngeld Plus Income Calculation Guide 2026",
         "form_code": "Anlage Haushaltsnahe Aufwendungen",
         "cap": "€4,000 Tax Credit",
-        "deadline": "2026-12-31",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ],
-        "created_at": "2026-12-25T07:35:59Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "au",
-      "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
-      "seed_query": "3-day Child Care Subsidy CCS guarantee ATO FTB balancing 2027",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "3-day Child Care Subsidy CCS guarantee ATO FTB balancing 2027",
-      "intent_score": 88,
-      "b2c_spec": {
-        "cc": "au",
-        "track": "core",
-        "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
-        "query": "3-day Child Care Subsidy CCS guarantee ATO FTB balancing 2027",
-        "title": "Australia 3-Day Child Care Subsidy (CCS) Guarantee & ATO Family Tax Benefit Balancing 2027",
-        "h1": "🇦🇺 Australia 3-Day Child Care Subsidy (CCS) Guarantee & ATO Family Tax Benefit Balancing 2027",
-        "form_code": "MyGov CCS Activity Test",
-        "cap": "100% Subsidy Caps",
-        "deadline": "2027-06-30",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-        "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ],
-        "created_at": "2026-12-25T07:35:59Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "de",
-      "slug": "b2c-de-kfw-458-heizung-2026",
-      "seed_query": "KfW 458 Heizungsförderung 2026 Antrag maximaler Zuschuss",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "KfW 458 Heizungsförderung 2026 Antrag maximaler Zuschuss",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-kfw-458-heizung-2026",
-        "query": "KfW 458 Heizungsförderung 2026 Antrag maximaler Zuschuss",
-        "title": "KfW 458 Heizungsförderung 2026 (bis zu 80% · max. 22.400 €) Toolkit",
-        "h1": "🇩🇪 KfW 458 Heizungsförderung 2026 (bis zu 80% · max. 22.400 €) Toolkit",
-        "form_code": "KfW 458",
-        "cap": "22.400 €",
         "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
@@ -181,12 +96,97 @@
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ]
       }
+    },
+    {
+      "cc": "jp",
+      "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
+      "seed_query": "東京ゼロエミ住宅 補助金 240万円 申請期限 2027",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "東京ゼロエミ住宅 補助金 240万円 申請期限 2027",
+      "intent_score": 88,
+      "b2c_spec": {
+        "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
+        "query": "東京ゼロエミ住宅 補助金 240万円 申請期限 2027",
+        "title": "Tokyo Zero-Emission Housing Grant 2027: Max ¥2,400,000 Application Requirements & Deadline",
+        "h1": "🇯🇵 Tokyo Zero-Emission Housing Grant 2027: Max ¥2,400,000 Application Requirements & Deadline",
+        "form_code": "Tokyo Zero-Emi Form A-2",
+        "cap": "¥2,400,000",
+        "deadline": "2027-03-31",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+        "supporting_docs": [
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-threshold-2027",
+      "seed_query": "Medicare safety net threshold increase January 2027 concession general",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Medicare safety net threshold increase January 2027 concession general",
+      "intent_score": 88,
+      "b2c_spec": {
+        "slug": "b2c-au-medicare-safety-net-threshold-2027",
+        "query": "Medicare safety net threshold increase January 2027 concession general",
+        "title": "Australia Medicare Safety Net Thresholds 2027: Concessional ($894.70) & General ($2,804.30) Caps Explained",
+        "h1": "🇦🇺 Australia Medicare Safety Net Thresholds 2027: Concessional ($894.70) & General ($2,804.30) Caps Explained",
+        "form_code": "Medicare Safety Net Registration Form",
+        "cap": "Dynamic Threshold",
+        "deadline": "2027-12-31",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "supporting_docs": [
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
+      "seed_query": "Medicare Safety Net concessional threshold general threshold January 1 2027",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Medicare Safety Net concessional threshold general threshold January 1 2027",
+      "intent_score": 88,
+      "b2c_spec": {
+        "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
+        "query": "Medicare Safety Net concessional threshold general threshold January 1 2027",
+        "title": "Australia Medicare Safety Net Thresholds & Concessional Adjustments 2027",
+        "h1": "🇦🇺 Australia Medicare Safety Net Thresholds & Concessional Adjustments 2027",
+        "form_code": "Medicare Claim",
+        "cap": "Dynamic Threshold",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "supporting_docs": [
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ]
+      }
     }
   ],
   "agent3_critic_reviews": [
     {
-      "cc": "US",
-      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
+      "cc": "DE",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
+      "score": 100,
+      "passed": true,
+      "rewritten": true,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "JP",
+      "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -195,28 +195,18 @@
       ]
     },
     {
-      "cc": "DE",
-      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
-      "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
-      ]
-    },
-    {
       "cc": "AU",
-      "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
+      "slug": "b2c-au-medicare-safety-net-threshold-2027",
       "score": 100,
       "passed": true,
-      "rewritten": true,
+      "rewritten": false,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     },
     {
-      "cc": "DE",
-      "slug": "b2c-de-kfw-458-heizung-2026",
+      "cc": "AU",
+      "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -227,36 +217,42 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
+      "slug": "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-kfw-458-heizung-2026",
+      "slug": "b2c-au-medicare-safety-net-threshold-2027",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-au-medicare-safety-net-thresholds-january-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-child-tax-credit-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-heizung-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-tokyo-zero-emi-2400000-subsidy-2027.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-threshold-2027.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-thresholds-january-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 4
   },
   "_funnel_snap": {
-    "views": 647,
-    "vh": 103,
-    "vh_b2c": 60,
+    "views": 664,
+    "vh": 106,
+    "vh_b2c": 63,
     "vh_inst": 43,
     "ai_human_clicks": 0,
     "syndication_vh": {
@@ -265,6 +261,9 @@
       "devto": 0,
       "pdf": 0,
       "pypi": 4,
+      "npm": 0,
+      "gpt_store": 0,
+      "gh_release": 0,
       "hf": 0,
       "hf_space": 0,
       "oss": 4
@@ -275,16 +274,16 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 272,
-        "vh": 54,
-        "vh_b2c": 23,
+        "views": 275,
+        "vh": 55,
+        "vh_b2c": 24,
         "vh_inst": 31,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 124,
+        "views": 126,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -293,16 +292,16 @@
         "paid": 0
       },
       "DE": {
-        "views": 83,
-        "vh": 18,
-        "vh_b2c": 18,
+        "views": 88,
+        "vh": 20,
+        "vh_b2c": 20,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 112,
+        "views": 116,
         "vh": 4,
         "vh_b2c": 4,
         "vh_inst": 0,
@@ -311,7 +310,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 56,
+        "views": 59,
         "vh": 21,
         "vh_b2c": 9,
         "vh_inst": 12,
@@ -323,28 +322,28 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 2856,
-    "mcp_calls": 55,
-    "mcp_real_calls": 36,
-    "mcp_probe_calls": 19,
-    "a2a_msgs": 1697,
-    "widget_loads": 52,
+    "agent_card_fetches": 2961,
+    "mcp_calls": 60,
+    "mcp_real_calls": 40,
+    "mcp_probe_calls": 20,
+    "a2a_msgs": 1698,
+    "widget_loads": 53,
     "by_country": {
       "GITH": 2,
-      "US": 1687,
-      "DE": 14,
+      "US": 1688,
+      "DE": 15,
       "PROBE_OR_OTHER": 5,
-      "JP": 1,
+      "JP": 2,
       "AU": 1,
-      "UK": 3,
-      "CA": 2
+      "UK": 4,
+      "CA": 3
     },
     "ready": true
   },
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-25T07:35:50Z",
+    "ts_utc": "2026-12-25T13:25:13Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -354,23 +353,23 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.376,
+    "top_share": 0.374,
     "price_test_recommended": false,
     "boss_explain": "免费测算已达 20 次但结账为 0，已自动强化外围卡片与外部AI的12/31与1/10截止倒计时及6–12周退税冻结损失预警",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 20,
-      "vh": 60,
+      "vh": 63,
       "heat": {
-        "de": 183.0,
-        "us": 233.0,
+        "de": 203.0,
+        "us": 243.0,
         "au": 96.0,
         "jp": 65.0,
         "uk": 43.0
       }
     },
-    "updated_at": "2026-12-25T07:35:51Z",
+    "updated_at": "2026-12-25T13:25:13Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -657,7 +656,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-25T07:35:53Z",
+    "checked_at": "2026-12-25T13:25:15Z",
     "targets_monitored": 12,
     "baseline_initialized": 0,
     "unchanged": 8,
@@ -673,8 +672,8 @@
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "HOOK_INTENSIFY",
     "scores": {
-      "de": 183.1,
-      "us": 233.1,
+      "de": 203.1,
+      "us": 243.1,
       "au": 96.1,
       "jp": 65.1,
       "uk": 43.1
@@ -685,21 +684,12 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "au"
+    "explore": "jp"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 8,
-    "slugs": [
-      "b2c-jp-tokyo-zero-emi-2400000-subsidy-2027",
-      "b2c-au-medicare-safety-net-threshold-2027",
-      "b2c-uk-boiler-upgrade-scheme-7500-grant-2027",
-      "b2c-jp-furusato-no-tax-one-stop-jan10-deadline-2027",
-      "b2c-uk-dwp-attendance-allowance-aa1a-pension-credit-pc1-2027",
-      "b2c-au-ccs-3day-guarantee-ato-ftb-balancing-2027",
-      "b2c-jp-mirai-eco-housing-gx-1250000-2026",
-      "b2c-de-estg-35a-35c-steuerbonus-wohngeld-plus-2026"
-    ]
+    "added_count": 0,
+    "slugs": []
   },
   "agent6_l5_proposal": {
     "title": "在计算结果页顶部直接呈现价值12美元的限时解锁倒计时悬浮条，刺激即时支付。",
@@ -722,7 +712,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-25T07:36:10Z",
+    "audited_at": "2026-12-25T13:26:10Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -908,31 +898,109 @@
     "ok": true,
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
-    "daily_cap_policy": 10,
-    "queue_before": 9,
-    "added_today": 1,
+    "daily_cap_policy": 25,
+    "queue_before": 17,
+    "added_today": 7,
     "by_country": {
-      "US": 0,
-      "UK": 1,
+      "US": 3,
+      "UK": 2,
       "AU": 0,
-      "CA": 0
+      "CA": 2
     },
-    "queue_after": 10,
+    "queue_after": 24,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +1: UK+1 · 日限≤10封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 24 个社区/图书馆节点 (今日新筛 +7: US+3 / UK+2 / CA+2 · 日限≤25封)",
     "sample_added": [
       {
+        "country": "US",
+        "org_name": "Newport Public Library",
+        "domain": "newportlibraryri.org",
+        "email": "info@newportlibraryri.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T13:26:47Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Indiana Free Library",
+        "domain": "indianafreelibrary.org",
+        "email": "reference@indianafreelibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T13:26:48Z"
+      },
+      {
         "country": "UK",
-        "org_name": "Grays Library",
-        "domain": "thurrock.gov.uk",
-        "email": "benefits@thurrock.gov.uk",
+        "org_name": "Northwich Library",
+        "domain": "cheshirewestandchester.gov.uk",
+        "email": "benefits@cheshirewestandchester.gov.uk",
         "category": "uk_carers_senior_advice",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
-        "daily_cap_policy": 10,
+        "daily_cap_policy": 25,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?ref=community_resource_uk",
         "mx_verified": true,
-        "captured_at": "2026-12-25T07:37:26Z"
+        "captured_at": "2026-12-25T13:27:41Z"
+      },
+      {
+        "country": "UK",
+        "org_name": "Stoke Newington Library",
+        "domain": "hackney.gov.uk",
+        "email": "info@hackney.gov.uk",
+        "category": "uk_carers_senior_advice",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?ref=community_resource_uk",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T13:27:52Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Coastal Pines Technical College",
+        "domain": "coastalpines.edu",
+        "email": "info@coastalpines.edu",
+        "category": "us_community_college_finaid",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?track=life&ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T13:28:28Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Burk's Falls, Armour & Ryerson Union Public Library",
+        "domain": "burksfallslibrary.com",
+        "email": "info@burksfallslibrary.com",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T13:28:31Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Brock Township Public Library",
+        "domain": "brocklibraries.ca",
+        "email": "info@brocklibraries.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-25T13:28:52Z"
       }
     ]
   },
@@ -940,7 +1008,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-25T07:35:50Z",
+    "checked_at": "2026-12-25T13:25:13Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
