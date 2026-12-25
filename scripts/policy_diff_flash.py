@@ -62,8 +62,13 @@ PUBLIC_COUNTRY_META = {
         "price": "£9.90",
         "est": "3800",
     },
+    "ca": {
+        "public_program": "Canada CRA CCB, RRSP Double-Leverage (Mar 1), FHSA (CA$8,000) & T1 Medical 3% Lower-Spouse Split",
+        "price": "CA$16 ($12 USD)",
+        "est": "6800",
+    },
     "au": {
-        "public_program": "Australia Medicare Safety Net (Dec 31 Reset) & 3-Day Child Care Subsidy (CCS) Guarantee",
+        "public_program": "Australia Medicare Safety Net (Dec 31 Reset), 3-Day CCS, 26-Wk PPL & ATO myTax WFH (70c/hr vs Actual)",
         "price": "A$15",
         "est": "3800",
     },
@@ -75,6 +80,7 @@ AMOUNT_PATTERNS = {
     "us": re.compile(r"\$\d{1,3}(?:,\d{3})*(?:\.\d{2})?\b"),
     "uk": re.compile(r"£\d{1,3}(?:,\d{3})*(?:\.\d{2})?\b"),
     "au": re.compile(r"(?:A\$|\$)\d{1,3}(?:,\d{3})*(?:\.\d{2})?\b"),
+    "ca": re.compile(r"(?:CA\$|\$)\d{1,3}(?:,\d{3})*(?:\.\d{2})?\b"),
 }
 
 PCT_NEAR_POLICY_RE = re.compile(

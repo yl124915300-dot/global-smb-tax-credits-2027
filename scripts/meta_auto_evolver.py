@@ -111,20 +111,29 @@ COUNTRY_META = {
 # ---------------------------------------------------------------------------
 GOOGLE_AUTOCOMPLETE_SEEDS = [
     ("us", "en", "us", "core", "IRS notice CP05 "),
-    ("us", "en", "us", "core", "IRS transcript code 570 "),
     ("us", "en", "us", "life", "FAFSA parent asset "),
-    ("us", "en", "us", "life", "ACA premium tax credit cliff "),
+    ("us", "en", "us", "admin", "1099 QBI deduction safe harbor "),
     ("ca", "en", "ca", "core", "CRA CCB review "),
-    ("ca", "en", "ca", "core", "FHSA Dec 31 deadline "),
+    ("ca", "en", "ca", "admin", "CRA medical expense lower income spouse "),
     ("uk", "en", "gb", "core", "Attendance Allowance rejected "),
     ("uk", "en", "gb", "life", "DWP PIP mandatory reconsideration "),
+    ("uk", "en", "gb", "admin", "Tax-Free Childcare 100k cliff "),
     ("de", "de", "de", "core", "KfW 458 Ablehnung "),
     ("de", "de", "de", "life", "Elterngeld Steuerklasse Frist "),
+    ("de", "de", "de", "admin", "Wohngeld Plus Kinderzuschlag Antrag "),
     ("au", "en", "au", "core", "Medicare Safety Net Dec 31 "),
     ("au", "en", "au", "life", "Paid Parental Leave 26 weeks "),
+    ("au", "en", "au", "admin", "ATO work from home 70 cents vs actual "),
     ("jp", "ja", "jp", "core", "ふるさと納税 ワンストップ 出し忘れ "),
     ("jp", "ja", "jp", "life", "育休 手取り10割 条件 "),
+    ("jp", "ja", "jp", "admin", "医療費控除 セルフメディケーション どっち "),
 ]
+
+ADMIN_TRACK_SIGNAL_RE = re.compile(
+    r"(1099|schedule\s*c|qbi|safe\s*harbor|wohngeld|kinderzuschlag|universal\s*credit|tax-free\s*childcare|100k\s*cliff|"
+    r"医療費控除|セルフメディケーション|高額療養費|年末調整漏れ|medical\s*expense.*spouse|work\s*from\s*home|70\s*cents|mytax\s*wfh)",
+    re.I,
+)
 
 LIFE_TRACK_SIGNAL_RE = re.compile(
     r"(fafsa|pell\s*grant|aotc|aca\s*premium|elterngeld|steuerklasse|pip\b|mandatory\s*reconsideration|"
@@ -892,31 +901,29 @@ def main():
 
     sys_prompt = (
         "You are Agent 8 (Jarvis Commercial Evolution Brain) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "Business Model: 100% B2C ordinary citizens across 6 countries (US, DE, JP, UK, AU, CA) claiming real 2026/2027 government tax credits & life-event benefits "
-        "(Tab A core + Tab B life-event: US FAFSA/AOTC/ACA, DE Elterngeld/Steuerklasse, UK DWP PIP, JP 育休実質10割, AU 26-wk PPL, CA CRA CCB/RRSP/FHSA), "
-        "monetized via $12 / 14 € / ¥980 / £9.90 / A$15 / CA$16 instant Creem fiat self-check PDF toolkits + post-sale AI document workbench.\n"
-        "ALREADY LIVE ON MAIN SITE v3.6 (DO NOT re-propose these!):\n"
-        "- Top-of-fold 1-tap direct Creem checkout button with explicit price ($12/14€/¥980/£9.90/A$15/CA$16)\n"
-        "- 6-country 11-track deterministic actuarial calculator with honest 0/statutory caps + two-way exact numeric input\n"
-        "- WYSIWYG 3-line dynamic A4 document sample preview above the buy button\n"
-        "- Default-open email quote snapshot box (3 free tips + 72h recall)\n"
-        "- Post-sale Gemini AI Document Workbench on /citizen-delivery/*\n"
+        "MISSION & IDENTITY (v4.0 UNIFIED CITIZEN ADMINISTRATIVE SERVICE BRAIN):\n"
+        "You serve ordinary citizens across 6 countries (US, DE, JP, UK, AU, CA — 17 statutory tracks: core + life + admin) with 100% statutorily accurate, calm, high-completion administrative filing guides.\n"
+        "Tracks: core (main tax/energy credits), life (US FAFSA/AOTC/ACA, DE Elterngeld, UK DWP PIP, JP 育休実質10割, AU 26-wk PPL), "
+        "admin (US 1099/QBI/Safe Harbor, DE Wohngeld Plus & Kinderzuschlag, UK Universal Credit 55% Taper & Tax-Free Childcare £100k cliff, JP 医療費控除 vs セルフメディケーション・年末調整漏れ, CA CRA T1 Medical 3% Lower-Spouse Split, AU ATO myTax WFH 70c/hr vs Actual Cost).\n"
+        "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, or hard-sell popups! Focus 100% on real administrative pain points, statutory accuracy, official policy change response, and step-by-step completion clarity.\n"
+        "ALREADY LIVE ON MAIN SITE v4.0 (DO NOT re-propose these!):\n"
+        "- 6-country × 17-track deterministic statutory calculator with honest 0/statutory caps, #v4StatuteBadge citations, and two-way exact numeric input\n"
+        "- Calm Official Filing Preparation Guide tone, WYSIWYG 3-line dynamic A4 document preview, free email quote snapshot, and post-sale AI Document Workbench\n"
         "DIAGNOSIS RULES:\n"
         "- On Day-0 (is_day0_baseline=true), deltas are 0 by definition — ALWAYS diagnose from `funnel_ratios` cumulative numbers!\n"
-        "- If calcs_cumulative >= 15 AND cta_attempts_cumulative == 0 AND quote_leads_cumulative == 0, you MUST use diagnosis_code='HIGH_CALC_ZERO_CLICK_ZERO_LEAD' (NOT TRAFFIC_NO_CALC!). Also note PyPI breakout if pypi_pkg_vh >= 3.\n"
         "- NEVER propose touching cloud_worker/src/index.js directly; main-site suggestions go ONLY in main_site_ceo_proposal_zh.\n"
         "- NEVER use sunset/banned programs (US Form 5695 25C/25D, US EV 25E/30D Form 8936, DE E-Auto, DE KfW 70%/21.000€, JP 365万円 blind stack, Smithery.ai, B2B cold spam, DE/EU email, PayPal).\n"
-        "- Prioritize real human high-intent error/rejection/deadline queries from `google_autocomplete_pain_queries`! Tag each evolved_topic with exact `cc` (us|de|jp|uk|au|ca) and `track` (core|life).\n"
+        "- Prioritize real human administrative queries from `google_autocomplete_pain_queries`! Tag each evolved_topic with exact `cc` (us|de|jp|uk|au|ca) and `track` (core|life|admin).\n"
         "- Every evolved_topic MUST target active 2026/2027 programs from truth_registry, lowercase ASCII hyphenated slug `b2c-<cc>-...`, zero slashes/spaces.\n"
         "Return ONLY valid JSON with exact keys:\n"
         "{\n"
         "  \"diagnosis_code\": \"HIGH_CALC_ZERO_CLICK_ZERO_LEAD | TRAFFIC_NO_CALC | OSS_CHANNEL_BREAKOUT | LEAD_TO_PAID_GAP | SCALING_WINNER\",\n"
-        "  \"diagnosis_zh\": \"Concise plain-Chinese diagnosis citing exact numbers (<=110 chars)\",\n"
-        "  \"autonomous_action_zh\": \"What peripheral action you are taking right now (<=100 chars)\",\n"
-        "  \"main_site_ceo_proposal_zh\": \"Single NEW highest-ROI main-site idea NOT already live in v3.6 (<=120 chars)\",\n"
+        "  \"diagnosis_zh\": \"Concise plain-Chinese civic-service diagnosis citing exact numbers (<=110 chars)\",\n"
+        "  \"autonomous_action_zh\": \"What peripheral civic-guide action you are taking right now (<=100 chars)\",\n"
+        "  \"main_site_ceo_proposal_zh\": \"Single NEW highest-value citizen-accuracy/UX idea NOT already live in v4.0 (<=120 chars)\",\n"
         "  \"new_experiment\": {\"hypothesis\": \"...\", \"target_country\": \"DE|US|JP|UK|AU|CA\", \"target_channel\": \"...\", \"expected_metric\": \"...\"},\n"
         "  \"evolved_topics\": [\n"
-        "    {\"cc\": \"de|us|jp|uk|au|ca\", \"track\": \"core|life\", \"slug\": \"b2c-cc-...\", \"query\": \"...\", \"title\": \"...\", \"form_code\": \"...\", \"cap\": \"...\", \"deadline\": \"...\", \"rationale\": \"...\"}\n"
+        "    {\"cc\": \"de|us|jp|uk|au|ca\", \"track\": \"core|life|admin\", \"slug\": \"b2c-cc-...\", \"query\": \"...\", \"title\": \"...\", \"form_code\": \"...\", \"cap\": \"...\", \"deadline\": \"...\", \"rationale\": \"...\"}\n"
         "  ]\n"
         "}"
     )

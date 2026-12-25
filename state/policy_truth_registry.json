@@ -1,16 +1,18 @@
 {
-  "schema_version": "2026-12-18.1",
-  "last_verified_date": "2026-12-18",
+  "schema_version": "2026-12-25.4",
+  "last_verified_date": "2026-12-25",
   "business_constitution": {
-    "mission": "Help ordinary citizens across US, JP, AU, UK, and DE claim 100% real, active 2026-2027 government tax credits and household subsidies without rejection traps, monetizing via $12 / £9.90 / 14 € / ¥980 / A$15 instant Creem fiat self-filing PDF checklists.",
+    "mission": "Serve ordinary citizens across 6 countries (US, CA, UK, DE, JP, AU — 17 citizen tracks + 5 B2B tracks) with 100% statutorily accurate, calm, high-completion administrative preparation tools and 6-hour rapid official-policy reaction.",
     "core_truth_laws": [
       "NEVER generate content or promote any program marked status='sunset', auto_frozen=true, or past its sunset_date.",
-      "NEVER blindly sum mutually exclusive or non-stackable subsidies (e.g., JP みらいエコ住宅2026 GX 125万円 cannot stack at full cap with 東京ゼロエミ住宅 240万円).",
-      "ALWAYS preserve exact Creem fiat settlement prices ($12 / £9.90 / 14 € / ¥980 / A$15) and clear independent third-party disclaimer (official government filing is always free).",
-      "AUTOMATICALLY freeze any policy within <=3 days of sunset_date or when official government pages announce closure/budget exhaustion, and emit a 【🔄 政策换季/调整行动卡】 for rollover_2027."
+      "NEVER blindly sum mutually exclusive or non-stackable subsidies (e.g., JP みらいエコ住宅2026 GX 125万円 vs 東京ゼロエミ住宅 240万円; JP 医療費控除 vs セルフメディケーション税制).",
+      "ALWAYS enforce honest statutory zero ($0/£0/0€/0万円) when income exceeds caps or criteria are unmet — ZERO artificial Math.max floors.",
+      "ALWAYS preserve exact Creem fiat settlement prices ($12 / CA$16 / £9.90 / 14 € / ¥980 / A$15) and calm official-free-filing compliance notice (zero scare tactics or fake urgency).",
+      "AUTOMATICALLY detect official policy changes every 6 hours and surface ⚡【官方政策变动快速反应预警】 at the top of the boss brief."
     ],
     "creem_prices": {
       "US": "$12",
+      "CA": "CA$16 ($12 USD)",
       "UK": "£9.90",
       "DE": "14 €",
       "JP": "¥980",
@@ -43,6 +45,39 @@
           "budget_warning": "TERMINATED under OBBBA (effective end of 2025) — STRICTLY FORBIDDEN for 2026 new-purchase claims",
           "anti_rejection_trap": "Filing Form 5695 (25C/25D) or Form 8936 (25E/30D) for 2026 purchases triggers automatic IRS disallowance.",
           "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889)."
+        },
+        {
+          "id": "us_fafsa_aotc_aca_life_2026",
+          "track": "life",
+          "name": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard",
+          "status": "active",
+          "sunset_date": "2027-06-30",
+          "official_url": "https://studentaid.gov/understand-aid/types/grants/pell",
+          "budget_warning": "AOTC phases out $160k–$180k MFJ (strictly $0 above $180k); FAFSA excludes primary home equity & 401(k)/IRA.",
+          "anti_rejection_trap": "Misreporting exempt home/retirement assets inflates SAI; unadjusted MAGI above ACA cutoff triggers subsidy clawback.",
+          "rollover_2027": "2027/2028 FAFSA SAI & AOTC/ACA Planning"
+        },
+        {
+          "id": "us_1099_qbi_safeharbor_admin_2026",
+          "track": "admin",
+          "name": "US 1099 / Schedule C Self-Employed Net Tax, 20% QBI (IRC § 199A) & Quarterly Safe Harbor (IRC § 6654)",
+          "status": "active",
+          "sunset_date": "2027-04-15",
+          "official_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+          "budget_warning": "Q4 estimated tax due Jan 15, 2027; 100%/110% prior-year Safe Harbor prevents underpayment penalties.",
+          "anti_rejection_trap": "Omitting the 1/2 SE tax deduction or 20% QBI (§ 199A) deduction overpays income tax.",
+          "rollover_2027": "2027 Quarterly Estimated Tax & Schedule C QBI Preparation"
+        },
+        {
+          "id": "us_b2b_sec179_2026",
+          "track": "b2b",
+          "name": "US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation",
+          "status": "active",
+          "sunset_date": "2026-12-31",
+          "official_url": "https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act",
+          "budget_warning": "Equipment must be placed in service on or before Dec 31 to qualify for current tax year.",
+          "anti_rejection_trap": "Claiming ordered equipment not yet delivered/placed in service fails IRS audit.",
+          "rollover_2027": "2027 Section 179 & Bonus Depreciation Equipment Planning"
         }
       ]
     },
@@ -81,6 +116,39 @@
           "budget_warning": "12/31寄附・贈与締切 → 1/10ワンストップ必着（逃したら2/16-3/15確定申告切替）",
           "anti_rejection_trap": "6自治体以上寄附・医療費控除・住宅ローン初年度確定申告併用によるワンストップ特例全件自動無効化。",
           "rollover_2027": "2027年2月16日〜3月15日 確定申告（寄附金控除・医療費控除・住宅ローン控除）リカバリー特集"
+        },
+        {
+          "id": "jp_ikukyu_10wari_life_2026",
+          "track": "life",
+          "name": "出生後休業支援給付金（手取り実質10割・賃金月額上限47.1万円）＆育児時短就業給付金（10%）",
+          "status": "active",
+          "sunset_date": "2027-06-30",
+          "official_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html",
+          "budget_warning": "雇用保険法の賃金月額上限（約47.1万円）封頂・両親それぞれ対象期間内14日以上取得要件。",
+          "anti_rejection_trap": "両親14日要件の期間ズレや月末社保免除日の計算ミスで数十万円単位の減額が発生。",
+          "rollover_2027": "2027年度 出生後休業支援給付金・賃金日額上限改定対応"
+        },
+        {
+          "id": "jp_medical_selfmed_admin_2026",
+          "track": "admin",
+          "name": "確定申告「医療費控除（所得税法第73条）vs セルフメディケーション税制」最適自動判定×高額療養費差引×転職年末調整漏れ",
+          "status": "active",
+          "sunset_date": "2027-03-15",
+          "official_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+          "budget_warning": "還付申告は対象年の翌年1月1日から5年間提出可能（医療費控除とセルフメディケーション税制は併用不可）。",
+          "anti_rejection_trap": "両制度の重複申告や高額療養費・民間保険補填額の誤差引が還付遅延の原因。",
+          "rollover_2027": "令和9年分 確定申告・医療費控除e-Tax準備ガイド"
+        },
+        {
+          "id": "jp_b2b_shokei_2027",
+          "track": "b2b",
+          "name": "東京都 中小企業 事業承継・省力化成長支援事業（最大800万円・2027年Q1公募）",
+          "status": "active",
+          "sunset_date": "2027-03-31",
+          "official_url": "https://www.tokyo-kosha.or.jp/",
+          "budget_warning": "2027年Q1公募対応・事業計画書＆省力化投資準備。",
+          "anti_rejection_trap": "交付決定前の発注・契約は対象外となるため事前審査スケジュール厳守が必須。",
+          "rollover_2027": "2027年度 中小企業省力化投資・事業承継補助金"
         }
       ]
     },
@@ -109,6 +177,39 @@
           "budget_warning": "Active 2026-2027 FY ongoing entitlement",
           "anti_rejection_trap": "Omitting commute transit, study, or unpaid family business hours in CCS Activity Test loses A$1,200-A$3,800/yr.",
           "rollover_2027": "2027-2028 FY CCS Balancing & Family Tax Benefit Reconciliation"
+        },
+        {
+          "id": "au_ppl_26wk_life_2026",
+          "track": "life",
+          "name": "Australia 26-Week Paid Parental Leave (+12% Superannuation from July 2026) & FTB Balancing",
+          "status": "active",
+          "sunset_date": "2027-06-30",
+          "official_url": "https://www.servicesaustralia.gov.au/parental-leave-pay",
+          "budget_warning": "Strictly A$0 above A$373,094 family income cap; 10-of-13-month (330-hr) work test required.",
+          "anti_rejection_trap": "Exceeding the family cap or work-test gap >12 weeks disqualifies PPL entitlement.",
+          "rollover_2027": "2027-2028 Paid Parental Leave + 12% Superannuation Guide"
+        },
+        {
+          "id": "au_mytax_wfh_admin_2026",
+          "track": "admin",
+          "name": "ATO myTax Work-From-Home Optimal Method (Revised Fixed Rate 70c/hr vs Actual Cost · PCG 2023/1)",
+          "status": "active",
+          "sunset_date": "2027-10-31",
+          "official_url": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/working-from-home-expenses",
+          "budget_warning": "Full-year actual WFH hours diary required (4-week estimates not accepted); zero double-dipping internet/mobile/energy under Fixed Rate.",
+          "anti_rejection_trap": "Separately claiming mobile/internet bills under 70c/hr Fixed Rate triggers ATO audit adjustments.",
+          "rollover_2027": "2027 ATO myTax WFH & Self-Education Substantiation"
+        },
+        {
+          "id": "au_b2b_qld_construction_2027",
+          "track": "b2b",
+          "name": "QLD Construction Business Advancement Grant (Up to A$5,000)",
+          "status": "active",
+          "sunset_date": "2027-05-06",
+          "official_url": "https://www.business.qld.gov.au/",
+          "budget_warning": "Closes May 6, 2027; pre-approval supplier quotes mandatory.",
+          "anti_rejection_trap": "Purchasing tools/software before grant approval voids eligibility.",
+          "rollover_2027": "2027-2028 QLD Small Business Grants"
         }
       ]
     },
@@ -137,6 +238,39 @@
           "budget_warning": "Active 2026-2027 UK tax year (ends 2027-04-05)",
           "anti_rejection_trap": "Over 40% of AA1A claims are delayed/refused by listing diagnoses instead of day/night care frequency; PC1 backdating box often left blank.",
           "rollover_2027": "2027-2028 UK Tax Year DWP Uprated Rates & HMRC Child Benefit HICBC"
+        },
+        {
+          "id": "uk_dwp_pip_life_2026",
+          "track": "life",
+          "name": "UK DWP Personal Independence Payment (PIP) 12-Descriptor Scoring & Mandatory Reconsideration",
+          "status": "active",
+          "sunset_date": "2027-06-30",
+          "official_url": "https://www.gov.uk/pip",
+          "budget_warning": "Strictly £0 if both Daily Living and Mobility score <8 points; 1-calendar-month MR window.",
+          "anti_rejection_trap": "Listing diagnoses instead of Reg 4(2A) reliability criteria (>50% of days) drops points below 8.",
+          "rollover_2027": "2027-2028 DWP PIP Uprated Rates & MR Guide"
+        },
+        {
+          "id": "uk_uc_tfc_admin_2026",
+          "track": "admin",
+          "name": "UK Universal Credit 55% In-Work Taper & Work Allowance × Tax-Free Childcare (£100,000 ANI Cliff)",
+          "status": "active",
+          "sunset_date": "2027-04-05",
+          "official_url": "https://www.gov.uk/tax-free-childcare",
+          "budget_warning": "Tax-Free Childcare is strictly £0 above £100,000 Adjusted Net Income; reconfirm every 3 months.",
+          "anti_rejection_trap": "Missing 3-month reconfirmation or crossing £100k ANI by £1 removes £2,000/child TFC.",
+          "rollover_2027": "2027-2028 UC Taper & Childcare Reconfirmation Guide"
+        },
+        {
+          "id": "uk_b2b_shop_small_2027",
+          "track": "b2b",
+          "name": "UK £10,000 Shop Small Business Grant",
+          "status": "active",
+          "sunset_date": "2027-02-21",
+          "official_url": "https://www.gov.uk/business-finance-support",
+          "budget_warning": "Closes Feb 21, 2027; community vitality evidence required.",
+          "anti_rejection_trap": "Generic statements without measurable local impact score low.",
+          "rollover_2027": "2027 UK SME Local Vitality Grants"
         }
       ]
     },
@@ -165,6 +299,39 @@
           "budget_warning": "Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)",
           "anti_rejection_trap": "Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.",
           "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
+        },
+        {
+          "id": "de_elterngeld_life_2026",
+          "track": "life",
+          "name": "Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel)",
+          "status": "active",
+          "sunset_date": "2027-06-30",
+          "official_url": "https://familienportal.de/familienportal/familienleistungen/elterngeld",
+          "budget_warning": "Strikt 0 € über 175.000 € zvE; max. 1 gemeinsamer Basiselterngeld-Monat.",
+          "anti_rejection_trap": "Zu später Steuerklassenwechsel (<7 Monate vor Mutterschutz) oder Überschreiten der 175.000 € Grenze.",
+          "rollover_2027": "2027 BEEG Elterngeld & Elternzeit-Leitfaden"
+        },
+        {
+          "id": "de_wohngeld_kiz_admin_2026",
+          "track": "admin",
+          "name": "Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG · bis 297 €/Kind) + BuT",
+          "status": "active",
+          "sunset_date": "2027-06-30",
+          "official_url": "https://www.bmwsb.bund.de/Webs/BMWSB/DE/themen/stadt-wohnen/wohnraumfoerderung/wohngeld/wohngeld-node.html",
+          "budget_warning": "Wirkung ab dem 1. des Antragsmonats (keine rückwirkende Zahlung).",
+          "anti_rejection_trap": "Heizkosten fälschlich in Bruttokaltmiete eingerechnet oder verspäteter Monatsantrag.",
+          "rollover_2027": "2027 Wohngeld Plus & Kinderzuschlag Anpassung"
+        },
+        {
+          "id": "de_b2b_bafa_kmu_2027",
+          "track": "b2b",
+          "name": "BAFA KMU Digitalisierung & KI Beratungsförderung (50%–80% ab 01.01.2027)",
+          "status": "active",
+          "sunset_date": "2027-12-31",
+          "official_url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html",
+          "budget_warning": "Förderfähige Beratung bis 3.500 € · BundID & De-minimis-Erklärung erforderlich.",
+          "anti_rejection_trap": "Vertragsabschluss vor BAFA-Inaussichtstellung führt zur Ablehnung.",
+          "rollover_2027": "2027 BAFA Unternehmensberatung für KMU"
         }
       ]
     },
@@ -183,6 +350,17 @@
           "budget_warning": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 deadline cuts 2026 AFNI to boost both tax refund and July 2027 tax-free CCB.",
           "anti_rejection_trap": "Waiting until Jan to open FHSA forfeits CA$8,000 2026 room permanently; missing either spouse's T1 return suspends July CCB payments.",
           "rollover_2027": "2027 CRA RRSP (Mar 1) Double-Leverage, CCB AFNI Recalculation & FHSA CA$8,000 Room"
+        },
+        {
+          "id": "ca_medical_split_admin_2026",
+          "track": "admin",
+          "name": "Canada CRA T1 Medical Expense Tax Credit (ITA s. 118.2 · 3% Net-Income Lower-Spouse Split) & Home-Office",
+          "status": "active",
+          "sunset_date": "2027-04-30",
+          "official_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+          "budget_warning": "Pooling family medical receipts on lower-income spouse minimizes the 3% floor (max CA$2,759); any rolling 12-month window ending in tax year.",
+          "anti_rejection_trap": "Claiming medical receipts on the higher-income spouse forfeits hundreds in credits.",
+          "rollover_2027": "2027 CRA T1 Medical Split & Home-Office Substantiation"
         }
       ]
     }

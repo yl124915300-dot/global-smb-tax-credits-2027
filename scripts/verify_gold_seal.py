@@ -315,13 +315,20 @@ def main():
         for cc in ["us", "de", "jp", "uk", "au", "ca"]:
             cdp.goto(f"{MAIN_ORIGIN}/citizen/{cc}")
             sw_a = cdp.eval_js("document.documentElement.scrollWidth")
-            if sw_a != 375 or cdp.console_errors:
-                layout_fails.append(f"{cc}_A(sw={sw_a},err={cdp.console_errors})")
+            sb_a = cdp.eval_js("(document.getElementById('v4StatuteBadge') || {}).textContent || ''")
+            if sw_a != 375 or cdp.console_errors or not str(sb_a).strip():
+                layout_fails.append(f"{cc}_A(sw={sw_a},statute={bool(sb_a)},err={cdp.console_errors})")
             if cc != "ca":
                 cdp.goto(f"{MAIN_ORIGIN}/citizen/{cc}?track=life")
                 sw_b = cdp.eval_js("document.documentElement.scrollWidth")
-                if sw_b != 375 or cdp.console_errors:
-                    layout_fails.append(f"{cc}_B(sw={sw_b},err={cdp.console_errors})")
+                sb_b = cdp.eval_js("(document.getElementById('v4StatuteBadge') || {}).textContent || ''")
+                if sw_b != 375 or cdp.console_errors or not str(sb_b).strip():
+                    layout_fails.append(f"{cc}_B(sw={sw_b},statute={bool(sb_b)},err={cdp.console_errors})")
+            cdp.goto(f"{MAIN_ORIGIN}/citizen/{cc}?track=admin")
+            sw_c = cdp.eval_js("document.documentElement.scrollWidth")
+            sb_c = cdp.eval_js("(document.getElementById('v4StatuteBadge') || {}).textContent || ''")
+            if sw_c != 375 or cdp.console_errors or not str(sb_c).strip():
+                layout_fails.append(f"{cc}_C_admin(sw={sw_c},statute={bool(sb_c)},err={cdp.console_errors})")
 
         # Also check local docs/index.html in a clean file:// Chrome instance
         p2, t2, cdp2 = launch_chrome(9248, f"file://{DOCS_INDEX_FILE}")
@@ -514,6 +521,58 @@ def main():
         if r["v"] != 0 or r["dis"] != "0":
             math_fails.append(f"AU_A_zero:{r}")
 
+        # v4.0 6-Country Admin Track Truth & Optimal Comparison Checks
+        cdp.goto(f"{MAIN_ORIGIN}/citizen/jp?track=admin")
+        r = cdp.eval_js(
+            "(() => { window.__v3ExactNum.v4JpMed = 5; window.__v3ExactNum.v4JpReimb = 0; window.__v3ExactNum.v4JpOtc = 1; "
+            "document.getElementById('v4JpJob').checked = false; runFreeCalc('interact'); const z = window.__lastCalc.finalAmt; "
+            "window.__v3ExactNum.v4JpMed = 11; window.__v3ExactNum.v4JpOtc = 8; runFreeCalc('interact'); "
+            "return {z, diag: document.getElementById('v2DiagBox').textContent, dis: document.getElementById('topQuickCta').getAttribute('data-disabled')}; })()"
+        )
+        if r["z"] != 0 or "セルフメディケーション" not in r["diag"] or r["dis"] != "0":
+            math_fails.append(f"JP_admin:{r}")
+
+        cdp.goto(f"{MAIN_ORIGIN}/citizen/de?track=admin")
+        r = cdp.eval_js(
+            "(() => { window.__v3ExactNum.v4DeGross = 7500; window.__v3ExactNum.v4DeRent = 950; runFreeCalc('interact'); "
+            "return {v: window.__lastCalc.finalAmt, dis: document.getElementById('topQuickCta').getAttribute('data-disabled')}; })()"
+        )
+        if r["v"] != 0 or r["dis"] != "0":
+            math_fails.append(f"DE_admin_overcap:{r}")
+
+        cdp.goto(f"{MAIN_ORIGIN}/citizen/uk?track=admin")
+        r = cdp.eval_js(
+            "(() => { window.__v3ExactNum.v4UkUcNet = 4000; document.getElementById('v4UkOver100k').checked = true; runFreeCalc('interact'); "
+            "return {v: window.__lastCalc.finalAmt, dis: document.getElementById('topQuickCta').getAttribute('data-disabled')}; })()"
+        )
+        if r["v"] != 0 or r["dis"] != "0":
+            math_fails.append(f"UK_admin_100k:{r}")
+
+        cdp.goto(f"{MAIN_ORIGIN}/citizen/us?track=admin")
+        r = cdp.eval_js(
+            "(() => { window.__v3ExactNum.v4Us1099 = 0; runFreeCalc('interact'); "
+            "return {v: window.__lastCalc.finalAmt, dis: document.getElementById('topQuickCta').getAttribute('data-disabled')}; })()"
+        )
+        if r["v"] != 0 or r["dis"] != "0":
+            math_fails.append(f"US_admin_zero:{r}")
+
+        cdp.goto(f"{MAIN_ORIGIN}/citizen/ca?track=admin")
+        r = cdp.eval_js(
+            "(() => { window.__v3ExactNum.v4CaHigh = 95000; window.__v3ExactNum.v4CaLow = 40000; window.__v3ExactNum.v4CaMed = 800; "
+            "document.getElementById('v4CaWfh').checked = false; runFreeCalc('interact'); "
+            "return {v: window.__lastCalc.finalAmt, dis: document.getElementById('topQuickCta').getAttribute('data-disabled')}; })()"
+        )
+        if r["v"] != 0 or r["dis"] != "0":
+            math_fails.append(f"CA_admin_zero:{r}")
+
+        cdp.goto(f"{MAIN_ORIGIN}/citizen/au?track=admin")
+        r = cdp.eval_js(
+            "(() => { window.__v3ExactNum.v4AuWfh = 0; window.__v3ExactNum.v4AuAct = 0; document.getElementById('v4AuSelfEd').checked = false; "
+            "runFreeCalc('interact'); return {v: window.__lastCalc.finalAmt, dis: document.getElementById('topQuickCta').getAttribute('data-disabled')}; })()"
+        )
+        if r["v"] != 0 or r["dis"] != "0":
+            math_fails.append(f"AU_admin_zero:{r}")
+
         record(
             "3. 税法铁律 (11专案诚实归0 & JP47.1万封顶 & 0元救济按钮可点)",
             len(math_fails) == 0,
@@ -554,6 +613,13 @@ def main():
                 back_h = cdp.eval_js("document.getElementById('topQuickCta').getAttribute('href')")
                 if "track=life" in str(back_h):
                     co_fails.append(f"{cc}_back_stale_track:{back_h}")
+            cdp.eval_js("setV3Track('admin')")
+            time.sleep(0.25)
+            c_h = cdp.eval_js("document.getElementById('topQuickCta').getAttribute('href')")
+            if "track=admin" not in str(c_h):
+                co_fails.append(f"{cc}_C_missing_track_admin:{c_h}")
+            else:
+                b2c_checkout_urls.append((f"B2C_{cc}_C_admin", c_h))
     finally:
         cdp.close()
         proc.terminate()

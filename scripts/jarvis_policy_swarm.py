@@ -591,15 +591,15 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
 
     if paid == 0 and checkouts == 0 and calcs >= 20:
         return {
-            "regime": "HOOK_INTENSIFY",
-            "regime_cn": "🧲 强痛点促付钩子档",
-            "card_mode": "hook_intensify",
+            "regime": "CIVIC_SERVICE_V4",
+            "regime_cn": "🏛️ v4.0 实打实政务服务档",
+            "card_mode": "civic_service_v4",
             "target_country": top_cc,
             "slot_allocation": "70/30",
             "saturated": False,
             "top_share": round(top_share, 3),
             "price_test_recommended": False,
-            "boss_explain": f"免费测算已达 {calcs} 次但结账为 0，已自动强化外围卡片与外部AI的12/31与1/10截止倒计时及6–12周退税冻结损失预警",
+            "boss_explain": f"v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 {calcs} 次），优先补齐高频办理步骤与官方变动快讯",
             "metrics": {"paid": paid, "checkouts": checkouts, "calcs": calcs, "vh": vh, "heat": heat},
             "updated_at": now_iso,
         }
@@ -1161,12 +1161,19 @@ HERO_CTA_COPY = {
 
 def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> str:
     canonical = f"{pages_origin}/guides/{d['slug']}.html"
-    is_life_track = (
-        str(d.get("track") or "").lower() == "life"
-        or bool(re.search(r"(fafsa|elterngeld|dwp-pip|tedori-10wari|paid-parental-leave)", str(d.get("slug") or ""), re.I))
+    raw_tr = str(d.get("track") or "").lower()
+    is_admin_track = (
+        raw_tr == "admin"
+        or bool(re.search(r"(1099|qbi|safe-harbor|wohngeld|kinderzuschlag|universal-credit|tax-free-childcare|medical-expense|self-med|iryouhi|mytax-wfh)", str(d.get("slug") or ""), re.I))
     )
-    track_qs = "&track=life" if is_life_track else ""
-    track_qs_html = "&amp;track=life" if is_life_track else ""
+    is_life_track = (
+        (not is_admin_track) and (
+            raw_tr == "life"
+            or bool(re.search(r"(fafsa|elterngeld|dwp-pip|tedori-10wari|paid-parental-leave)", str(d.get("slug") or ""), re.I))
+        )
+    )
+    track_qs = "&track=admin" if is_admin_track else ("&track=life" if is_life_track else "")
+    track_qs_html = "&amp;track=admin" if is_admin_track else ("&amp;track=life" if is_life_track else "")
     cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}{track_qs}"
     hero_est = HERO_BENCHMARK_EST.get(d['cc'], 2200)
     hero_cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=guide_hero_cta&est={hero_est}{track_qs}"
@@ -1822,7 +1829,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     elif audit_alerts:
         boss_verdict = "🚨 漏斗/商业巡检预警：" + "；".join(audit_alerts)
     elif v21_vh < 15:
-        boss_verdict = f"⏳ v2.1 冷启动样本收集中 ({v21_vh}/15人)，系统健康，无需人工操作。"
+        boss_verdict = f"⏳ v4.0 六国17专案运行中 (纯增量 {v21_vh}/15人)，系统健康，无需人工操作。"
     else:
         boss_verdict = "自然流量与AI发现稳步爬坡中，系统健康，无需人工操作。"
     boss_3sec_summary = (
@@ -1904,7 +1911,13 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         )
 
     diff_flash = blackboard.get("policy_diff_flash") or {}
-    flash_banners = list(diff_flash.get("ntfy_banners") or [])
+    flash_banners = []
+    for _fb in (diff_flash.get("ntfy_banners") or []):
+        _fb_s = str(_fb or "").strip()
+        if _fb_s and not _fb_s.startswith("⚡【官方政策变动快速反应预警】"):
+            _fb_s = "⚡【官方政策变动快速反应预警】" + _fb_s
+        if _fb_s:
+            flash_banners.append(_fb_s)
 
     self_audit = blackboard.get("self_audit_gate") or {}
     self_audit_line = str(self_audit.get("ntfy_line") or "").strip()
@@ -2018,12 +2031,14 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         gs_badge = f"🚨【黄金封条破损告警】{str(gs.get('failed_summary') or '存在铁律失败')[:160]}"
 
     keep_prefixes = (
+        "⚡【官方政策变动快速反应预警】",
         "【🚀 Glama",
         "【⚡",
         "📌【3秒老板结论】",
         "🛡 贾维斯自检门禁：",
         "💰 营收与结账：",
         "📊 v2.1上线后纯增量",
+        "📊 v4.0上线后纯增量",
         "🧑 真人进店量：",
         "🚢 借船截流：",
         "🌍 最活跃国家",
