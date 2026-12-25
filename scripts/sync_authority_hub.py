@@ -232,6 +232,7 @@ def render_page_shell(title: str, desc: str, canonical: str, json_ld: dict, body
     a{{color:#38bdf8}}
     .cap{{color:#34d399;font-weight:800}}
     .dl{{color:#fde68a;font-weight:700;white-space:nowrap}}
+    .tbl-wrap{{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
     .foot{{margin-top:28px;padding-top:16px;border-top:1px solid #1e293b;font-size:12px;color:#94a3b8}}
   </style>
 </head>
@@ -414,7 +415,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
                 f"<td><a href='{html.escape(it['url_with_ref'])}' rel='dofollow'>Guide &amp; Checklist →</a><br>"
                 f"<a href='{html.escape(it['calculator_url'])}' rel='dofollow' style='color:#34d399;font-weight:700'>⚡ 3s Calculator</a></td></tr>"
             )
-        return "<table><thead><tr><th>Program</th><th>Cap / Benefit</th><th>Deadline</th><th>Action</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
+        return "<div class='tbl-wrap'><table><thead><tr><th>Program</th><th>Cap / Benefit</th><th>Deadline</th><th>Action</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
 
     index_ld = {
         "@context": "https://schema.org",
@@ -429,7 +430,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     smb_spotlight_html = f"""
   <div class="hero" style="border-color:#10b981">
     <span style="color:#fde68a;font-weight:800;font-size:12px">🏆 TOP B2B SMB GRANTS &amp; TAX CREDITS — SELF-DRAFTING WORKBENCHES (5 COUNTRIES)</span>
-    <table style="margin-top:12px">
+    <div class="tbl-wrap"><table style="margin-top:12px">
       <thead><tr><th>Country &amp; SMB Program</th><th>Cap / Subsidy</th><th>Deadline</th><th>Workbench</th></tr></thead>
       <tbody>
         <tr><td>🇺🇸 <strong>US 2026 IRS Section 179 &amp; 100% Bonus Depreciation</strong></td><td class="cap">$2.56M Equipment Cap</td><td class="dl">2026-12-31</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority" rel="dofollow">Open ($12) →</a></td></tr>
@@ -438,7 +439,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         <tr><td>🇩🇪 <strong>DE BAFA KMU Digitalisierung &amp; KI Förderung</strong></td><td class="cap">50%–80% Subsidy</td><td class="dl">2027-01-01</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority" rel="dofollow">Open (14 €) →</a></td></tr>
         <tr><td>🇯🇵 <strong>JP 東京都 事業承継を契機とした成長支援事業</strong></td><td class="cap">最大 ¥8,000,000</td><td class="dl">2026-12-25</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/jp-jigyo-shokei-seicho-2026/eed969d0915e?ref=gh_authority" rel="dofollow">Open (¥980) →</a></td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 """
     stacking_cards_data = [
@@ -465,10 +466,10 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
   <div class="hero" style="border-color:#10b981">
     <span style="color:#34d399;font-weight:800;font-size:12px">👶🎓♿ DUAL-TRACK LIFE-EVENT CALCULATORS (5 COUNTRIES · DIRECT ?track=life)</span>
     <h2 style="margin:6px 0 10px;font-size:19px">Year-Round Family, College Aid, Parental Leave &amp; Disability Benefit Calculators</h2>
-    <table>
+    <div class="tbl-wrap"><table>
       <thead><tr><th>Life-Event Program &amp; Key Traps</th><th>Instant 3-Second Estimator</th></tr></thead>
       <tbody>{life_rows}</tbody>
-    </table>
+    </table></div>
   </div>
 """
     stacking_rows = "".join([
@@ -481,10 +482,10 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
   <div class="hero" style="border-color:#38bdf8">
     <span style="color:#38bdf8;font-weight:800;font-size:12px">⚡ CROSS-POLICY STACKING MULTIPLIER &amp; 1-TAP PHONE CALENDAR ALERTS (ZERO SPAM)</span>
     <h2 style="margin:6px 0 10px;font-size:19px">Don't Leave Hidden Stacked Benefits Behind — Prevent Mutual-Exclusion Traps</h2>
-    <table>
+    <div class="tbl-wrap"><table>
       <thead><tr><th>Country Stacking Formula &amp; Conflict Prevention</th><th>Printable PDF Checklist</th><th>Phone Calendar Alert</th></tr></thead>
       <tbody>{stacking_rows}</tbody>
-    </table>
+    </table></div>
   </div>
 """
     index_body = f"""
