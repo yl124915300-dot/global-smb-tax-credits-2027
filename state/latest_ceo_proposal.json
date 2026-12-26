@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-25T01:47:50Z",
+  "generated_at": "2026-12-26T01:47:51Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
-  "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
-  "diagnosis_zh": "累积精算20次，其中pypi引流贡献10次精算，但cta与留资均为0，转化漏斗在计算后断层。",
-  "autonomous_action_zh": "优化PyPI及直达访客在计算完成后的CTA按钮色彩与引导文案，缩短点击链路。",
-  "main_site_ceo_proposal_zh": "在计算结果页顶部直接呈现价值12美元的限时解锁倒计时悬浮条，刺激即时支付。",
+  "diagnosis_code": "TRAFFIC_NO_CALC",
+  "diagnosis_zh": "全站累计68访人活、20次精算(29.4%计算率)，但留资与付费依然为0，需强化A4文档预览直接呈现行政价值",
+  "autonomous_action_zh": "基于Google真实高频搜词与法规，生成DE与JP高痛点长尾公民行政引导页",
+  "main_site_ceo_proposal_zh": "在计算结果页末尾直接嵌入A4动态表单的实时统计摘要，消除用户从精算到下载样张的认知断层",
   "injected_topics": [
     {
-      "cc": "us",
-      "slug": "b2c-us-schedule-8812-child-tax-credit-2026",
-      "title": "2026 IRS Child Tax Credit Schedule 8812 ($2,200) Self-Check Toolkit"
+      "cc": "de",
+      "slug": "b2c-de-elterngeld-steuerklasse-frist",
+      "title": "德国Elterngeld育儿津贴 Steuerklasse税级变更最后期限与7个月规则合规指南"
     },
     {
-      "cc": "de",
-      "slug": "b2c-de-kfw-458-heizung-2026",
-      "title": "KfW 458 Heizungsförderung 2026 (bis zu 80% · max. 22.400 €) Toolkit"
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-onestop-dashiwasure",
+      "title": "日本故乡税ワンストップ特例申请书错过1月10日截止日期？申告所得税修正全指引"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "❌ 实验 exp-2026-12-24-us 24h无显著提升(Δ活人+3/Δ精算+0)，已打入避坑清单"
+    "❌ 实验 exp-2026-12-25-us 24h无显著提升(Δ活人+8/Δ精算+0)，已打入避坑清单"
   ],
-  "ntfy_one_liner": "累积精算20次，其中pypi引流贡献10次精算，但cta与留资均为0，转化漏斗在计算后断层。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页顶部直接呈现价值12美元的限时解锁倒计时悬浮条，刺激即时支付。"
+  "ntfy_one_liner": "全站累计68访人活、20次精算(29.4%计算率)，但留资与付费依然为0，需强化A4文档预览直接呈现行政价值｜已自主注入2个高痛点长尾词；主站建议：在计算结果页末尾直接嵌入A4动态表单的实时统计摘要，消除用户从精算到下载样张的认知断层"
 }
