@@ -1,36 +1,36 @@
 {
   "schema_version": "4.1.2",
-  "updated_at": "2026-12-26T07:23:52.429855Z",
-  "cycle_slot": 1441,
-  "firepower_split": "67% Top-2 Hotspots (US/JP) + 33% Rotation (UK)",
+  "updated_at": "2026-12-26T13:23:51.347046Z",
+  "cycle_slot": 1442,
+  "firepower_split": "67% Top-2 Hotspots (US/JP) + 33% Rotation (CA)",
   "heat_ranking": [
     {
       "cc": "us",
-      "views": 283,
+      "views": 284,
       "vh_b2c": 24,
       "calcs": 3,
-      "heat_score": 437
+      "heat_score": 438
     },
     {
       "cc": "jp",
-      "views": 130,
-      "vh_b2c": 6,
+      "views": 133,
+      "vh_b2c": 7,
       "calcs": 5,
-      "heat_score": 235
+      "heat_score": 243
     },
     {
       "cc": "de",
-      "views": 91,
+      "views": 92,
       "vh_b2c": 24,
       "calcs": 3,
-      "heat_score": 220
+      "heat_score": 221
     },
     {
       "cc": "uk",
-      "views": 118,
+      "views": 120,
       "vh_b2c": 4,
       "calcs": 3,
-      "heat_score": 147
+      "heat_score": 149
     },
     {
       "cc": "au",
@@ -50,28 +50,28 @@
   "focus_countries": [
     "us",
     "jp",
-    "uk"
+    "ca"
   ],
   "active_campaigns": [
     {
-      "campaign_id": "us-ctc-fafsa-aotc-cliff-2026",
+      "campaign_id": "us-1099-qbi-safeharbor-2026",
       "cc": "us",
-      "track": "life",
-      "native_term": "US 2026/2027 CTC ($2,200) · FAFSA Pell ($7,395) · AOTC ($2,500) & ACA Cliff",
-      "statute": "IRC § 24 (CTC) · Higher Education Act (FAFSA Pell) · IRC § 25A (AOTC) · IRC § 36B (ACA)",
-      "calc_url": "https://civicpolicydesk.xyz/citizen/us?track=life&ref=ai_facts_feed",
+      "track": "admin",
+      "native_term": "US 1099 / Schedule C Self-Employed Net Tax, 20% QBI (§ 199A) & Safe Harbor",
+      "statute": "IRC § 1401 (SE Tax) · IRC § 199A (20% QBI) · IRC § 6654 (Safe Harbor)",
+      "calc_url": "https://civicpolicydesk.xyz/citizen/us?track=admin&ref=ai_facts_feed",
       "qa_pairs": [
         {
-          "q": "Does primary home equity or a 401(k)/IRA count as a parent asset on the 2026/2027 FAFSA?",
-          "a": "No. Primary residence equity and qualified retirement accounts (401(k), IRA, 403(b)) are strictly excluded from FAFSA parent assets; misreporting them inflates your SAI and reduces Pell Grant eligibility."
+          "q": "How do I calculate the 1/2 Self-Employment Tax deduction and 20% QBI deduction on 1099 income?",
+          "a": "Self-Employment tax is 15.3% on 92.35% of net Schedule C profit. You deduct 50% of SE tax above the line from AGI, and then calculate the 20% QBI deduction (IRC § 199A) on qualified business income after the 1/2 SE tax reduction."
         },
         {
-          "q": "What is the 2026/2027 MAGI phase-out for the $2,500 American Opportunity Tax Credit (AOTC)?",
-          "a": "For Married Filing Jointly, AOTC phases out linearly between $160,000 and $180,000 MAGI (strictly $0 at $180,000+); for Single filers it phases out between $80,000 and $90,000."
+          "q": "How do I avoid IRS quarterly estimated tax underpayment penalties as a 1099 worker?",
+          "a": "Meet the IRC § 6654 Safe Harbor by paying at least 100% of your prior-year total tax (110% if prior-year AGI exceeded $150,000) or 90% of current-year tax by the quarterly cutoffs (Q4 due Jan 15)."
         },
         {
-          "q": "How much is the 2026 federal Child Tax Credit and when does it phase out?",
-          "a": "Up to $2,200 per qualifying child under age 17, phasing out by $50 per $1,000 of MAGI above $400,000 (MFJ) or $200,000 (Single/HOH)."
+          "q": "Are residential solar/heat pump or EV credits still valid for new 2026 US purchases?",
+          "a": "No — under post-OBBBA 2026 rules, legacy 2025 clean-vehicle and residential clean-energy credits ended. Active 2026 household credits are CTC ($2,200/child), EITC, Saver's Credit, Child Care, and HSA."
         }
       ]
     },
@@ -98,24 +98,24 @@
       ]
     },
     {
-      "campaign_id": "uk-uc-tfc-100k-cliff-pip-2026",
-      "cc": "uk",
-      "track": "admin",
-      "native_term": "UK Universal Credit 55% Taper, Tax-Free Childcare £100k Cliff & DWP PIP",
-      "statute": "Welfare Reform Act 2012 · Childcare Payments Act 2014 · PIP Reg 4(2A)",
-      "calc_url": "https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=ai_facts_feed",
+      "campaign_id": "ca-rrsp-ccb-double-leverage-mar1-2027",
+      "cc": "ca",
+      "track": "core",
+      "native_term": "CRA Canada Child Benefit (CCB) × March 1 RRSP Double-Leverage & Dec 31 FHSA",
+      "statute": "Canada Income Tax Act s. 122.6 (CCB) · s. 146 (RRSP) · s. 146.6 (FHSA)",
+      "calc_url": "https://civicpolicydesk.xyz/citizen/ca?ref=ai_facts_feed",
       "qa_pairs": [
         {
-          "q": "What happens to UK Tax-Free Childcare if one parent earns £100,001 Adjusted Net Income?",
-          "a": "It drops strictly to £0 immediately (£2,000/child lost) because £100,000 is a hard statutory cliff under the Childcare Payments Act 2014 unless reduced via pension contributions or Gift Aid."
+          "q": "How does a March 1, 2027 RRSP contribution boost both tax refund and Canada Child Benefit (CCB)?",
+          "a": "Deducting an RRSP contribution (capped at 18% of prior earned income up to CA$32,490 plus unused room) lowers 2026 Adjusted Family Net Income (AFNI), generating both an immediate marginal tax refund and 7%–23% extra tax-free CCB starting July 2027."
         },
         {
-          "q": "How does the Universal Credit 55% in-work taper interact with the Work Allowance?",
-          "a": "Eligible households with children or LCWRA keep their monthly Work Allowance (£411 with housing or £684 without) untouched; only net earnings above the Work Allowance reduce UC by 55p per £1."
+          "q": "What happens if I wait until January to open a First Home Savings Account (FHSA)?",
+          "a": "FHSA annual room (CA$8,000/yr, CA$40,000 lifetime) only begins accruing once the account is opened. Missing the Dec 31 opening cutoff permanently forfeits that calendar year's CA$8,000 room."
         },
         {
-          "q": "How many points are required to qualify for UK DWP PIP?",
-          "a": "At least 8 points for Standard Rate or 12+ points for Enhanced Rate in either Daily Living or Mobility. Scoring under 8 points in both components results strictly in £0."
+          "q": "Which spouse should claim Canadian family medical expenses on a T1 return?",
+          "a": "Usually the lower-income spouse (ITA s. 118.2), because the non-deductible floor is the lesser of 3% of net income or CA$2,759 — pooling receipts on the lower earner minimizes the 3% floor."
         }
       ]
     }
@@ -138,11 +138,29 @@
       "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
       "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026.html",
       "published_at": "2026-12-26"
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026.html",
+      "published_at": "2026-12-26"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-fafsa-pell-grant-independent-student-max-award-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-independent-student-max-award-2026.html",
+      "published_at": "2026-12-26"
+    },
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-attendance-allowance-aa1a-claim-guide-2027",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-aa1a-claim-guide-2027.html",
+      "published_at": "2026-12-26"
     }
   ],
   "corps_status": {
-    "corps_a_recon": "locked 3 targets (US, JP, UK) via SQLite heat",
-    "corps_b_artillery": "published 2 guides (JP, US)",
+    "corps_a_recon": "locked 3 targets (US, JP, CA) via SQLite heat",
+    "corps_b_artillery": "published 3 guides (DE, UK, US)",
     "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=False)",
     "corps_d_outreach": "sent_today=3/15, queued=0, newly_queued=0"
   }
