@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-25",
-  "run_ts": "2026-12-25T19:26:07Z",
+  "run_date": "2026-12-26",
+  "run_ts": "2026-12-26T01:26:01Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 4,
+  "llm_calls_used": 6,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "UK statement in support of Finland",
+      "live_signal": "Millions of people set to benefit from new National River Walks",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -74,21 +74,21 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
-      "seed_query": "wohngeld plus wogg kinderzuschlag 6a bkgg but anrechnung 2026",
+      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026",
+      "seed_query": "de wohngeld plus kinderzuschlag 6a bkgg 297 euro kind but",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "wohngeld plus wogg kinderzuschlag 6a bkgg but anrechnung 2026",
+      "best_query": "de wohngeld plus kinderzuschlag 6a bkgg 297 euro kind but",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
         "track": "core",
-        "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
-        "query": "wohngeld plus wogg kinderzuschlag 6a bkgg but anrechnung 2026",
-        "title": "Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG): Combining Education and Participation (BuT) Benefits",
-        "h1": "🇩🇪 Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG): Combining Education and Participation (BuT) Benefits",
-        "form_code": "Wohngeld / KiZ Antrag",
-        "cap": "Up to 297 €/child KiZ",
+        "slug": "b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026",
+        "query": "de wohngeld plus kinderzuschlag 6a bkgg 297 euro kind but",
+        "title": "DE Wohngeld Plus & Kinderzuschlag (§ 6a BKGG): Claiming up to 297 €/Child with BuT Integration",
+        "h1": "🇩🇪 DE Wohngeld Plus & Kinderzuschlag (§ 6a BKGG): Claiming up to 297 €/Child with BuT Integration",
+        "form_code": "Wohngeld- / KiZ-Antrag",
+        "cap": "297 €/Child KiZ max",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -98,27 +98,27 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-25T19:26:19Z",
+        "created_at": "2026-12-26T01:26:10Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
-      "seed_query": "elterngeld beeg 175000 zve grenze 7 monats regel optimierung 2026",
+      "slug": "b2c-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
+      "seed_query": "de elterngeld 175000 zve grenze steuerklassen optimierung 7 monats regel",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "elterngeld beeg 175000 zve grenze 7 monats regel optimierung 2026",
+      "best_query": "de elterngeld 175000 zve grenze steuerklassen optimierung 7 monats regel",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
         "track": "life",
-        "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
-        "query": "elterngeld beeg 175000 zve grenze 7 monats regel optimierung 2026",
-        "title": "Elterngeld & Tax Class Optimization: Navigating the 175,000 € zvE Cap and the 7-Month Rule",
-        "h1": "🇩🇪 Elterngeld & Tax Class Optimization: Navigating the 175,000 € zvE Cap and the 7-Month Rule",
-        "form_code": "Elterngeldantrag",
-        "cap": "Statutory maximum monthly allowance",
+        "slug": "b2c-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
+        "query": "de elterngeld 175000 zve grenze steuerklassen optimierung 7 monats regel",
+        "title": "DE Elterngeld & Steuerklassen-Optimierung: Navigating the 175.000 € zvE Cap and 7-Month Rule",
+        "h1": "🇩🇪 DE Elterngeld & Steuerklassen-Optimierung: Navigating the 175.000 € zvE Cap and 7-Month Rule",
+        "form_code": "BEEG Elterngeldantrag",
+        "cap": "175.000 € zvE limit",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -128,28 +128,28 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-25T19:26:19Z",
+        "created_at": "2026-12-26T01:26:10Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "us",
-      "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
-      "seed_query": "fafsa pell grant 7395 aotc 2500 aca magi cliff guard 2026 2027",
+      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-2026",
+      "seed_query": "2026 schedule c self employed 20 percent qbi deduction safe harbor",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "fafsa pell grant 7395 aotc 2500 aca magi cliff guard 2026 2027",
+      "best_query": "2026 schedule c self employed 20 percent qbi deduction safe harbor",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
-        "track": "life",
-        "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
-        "query": "fafsa pell grant 7395 aotc 2500 aca magi cliff guard 2026 2027",
-        "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Strategy",
-        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Strategy",
-        "form_code": "FAFSA / Form 8863",
-        "cap": "$7,395 Pell Grant",
-        "deadline": "2027-06-30",
+        "track": "core",
+        "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-2026",
+        "query": "2026 schedule c self employed 20 percent qbi deduction safe harbor",
+        "title": "2026 US 1099 Schedule C Self-Employed Guide: 20% QBI Deduction & Quarterly Safe Harbor Rules",
+        "h1": "🇺🇸 2026 US 1099 Schedule C Self-Employed Guide: 20% QBI Deduction & Quarterly Safe Harbor Rules",
+        "form_code": "Schedule C / IRC § 199A",
+        "cap": "20% QBI deduction",
+        "deadline": "2027-04-15",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
@@ -158,37 +158,37 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2026-12-25T19:26:19Z",
+        "created_at": "2026-12-26T01:26:10Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
-      "seed_query": "dwp attendance allowance aa1a form pension credit pc1 3 month backdating",
+      "cc": "au",
+      "slug": "b2c-au-paid-parental-leave-superannuation-balance-2026",
+      "seed_query": "australia 26 week paid parental leave 12 percent superannuation 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "dwp attendance allowance aa1a form pension credit pc1 3 month backdating",
+      "best_query": "australia 26 week paid parental leave 12 percent superannuation 2026",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "uk",
-        "track": "core",
-        "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
-        "query": "dwp attendance allowance aa1a form pension credit pc1 3 month backdating",
-        "title": "DWP Attendance Allowance (AA1A) & Pension Credit (PC1): Securing 3-Month Backdated Entitlements",
-        "h1": "🇬🇧 DWP Attendance Allowance (AA1A) & Pension Credit (PC1): Securing 3-Month Backdated Entitlements",
-        "form_code": "AA1A / PC1",
-        "cap": "Weekly statutory rate",
-        "deadline": "2027-04-05",
-        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+        "cc": "au",
+        "track": "life",
+        "slug": "b2c-au-paid-parental-leave-superannuation-balance-2026",
+        "query": "australia 26 week paid parental leave 12 percent superannuation 2026",
+        "title": "Australia 26-Week Paid Parental Leave & 12% Superannuation Contribution Balancing Guide",
+        "h1": "🇦🇺 Australia 26-Week Paid Parental Leave & 12% Superannuation Contribution Balancing Guide",
+        "form_code": "Centrelink PPL Claim",
+        "cap": "26 Weeks + 12% Super",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
         "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
         "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
         ],
-        "created_at": "2026-12-25T19:26:19Z",
+        "created_at": "2026-12-26T01:26:10Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
@@ -196,7 +196,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "DE",
-      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
+      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,17 +206,17 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
+      "slug": "b2c-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     },
     {
       "cc": "US",
-      "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
+      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -225,52 +225,40 @@
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
+      "cc": "AU",
+      "slug": "b2c-au-paid-parental-leave-superannuation-balance-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
+      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
+      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-c-qbi-safe-harbor-deduction-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 4
+    "submitted": 2
   },
   "_funnel_snap": {
-    "views": 676,
+    "views": 685,
     "vh": 115,
     "vh_b2c": 68,
     "vh_inst": 47,
@@ -294,7 +282,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 280,
+        "views": 283,
         "vh": 59,
         "vh_b2c": 24,
         "vh_inst": 35,
@@ -303,7 +291,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 128,
+        "views": 130,
         "vh": 6,
         "vh_b2c": 6,
         "vh_inst": 0,
@@ -312,7 +300,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 90,
+        "views": 91,
         "vh": 24,
         "vh_b2c": 24,
         "vh_inst": 0,
@@ -321,7 +309,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 116,
+        "views": 118,
         "vh": 4,
         "vh_b2c": 4,
         "vh_inst": 0,
@@ -330,7 +318,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 62,
+        "views": 63,
         "vh": 22,
         "vh_b2c": 10,
         "vh_inst": 12,
@@ -342,16 +330,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 3032,
-    "mcp_calls": 62,
-    "mcp_real_calls": 42,
+    "agent_card_fetches": 3099,
+    "mcp_calls": 64,
+    "mcp_real_calls": 44,
     "mcp_probe_calls": 20,
-    "a2a_msgs": 1699,
-    "widget_loads": 64,
+    "a2a_msgs": 1701,
+    "widget_loads": 65,
     "by_country": {
       "GITH": 2,
-      "US": 1689,
-      "DE": 15,
+      "US": 1690,
+      "DE": 16,
       "PROBE_OR_OTHER": 5,
       "JP": 2,
       "AU": 1,
@@ -363,7 +351,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-25T19:26:07Z",
+    "ts_utc": "2026-12-26T01:26:01Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -389,11 +377,11 @@
         "uk": 43.0
       }
     },
-    "updated_at": "2026-12-25T19:26:08Z",
+    "updated_at": "2026-12-26T01:26:02Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
-    "checked_date": "2026-12-25",
+    "checked_date": "2026-12-26",
     "zero_expired_confirmed": true,
     "frozen_program_ids": [
       "us_obbba_sunset_ev_clean_energy_2025"
@@ -406,7 +394,7 @@
         "closure_signal": "",
         "active_programs": 4,
         "sunset_blocked": 1,
-        "nearest_days": 6,
+        "nearest_days": 5,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
       },
       "JP": {
@@ -415,7 +403,7 @@
         "closure_signal": "",
         "active_programs": 6,
         "sunset_blocked": 0,
-        "nearest_days": 6,
+        "nearest_days": 5,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
       },
       "AU": {
@@ -424,7 +412,7 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": 6,
+        "nearest_days": 5,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
       },
       "UK": {
@@ -433,7 +421,7 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": 58,
+        "nearest_days": 57,
         "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
       },
       "DE": {
@@ -442,7 +430,7 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": 6,
+        "nearest_days": 5,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
       },
       "CA": {
@@ -451,7 +439,7 @@
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 66,
+        "nearest_days": 65,
         "budget_note": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 dead"
       }
     }
@@ -854,7 +842,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-25T19:26:09Z",
+    "checked_at": "2026-12-26T01:26:04Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
     "unchanged": 22,
@@ -882,20 +870,17 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "uk"
+    "explore": "au"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 8,
+    "added_count": 5,
     "slugs": [
-      "b2c-us-schedule-8812-child-tax-credit-2200-2026",
-      "b2c-us-form-8880-savers-credit-agi-cliff-2026",
-      "b2c-uk-boiler-upgrade-scheme-grant-boost-2026-2027",
-      "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
-      "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
-      "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
-      "b2c-au-medicare-safety-net-threshold-adjustment-2026-2027",
-      "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027"
+      "b2c-us-schedule-c-qbi-safe-harbor-deduction-2026",
+      "b2c-au-medicare-safety-net-concessional-threshold-2026",
+      "b2c-au-paid-parental-leave-superannuation-balance-2026",
+      "b2c-de-elterngeld-zv-e-grenze-steuerklassen-optimierung-2026",
+      "b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026"
     ]
   },
   "agent6_l5_proposal": {
@@ -904,9 +889,9 @@
     "breakthrough_play": "优化PyPI及直达访客在计算完成后的CTA按钮色彩与引导文案，缩短点击链路。",
     "conversion_lift_logic": "SQLite v2.1 进化脑 (gemini-3.5-flash-lite)",
     "countdowns": {
-      "dec25": 0,
-      "dec31": 6,
-      "jan10": 16
+      "dec25": -1,
+      "dec31": 5,
+      "jan10": 15
     },
     "source": "gemini-3.5-flash-lite"
   },
@@ -919,7 +904,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-25T19:26:31Z",
+    "audited_at": "2026-12-26T01:26:27Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1103,93 +1088,27 @@
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "REPLENISHED",
+    "status": "NO_NEW_VERIFIED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
-    "queue_before": 10,
-    "added_today": 5,
+    "queue_before": 15,
+    "added_today": 0,
     "by_country": {
       "US": 0,
       "UK": 0,
       "AU": 0,
-      "CA": 5
+      "CA": 0
     },
     "queue_after": 15,
-    "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 15 个社区/图书馆节点 (今日新筛 +5: CA+5 · 日限≤25封)",
-    "sample_added": [
-      {
-        "country": "CA",
-        "org_name": "New Tecumseth Public Library",
-        "domain": "ntpl.ca",
-        "email": "adultservices@ntpl.ca",
-        "category": "ca_community_college_library",
-        "has_resource_page_signal": true,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-25T19:28:42Z"
-      },
-      {
-        "country": "CA",
-        "org_name": "Ramara Township Public Library",
-        "domain": "ramarapubliclibrary.org",
-        "email": "info@ramarapubliclibrary.org",
-        "category": "ca_community_college_library",
-        "has_resource_page_signal": false,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-25T19:28:45Z"
-      },
-      {
-        "country": "CA",
-        "org_name": "St. Thomas Public Library",
-        "domain": "stthomaspubliclibrary.ca",
-        "email": "info@stthomaspubliclibrary.ca",
-        "category": "ca_community_college_library",
-        "has_resource_page_signal": true,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-25T19:28:53Z"
-      },
-      {
-        "country": "CA",
-        "org_name": "St. Catharines Public Library",
-        "domain": "myscpl.ca",
-        "email": "info@myscpl.ca",
-        "category": "ca_community_college_library",
-        "has_resource_page_signal": true,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-25T19:28:54Z"
-      },
-      {
-        "country": "CA",
-        "org_name": "Six Nations Public Library",
-        "domain": "snpl.ca",
-        "email": "info@snpl.ca",
-        "category": "ca_community_college_library",
-        "has_resource_page_signal": true,
-        "channel": "b2c_community_resource",
-        "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
-        "mx_verified": true,
-        "captured_at": "2026-12-25T19:28:55Z"
-      }
-    ]
+    "kv_written": false,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 15 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤25封)",
+    "sample_added": []
   },
   "gold_seal_report": {
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-25T19:26:07Z",
+    "checked_at": "2026-12-26T01:26:01Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [

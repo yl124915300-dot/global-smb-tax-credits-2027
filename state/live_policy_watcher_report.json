@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-25",
+  "checked_date": "2026-12-26",
   "zero_expired_confirmed": true,
   "frozen_program_ids": [
     "us_obbba_sunset_ev_clean_energy_2025"
@@ -12,7 +12,7 @@
       "closure_signal": "",
       "active_programs": 4,
       "sunset_blocked": 1,
-      "nearest_days": 6,
+      "nearest_days": 5,
       "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
     },
     "JP": {
@@ -21,7 +21,7 @@
       "closure_signal": "",
       "active_programs": 6,
       "sunset_blocked": 0,
-      "nearest_days": 6,
+      "nearest_days": 5,
       "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
     },
     "AU": {
@@ -30,7 +30,7 @@
       "closure_signal": "",
       "active_programs": 5,
       "sunset_blocked": 0,
-      "nearest_days": 6,
+      "nearest_days": 5,
       "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
     },
     "UK": {
@@ -39,7 +39,7 @@
       "closure_signal": "",
       "active_programs": 5,
       "sunset_blocked": 0,
-      "nearest_days": 58,
+      "nearest_days": 57,
       "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
     },
     "DE": {
@@ -48,7 +48,7 @@
       "closure_signal": "",
       "active_programs": 5,
       "sunset_blocked": 0,
-      "nearest_days": 6,
+      "nearest_days": 5,
       "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
     },
     "CA": {
@@ -57,7 +57,7 @@
       "closure_signal": "",
       "active_programs": 2,
       "sunset_blocked": 0,
-      "nearest_days": 66,
+      "nearest_days": 65,
       "budget_note": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 dead"
     }
   }

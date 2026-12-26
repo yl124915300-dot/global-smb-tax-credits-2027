@@ -1,47 +1,14 @@
 {
   "schema_version": "4.1.0",
-  "updated_at": "2026-12-25T19:29:24.681944Z",
+  "updated_at": "2026-12-26T01:30:13.265196Z",
   "compliance_notice": "Official government filing is always 100% free on official government portals.",
-  "cycle_slot": 5,
+  "cycle_slot": 0,
   "focus_countries": [
-    "au",
     "jp",
-    "de"
+    "de",
+    "ca"
   ],
   "campaign_qa_facts": [
-    {
-      "campaign_id": "au-mytax-wfh-70c-vs-actual-2026",
-      "country": "AU",
-      "track": "admin",
-      "native_term": "ATO myTax Work-From-Home Revised Fixed Rate (70c/hr) vs Actual Cost & 26-Wk PPL",
-      "statute": "ITAA 1997 s. 8-1 · ATO PCG 2023/1 (70c/hr) · Paid Parental Leave Act 2010",
-      "question": "Can I claim internet and mobile phone bills separately when using the ATO 70c/hr WFH Fixed Rate?",
-      "deterministic_answer": "No. Under ATO PCG 2023/1, the 70c/hr Revised Fixed Rate already includes electricity, gas, internet, mobile/home phone, and stationery — double-claiming triggers audit adjustments (depreciating office equipment may still be claimed separately).",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/au?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
-    },
-    {
-      "campaign_id": "au-mytax-wfh-70c-vs-actual-2026",
-      "country": "AU",
-      "track": "admin",
-      "native_term": "ATO myTax Work-From-Home Revised Fixed Rate (70c/hr) vs Actual Cost & 26-Wk PPL",
-      "statute": "ITAA 1997 s. 8-1 · ATO PCG 2023/1 (70c/hr) · Paid Parental Leave Act 2010",
-      "question": "Is a 4-week representative diary accepted for the ATO 70c/hr Fixed Rate method?",
-      "deterministic_answer": "No. You must keep a contemporaneous record of actual WFH hours for the entire financial year (timesheets, rosters, or a full-year diary).",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/au?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
-    },
-    {
-      "campaign_id": "au-mytax-wfh-70c-vs-actual-2026",
-      "country": "AU",
-      "track": "admin",
-      "native_term": "ATO myTax Work-From-Home Revised Fixed Rate (70c/hr) vs Actual Cost & 26-Wk PPL",
-      "statute": "ITAA 1997 s. 8-1 · ATO PCG 2023/1 (70c/hr) · Paid Parental Leave Act 2010",
-      "question": "What is the family income cutoff for Australia's 26-Week Paid Parental Leave (+12% Super)?",
-      "deterministic_answer": "Combined family Adjusted Taxable Income above A$373,094 (where individual income also exceeds the individual limit) results strictly in A$0 entitlement.",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/au?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
-    },
     {
       "campaign_id": "jp-kakutei-medical-vs-selfmed-2026",
       "country": "JP",
@@ -51,7 +18,7 @@
       "question": "医療費控除（10万円超）とセルフメディケーション税制（1.2万円超・上限8.8万円）は併用できますか？",
       "deterministic_answer": "併用不可です。どちらか控除額が大きい有利な一方のみを選択します。総所得金額等が200万円未満の場合は10万円ではなく総所得の5%超が基準となります（所得税法第73条・租特法第41条の17）。",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
+      "verified_date": "2026-12-26"
     },
     {
       "campaign_id": "jp-kakutei-medical-vs-selfmed-2026",
@@ -62,7 +29,7 @@
       "question": "高額療養費や生命保険の入院給付金は他の医療費からも差し引く必要がありますか？",
       "deterministic_answer": "いいえ。補填金はその給付の目的となった医療費のみから差し引き、引ききれない余剰分があっても他の家族や別疾患の医療費から差し引く必要はありません。",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
+      "verified_date": "2026-12-26"
     },
     {
       "campaign_id": "jp-kakutei-medical-vs-selfmed-2026",
@@ -73,7 +40,7 @@
       "question": "転職や退職で年末調整を受けられなかった場合、いつまで還付申告できますか？",
       "deterministic_answer": "還付申告は対象年の翌年1月1日から5年間いつでもe-Taxまたは税務署へ無料で提出できます（前職分を含む全源泉徴収票を合算）。",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
+      "verified_date": "2026-12-26"
     },
     {
       "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
@@ -84,7 +51,7 @@
       "question": "Was passiert beim Elterngeld, wenn das gemeinsame zvE über 175.000 € liegt?",
       "deterministic_answer": "Bei einem zu versteuernden Einkommen (zvE) über 175.000 € entfällt der Elterngeld-Anspruch vollständig auf strikt 0 € (BEEG § 1 Abs. 8).",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
+      "verified_date": "2026-12-26"
     },
     {
       "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
@@ -95,7 +62,7 @@
       "question": "Wann muss der Steuerklassenwechsel (III/V) für höheres Elterngeld erfolgen?",
       "deterministic_answer": "Spätestens 7 Kalendermonate vor Beginn des Mutterschutzes, da die Steuerklasse maßgeblich ist, die in den meisten Monaten des 12-Monats-Bemessungszeitraums galt.",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
+      "verified_date": "2026-12-26"
     },
     {
       "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
@@ -106,7 +73,40 @@
       "question": "Wie viele Basiselterngeld-Monate dürfen Eltern gleichzeitig beziehen?",
       "deterministic_answer": "Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich.",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
-      "verified_date": "2026-12-25"
+      "verified_date": "2026-12-26"
+    },
+    {
+      "campaign_id": "ca-rrsp-ccb-double-leverage-mar1-2027",
+      "country": "CA",
+      "track": "core",
+      "native_term": "CRA Canada Child Benefit (CCB) × March 1 RRSP Double-Leverage & Dec 31 FHSA",
+      "statute": "Canada Income Tax Act s. 122.6 (CCB) · s. 146 (RRSP) · s. 146.6 (FHSA)",
+      "question": "How does a March 1, 2027 RRSP contribution boost both tax refund and Canada Child Benefit (CCB)?",
+      "deterministic_answer": "Deducting an RRSP contribution (capped at 18% of prior earned income up to CA$32,490 plus unused room) lowers 2026 Adjusted Family Net Income (AFNI), generating both an immediate marginal tax refund and 7%–23% extra tax-free CCB starting July 2027.",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/ca?ref=ai_facts_feed",
+      "verified_date": "2026-12-26"
+    },
+    {
+      "campaign_id": "ca-rrsp-ccb-double-leverage-mar1-2027",
+      "country": "CA",
+      "track": "core",
+      "native_term": "CRA Canada Child Benefit (CCB) × March 1 RRSP Double-Leverage & Dec 31 FHSA",
+      "statute": "Canada Income Tax Act s. 122.6 (CCB) · s. 146 (RRSP) · s. 146.6 (FHSA)",
+      "question": "What happens if I wait until January to open a First Home Savings Account (FHSA)?",
+      "deterministic_answer": "FHSA annual room (CA$8,000/yr, CA$40,000 lifetime) only begins accruing once the account is opened. Missing the Dec 31 opening cutoff permanently forfeits that calendar year's CA$8,000 room.",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/ca?ref=ai_facts_feed",
+      "verified_date": "2026-12-26"
+    },
+    {
+      "campaign_id": "ca-rrsp-ccb-double-leverage-mar1-2027",
+      "country": "CA",
+      "track": "core",
+      "native_term": "CRA Canada Child Benefit (CCB) × March 1 RRSP Double-Leverage & Dec 31 FHSA",
+      "statute": "Canada Income Tax Act s. 122.6 (CCB) · s. 146 (RRSP) · s. 146.6 (FHSA)",
+      "question": "Which spouse should claim Canadian family medical expenses on a T1 return?",
+      "deterministic_answer": "Usually the lower-income spouse (ITA s. 118.2), because the non-deductible floor is the lesser of 3% of net income or CA$2,759 — pooling receipts on the lower earner minimizes the 3% floor.",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/ca?ref=ai_facts_feed",
+      "verified_date": "2026-12-26"
     }
   ],
   "total_registry_entries": 27

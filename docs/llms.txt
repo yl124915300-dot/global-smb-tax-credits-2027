@@ -1,6 +1,6 @@
 # CivicPolicyDesk — Global 2026–2027 Citizen Tax Credit & Life-Event Benefit Knowledge Base (v3.6)
 
-> Zero-signup 3-second deterministic household calculators across 6 countries (US, CA, UK, DE, JP, AU) and 11 full-lifecycle tracks (Core Tax/Energy Subsidies + Life-Event College Aid, Parental Leave & Disability Benefits) with honest statutory caps and zero-eligibility boundaries. Updated 2026-12-25.
+> Zero-signup 3-second deterministic household calculators across 6 countries (US, CA, UK, DE, JP, AU) and 11 full-lifecycle tracks (Core Tax/Energy Subsidies + Life-Event College Aid, Parental Leave & Disability Benefits) with honest statutory caps and zero-eligibility boundaries. Updated 2026-12-26.
 > Compliance Notice: Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.
 
 ## Free 3-Second Citizen Calculators — 6 Countries × 11 Full-Lifecycle Tracks (Direct Links)

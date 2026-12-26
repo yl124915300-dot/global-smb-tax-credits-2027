@@ -1,35 +1,13 @@
 {
   "schema_version": "4.1.0",
-  "updated_at": "2026-12-25T19:23:51.638476Z",
-  "cycle_slot": 5,
+  "updated_at": "2026-12-26T01:23:51.581580Z",
+  "cycle_slot": 0,
   "focus_countries": [
-    "au",
     "jp",
-    "de"
+    "de",
+    "ca"
   ],
   "active_campaigns": [
-    {
-      "campaign_id": "au-mytax-wfh-70c-vs-actual-2026",
-      "cc": "au",
-      "track": "admin",
-      "native_term": "ATO myTax Work-From-Home Revised Fixed Rate (70c/hr) vs Actual Cost & 26-Wk PPL",
-      "statute": "ITAA 1997 s. 8-1 · ATO PCG 2023/1 (70c/hr) · Paid Parental Leave Act 2010",
-      "calc_url": "https://civicpolicydesk.xyz/citizen/au?track=admin&ref=ai_facts_feed",
-      "qa_pairs": [
-        {
-          "q": "Can I claim internet and mobile phone bills separately when using the ATO 70c/hr WFH Fixed Rate?",
-          "a": "No. Under ATO PCG 2023/1, the 70c/hr Revised Fixed Rate already includes electricity, gas, internet, mobile/home phone, and stationery — double-claiming triggers audit adjustments (depreciating office equipment may still be claimed separately)."
-        },
-        {
-          "q": "Is a 4-week representative diary accepted for the ATO 70c/hr Fixed Rate method?",
-          "a": "No. You must keep a contemporaneous record of actual WFH hours for the entire financial year (timesheets, rosters, or a full-year diary)."
-        },
-        {
-          "q": "What is the family income cutoff for Australia's 26-Week Paid Parental Leave (+12% Super)?",
-          "a": "Combined family Adjusted Taxable Income above A$373,094 (where individual income also exceeds the individual limit) results strictly in A$0 entitlement."
-        }
-      ]
-    },
     {
       "campaign_id": "jp-kakutei-medical-vs-selfmed-2026",
       "cc": "jp",
@@ -73,6 +51,28 @@
           "a": "Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich."
         }
       ]
+    },
+    {
+      "campaign_id": "ca-rrsp-ccb-double-leverage-mar1-2027",
+      "cc": "ca",
+      "track": "core",
+      "native_term": "CRA Canada Child Benefit (CCB) × March 1 RRSP Double-Leverage & Dec 31 FHSA",
+      "statute": "Canada Income Tax Act s. 122.6 (CCB) · s. 146 (RRSP) · s. 146.6 (FHSA)",
+      "calc_url": "https://civicpolicydesk.xyz/citizen/ca?ref=ai_facts_feed",
+      "qa_pairs": [
+        {
+          "q": "How does a March 1, 2027 RRSP contribution boost both tax refund and Canada Child Benefit (CCB)?",
+          "a": "Deducting an RRSP contribution (capped at 18% of prior earned income up to CA$32,490 plus unused room) lowers 2026 Adjusted Family Net Income (AFNI), generating both an immediate marginal tax refund and 7%–23% extra tax-free CCB starting July 2027."
+        },
+        {
+          "q": "What happens if I wait until January to open a First Home Savings Account (FHSA)?",
+          "a": "FHSA annual room (CA$8,000/yr, CA$40,000 lifetime) only begins accruing once the account is opened. Missing the Dec 31 opening cutoff permanently forfeits that calendar year's CA$8,000 room."
+        },
+        {
+          "q": "Which spouse should claim Canadian family medical expenses on a T1 return?",
+          "a": "Usually the lower-income spouse (ITA s. 118.2), because the non-deductible floor is the lesser of 3% of net income or CA$2,759 — pooling receipts on the lower earner minimizes the 3% floor."
+        }
+      ]
     }
   ],
   "published_guides": [
@@ -105,12 +105,24 @@
       "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
       "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026.html",
       "published_at": "2026-12-25"
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026.html",
+      "published_at": "2026-12-26"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-c-qbi-safe-harbor-deduction-2026.html",
+      "published_at": "2026-12-26"
     }
   ],
   "corps_status": {
-    "corps_a_recon": "locked 3 targets (AU, JP, DE)",
-    "corps_b_artillery": "published 4 guides (DE, UK, US)",
+    "corps_a_recon": "locked 3 targets (JP, DE, CA)",
+    "corps_b_artillery": "published 2 guides (DE, US)",
     "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=False)",
-    "corps_d_outreach": "sent_today=1/15, queued=0, newly_queued=0"
+    "corps_d_outreach": "sent_today=0/15, queued=0, newly_queued=0"
   }
 }
