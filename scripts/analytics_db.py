@@ -21,7 +21,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-CURRENT_VERSION_TAG = "v3.0-lifecycle-6cc"
+CURRENT_VERSION_TAG = "v4.2-990"
 COUNTRIES = ("US", "DE", "JP", "UK", "AU", "CA")
 CHANNELS = (
     "pypi_pkg",

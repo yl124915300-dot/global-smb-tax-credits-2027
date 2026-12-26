@@ -344,10 +344,10 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         "",
         "| Country | High-Value SMB Program | Max Cap / Benefit | Deadline | Direct Workbench |",
         "| :--- | :--- | :--- | :---: | :---: |",
-        f"| 🇺🇸 **US** | **2026 IRS Section 179 & 100% Bonus Depreciation** | **$2.56M Equipment Deduction Cap** | `2026-12-31` | [Launch US Workbench ($12) →]({MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority) |",
-        f"| 🇬🇧 **UK** | **UK £10,000 Shop Small Business Grants Programme** | **£10,000 Non-Repayable Grant** | `2027-02-21` | [Launch UK Workbench (£9.90) →]({MAIN_ORIGIN}/p/uk-shop-small-grant-2027/ukshop2027?ref=gh_authority) |",
-        f"| 🇦🇺 **AU** | **QLD Construction Business Advancement Grant** | **Up to A$5,000 Grant** | `2027-05-06` | [Launch AU Workbench (A$15) →]({MAIN_ORIGIN}/p/au-qld-construction-grant-2027/auqld2027?ref=gh_authority) |",
-        f"| 🇩🇪 **DE** | **BAFA KMU Digitalisierung & KI Förderung** | **50%–80% Advisory Subsidy** | `2027-01-01` | [Launch DE Workbench (14 €) →]({MAIN_ORIGIN}/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority) |",
+        f"| 🇺🇸 **US** | **2026 IRS Section 179 & 100% Bonus Depreciation** | **$2.56M Equipment Deduction Cap** | `2026-12-31` | [Launch US Workbench ($9.90) →]({MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority) |",
+        f"| 🇬🇧 **UK** | **UK £10,000 Shop Small Business Grants Programme** | **£10,000 Non-Repayable Grant** | `2027-02-21` | [Launch UK Workbench (£7.90) →]({MAIN_ORIGIN}/p/uk-shop-small-grant-2027/ukshop2027?ref=gh_authority) |",
+        f"| 🇦🇺 **AU** | **QLD Construction Business Advancement Grant** | **Up to A$5,000 Grant** | `2027-05-06` | [Launch AU Workbench (A$14.90) →]({MAIN_ORIGIN}/p/au-qld-construction-grant-2027/auqld2027?ref=gh_authority) |",
+        f"| 🇩🇪 **DE** | **BAFA KMU Digitalisierung & KI Förderung** | **50%–80% Advisory Subsidy** | `2027-01-01` | [Launch DE Workbench (9,90 €) →]({MAIN_ORIGIN}/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority) |",
         f"| 🇯🇵 **JP** | **東京都 事業承継を契機とした成長支援事業** | **最大 ¥8,000,000 (800万円)** | `2026-12-25` | [Launch JP Workbench (¥980) →]({MAIN_ORIGIN}/p/jp-jigyo-shokei-seicho-2026/eed969d0915e?ref=gh_authority) |",
         "",
         "## Quick Country Hubs (GitHub Pages Mirror + Direct 3-Second Calculators)",
@@ -433,10 +433,10 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     <div class="tbl-wrap"><table style="margin-top:12px">
       <thead><tr><th>Country &amp; SMB Program</th><th>Cap / Subsidy</th><th>Deadline</th><th>Workbench</th></tr></thead>
       <tbody>
-        <tr><td>🇺🇸 <strong>US 2026 IRS Section 179 &amp; 100% Bonus Depreciation</strong></td><td class="cap">$2.56M Equipment Cap</td><td class="dl">2026-12-31</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority" rel="dofollow">Open ($12) →</a></td></tr>
-        <tr><td>🇬🇧 <strong>UK £10,000 Shop Small Business Grants Programme</strong></td><td class="cap">£10,000 Grant</td><td class="dl">2027-02-21</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/uk-shop-small-grant-2027/ukshop2027?ref=gh_authority" rel="dofollow">Open (£9.90) →</a></td></tr>
-        <tr><td>🇦🇺 <strong>AU QLD Construction Business Advancement Grant</strong></td><td class="cap">Up to A$5,000</td><td class="dl">2027-05-06</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/au-qld-construction-grant-2027/auqld2027?ref=gh_authority" rel="dofollow">Open (A$15) →</a></td></tr>
-        <tr><td>🇩🇪 <strong>DE BAFA KMU Digitalisierung &amp; KI Förderung</strong></td><td class="cap">50%–80% Subsidy</td><td class="dl">2027-01-01</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority" rel="dofollow">Open (14 €) →</a></td></tr>
+        <tr><td>🇺🇸 <strong>US 2026 IRS Section 179 &amp; 100% Bonus Depreciation</strong></td><td class="cap">$2.56M Equipment Cap</td><td class="dl">2026-12-31</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?ref=gh_authority" rel="dofollow">Open ($9.90) →</a></td></tr>
+        <tr><td>🇬🇧 <strong>UK £10,000 Shop Small Business Grants Programme</strong></td><td class="cap">£10,000 Grant</td><td class="dl">2027-02-21</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/uk-shop-small-grant-2027/ukshop2027?ref=gh_authority" rel="dofollow">Open (£7.90) →</a></td></tr>
+        <tr><td>🇦🇺 <strong>AU QLD Construction Business Advancement Grant</strong></td><td class="cap">Up to A$5,000</td><td class="dl">2027-05-06</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/au-qld-construction-grant-2027/auqld2027?ref=gh_authority" rel="dofollow">Open (A$14.90) →</a></td></tr>
+        <tr><td>🇩🇪 <strong>DE BAFA KMU Digitalisierung &amp; KI Förderung</strong></td><td class="cap">50%–80% Subsidy</td><td class="dl">2027-01-01</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/de-bafa-kmu-ki-2027/debafa2027?ref=gh_authority" rel="dofollow">Open (9,90 €) →</a></td></tr>
         <tr><td>🇯🇵 <strong>JP 東京都 事業承継を契機とした成長支援事業</strong></td><td class="cap">最大 ¥8,000,000</td><td class="dl">2026-12-25</td><td><a class="cta" style="padding:7px 12px;font-size:12.5px" href="{MAIN_ORIGIN}/p/jp-jigyo-shokei-seicho-2026/eed969d0915e?ref=gh_authority" rel="dofollow">Open (¥980) →</a></td></tr>
       </tbody>
     </table></div>

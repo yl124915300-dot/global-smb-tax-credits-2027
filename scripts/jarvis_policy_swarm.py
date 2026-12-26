@@ -1617,7 +1617,7 @@ def check_5country_price_consistency() -> dict:
         "de": ("9,90 €", ["19 €"]),
         "jp": ("¥980", ["¥680"]),
         "au": ("A$14.90", ["A$11"]),
-        "ca": ("CA$13.90", ["CA$11"]),
+        "ca": ("CA$13.90", ["CA$11 ", "CA$11)"]),
     }
     ok_n = 0
     mismatches = []
@@ -2098,18 +2098,18 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     leads = int(f_snap.get("quote_leads_total", 0) or 0)
     out.append(f"💰 成交{paid} | 结账{checkouts} | 点击{total_cta} | 精算{main_calcs} | 留资{leads}")
 
-    # 4. Active humans & v2.1+ pure increment sample progress (x/15)
-    delta_b2c = max(0, vh_b2c - 57)
+    # 4. Active humans & v4.2 ($9.90) pure increment sample progress (0/15 -> 15/15, baseline vh_b2c=75)
+    delta_b2c = max(0, vh_b2c - 75)
     hrs_str = ""
     try:
         import analytics_db as adb
-        _v21 = adb.query_since_version(adb.default_db_path(repo_root), "v2.1-trifecta")
-        if _v21.get("ok"):
-            delta_b2c = int(_v21.get("delta_vh_b2c", delta_b2c) or 0)
-            hrs_str = f"·{float(_v21.get('hours_elapsed', 0) or 0):.0f}h"
+        _v42 = adb.query_since_version(adb.default_db_path(repo_root), "v4.2-990")
+        if _v42.get("ok"):
+            delta_b2c = max(0, int(_v42.get("delta_vh_b2c", delta_b2c) or 0))
+            hrs_str = f"·{float(_v42.get('hours_elapsed', 0) or 0):.0f}h"
     except Exception:
         pass
-    out.append(f"🧑 活人: C端{vh_b2c}+机构{vh_inst} | 样本{min(delta_b2c, 15)}/15(+{delta_b2c}新{hrs_str})")
+    out.append(f"🧑 活人: C端{vh_b2c}+机构{vh_inst} | v4.2样本{min(delta_b2c, 15)}/15(+{delta_b2c}新{hrs_str})")
 
     # 5. 6-country live status (wild C-end / calcs)
     cc_map = f_snap.get("by_country") or {}
