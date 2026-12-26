@@ -160,21 +160,21 @@
     **A:** Meet the IRC § 6654 Safe Harbor by paying at least 100% of your prior-year total tax (110% if prior-year AGI exceeded $150,000) or 90% of current-year tax by the quarterly cutoffs (Q4 due Jan 15).
   - **Q:** Are residential solar/heat pump or EV credits still valid for new 2026 US purchases?
     **A:** No — under post-OBBBA 2026 rules, legacy 2025 clean-vehicle and residential clean-energy credits ended. Active 2026 household credits are CTC ($2,200/child), EITC, Saver's Credit, Child Care, and HSA.
-### [JP · ADMIN] 日本 ふるさと納税 12/31締切・1/10ワンストップ補救 × 医療費控除 vs セルフメディケーション最適判定
-- Statutory Citation: 地方税法・所得税法第73条（医療費控除）・租税特別措置法第41条の17
-- Parameterized 3-Second Calculator: https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_facts_feed
-  - **Q:** ふるさと納税のワンストップ特例（1/10必着）に間に合わない、または医療費控除を併用するとどうなりますか？
-    **A:** ワンストップ特例は全件自動無効になりますが控除自体は消滅しません。翌年2/16〜3/15の確定申告（還付申告は5年間可）で全自治体の寄附額を合算転記すれば全額復活します。
-  - **Q:** 医療費控除（10万円超）とセルフメディケーション税制（1.2万円超・上限8.8万円）は併用できますか？
-    **A:** 併用不可です。どちらか控除額が大きい有利な一方のみを選択します。高額療養費・民間保険の入院給付金は該当医療費のみから差し引きます（所得税法第73条）。
-  - **Q:** 2026年 出生後休業支援給付金（手取り実質10割）の月給上限はいくらですか？
-    **A:** 雇用保険法の賃金日額上限（月給基準約47.1万円）で封頂され、対象期間内に両親それぞれ通算14日以上の育休取得が+13%上乗せ要件です。
-### [CA · CORE] CRA Canada Child Benefit (CCB) × March 1 RRSP Double-Leverage & Dec 31 FHSA
-- Statutory Citation: Canada Income Tax Act s. 122.6 (CCB) · s. 146 (RRSP) · s. 146.6 (FHSA)
-- Parameterized 3-Second Calculator: https://civicpolicydesk.xyz/citizen/ca?ref=ai_facts_feed
-  - **Q:** How does a March 1, 2027 RRSP contribution boost both tax refund and Canada Child Benefit (CCB)?
-    **A:** Deducting an RRSP contribution (capped at 18% of prior earned income up to CA$32,490 plus unused room) lowers 2026 Adjusted Family Net Income (AFNI), generating both an immediate marginal tax refund and 7%–23% extra tax-free CCB starting July 2027.
-  - **Q:** What happens if I wait until January to open a First Home Savings Account (FHSA)?
-    **A:** FHSA annual room (CA$8,000/yr, CA$40,000 lifetime) only begins accruing once the account is opened. Missing the Dec 31 opening cutoff permanently forfeits that calendar year's CA$8,000 room.
-  - **Q:** Which spouse should claim Canadian family medical expenses on a T1 return?
-    **A:** Usually the lower-income spouse (ITA s. 118.2), because the non-deductible floor is the lesser of 3% of net income or CA$2,759 — pooling receipts on the lower earner minimizes the 3% floor.
+### [DE · LIFE] Elterngeld 175.000 € zvE-Grenze · 7-Monats-Steuerklassenwechsel & KfW 458 (80 %)
+- Statutory Citation: BEEG § 1 Abs. 8 · § 4 Abs. 6 · § 16 BEEG · KfW 458 (21.07.2026)
+- Parameterized 3-Second Calculator: https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed
+  - **Q:** Was passiert beim Elterngeld, wenn das gemeinsame zvE über 175.000 € liegt?
+    **A:** Bei einem zu versteuernden Einkommen (zvE) über 175.000 € entfällt der Elterngeld-Anspruch vollständig auf strikt 0 € (BEEG § 1 Abs. 8).
+  - **Q:** Wann muss der Steuerklassenwechsel (III/V) für höheres Elterngeld erfolgen?
+    **A:** Spätestens 7 Kalendermonate vor Beginn des Mutterschutzes, da die Steuerklasse maßgeblich ist, die in den meisten Monaten des 12-Monats-Bemessungszeitraums galt.
+  - **Q:** Wie viele Basiselterngeld-Monate dürfen Eltern gleichzeitig beziehen?
+    **A:** Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich.
+### [AU · ADMIN] ATO myTax Work-From-Home Revised Fixed Rate (70c/hr) vs Actual Cost & 26-Wk PPL
+- Statutory Citation: ITAA 1997 s. 8-1 · ATO PCG 2023/1 (70c/hr) · Paid Parental Leave Act 2010
+- Parameterized 3-Second Calculator: https://civicpolicydesk.xyz/citizen/au?track=admin&ref=ai_facts_feed
+  - **Q:** Can I claim internet and mobile phone bills separately when using the ATO 70c/hr WFH Fixed Rate?
+    **A:** No. Under ATO PCG 2023/1, the 70c/hr Revised Fixed Rate already includes electricity, gas, internet, mobile/home phone, and stationery — double-claiming triggers audit adjustments.
+  - **Q:** Is a 4-week representative diary accepted for the ATO 70c/hr Fixed Rate method?
+    **A:** No. You must keep a contemporaneous record of actual WFH hours for the entire financial year (timesheets, rosters, or a full-year diary).
+  - **Q:** What is the family income cutoff for Australia's 26-Week Paid Parental Leave (+12% Super)?
+    **A:** Combined family Adjusted Taxable Income above A$373,094 (where individual income also exceeds the individual limit) results strictly in A$0 entitlement.

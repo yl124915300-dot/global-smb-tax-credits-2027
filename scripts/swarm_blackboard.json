@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-26",
-  "run_ts": "2026-12-26T13:25:53Z",
+  "run_ts": "2026-12-26T15:19:59Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 6,
   "agent1_scouts": [
@@ -19,7 +19,7 @@
       "cc": "ca",
       "country": "Canada",
       "agency": "Canada Revenue Agency (CRA)",
-      "feed_http": 200,
+      "feed_http": 0,
       "live_signal": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31) (Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff))",
       "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
       "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
@@ -74,36 +74,6 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026",
-      "seed_query": "kinderzuschlag 297 euro wohngeld plus but anrechnung 2026",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "kinderzuschlag 297 euro wohngeld plus but anrechnung 2026",
-      "intent_score": 96,
-      "b2c_spec": {
-        "cc": "de",
-        "track": "core",
-        "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026",
-        "query": "kinderzuschlag 297 euro wohngeld plus but anrechnung 2026",
-        "title": "Kinderzuschlag bis 297 € & Wohngeld Plus Anrechnung Leitfaden 2026",
-        "h1": "🇩🇪 Kinderzuschlag bis 297 € & Wohngeld Plus Anrechnung Leitfaden 2026",
-        "form_code": "KiZ / WoGG",
-        "cap": "297 € / Kind",
-        "deadline": "2027-06-30",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ],
-        "created_at": "2026-12-26T13:26:05Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "de",
       "slug": "b2c-de-elterngeld-zve-grenze-steuerklassen-optimierung-2026",
       "seed_query": "elterngeld 175000 zve grenze 7 monats regel 2026",
       "suggest_http": 200,
@@ -111,8 +81,6 @@
       "best_query": "elterngeld 175000 zve grenze 7 monats regel 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "de",
-        "track": "life",
         "slug": "b2c-de-elterngeld-zve-grenze-steuerklassen-optimierung-2026",
         "query": "elterngeld 175000 zve grenze 7 monats regel 2026",
         "title": "Elterngeld 175.000 € zvE-Grenze & Steuerklassen-Optimierung 2026",
@@ -121,89 +89,91 @@
         "cap": "1.800 € / Monat",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ],
-        "created_at": "2026-12-26T13:26:05Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-elterngeld-steuerklasse-frist",
+      "seed_query": "elterngeld steuerklasse wechseln frist",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "elterngeld steuerklasse wechseln frist",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-de-elterngeld-steuerklasse-frist",
+        "query": "elterngeld steuerklasse wechseln frist",
+        "title": "德国Elterngeld育儿津贴 Steuerklasse税级变更最后期限与7个月规则合规指南",
+        "h1": "🇩🇪 德国Elterngeld育儿津贴 Steuerklasse税级变更最后期限与7个月规则合规指南",
+        "form_code": "BEEG-StKl",
+        "cap": "最大差额提升 300€/月",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
       }
     },
     {
       "cc": "us",
-      "slug": "b2c-us-fafsa-pell-grant-independent-student-max-award-2026",
-      "seed_query": "fafsa pell grant maximum award 7395 2026 2027",
+      "slug": "b2c-us-form-8880-savers-credit-retirement-contribution-match-2026",
+      "seed_query": "how to claim savers credit form 8880 retirement contributions 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "fafsa pell grant maximum award 7395 2026 2027",
+      "best_query": "how to claim savers credit form 8880 retirement contributions 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "track": "life",
-        "slug": "b2c-us-fafsa-pell-grant-independent-student-max-award-2026",
-        "query": "fafsa pell grant maximum award 7395 2026 2027",
-        "title": "2026-2027 FAFSA Pell Grant Maximum Award $7,395 Qualification Guide",
-        "h1": "🇺🇸 2026-2027 FAFSA Pell Grant Maximum Award $7,395 Qualification Guide",
-        "form_code": "FAFSA",
-        "cap": "$7,395",
-        "deadline": "2027-06-30",
+        "slug": "b2c-us-form-8880-savers-credit-retirement-contribution-match-2026",
+        "query": "how to claim savers credit form 8880 retirement contributions 2026",
+        "title": "2026 Form 8880 Saver's Credit Retirement Contributions Guide",
+        "h1": "🇺🇸 2026 Form 8880 Saver's Credit Retirement Contributions Guide",
+        "form_code": "Form 8880",
+        "cap": "$2,000 max contribution ($1,000 credit)",
+        "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-26T13:26:05Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
       "cc": "uk",
-      "slug": "b2c-uk-attendance-allowance-aa1a-claim-guide-2027",
-      "seed_query": "attendance allowance form aa1a claim guide 2027",
+      "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
+      "seed_query": "UK Attendance Allowance night time supervision examples DWP rejection fix 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "attendance allowance form aa1a claim guide 2027",
+      "best_query": "UK Attendance Allowance night time supervision examples DWP rejection fix 2026",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "uk",
-        "track": "core",
-        "slug": "b2c-uk-attendance-allowance-aa1a-claim-guide-2027",
-        "query": "attendance allowance form aa1a claim guide 2027",
-        "title": "DWP Attendance Allowance AA1A High Rate Claim & Eligibility Guide 2027",
-        "h1": "🇬🇧 DWP Attendance Allowance AA1A High Rate Claim & Eligibility Guide 2027",
-        "form_code": "AA1A",
-        "cap": "Higher rate weekly allowance",
-        "deadline": "2027-04-05",
+        "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
+        "query": "UK Attendance Allowance night time supervision examples DWP rejection fix 2026",
+        "title": "UK Attendance Allowance: How to Document Night-Time Supervision Episodes Without DWP Rejection",
+        "h1": "🇬🇧 UK Attendance Allowance: How to Document Night-Time Supervision Episodes Without DWP Rejection",
+        "form_code": "DWP Attendance Allowance Care-Need Self-Check",
+        "cap": "£5,644.60 / year (Tax-Free)",
+        "deadline": "Active 2026/27 Claim Window",
         "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
         "supporting_docs": [
           "7-day care & supervision frequency log documenting both daytime and night-time assistance",
           "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
           "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-        ],
-        "created_at": "2026-12-26T13:26:05Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "DE",
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": true,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "DE",
       "slug": "b2c-de-elterngeld-zve-grenze-steuerklassen-optimierung-2026",
@@ -215,8 +185,18 @@
       ]
     },
     {
+      "cc": "DE",
+      "slug": "b2c-de-elterngeld-steuerklasse-frist",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
+      "notes": [
+        "MISSING(+25): Exact official form code in headline/title"
+      ]
+    },
+    {
       "cc": "US",
-      "slug": "b2c-us-fafsa-pell-grant-independent-student-max-award-2026",
+      "slug": "b2c-us-form-8880-savers-credit-retirement-contribution-match-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -226,7 +206,7 @@
     },
     {
       "cc": "UK",
-      "slug": "b2c-uk-attendance-allowance-aa1a-claim-guide-2027",
+      "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -237,37 +217,31 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026",
+      "slug": "b2c-us-form-8880-savers-credit-retirement-contribution-match-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-fafsa-pell-grant-independent-student-max-award-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-uk-attendance-allowance-aa1a-claim-guide-2027",
+      "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-independent-student-max-award-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-aa1a-claim-guide-2027.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8880-savers-credit-retirement-contribution-match-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-night-care-diary-dwp-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 2
   },
   "_funnel_snap": {
-    "views": 697,
-    "vh": 116,
-    "vh_b2c": 69,
-    "vh_inst": 47,
+    "views": 700,
+    "vh": 123,
+    "vh_b2c": 75,
+    "vh_inst": 48,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -288,10 +262,10 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 285,
-        "vh": 59,
+        "views": 288,
+        "vh": 60,
         "vh_b2c": 24,
-        "vh_inst": 35,
+        "vh_inst": 36,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
@@ -307,8 +281,8 @@
       },
       "DE": {
         "views": 94,
-        "vh": 24,
-        "vh_b2c": 24,
+        "vh": 29,
+        "vh_b2c": 29,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
@@ -325,8 +299,8 @@
       },
       "AU": {
         "views": 63,
-        "vh": 22,
-        "vh_b2c": 10,
+        "vh": 23,
+        "vh_b2c": 11,
         "vh_inst": 12,
         "calcs": 6,
         "checkouts": 0,
@@ -336,16 +310,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 3268,
+    "agent_card_fetches": 3291,
     "mcp_calls": 66,
     "mcp_real_calls": 44,
     "mcp_probe_calls": 22,
-    "a2a_msgs": 1703,
-    "widget_loads": 75,
+    "a2a_msgs": 1704,
+    "widget_loads": 79,
     "by_country": {
       "GITH": 2,
       "US": 1692,
-      "DE": 16,
+      "DE": 17,
       "PROBE_OR_OTHER": 5,
       "JP": 2,
       "AU": 1,
@@ -357,7 +331,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-26T13:25:53Z",
+    "ts_utc": "2026-12-26T15:19:59Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -367,23 +341,23 @@
     "target_country": "de",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.342,
+    "top_share": 0.381,
     "price_test_recommended": false,
     "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 20 次），优先补齐高频办理步骤与官方变动快讯",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 20,
-      "vh": 69,
+      "vh": 75,
       "heat": {
-        "de": 243.0,
+        "de": 293.0,
         "us": 243.0,
-        "au": 106.0,
+        "au": 116.0,
         "jp": 75.0,
         "uk": 43.0
       }
     },
-    "updated_at": "2026-12-26T13:25:54Z",
+    "updated_at": "2026-12-26T15:20:00Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -441,7 +415,7 @@
       },
       "CA": {
         "flag": "🇨🇦",
-        "http": 200,
+        "http": 0,
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
@@ -848,7 +822,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-26T13:25:55Z",
+    "checked_at": "2026-12-26T15:20:03Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
     "unchanged": 22,
@@ -864,9 +838,9 @@
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "CIVIC_SERVICE_V4",
     "scores": {
-      "de": 243.1,
+      "de": 293.1,
       "us": 243.1,
-      "au": 106.1,
+      "au": 116.1,
       "jp": 75.1,
       "uk": 43.1
     },
@@ -878,31 +852,17 @@
     "runner_up": "us",
     "explore": "uk"
   },
-  "topic_fission": {
-    "triggered": true,
-    "added_count": 8,
-    "slugs": [
-      "b2c-us-form-8880-savers-credit-retirement-contribution-match-2026",
-      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-boost-2027",
-      "b2c-de-elterngeld-zve-grenze-steuerklassen-optimierung-2026",
-      "b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026",
-      "b2c-uk-pension-credit-pc1-3-month-backdating-2027",
-      "b2c-de-kinderzuschlag-wohngeld-plus-anrechnung-but-2026",
-      "b2c-us-fafsa-pell-grant-independent-student-max-award-2026",
-      "b2c-uk-attendance-allowance-aa1a-claim-guide-2027"
-    ]
-  },
   "agent6_l5_proposal": {
-    "title": "建议外围优先生产 AU 精准截止日/报错码指南，主站保持 v2.1 静默收集漏斗样本。",
-    "pain_point_insight": "当前 C 端活人 0 人、精算 0 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。",
-    "breakthrough_play": "已向动态选题池注入 2 个针对 AU/CA 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
-    "conversion_lift_logic": "SQLite v2.1 进化脑 (bayesian_funnel_fallback(no_gemini_key))",
+    "title": "主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。",
+    "pain_point_insight": "核心病灶=高精算互动(20次，贝叶斯精算率26.6%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。",
+    "breakthrough_play": "已向动态选题池注入 1 个针对 DE/US 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
+    "conversion_lift_logic": "SQLite v2.1 进化脑 (bayesian_funnel_fallback(gemini_unavailable))",
     "countdowns": {
       "dec25": -1,
       "dec31": 5,
       "jan10": 15
     },
-    "source": "bayesian_funnel_fallback(no_gemini_key)"
+    "source": "bayesian_funnel_fallback(gemini_unavailable)"
   },
   "price_consistency_audit": {
     "ok": true,
@@ -913,7 +873,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-26T13:26:26Z",
+    "audited_at": "2026-12-26T15:20:29Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1100,30 +1060,30 @@
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
-    "queue_before": 15,
+    "queue_before": 6,
     "added_today": 1,
     "by_country": {
       "US": 0,
-      "UK": 1,
+      "UK": 0,
       "AU": 0,
-      "CA": 0
+      "CA": 1
     },
-    "queue_after": 16,
+    "queue_after": 7,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 16 个社区/图书馆节点 (今日新筛 +1: UK+1 · 日限≤25封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 7 个社区/图书馆节点 (今日新筛 +1: CA+1 · 日限≤25封)",
     "sample_added": [
       {
-        "country": "UK",
-        "org_name": "Royal College of General Practitioners",
-        "domain": "rcgp.org.uk",
-        "email": "info@rcgp.org.uk",
-        "category": "uk_disability_pip_charity",
-        "has_resource_page_signal": false,
+        "country": "CA",
+        "org_name": "Collingwood Public Library",
+        "domain": "collingwoodpubliclibrary.ca",
+        "email": "info@collingwoodpubliclibrary.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": true,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
-        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?track=life&ref=community_resource_uk",
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-26T13:28:43Z"
+        "captured_at": "2026-12-26T15:22:53Z"
       }
     ]
   },
@@ -1131,7 +1091,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-26T13:25:53Z",
+    "checked_at": "2026-12-26T15:19:59Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1170,5 +1130,5 @@
     "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
   "ntfy_http": 200,
-  "ntfy_bytes": 734
+  "ntfy_bytes": 923
 }

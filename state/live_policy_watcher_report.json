@@ -53,7 +53,7 @@
     },
     "CA": {
       "flag": "🇨🇦",
-      "http": 200,
+      "http": 0,
       "closure_signal": "",
       "active_programs": 2,
       "sunset_blocked": 0,
