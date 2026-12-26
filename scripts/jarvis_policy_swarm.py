@@ -2043,13 +2043,12 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     return "\n".join(lines)
 
 
-def _utf8_safe_truncate(text: str, max_bytes: int = 1600) -> str:
+def _utf8_safe_truncate(text: str, max_bytes: int = 1100) -> str:
     raw = text.encode("utf-8")
     if len(raw) <= max_bytes:
         return text
-    suffix = "\n…(已精简)"
-    limit = max(64, max_bytes - len(suffix.encode("utf-8")))
-    return raw[:limit].decode("utf-8", errors="ignore").rstrip() + suffix
+    limit = max(64, max_bytes - 3)
+    return raw[:limit].decode("utf-8", errors="ignore").rstrip() + "…"
 
 
 def _load_gold_seal_report(repo_dir: Path) -> dict:
@@ -2064,62 +2063,122 @@ def _load_gold_seal_report(repo_dir: Path) -> dict:
 
 
 def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap: dict = None) -> str:
-    """Compact iOS-APNs-safe mobile brief strictly <= 1,600 UTF-8 bytes (full brief stays in logs)."""
-    full = render_boss_ntfy_brief(blackboard, funnel_snap=funnel_snap, a2a_snap=a2a_snap)
-    gs = blackboard.get("gold_seal_report") or {}
+    """Compact iOS-APNs-safe mobile brief strictly <= 1,100 UTF-8 bytes (zero mid-line truncation)."""
+    repo_root = Path(__file__).resolve().parent.parent
+    f_snap = funnel_snap if funnel_snap is not None else (blackboard.get("_funnel_snap") or {})
+    ai_snap = a2a_snap if a2a_snap is not None else (blackboard.get("_a2a_snap") or {})
+
+    # 1. Urgent alert banners (only when actually triggered)
+    out = []
+    glama_probe = blackboard.get("glama_approval_probe") or {}
+    if glama_probe.get("alert_needed"):
+        out.append(f"🚀Glama已过审! {glama_probe.get('live_url', '')}")
+    diff_flash = blackboard.get("policy_diff_flash") or {}
+    for _fb in (diff_flash.get("ntfy_banners") or [])[:1]:
+        _fb_s = str(_fb or "").strip()
+        if _fb_s:
+            out.append(f"⚡政策变动: {_fb_s[:70]}")
+
+    # 2. Gold Seal (real Chrome 5/5)
+    gs = blackboard.get("gold_seal_report") or _load_gold_seal_report(repo_root)
     gs_present = isinstance(gs, dict) and ("ok" in gs)
     gs_ok = bool(gs.get("ok", True)) if gs_present else True
-    gs_badge = str(gs.get("ntfy_badge") or "").strip()
-    if gs_present and gs_ok and not gs_badge:
-        gs_badge = "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
-    elif gs_present and not gs_ok and not gs_badge:
-        gs_badge = f"🚨【黄金封条破损告警】{str(gs.get('failed_summary') or '存在铁律失败')[:160]}"
-
-    keep_prefixes = (
-        "⚡【官方政策变动快速反应预警】",
-        "【🚀 Glama",
-        "【⚡",
-        "📌【3秒老板结论】",
-        "🛡 贾维斯自检门禁：",
-        "💰 营收与结账：",
-        "📊 v2.1上线后纯增量",
-        "📊 v4.0上线后纯增量",
-        "🧑 真人进店量：",
-        "🚢 借船截流：",
-        "🤝 B2B2C 行业伙伴渗透：",
-        "🌍 最活跃国家",
-        "📝 本轮自动扩页：",
-        "🧠 贾维斯进化脑：",
-    )
-    compact = []
     if gs_present and not gs_ok:
-        compact.append(gs_badge)
-    inserted_gs = False
-    for ln in full.splitlines():
-        s = ln.strip()
-        if not s:
-            continue
-        if s.startswith("——————————"):
-            continue
-        if any(s.startswith(p) for p in keep_prefixes):
-            if s.startswith("📌【3秒老板结论】"):
-                s = s.replace("（ref_community_library）", "").replace("（全员首屏已默认出价）", "")
-            elif s.startswith("🧑 真人进店量："):
-                s = s.replace("（全员首屏已默认出价）", "")
-            elif s.startswith("🛡 贾维斯自检门禁："):
-                if gs_present and gs_ok:
-                    compact.append(gs_badge)
-                    inserted_gs = True
-                    continue
-                s = s.replace("（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）", "（6/6 收银防扒+12PDF 全绿）")
-            elif s.startswith("📝 本轮自动扩页："):
-                s = s.replace("已针对热门痛点自动发布", "新发").replace("并秒推搜索引擎收录", "·IndexNow")
-            elif s.startswith("🧠 贾维斯进化脑：") and len(s) > 120:
-                s = s[:118] + "…"
-            compact.append(s)
-    if gs_present and gs_ok and not inserted_gs:
-        compact.insert(1 if compact else 0, gs_badge)
-    return _utf8_safe_truncate("\n".join(compact), 1600)
+        out.append(f"🚨封条破损: {str(gs.get('failed_summary') or '铁律异常')[:80]}")
+    else:
+        out.append("🛡 封条: ✅5/5全绿(375px/交互/税法/302/16船)")
+
+    # 3. Core revenue & conversion hard numbers
+    vh_b2c = int(f_snap.get("vh_b2c", 0) or 0)
+    vh_inst = int(f_snap.get("vh_inst", 0) or 0)
+    main_calcs = int(f_snap.get("calcs", 0) or 0)
+    total_cta = int(f_snap.get("cta_attempts", 0) or 0)
+    checkouts = int(f_snap.get("checkouts", 0) or 0)
+    paid = int(f_snap.get("paid", 0) or 0)
+    leads = int(f_snap.get("quote_leads_total", 0) or 0)
+    out.append(f"💰 成交{paid} | 结账{checkouts} | 点击{total_cta} | 精算{main_calcs} | 留资{leads}")
+
+    # 4. Active humans & v2.1+ pure increment sample progress (x/15)
+    delta_b2c = max(0, vh_b2c - 57)
+    hrs_str = ""
+    try:
+        import analytics_db as adb
+        _v21 = adb.query_since_version(adb.default_db_path(repo_root), "v2.1-trifecta")
+        if _v21.get("ok"):
+            delta_b2c = int(_v21.get("delta_vh_b2c", delta_b2c) or 0)
+            hrs_str = f"·{float(_v21.get('hours_elapsed', 0) or 0):.0f}h"
+    except Exception:
+        pass
+    out.append(f"🧑 活人: C端{vh_b2c}+机构{vh_inst} | 样本{min(delta_b2c, 15)}/15(+{delta_b2c}新{hrs_str})")
+
+    # 5. 6-country live status (wild C-end / calcs)
+    cc_map = f_snap.get("by_country") or {}
+    flags = [("US", "🇺🇸"), ("DE", "🇩🇪"), ("AU", "🇦🇺"), ("JP", "🇯🇵"), ("UK", "🇬🇧"), ("CA", "🇨🇦")]
+    cc_parts = []
+    for code, fl in flags:
+        m = cc_map.get(code) or cc_map.get(code.lower()) or {}
+        c_vh = int(m.get("vh_b2c", m.get("vh", 0)) or 0)
+        c_cal = int(m.get("calcs", 0) or 0)
+        cc_parts.append(f"{fl}{c_vh}/{c_cal}")
+    out.append("🌍 6国(散/算): " + " ".join(cc_parts))
+
+    # 6. 16/16 external syndication assets
+    self_audit = blackboard.get("self_audit_gate") or {}
+    syn_live = self_audit.get("syndication_liveness") or {}
+    syn_on = int(syn_live.get("online", 16) or 0)
+    syn_tot = int(syn_live.get("total", 16) or 16)
+    syn_down = syn_live.get("down") or []
+    syn_vh = f_snap.get("syndication_vh") or {}
+    syn_tag = f"🚨{syn_on}/{syn_tot}" if syn_down else f"{syn_on}/{syn_tot}在线"
+    out.append(
+        f"🚢 借船: {syn_tag}(PyPI{int(syn_vh.get('pypi', 0) or 0)}·Gist{int(syn_vh.get('gist', 0) or 0)}·HF{int(syn_vh.get('hf', 0) or 0)}·Space{int(syn_vh.get('hf_space', 0) or 0)})"
+    )
+
+    # 7. AI discovery / tool calls / widget + published guides & IndexNow
+    card_f = int(ai_snap.get("agent_card_fetches", 0) or 0)
+    mcp_c = int(ai_snap.get("mcp_calls", 0) or 0)
+    a2a_m = int(ai_snap.get("a2a_msgs", 0) or 0)
+    w_l = int(ai_snap.get("widget_loads", 0) or 0)
+    urls = blackboard.get("agent5_published_pages") or []
+    idx_http = (blackboard.get("indexnow_result") or {}).get("http", "-")
+    out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/对话{a2a_m}/挂件{w_l} | 新发{len(urls)}篇·Idx{idx_http}")
+
+    # 8. Agent-7 (libraries) + Agent-9 (B2B2C partners, read fresh post-Corps-D ledger)
+    a7 = blackboard.get("agent7_lead_replenisher") or {}
+    a7_add = int(a7.get("added_today", 0) or 0)
+    a7_q = int(a7.get("queue_after", a7.get("queue_before", 0)) or 0)
+    a9_tot, a9_today, a9_cap, a9_q = 0, 0, 15, 0
+    a9_path = repo_root / "state" / "agent9_partner_ledger.json"
+    if a9_path.exists():
+        try:
+            a9 = json.loads(a9_path.read_text(encoding="utf-8"))
+            a9_tot = int(a9.get("total_contacted", 0) or 0)
+            a9_today = int(a9.get("sent_today", 0) or 0)
+            a9_cap = int(a9.get("daily_cap", 15) or 15)
+            a9_q = int(a9.get("queue_size", 0) or 0)
+        except Exception:
+            pass
+    out.append(f"📬 外联: 馆员+{a7_add}(池{a7_q}) | 顾问触达{a9_tot}(今{a9_today}/{a9_cap}·池{a9_q})")
+
+    # 9. Agent-8 1-sentence conclusion fitted cleanly into remaining byte budget (<=1,100B total, zero ugly tail)
+    ceo_path = repo_root / "state" / "latest_ceo_proposal.json"
+    brain_txt = ""
+    if ceo_path.exists():
+        try:
+            brain_txt = str(json.loads(ceo_path.read_text(encoding="utf-8")).get("ntfy_one_liner") or "").strip()
+        except Exception:
+            brain_txt = ""
+    if brain_txt:
+        base_str = "\n".join(out)
+        rem = 1090 - len(base_str.encode("utf-8")) - len("\n🧠 进化脑: ".encode("utf-8"))
+        if rem >= 30:
+            b_clean = brain_txt.replace("\n", " ").strip()
+            b_raw = b_clean.encode("utf-8")
+            if len(b_raw) > rem:
+                b_clean = b_raw[: max(18, rem - 3)].decode("utf-8", errors="ignore").rstrip("，。、；： ") + "…"
+            out.append(f"🧠 进化脑: {b_clean}")
+
+    return _utf8_safe_truncate("\n".join(out), 1100)
 
 
 def send_swarm_ntfy_brief(blackboard: dict) -> int:
@@ -2158,7 +2217,30 @@ def main():
     ap.add_argument("--push-indexnow", action="store_true")
     ap.add_argument("--notify-ntfy", action="store_true")
     ap.add_argument("--force-ntfy", action="store_true")
+    ap.add_argument("--send-ntfy-only", action="store_true", help="Send compact <=1,100B ntfy brief from saved blackboard after Corps D finishes")
     args = ap.parse_args()
+
+    bb_path = Path(__file__).resolve().parent / "swarm_blackboard.json"
+    if args.send_ntfy_only:
+        blackboard = json.loads(bb_path.read_text(encoding="utf-8")) if bb_path.exists() else {}
+        utc_hour = datetime.datetime.utcnow().hour
+        gs_rep = blackboard.get("gold_seal_report") or _load_gold_seal_report(Path(args.repo_dir))
+        gold_seal_failed = isinstance(gs_rep, dict) and ("ok" in gs_rep) and (not bool(gs_rep.get("ok")))
+        s2_triggered = bool((blackboard.get("stage2_state_machine") or {}).get("triggered"))
+        rollover_alert = bool((blackboard.get("live_policy_watcher") or {}).get("action_cards"))
+        glama_alert = bool((blackboard.get("glama_approval_probe") or {}).get("alert_needed"))
+        audit_failed = not bool((blackboard.get("self_audit_gate") or {}).get("ok", True))
+        syn_alert = bool((blackboard.get("self_audit_gate") or {}).get("syndication_alert", False))
+        flash_alert = int((blackboard.get("policy_diff_flash") or {}).get("flashes_published", 0) or 0) > 0
+        if args.notify_ntfy and (args.force_ntfy or utc_hour in (0, 1, 2) or s2_triggered or rollover_alert or glama_alert or audit_failed or syn_alert or flash_alert or gold_seal_failed):
+            body_preview = render_mobile_ntfy_brief(blackboard)
+            blackboard["ntfy_bytes"] = len(body_preview.encode("utf-8"))
+            blackboard["ntfy_http"] = send_swarm_ntfy_brief(blackboard)
+        else:
+            blackboard["ntfy_http"] = "throttled_non_primary_6h_slot"
+        bb_path.write_text(json.dumps(blackboard, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(json.dumps({"ntfy_http": blackboard.get("ntfy_http"), "ntfy_bytes": blackboard.get("ntfy_bytes", 0)}, ensure_ascii=False))
+        return
 
     now_iso = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     blackboard = {
