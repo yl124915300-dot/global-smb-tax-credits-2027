@@ -426,9 +426,11 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
                 if len(clean_queue) + len(added) >= target_fill:
                     break
 
-    final_queue = clean_queue + added
+    # Prioritize CA (break 0/0 ice) -> US -> UK -> AU at the head of outreach queue
+    cc_prio = {"CA": 0, "US": 1, "UK": 2, "AU": 3}
+    final_queue = sorted(clean_queue + added, key=lambda x: cc_prio.get(str((x or {}).get("country") or "").upper(), 9))
     kv_written = False
-    if not dry_run and (added or len(clean_queue) != len(raw_queue)):
+    if not dry_run and (added or len(clean_queue) != len(raw_queue) or [x.get("domain") for x in final_queue] != [x.get("domain") for x in raw_queue]):
         kv_written = kv_put_json("cloud_queue:b2c_community_resources", final_queue)
 
     cc_str = " / ".join(f"{k}+{v}" for k, v in by_cc.items() if v > 0) or "无新增"

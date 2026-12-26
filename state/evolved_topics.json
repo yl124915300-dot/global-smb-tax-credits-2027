@@ -1,7 +1,23 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T13:26:05Z",
+  "updated_at": "2026-12-26T15:05:01Z",
   "topics": [
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
+      "query": "UK Attendance Allowance night time supervision examples DWP rejection fix 2026",
+      "title": "UK Attendance Allowance: How to Document Night-Time Supervision Episodes Without DWP Rejection",
+      "h1": "🇬🇧 UK Attendance Allowance: How to Document Night-Time Supervision Episodes Without DWP Rejection",
+      "form_code": "DWP Attendance Allowance Care-Need Self-Check",
+      "cap": "£5,644.60 / year (Tax-Free)",
+      "deadline": "Active 2026/27 Claim Window",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "英国长者护理津贴最容易因口语化描述被拒的核验点，直连 v2.1 护理日志 A4 样张。",
+      "created_at": "2026-12-26T15:05:01Z",
+      "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+      "consumed": false
+    },
     {
       "cc": "us",
       "track": "core",
@@ -463,153 +479,6 @@
         "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2026-12-25T19:26:19Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "track": "core",
-      "slug": "b2c-au-medicare-safety-net-threshold-adjustment-2026-2027",
-      "query": "medicare safety net threshold concessional general 2026 2027",
-      "title": "2026-2027 Medicare Safety Net Thresholds: Maximizing Concessional and General Out-of-Pocket Rebates",
-      "h1": "🇦🇺 2026-2027 Medicare Safety Net Thresholds: Maximizing Concessional and General Out-of-Pocket Rebates",
-      "form_code": "Services Australia Claim",
-      "cap": "Safety Net Threshold cap",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2026-12-25T19:26:19Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "us",
-      "track": "life",
-      "slug": "b2c-us-fafsa-pell-grant-7395-aotc-aca-cliff-guard-2026-2027",
-      "query": "fafsa pell grant 7395 aotc 2500 aca magi cliff guard 2026 2027",
-      "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Strategy",
-      "h1": "🇺🇸 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Strategy",
-      "form_code": "FAFSA / Form 8863",
-      "cap": "$7,395 Pell Grant",
-      "deadline": "2027-06-30",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-      "supporting_docs": [
-        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-      ],
-      "created_at": "2026-12-25T19:26:19Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-tokyo-zero-emi-housing-grant-2026-2027",
-      "query": "tokyo zero emi housing grant subsidy maximum 2400000 yen 2027",
-      "title": "Tokyo Zero-Emission Housing Grant Maximum 2,400,000 Yen Subsidy Rules",
-      "h1": "🇯🇵 Tokyo Zero-Emission Housing Grant Maximum 2,400,000 Yen Subsidy Rules",
-      "form_code": "Tokyo Zero-Emi App",
-      "cap": "2,400,000 JPY",
-      "deadline": "2027-03-31",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-25T17:05:20Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-medical-selfmed-tax-deduction-optimization-2026",
-      "query": "medical expense tax deduction vs self medication tax system optimization 2026",
-      "title": "Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
-      "h1": "🇯🇵 Japan Medical Expense Tax Deduction vs Self-Medication Tax System Optimization",
-      "form_code": "Kakutei Shinkoku",
-      "cap": "Variable deduction",
-      "deadline": "2027-03-15",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-25T17:05:20Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "life",
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-2026-2027",
-      "query": "elterngeld 175000 euro zve grenze steuerklassen optimization 2026 2027",
-      "title": "Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
-      "h1": "🇩🇪 Elterngeld & Steuerklassen Optimization Under 175,000€ zvE Limit 2026/2027",
-      "form_code": "Elterngeldantrag",
-      "cap": "1,800 EUR monthly",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-      ],
-      "created_at": "2026-12-25T17:05:20Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "uk",
-      "track": "core",
-      "slug": "b2c-uk-boiler-upgrade-scheme-off-gas-grid-boost-2026-2027",
-      "query": "uk boiler upgrade scheme off gas grid boost 9000 pounds 2026 2027",
-      "title": "UK Boiler Upgrade Scheme £9,000 Off-Gas-Grid Boost Application Rules",
-      "h1": "🇬🇧 UK Boiler Upgrade Scheme £9,000 Off-Gas-Grid Boost Application Rules",
-      "form_code": "BUS Voucher",
-      "cap": "9,000 GBP",
-      "deadline": "2027-03-31",
-      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
-      "supporting_docs": [
-        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-      ],
-      "created_at": "2026-12-25T17:05:20Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "track": "core",
-      "slug": "b2c-au-medicare-safety-net-threshold-2026-2027",
-      "query": "medicare safety net threshold concessional general 2026 2027",
-      "title": "2026/2027 Medicare Safety Net Concessional and General Thresholds",
-      "h1": "🇦🇺 2026/2027 Medicare Safety Net Concessional and General Thresholds",
-      "form_code": "Medicare Claim",
-      "cap": "Variable threshold offset",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2026-12-25T17:05:20Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
     }
   ]

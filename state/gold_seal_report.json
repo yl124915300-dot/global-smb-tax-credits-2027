@@ -2,9 +2,9 @@
   "ok": true,
   "passed_count": 5,
   "total_count": 5,
-  "checked_at": "2026-12-26T13:25:53Z",
-  "runner": "github_actions",
-  "chrome_bin": "/usr/bin/google-chrome",
+  "checked_at": "2026-12-26T15:17:28Z",
+  "runner": "local",
+  "chrome_bin": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
   "laws": [
     {
       "id": 1,

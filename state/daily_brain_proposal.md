@@ -8,3 +8,11 @@
 - **Main-Site Evolution Proposal**: 建议外围优先生产 AU 精准截止日/报错码指南，主站保持 v2.1 静默收集漏斗样本。
 - **Risk Assessment**: Low — peripheral-first execution; main-site proposal requires explicit CEO review & 5/5 Gold-Seal verification before deployment.
 
+## 2026-12-26 (2026-12-26T15:05:01Z)
+- **Engine & Diagnosis**: `bayesian_funnel_fallback(gemini_unavailable)` · `HIGH_CALC_ZERO_CLICK_ZERO_LEAD`
+- **Data Basis**: B2C Humans=75 · Calcs=20 · Quote Leads=0 · Paid=0 · PyPI=4
+- **Diagnosis**: 核心病灶=高精算互动(20次，贝叶斯精算率26.6%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。
+- **Target Module & Peripheral Action**: 已向动态选题池注入 1 个针对 DE/US 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。 (Injected Topics: `UK:b2c-uk-attendance-allowance-night-care-diary-dwp-2026`)
+- **Main-Site Evolution Proposal**: 主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。
+- **Risk Assessment**: Low — peripheral-first execution; main-site proposal requires explicit CEO review & 5/5 Gold-Seal verification before deployment.
+

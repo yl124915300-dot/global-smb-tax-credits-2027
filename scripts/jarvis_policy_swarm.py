@@ -1150,12 +1150,12 @@ SAMPLE_LOCK_CTA = {
 }
 
 HERO_CTA_COPY = {
-    "us": ("⚡ Calculate Your 2026 MAGI Phase-Out & Preview Custom A4 Action Sheet ($12 Optional PDF)", "Official IRS filing is 100% free · Live A4 preview & free email snapshot · No signup"),
+    "us": ("⚡ Calculate Your 2026 MAGI Phase-Out & Preview Custom A4 Action Sheet ($9.90 Optional PDF)", "Official IRS filing is 100% free · Live A4 preview & free email snapshot · No signup"),
     "jp": ("⚡ 年収別ふるさと納税上限・確定申告判定＆専用A4確認書プレビュー（完全版PDF ¥980）", "※公式窓口の申請自体は無料です · A4実物プレビュー＆無料メール保存対応 · 登録不要"),
-    "de": ("⚡ zvE-Förderquote (50–80 %) exakt berechnen & A4-Vertragsklausel live prüfen (PDF 14 €)", "Offizieller Behördenantrag ist kostenlos · Live A4-Vorschau & Gratis-E-Mail-Snapshot"),
-    "uk": ("⚡ Check Care Tier / £9k BUS Grant & Preview Custom A4 Claim Statement (£9.90 Optional PDF)", "Official DWP/GOV.UK filing is 100% free · Live A4 wording preview · No signup"),
-    "au": ("⚡ Calculate Dec 31 Safety Net & CCS Hours + Preview Custom A4 Sheet (A$15 Optional PDF)", "Official myGov/Services Australia filing is 100% free · Live A4 preview & free email save"),
-    "ca": ("⚡ Calculate CRA CCB, RRSP Double-Leverage & FHSA + Preview A4 Sheet (CA$16 / $12 USD PDF)", "Official CRA NETFILE / My Account filing is 100% free · Live A4 preview · No signup"),
+    "de": ("⚡ zvE-Förderquote (50–80 %) exakt berechnen & A4-Vertragsklausel live prüfen (PDF 9,90 €)", "Offizieller Behördenantrag ist kostenlos · Live A4-Vorschau & Gratis-E-Mail-Snapshot"),
+    "uk": ("⚡ Check Care Tier / £9k BUS Grant & Preview Custom A4 Claim Statement (£7.90 Optional PDF)", "Official DWP/GOV.UK filing is 100% free · Live A4 wording preview · No signup"),
+    "au": ("⚡ Calculate Dec 31 Safety Net & CCS Hours + Preview Custom A4 Sheet (A$14.90 Optional PDF)", "Official myGov/Services Australia filing is 100% free · Live A4 preview & free email save"),
+    "ca": ("⚡ Calculate CRA CCB, RRSP Double-Leverage & FHSA + Preview A4 Sheet (CA$13.90 / $9.90 USD PDF)", "Official CRA NETFILE / My Account filing is 100% free · Live A4 preview · No signup"),
 }
 
 
@@ -1610,14 +1610,14 @@ def fetch_a2a_mcp_radar_snapshot() -> dict:
 
 
 def check_5country_price_consistency() -> dict:
-    """Read-only daily price consistency audit against Creem real settlement prices ($12/£9.90/14€/¥980/A$15)."""
+    """Read-only daily price consistency audit against Creem real settlement prices ($9.90/£7.90/9,90 €/¥980/A$14.90/CA$13.90)."""
     expected = {
-        "us": ("$12", ["$9 ·", "($9"]),
-        "uk": ("£9.90", ["£6.90"]),
-        "de": ("14 €", ["9,90 €"]),
+        "us": ("$9.90", ["$7.90", "$4.90"]),
+        "uk": ("£7.90", ["£6.90"]),
+        "de": ("9,90 €", ["19 €"]),
         "jp": ("¥980", ["¥680"]),
-        "au": ("A$15", ["A$11"]),
-        "ca": ("CA$16", ["CA$11"]),
+        "au": ("A$14.90", ["A$11"]),
+        "ca": ("CA$13.90", ["CA$11"]),
     }
     ok_n = 0
     mismatches = []
@@ -1913,7 +1913,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     price_line = ""
     if isinstance(price_audit, dict):
         price_line = (
-            f"🏷️ 五国价格一致性巡检：✅ {price_audit.get('passed', 5)}/5 与Creem实价一致（$12/£9.90/14€/¥980/A$15，零重影）"
+            f"🏷️ 六国价格一致性巡检：✅ {price_audit.get('passed', 6)}/6 与Creem实价一致（$9.90/£7.90/9,90 €/¥980/A$14.90/CA$13.90，零重影）"
             if price_audit.get("ok")
             else f"🏷️ 五国价格一致性巡检：🚨 发现异常（{', '.join(price_audit.get('mismatches') or [])}）"
         )

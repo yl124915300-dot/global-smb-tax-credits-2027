@@ -47,7 +47,7 @@ CONSTITUTIONAL_BAN_PATTERNS = [
     ("de_e_auto", re.compile(r"\be-auto-pr[äa]mie\b|\be-auto\b", re.I)),
     ("de_stale_70_21k", re.compile(r"bis\s*70\s*%|21[.,]000\s*(?:€|eur)\b", re.I)),
     ("jp_365_stack", re.compile(r"365\s*万", re.I)),
-    ("legacy_price", re.compile(r"(?:\$9\s*·|\(\$9\b|¥680\b|£6\.90\b|9[.,]90\s*€|A\$11\b)", re.I)),
+    ("legacy_price", re.compile(r"(?:\$9\s*·|\(\$9(?!\.90)\b|\$7\.90\b|\$4\.90\b|¥680\b|£6\.90\b|A\$11\b)", re.I)),
     ("paypal_citizen", re.compile(r"\bpaypal\b", re.I)),
 ]
 
@@ -58,12 +58,12 @@ F12_LOCKED_CODES_RE = re.compile(
 )
 
 LIVE_PRICES = {
-    "us": ("$12", ["$9 ·", "($9"]),
-    "de": ("14 €", ["9,90 €", "9.90 €"]),
+    "us": ("$9.90", ["$7.90", "$4.90"]),
+    "de": ("9,90 €", ["19 €", "29 €"]),
     "jp": ("¥980", ["¥680"]),
-    "uk": ("£9.90", ["£6.90"]),
-    "au": ("A$15", ["A$11"]),
-    "ca": ("CA$16", ["CA$11", "$29"]),
+    "uk": ("£7.90", ["£6.90"]),
+    "au": ("A$14.90", ["A$11"]),
+    "ca": ("CA$13.90", ["CA$11", "$29"]),
 }
 
 SUNSET_REDIRECT_EXEMPT = {
