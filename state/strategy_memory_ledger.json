@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2026-12-26T01:47:51Z",
+  "updated_at": "2026-12-26T04:13:12Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -1747,6 +1747,225 @@
         "a2a_rpc_messages": 1701,
         "widget_loads": 65
       }
+    },
+    {
+      "ts": "2026-12-26T04:13:12Z",
+      "kv_live": false,
+      "totals": {
+        "views": 0,
+        "vh": 0,
+        "vh_b2c": 0,
+        "vh_inst": 0,
+        "calcs": 0,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "CA": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "npm_pkg": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "openai_gpt_store": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gh_release": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 0,
+        "mcp_tool_calls": 0,
+        "a2a_rpc_messages": 0,
+        "widget_loads": 0
+      }
     }
   ],
   "active_experiments": [
@@ -1767,6 +1986,30 @@
         "vh_b2c": 68,
         "vh_inst": 47,
         "calcs": 20,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "status": "observing (2.4h/24h)"
+    },
+    {
+      "exp_id": "exp-2026-12-26-au",
+      "started_at": "2026-12-26T04:13:12Z",
+      "hypothesis": "聚焦高活跃国 AU 与 PyPI 开源精准词群，通过高痛点长尾页提升精算→A4样张留资转化。",
+      "target_country": "AU",
+      "target_channel": "seo+pypi_pkg",
+      "expected_metric": "vh_b2c>=+3 OR quote_leads>=1 OR cta_attempts>=1 in 24h",
+      "injected_slugs": [
+        "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+        "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026"
+      ],
+      "baseline_totals": {
+        "views": 0,
+        "vh": 0,
+        "vh_b2c": 0,
+        "vh_inst": 0,
+        "calcs": 0,
         "quote_leads": 0,
         "cta_attempts": 0,
         "checkouts": 0,
@@ -2011,6 +2254,20 @@
       "rejected_topics": [],
       "exp_reviews": [
         "❌ 实验 exp-2026-12-25-us 24h无显著提升(Δ活人+8/Δ精算+0)，已打入避坑清单"
+      ]
+    },
+    {
+      "ts": "2026-12-26T04:13:12Z",
+      "engine_used": "bayesian_funnel_fallback(no_gemini_key)",
+      "diagnosis_code": "TRAFFIC_NO_CALC",
+      "diagnosis_zh": "当前 C 端活人 0 人、精算 0 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。",
+      "accepted_slugs": [
+        "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+        "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "实验 exp-2026-12-26-de 仍在24h观察窗(2.4h)，暂不提前下结论"
       ]
     }
   ]

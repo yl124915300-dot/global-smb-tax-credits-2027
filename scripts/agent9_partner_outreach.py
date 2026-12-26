@@ -413,6 +413,49 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
         board_path.write_text(json.dumps(board, ensure_ascii=False, indent=2), encoding="utf-8")
     ledger_path.parent.mkdir(parents=True, exist_ok=True)
     ledger_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Cross-module sync to main-site KV `telemetry:agent9_partners:v1` for unified daily review brief
+    kv_synced = False
+    sync_payload = json.dumps({
+        "total_contacted": total_contacted,
+        "sent_today": sent_today,
+        "queue_size": len(queue),
+        "daily_cap": DAILY_PARTNER_CAP,
+        "updated_at": out["updated_at"],
+    })
+    cf_acc = os.environ.get("CF_ACCOUNT_ID", "").strip()
+    cf_ns = os.environ.get("CF_KV_NS_ID", "").strip()
+    cf_em = os.environ.get("CF_API_EMAIL", os.environ.get("CLOUDFLARE_EMAIL", "")).strip()
+    cf_key = os.environ.get("CF_API_KEY", os.environ.get("CLOUDFLARE_API_KEY", "")).strip()
+    if cf_acc and cf_ns and cf_em and cf_key:
+        try:
+            cp_kv = subprocess.run(
+                [
+                    "/usr/bin/curl", "-4", "-sS", "--max-time", "10", "-X", "PUT",
+                    "-H", f"X-Auth-Email: {cf_em}", "-H", f"X-Auth-Key: {cf_key}",
+                    "-H", "Content-Type: text/plain", "--data-binary", sync_payload,
+                    f"https://api.cloudflare.com/client/v4/accounts/{cf_acc}/storage/kv/namespaces/{cf_ns}/values/telemetry:agent9_partners:v1",
+                ],
+                capture_output=True, text=True, timeout=14,
+            )
+            kv_synced = cp_kv.returncode == 0 and '"success":true' in cp_kv.stdout.replace(" ", "")
+        except Exception:
+            kv_synced = False
+    elif os.environ.get("ADMIN_TEST_KEY", "").strip():
+        try:
+            adm_k = os.environ["ADMIN_TEST_KEY"].strip()
+            cp_ad = subprocess.run(
+                [
+                    "/usr/bin/curl", "-4", "-sS", "--max-time", "10", "-X", "POST",
+                    "-H", "Content-Type: application/json", "-H", f"X-Admin-Key: {adm_k}",
+                    "--data-binary", sync_payload, f"{MAIN_ORIGIN}/api/admin/sync-partner-stats",
+                ],
+                capture_output=True, text=True, timeout=14,
+            )
+            kv_synced = cp_ad.returncode == 0 and '"ok":true' in cp_ad.stdout.replace(" ", "")
+        except Exception:
+            kv_synced = False
+    out["kv_synced"] = kv_synced
     return out
 
 

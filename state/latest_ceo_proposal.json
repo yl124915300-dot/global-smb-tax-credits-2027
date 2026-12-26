@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-26T01:47:51Z",
-  "engine_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-26T04:13:12Z",
+  "engine_used": "bayesian_funnel_fallback(no_gemini_key)",
   "is_day0_baseline": false,
   "diagnosis_code": "TRAFFIC_NO_CALC",
-  "diagnosis_zh": "全站累计68访人活、20次精算(29.4%计算率)，但留资与付费依然为0，需强化A4文档预览直接呈现行政价值",
-  "autonomous_action_zh": "基于Google真实高频搜词与法规，生成DE与JP高痛点长尾公民行政引导页",
-  "main_site_ceo_proposal_zh": "在计算结果页末尾直接嵌入A4动态表单的实时统计摘要，消除用户从精算到下载样张的认知断层",
+  "diagnosis_zh": "当前 C 端活人 0 人、精算 0 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。",
+  "autonomous_action_zh": "已向动态选题池注入 2 个针对 AU/CA 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
+  "main_site_ceo_proposal_zh": "建议外围优先生产 AU 精准截止日/报错码指南，主站保持 v2.1 静默收集漏斗样本。",
   "injected_topics": [
     {
-      "cc": "de",
-      "slug": "b2c-de-elterngeld-steuerklasse-frist",
-      "title": "德国Elterngeld育儿津贴 Steuerklasse税级变更最后期限与7个月规则合规指南"
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+      "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70"
     },
     {
       "cc": "jp",
-      "slug": "b2c-jp-furusato-onestop-dashiwasure",
-      "title": "日本故乡税ワンストップ特例申请书错过1月10日截止日期？申告所得税修正全指引"
+      "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
+      "title": "ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "❌ 实验 exp-2026-12-25-us 24h无显著提升(Δ活人+8/Δ精算+0)，已打入避坑清单"
+    "实验 exp-2026-12-26-de 仍在24h观察窗(2.4h)，暂不提前下结论"
   ],
-  "ntfy_one_liner": "全站累计68访人活、20次精算(29.4%计算率)，但留资与付费依然为0，需强化A4文档预览直接呈现行政价值｜已自主注入2个高痛点长尾词；主站建议：在计算结果页末尾直接嵌入A4动态表单的实时统计摘要，消除用户从精算到下载样张的认知断层"
+  "ntfy_one_liner": "当前 C 端活人 0 人、精算 0 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。｜已自主注入2个高痛点长尾词；主站建议：建议外围优先生产 AU 精准截止日/报错码指南，主站保持 v2.1 静默收集漏斗样本。"
 }

@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-26",
-  "updated_at": "2026-12-26T01:23:50Z",
+  "updated_at": "2026-12-26T04:12:21Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 132,
+  "total_policies": 130,
   "countries": [
     "AU",
     "CA",
@@ -15,30 +15,6 @@
     "US"
   ],
   "policies": [
-    {
-      "id": "b2c-us-schedule-c-qbi-safe-harbor-deduction-2026",
-      "country": "US",
-      "title": "2026 Self-Employed QBI Deduction & Tax Credit Guide",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-c-qbi-safe-harbor-deduction-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "cap": "20% QBI deduction",
-      "eligibility": "Schedule C / IRC § 199A",
-      "deadline": "2027-04-15",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
-    {
-      "id": "b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026",
-      "country": "DE",
-      "title": "Wohngeld, Kinderzuschlag & §35a EStG: Förder-Guide für Familien",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-wohngeld-plus-kinderzuschlag-but-anrechnung-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
-      "cap": "297 €/Child KiZ max",
-      "eligibility": "Wohngeld- / KiZ-Antrag",
-      "deadline": "2027-06-30",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
     {
       "id": "auqld2027",
       "country": "AU",

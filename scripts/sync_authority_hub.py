@@ -598,7 +598,11 @@ pre{{background:#0b1120;border:1px solid #334155;border-radius:8px;padding:10px;
     <p style="font-size:13.5px;color:#cbd5e1;margin:0">Zero development cost · Zero ads · Zero signup for your clients. Built for independent Energieberater, Japanese FP / 工務店 blogs, US Enrolled Agents &amp; bookkeepers, UK welfare advisers, Canadian tax preparers, Australian tax agents, and public libraries.</p>
   </div>
   <div class="card">
-    <h2 style="font-size:16px;margin:0 0 10px;color:#38bdf8">1. Copy Your Country’s 1-Line Embed Code (Shadow-DOM Isolated)</h2>
+    <h2 style="font-size:16px;margin:0 0 8px;color:#38bdf8">1. Personalized Partner Tracking Code Generator (Optional)</h2>
+    <p style="font-size:12.5px;color:#94a3b8;margin:0 0 10px">Enter your firm, practice, or blog name to auto-embed your <code>data-partner</code> attribution tag into all 6 country snippets below (leave blank for pure clean code):</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+      <input id="partnerNameInput" type="text" placeholder="e.g. mueller-energie or tanaka-fp-blog" oninput="updatePartnerCodes()" style="flex:1 1 220px;min-width:0;max-width:100%;background:#020617;color:#f8fafc;border:1px solid #334155;border-radius:8px;padding:9px 11px;font-size:13px">
+    </div>
     <div class="grid">
       <div class="cc-box"><strong>🇩🇪 Deutschland (Energieberater · Heizungsbau)</strong><div style="font-size:12px;color:#94a3b8">KfW 458 (80 % / 22.400 €) · Elterngeld · Wohngeld Plus</div><pre id="codeDE">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="DE" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeDE',this)">📋 Code kopieren</button></div>
       <div class="cc-box"><strong>🇯🇵 日本（独立系FP・工務店ブログ向け）</strong><div style="font-size:12px;color:#94a3b8">住宅補助・ふるさと納税・育休10割・医療費控除</div><pre id="codeJP">&lt;script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="JP" data-mode="b2c"&gt;&lt;/script&gt;</pre><button class="btn" type="button" onclick="cp('codeJP',this)">📋 コードをコピー</button></div>
@@ -614,7 +618,18 @@ pre{{background:#0b1120;border:1px solid #334155;border-radius:8px;padding:10px;
     <p style="font-size:12px;color:#94a3b8;margin-top:12px">Official government filing is always 100% FREE on official portals. Partners incur zero fees and zero maintenance. <a href="index.html" style="color:#38bdf8">← Back to Global Citizen Policy Hub</a></p>
   </div>
 </div>
-<script>function cp(id,btn){{var t=(document.getElementById(id)||{{}}).textContent||'';if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){{}});var o=btn.textContent;btn.textContent='✅ Copied!';setTimeout(function(){{btn.textContent=o;}},1800);}}</script>
+<script>
+function updatePartnerCodes(){{
+  var raw=(document.getElementById('partnerNameInput')||{{}}).value||'';
+  var slug=raw.trim().toLowerCase().replace(/[^a-z0-9._-]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40);
+  var pAttr=slug?(' data-partner="'+slug+'"'):'';
+  ['DE','JP','US','UK','CA','AU'].forEach(function(cc){{
+    var el=document.getElementById('code'+cc);
+    if(el) el.textContent='<script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="'+cc+'" data-mode="b2c"'+pAttr+'><\\/script>';
+  }});
+}}
+function cp(id,btn){{var t=(document.getElementById(id)||{{}}).textContent||'';if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){{}});var o=btn.textContent;btn.textContent='✅ Copied!';setTimeout(function(){{btn.textContent=o;}},1800);}}
+</script>
 </body></html>"""
     (docs_dir / "embed-partner.html").write_text(partner_html, encoding="utf-8")
     if f"{pages_origin}/embed-partner.html" not in sitemap_urls:

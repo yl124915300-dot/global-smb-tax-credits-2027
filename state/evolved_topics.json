@@ -1,7 +1,39 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T01:47:51Z",
+  "updated_at": "2026-12-26T04:13:12Z",
   "topics": [
+    {
+      "cc": "au",
+      "track": "core",
+      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+      "query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
+      "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
+      "h1": "🇦🇺 Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
+      "form_code": "Services Australia Medicare Safety Net Family Registration",
+      "cap": "80% Out-of-Pocket Rebate",
+      "deadline": "Dec 31, 2026 Reset (Rises Jan 1, 2027)",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+      "rationale": "澳洲 12/31 跨年门槛上涨 ($861.20→$894.70) 倒计时 10 天最强紧迫刚需。",
+      "created_at": "2026-12-26T04:13:12Z",
+      "engine_used": "bayesian_funnel_fallback(no_gemini_key)",
+      "consumed": false
+    },
+    {
+      "cc": "jp",
+      "track": "core",
+      "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
+      "query": "ふるさと納税 ワンストップ特例 医療費控除 併用 無効 確定申告 やり直し 2026",
+      "title": "ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
+      "h1": "🇯🇵 ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
+      "form_code": "ふるさと納税 寄附金税額控除・ワンストップ特例（1/10必着）",
+      "cap": "住民税・所得税 自己負担2,000円超過分全額控除",
+      "deadline": "12/31寄附締切・1/10必着",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "日本年底/1月10日最高频失效痛点，精准导流至 /citizen/jp 收入上限精算。",
+      "created_at": "2026-12-26T04:13:12Z",
+      "engine_used": "bayesian_funnel_fallback(no_gemini_key)",
+      "consumed": false
+    },
     {
       "cc": "de",
       "track": "life",
@@ -450,48 +482,6 @@
         "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
         "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
         "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-25T16:47:00Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-ikukyu-kyufu-wage-cap-2026",
-      "query": "post birth childcare support grant wage limit 471000 yen japan 2026",
-      "title": "Japan Post-Birth Childcare Support Grant: Net 100% Wage Replacement & Limits",
-      "h1": "🇯🇵 Japan Post-Birth Childcare Support Grant: Net 100% Wage Replacement & Limits",
-      "form_code": "Employment Insurance Form",
-      "cap": "¥471,000 monthly cap",
-      "deadline": "2027-06-30",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-25T16:47:00Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "life",
-      "slug": "b2c-de-elterngeld-zve-limit-optimization-2026",
-      "query": "elterngeld zve income limit 175000 euro 7 month rule optimization 2026",
-      "title": "German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
-      "h1": "🇩🇪 German Elterngeld Strategy: Mastering the €175,000 zvE Threshold & 7-Month Rule",
-      "form_code": "Elterngeldantrag",
-      "cap": "Based on prior net income",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2026-12-25T16:47:00Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"

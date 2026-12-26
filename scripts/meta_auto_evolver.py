@@ -1067,6 +1067,23 @@ def main():
         ledger_path.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         evolved_path.write_text(json.dumps(evolved_store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         proposal_path.write_text(json.dumps(proposal, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+        # v4.1.3: Append structured daily evolution proposal archive to state/daily_brain_proposal.md
+        md_path = state_dir / "daily_brain_proposal.md"
+        if not md_path.exists():
+            md_path.write_text("# Jarvis Brain Daily Structured Evolution Proposals Archive\n\n", encoding="utf-8")
+        topics_md = ", ".join(f"`{t['cc'].upper()}:{t['slug']}`" for t in proposal["injected_topics"]) or "None (pool healthy)"
+        md_entry = (
+            f"## {today_str} ({now_iso})\n"
+            f"- **Engine & Diagnosis**: `{engine_used}` · `{proposal['diagnosis_code']}`\n"
+            f"- **Data Basis**: B2C Humans={curr_snap['totals'].get('vh_b2c', 0)} · Calcs={curr_snap['totals'].get('calcs', 0)} · Quote Leads={curr_snap['totals'].get('quote_leads', 0)} · Paid={curr_snap['totals'].get('paid', 0)} · PyPI={int((curr_snap['by_channel'].get('pypi_pkg') or {}).get('vh', 0))}\n"
+            f"- **Diagnosis**: {diag_zh}\n"
+            f"- **Target Module & Peripheral Action**: {act_zh} (Injected Topics: {topics_md})\n"
+            f"- **Main-Site Evolution Proposal**: {ceo_zh}\n"
+            f"- **Risk Assessment**: Low — peripheral-first execution; main-site proposal requires explicit CEO review & 5/5 Gold-Seal verification before deployment.\n\n"
+        )
+        with md_path.open("a", encoding="utf-8") as mf:
+            mf.write(md_entry)
         for exp in (ledger.get("active_experiments") or []):
             analytics_db.upsert_experiment_evaluation(
                 db_path,
