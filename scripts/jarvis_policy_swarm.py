@@ -2189,12 +2189,13 @@ def send_swarm_ntfy_brief(blackboard: dict) -> int:
     gs = blackboard.get("gold_seal_report") or {}
     gs_failed = isinstance(gs, dict) and ("ok" in gs) and (not bool(gs.get("ok")))
     body = render_mobile_ntfy_brief(blackboard)
-    title = f"URGENT: Gold-Seal Check Failed! (+{len(urls)} guides)" if gs_failed else f"Jarvis Growth Brief (+{len(urls)} guides)"
-    priority = "urgent" if gs_failed else "high"
+    title = f"URGENT: Gold-Seal Check Failed ({len(urls)} guides)" if gs_failed else f"Jarvis Growth Brief ({len(urls)} guides)"
+    priority = "urgent" if gs_failed else "default"
     tags = "rotating_light,warning" if gs_failed else "bar_chart,robot"
     cp = subprocess.run(
         [
             "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", topic_url,
+            "-H", "Content-Type: text/plain; charset=utf-8",
             "-H", f"Title: {title}",
             "-H", f"Priority: {priority}",
             "-H", f"Tags: {tags}",
