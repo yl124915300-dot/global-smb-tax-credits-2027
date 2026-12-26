@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T03:09:48.174736Z",
+  "updated_at": "2026-12-26T07:30:28.570733Z",
   "countries": 6,
   "active_entries_synced": 27,
   "campaign_qa_synced": 9,
-  "llms_full_bytes": 19692,
+  "llms_full_bytes": 20028,
   "schema_path": "docs/api/v4-truth-schema.json",
   "ai_facts_feed_path": "docs/api/ai-facts-feed.json",
   "hf_dataset_synced": false
