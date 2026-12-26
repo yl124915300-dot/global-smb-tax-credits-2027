@@ -1,23 +1,27 @@
 #!/usr/bin/env python3
 """
-Agent 9: Global B2B2C Practitioner Widget Distribution Outreach Officer
-=======================================================================
-Discovers grassroots independent practitioners across 6 countries:
-  - DE: Independent Energieberater / Heizungsbau / Familienberatung
-  - JP: Independent FP (ファイナンシャルプランナー) & 工務店ブログ
-  - US: Independent Enrolled Agents (EA) & Bookkeepers
-  - UK: Independent Welfare & Benefits Advisors
-  - CA: Independent Tax Preparers & Bookkeepers
-  - AU: Independent Tax / Family Finance Advisors
+Agent 9 (v4.1.2): Multi-Source 6-Country Real-Time Practitioner & Blog Hunter
+==============================================================================
+Discovers grassroots independent practitioners & niche blogs across 6 countries:
+  - US: Independent Enrolled Agents (EA), Bookkeepers, 1099 Tax Blogs
+  - JP: Independent FP (独立系ファイナンシャルプランナー), 工務店・確定申告ブログ
+  - DE: Independent Energieberater, Heizungsbau, Elterngeld-/Familienberatung
+  - UK: Independent Welfare & Benefits Advisers, Personal Finance Blogs
+  - CA: Independent Tax Preparers, Bookkeepers, Family Finance Blogs
+  - AU: Independent Tax Agents, Bookkeepers & Family Finance Blogs
+
+Multi-Source Discovery Pipeline:
+  1) Wikidata SPARQL public directory of independent advisory/accounting firms
+  2) Bing HTML + DuckDuckGo HTML live web search (6-country native queries)
+  3) Smart subpage contact probe (landing page + /contact, /about, /kontakt, /impressum)
 
 Strict Compliance & Safety Guardrails:
   * Publicly published business contact emails ONLY (zero personal webmail domains).
   * Live Cloudflare DoH MX verification before queuing or contacting.
-  * Independent daily cap <= 15 emails/day (separate from Agent-7 library outreach).
-  * Calm, value-first B2B2C offer: 1-line FREE embeddable 3-second calculator widget
+  * Permanent contacted-domain dedupe + independent daily cap <= 15 emails/day.
+  * Calm B2B2C offer: 1-line FREE embeddable 3-second calculator widget
     (<script src="https://a2a.civicpolicydesk.xyz/widget.js" data-country="CC"></script>)
-    with clear independent disclaimer and 1-click opt-out.
-  * Persists state to `state/agent9_partner_ledger.json` for 6h boss ntfy reporting.
+    + `embed-partner.html` live preview link + 1-click opt-out.
 """
 from __future__ import annotations
 
@@ -37,28 +41,53 @@ DAILY_PARTNER_CAP = 15
 WIDGET_SRC = "https://a2a.civicpolicydesk.xyz/widget.js"
 MAIN_ORIGIN = "https://civicpolicydesk.xyz"
 PARTNER_GUIDE_URL = "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-partner.html"
+UA_BROWSER = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
 PERSONAL_DOMAINS = {
     "gmail.com", "googlemail.com", "outlook.com", "hotmail.com", "live.com", "live.com.au",
     "yahoo.com", "yahoo.co.jp", "yahoo.co.uk", "icloud.com", "me.com", "mac.com",
     "proton.me", "protonmail.com", "posteo.de", "gmx.de", "gmx.net", "web.de", "t-online.de",
-    "aol.com", "msn.com", "comcast.net", "att.net", "verizon.net", "qq.com", "163.com",
+    "aol.com", "msn.com", "comcast.net", "att.net", "verizon.net", "qq.com", "163.com", "126.com",
 }
 BAD_PREFIXES = (
     "noreply", "no-reply", "donotreply", "privacy@", "dpo@", "abuse@", "postmaster@",
     "webmaster@", "legal@", "dmca@", "security@", "billing@", "invoices@", "sample@", "example@",
+    "support@wix", "support@wordpress", "filler@", "name@", "user@",
+)
+BAD_DOMAIN_TOKENS = (
+    "duckduckgo", "bing.com", "microsoft.com", "youtube", "facebook", "linkedin", "reddit",
+    "wikipedia", "wikidata", "instagram", "twitter", "x.com", "tiktok", "amazon", "apple.com",
+    "google.", "gov.", ".gov", ".edu", ".mil", "irs.gov", "nta.go.jp", "kfw.de", "bafa.de",
+    "wixpress.", "sentry.", "cloudflare.", "example.", "schema.org", "w3.org", "yelp.com",
+    "trustpilot.", "yellowpages.", "bbb.org", "forbes.com", "nerdwallet.com", "investopedia.com",
 )
 EMAIL_RE = re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}")
 
+# Rich 6-country native-language practitioner & blog queries (prioritizing US & JP hotspots)
 PARTNER_QUERIES = [
-    ("us", "independent enrolled agent tax preparation blog contact"),
-    ("us", "small business bookkeeper 1099 self employed resources"),
-    ("ca", "independent tax preparer canada child benefit rrsp blog"),
-    ("uk", "independent welfare benefits adviser uk contact"),
-    ("au", "independent tax agent work from home deductions australia blog"),
-    ("de", "unabhaengiger energieberater kfw 458 kontakt"),
-    ("jp", "独立系ファイナンシャルプランナー 医療費控除 育休 お問い合わせ"),
+    ("us", '"enrolled agent" "tax preparation" "contact" "@"', "us_ea"),
+    ("us", '"independent bookkeeper" "1099" OR "small business" contact email', "us_bookkeeper"),
+    ("us", '"tax advisor" OR "tax preparer" "child tax credit" OR "fafsa" blog contact', "us_tax_blog"),
+    ("jp", '独立系ファイナンシャルプランナー 確定申告 OR 医療費控除 お問い合わせ', "jp_fp"),
+    ("jp", 'FP事務所 ふるさと納税 OR 育休 相談 お問い合わせ', "jp_fp_office"),
+    ("jp", '工務店 省エネ住宅 補助金 相談 お問い合わせ', "jp_builder"),
+    ("de", '"Energieberater" "KfW 458" Impressum Kontakt', "de_energie"),
+    ("de", '"Elterngeldberatung" Impressum Kontakt', "de_elterngeld"),
+    ("uk", '"independent welfare" OR "benefits adviser" UK contact email', "uk_welfare"),
+    ("uk", '"tax adviser" OR "accountant" "tax-free childcare" UK contact', "uk_tax"),
+    ("ca", '"tax preparer" OR "bookkeeper" "canada child benefit" OR "RRSP" contact', "ca_tax"),
+    ("au", '"registered tax agent" "work from home" Australia contact', "au_tax"),
 ]
+
+# Wikidata country QIDs for independent accounting/tax/advisory firms with official websites
+WIKIDATA_COUNTRY_QIDS = {
+    "us": "Q30",
+    "jp": "Q17",
+    "de": "Q183",
+    "uk": "Q145",
+    "ca": "Q16",
+    "au": "Q408",
+}
 
 
 def doh_has_mx(domain: str) -> bool:
@@ -78,35 +107,68 @@ def doh_has_mx(domain: str) -> bool:
 
 def is_valid_business_email(email: str) -> bool:
     em = str(email or "").strip().lower()
-    if not em or "@" not in em or len(em) > 120:
+    if not em or "@" not in em or len(em) > 110:
         return False
     if any(em.startswith(p) for p in BAD_PREFIXES):
         return False
-    dom = em.split("@", 1)[1]
-    if dom in PERSONAL_DOMAINS or dom.endswith((".gov", ".edu", ".mil", ".png", ".jpg")):
+    local, dom = em.split("@", 1)
+    if len(local) < 2 or len(dom) < 4 or "." not in dom:
         return False
-    if any(bad in dom for bad in ("example.", "wixpress.", "sentry.", "google.", "facebook.")):
+    if dom in PERSONAL_DOMAINS or dom.endswith((".gov", ".edu", ".mil", ".png", ".jpg", ".svg", ".webp", ".css", ".js")):
+        return False
+    if any(bad in dom for bad in BAD_DOMAIN_TOKENS):
         return False
     return True
 
 
-def harvest_ddg_partner_urls(query: str, max_urls: int = 4) -> list[str]:
+def is_candidate_url(url: str) -> bool:
+    low = str(url or "").lower()
+    if not low.startswith("http"):
+        return False
+    return not any(b in low for b in BAD_DOMAIN_TOKENS)
+
+
+def harvest_wikidata_firms(cc: str, limit: int = 6) -> list[str]:
+    qid = WIKIDATA_COUNTRY_QIDS.get(cc)
+    if not qid:
+        return []
+    sparql = (
+        "SELECT DISTINCT ?site WHERE { "
+        f"?org wdt:P17 wd:{qid} ; wdt:P856 ?site . "
+        "{ ?org wdt:P31/wdt:P279* wd:Q192907 } UNION { ?org wdt:P452 wd:Q4116214 } "
+        f"}} LIMIT {limit}"
+    )
+    url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(sparql)
     try:
-        u = "https://html.duckduckgo.com/html/?q=" + urllib.parse.quote(query)
         cp = subprocess.run(
-            [
-                "/usr/bin/curl", "-4", "-sSL", "--max-time", "8",
-                "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
-                u,
-            ],
+            ["/usr/bin/curl", "-4", "-sS", "--max-time", "8", "-A", "CivicPolicyDesk-PartnerFinder/4.1", url],
+            capture_output=True, text=True, timeout=10,
+        )
+        if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
+            bindings = json.loads(cp.stdout).get("results", {}).get("bindings", [])
+            out = []
+            for b in bindings:
+                s = (b.get("site") or {}).get("value", "")
+                if is_candidate_url(s) and s not in out:
+                    out.append(s)
+            return out
+    except Exception:
+        pass
+    return []
+
+
+def harvest_bing_urls(query: str, max_urls: int = 4) -> list[str]:
+    try:
+        u = "https://www.bing.com/search?q=" + urllib.parse.quote(query)
+        cp = subprocess.run(
+            ["/usr/bin/curl", "-4", "-sSL", "--max-time", "8", "-A", UA_BROWSER, "-H", "Accept-Language: en-US,en;q=0.9,ja;q=0.8,de;q=0.8", u],
             capture_output=True, text=True, timeout=10,
         )
         urls = []
-        for m in re.finditer(r'uddg=([^"&]+)', cp.stdout):
-            target = urllib.parse.unquote(m.group(1))
-            if target.startswith("http") and not any(b in target.lower() for b in ("duckduckgo", "youtube", "facebook", "linkedin", "reddit", "wikipedia", "gov.", ".gov")):
-                if target not in urls:
-                    urls.append(target)
+        for m in re.finditer(r'<li class="b_algo"[\s\S]{0,600}?href="(https?://[^"]+)"', cp.stdout):
+            target = m.group(1)
+            if is_candidate_url(target) and target not in urls:
+                urls.append(target)
             if len(urls) >= max_urls:
                 break
         return urls
@@ -114,28 +176,62 @@ def harvest_ddg_partner_urls(query: str, max_urls: int = 4) -> list[str]:
         return []
 
 
-def extract_email_from_page(url: str) -> str:
+def harvest_ddg_urls(query: str, max_urls: int = 4) -> list[str]:
+    try:
+        u = "https://html.duckduckgo.com/html/?q=" + urllib.parse.quote(query)
+        cp = subprocess.run(
+            ["/usr/bin/curl", "-4", "-sSL", "--max-time", "8", "-A", UA_BROWSER, u],
+            capture_output=True, text=True, timeout=10,
+        )
+        urls = []
+        for m in re.finditer(r'uddg=([^"&]+)', cp.stdout):
+            target = urllib.parse.unquote(m.group(1))
+            if is_candidate_url(target) and target not in urls:
+                urls.append(target)
+            if len(urls) >= max_urls:
+                break
+        return urls
+    except Exception:
+        return []
+
+
+def _fetch_html(url: str) -> str:
     try:
         cp = subprocess.run(
-            [
-                "/usr/bin/curl", "-4", "-sSL", "--max-time", "7",
-                "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
-                url,
-            ],
-            capture_output=True, text=True, timeout=9,
+            ["/usr/bin/curl", "-4", "-sSL", "--max-time", "6", "-A", UA_BROWSER, url],
+            capture_output=True, text=True, timeout=8,
         )
-        for em in EMAIL_RE.findall(cp.stdout[:120000]):
+        return cp.stdout[:140000] if cp.returncode == 0 else ""
+    except Exception:
+        return ""
+
+
+def extract_email_with_contact_probe(url: str, cc: str) -> str:
+    """Extract business email from landing page, then probe /contact or /impressum if not found."""
+    html_txt = _fetch_html(url)
+    for em in EMAIL_RE.findall(html_txt):
+        if is_valid_business_email(em):
+            return em.lower()
+    # Probe up to 2 standard contact subpages on the same origin
+    parsed = urllib.parse.urlparse(url)
+    origin = f"{parsed.scheme}://{parsed.netloc}"
+    subpaths = ["/impressum", "/kontakt"] if cc == "de" else (["/contact", "/inquiry"] if cc == "jp" else ["/contact", "/contact-us"])
+    for sp in subpaths:
+        sub_txt = _fetch_html(origin + sp)
+        for em in EMAIL_RE.findall(sub_txt):
             if is_valid_business_email(em):
                 return em.lower()
-    except Exception:
-        pass
     return ""
 
 
 def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tuple[str, str]:
     cc_u = cc.upper()
     snippet = f'<script src="{WIDGET_SRC}" data-country="{cc_u}" data-mode="b2c" data-ref="partner_{domain}"></script>'
-    guide_line = f"\n最新解説ガイド：{guide_url}" if (guide_url and cc == "jp") else (f"\nAktueller Leitfaden: {guide_url}" if (guide_url and cc == "de") else (f"\nLatest step-by-step guide: {guide_url}" if guide_url else ""))
+    guide_line = (
+        f"\n最新解説ガイド：{guide_url}" if (guide_url and cc == "jp")
+        else (f"\nAktueller Leitfaden: {guide_url}" if (guide_url and cc == "de")
+              else (f"\nLatest step-by-step guide: {guide_url}" if guide_url else ""))
+    )
     if cc == "jp":
         subj = "【無料ツール連携のご提案】貴社サイト向け 3秒公的給付・控除シミュレーター埋込ウィジェット"
         body = (
@@ -174,7 +270,7 @@ def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tup
     return subj, body
 
 
-def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) -> dict:
+def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -> dict:
     repo_dir = Path(repo_dir).resolve()
     ledger_path = repo_dir / "state" / "agent9_partner_ledger.json"
     today = datetime.datetime.utcnow().strftime("%Y-%m-%d")
@@ -193,51 +289,75 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) ->
     daily_sent = ledger.get("daily_sent") or {}
     sent_today = int(daily_sent.get(today, 0) or 0)
 
-    # Read v4.1 mission board to prioritize locked focus countries & attach fresh campaign guide URL
+    # Read v4.1.2 mission board to prioritize Top-2 hotspot focus countries & attach fresh campaign guide URL
     board_path = repo_dir / "state" / "swarm_mission_board.json"
     board = {}
-    focus_ccs = []
+    focus_ccs = ["us", "jp"]
     guide_by_cc = {}
     if board_path.exists():
         try:
             board = json.loads(board_path.read_text(encoding="utf-8"))
-            focus_ccs = [str(c).lower() for c in (board.get("focus_countries") or [])]
+            if board.get("focus_countries"):
+                focus_ccs = [str(c).lower() for c in board["focus_countries"]]
             for g in (board.get("published_guides") or []):
                 if isinstance(g, dict) and g.get("cc") and g.get("url"):
                     guide_by_cc[str(g["cc"]).lower()] = str(g["url"])
         except Exception:
             board = {}
 
-    # 1. Harvest fresh practitioner business emails (prioritize mission board focus countries)
+    # 1. Multi-source live discovery (Wikidata + Bing + DuckDuckGo), prioritizing focus_countries
     ordered_queries = sorted(PARTNER_QUERIES, key=lambda x: (0 if x[0] in focus_ccs else 1))
     newly_queued = 0
-    if len(queue) < 30:
-        for cc, q in ordered_queries:
+    source_hits = {"wikidata": 0, "bing": 0, "ddg": 0}
+    if len(queue) < 40:
+        # 1a. Fast Wikidata SPARQL scan for top focus countries
+        for cc in focus_ccs[:2]:
             if newly_queued >= max_harvest:
                 break
-            for url in harvest_ddg_partner_urls(q, max_urls=2):
+            for url in harvest_wikidata_firms(cc, limit=5):
                 if newly_queued >= max_harvest:
                     break
                 dom = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
                 if not dom or dom in seen_doms:
                     continue
-                em = extract_email_from_page(url)
+                em = extract_email_with_contact_probe(url, cc)
                 if not em:
                     continue
                 em_dom = em.split("@", 1)[1]
                 if em_dom in seen_doms or not doh_has_mx(em_dom):
                     continue
                 seen_doms.add(em_dom)
-                queue.append({
-                    "cc": cc,
-                    "domain": em_dom,
-                    "email": em,
-                    "source_url": url,
-                    "discovered_at": today,
-                })
+                queue.append({"cc": cc, "domain": em_dom, "email": em, "source": "wikidata", "source_url": url, "discovered_at": today})
                 newly_queued += 1
+                source_hits["wikidata"] += 1
 
-    # 2. Optional live SMTP send (strictly <= 15/day independent quota)
+        # 1b. Bing + DuckDuckGo live web search across 6-country practitioner queries
+        for cc, q, tag in ordered_queries:
+            if newly_queued >= max_harvest:
+                break
+            cand_urls = []
+            for u in harvest_bing_urls(q, max_urls=3):
+                cand_urls.append(("bing", u))
+            for u in harvest_ddg_urls(q, max_urls=2):
+                cand_urls.append(("ddg", u))
+            for src_name, url in cand_urls:
+                if newly_queued >= max_harvest:
+                    break
+                dom = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
+                if not dom or dom in seen_doms:
+                    continue
+                em = extract_email_with_contact_probe(url, cc)
+                if not em:
+                    continue
+                em_dom = em.split("@", 1)[1]
+                if em_dom in seen_doms or not doh_has_mx(em_dom):
+                    continue
+                seen_doms.add(em_dom)
+                queue.append({"cc": cc, "domain": em_dom, "email": em, "source": f"{src_name}:{tag}", "source_url": url, "discovered_at": today})
+                newly_queued += 1
+                source_hits[src_name] += 1
+
+    # 2. Optional live SMTP send (strictly <= 15/day independent quota, prioritizing focus_countries with full fallback)
     sent_now = 0
     smtp_host = os.environ.get("SMTP_HOST", "").strip()
     smtp_user = os.environ.get("SMTP_USER", "").strip()
@@ -249,7 +369,6 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) ->
             with smtplib.SMTP_SSL(smtp_host, int(os.environ.get("SMTP_PORT", "465")), context=ctx, timeout=15) as srv:
                 srv.login(smtp_user, smtp_pass)
                 still_queued = []
-                # Prioritize mission board focus countries first when sending
                 queue.sort(key=lambda it: (0 if str(it.get("cc", "")).lower() in focus_ccs else 1))
                 for item in queue:
                     if sent_now >= remaining:
@@ -281,6 +400,7 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) ->
         "sent_today": sent_today,
         "sent_this_run": sent_now,
         "newly_queued": newly_queued,
+        "source_hits": source_hits,
         "total_contacted": total_contacted,
         "queue_size": len(queue),
         "ntfy_line": ntfy_line,
@@ -297,11 +417,12 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 8) ->
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Agent 9: B2B2C Practitioner Widget Outreach")
+    ap = argparse.ArgumentParser(description="Agent 9 (v4.1.2): Multi-Source 6-Country Practitioner Widget Outreach")
     ap.add_argument("--repo-dir", default=".")
     ap.add_argument("--send", action="store_true", help="Send up to 4 partner emails within <=15/day cap")
+    ap.add_argument("--max-harvest", type=int, default=12)
     args = ap.parse_args()
-    res = run_agent9(Path(args.repo_dir), send_live=args.send)
+    res = run_agent9(Path(args.repo_dir), send_live=args.send, max_harvest=args.max_harvest)
     print(json.dumps({k: v for k, v in res.items() if k not in ("queue", "contacted_domains")}, ensure_ascii=False))
 
 

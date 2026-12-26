@@ -1,12 +1,17 @@
 {
-  "updated_at": "2026-12-26T01:30:06.715565Z",
+  "updated_at": "2026-12-26T03:09:33.101837Z",
   "daily_cap": 15,
   "sent_today": 0,
   "sent_this_run": 0,
-  "newly_queued": 0,
+  "newly_queued": 3,
+  "source_hits": {
+    "wikidata": 3,
+    "bing": 0,
+    "ddg": 0
+  },
   "total_contacted": 1,
-  "queue_size": 0,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 1 家（今日 0/15 · 待发池 0 家 · 本轮新掘 +0）",
+  "queue_size": 3,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 1 家（今日 0/15 · 待发池 3 家 · 本轮新掘 +3）",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 0
@@ -14,5 +19,30 @@
   "contacted_domains": [
     "enrolledagent.com"
   ],
-  "queue": []
+  "queue": [
+    {
+      "cc": "us",
+      "domain": "numica.com",
+      "email": "hello@numica.com",
+      "source": "wikidata",
+      "source_url": "https://numica.com",
+      "discovered_at": "2026-12-26"
+    },
+    {
+      "cc": "us",
+      "domain": "riveredgeadvisors.com",
+      "email": "sales@riveredgeadvisors.com",
+      "source": "wikidata",
+      "source_url": "https://www.riveredgeadvisors.com/",
+      "discovered_at": "2026-12-26"
+    },
+    {
+      "cc": "us",
+      "domain": "indexworld.net",
+      "email": "sales@indexworld.net",
+      "source": "wikidata",
+      "source_url": "https://indexworld.net",
+      "discovered_at": "2026-12-26"
+    }
+  ]
 }
