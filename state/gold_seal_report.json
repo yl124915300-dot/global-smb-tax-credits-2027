@@ -1,10 +1,10 @@
 {
-  "ok": false,
-  "passed_count": 4,
+  "ok": true,
+  "passed_count": 5,
   "total_count": 5,
-  "checked_at": "2026-12-26T15:48:17Z",
-  "runner": "local",
-  "chrome_bin": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "checked_at": "2026-12-26T19:26:01Z",
+  "runner": "github_actions",
+  "chrome_bin": "/usr/bin/google-chrome",
   "laws": [
     {
       "id": 1,
@@ -33,10 +33,10 @@
     {
       "id": 5,
       "name": "5. 生态门禁铁律 (F12零泄漏 & 16/16外部高权重资产200)",
-      "ok": false,
-      "detail": "Gate A/B/C 5/6 · 外部大船 16/16 HTTP 200 · 0 F12泄漏"
+      "ok": true,
+      "detail": "Gate A/B/C 6/6 · 外部大船 16/16 HTTP 200 · 0 F12泄漏"
     }
   ],
-  "failed_summary": "5. 生态门禁铁律: Gate A/B/C 5/6 · 外部大船 16/16 HTTP 200 · 0 F12泄漏",
-  "ntfy_badge": "🚨【黄金封条破损告警】5. 生态门禁铁律: Gate A/B/C 5/6 · 外部大船 16/16 HTTP 200 · 0 F12泄漏"
+  "failed_summary": "",
+  "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
 }

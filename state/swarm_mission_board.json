@@ -1,43 +1,29 @@
 {
   "schema_version": "4.1.2",
-  "updated_at": "2026-12-26T15:17:48.521857Z",
-  "cycle_slot": 1442,
-  "firepower_split": "67% Top-2 Hotspots (US/DE) + 33% Rotation (AU)",
+  "updated_at": "2026-12-26T19:23:49.668156Z",
+  "cycle_slot": 1443,
+  "firepower_split": "67% Top-2 Hotspots (JP/US) + 33% Rotation (AU)",
   "heat_ranking": [
     {
-      "cc": "us",
-      "views": 287,
-      "vh_b2c": 24,
-      "calcs": 3,
-      "heat_score": 441
-    },
-    {
-      "cc": "de",
-      "views": 94,
-      "vh_b2c": 29,
-      "calcs": 3,
-      "heat_score": 248
-    },
-    {
       "cc": "jp",
-      "views": 134,
-      "vh_b2c": 7,
-      "calcs": 5,
-      "heat_score": 244
+      "views": 0,
+      "vh_b2c": 0,
+      "calcs": 0,
+      "heat_score": 60
     },
     {
-      "cc": "uk",
-      "views": 121,
-      "vh_b2c": 4,
-      "calcs": 3,
-      "heat_score": 150
+      "cc": "us",
+      "views": 0,
+      "vh_b2c": 0,
+      "calcs": 0,
+      "heat_score": 25
     },
     {
       "cc": "au",
-      "views": 63,
-      "vh_b2c": 11,
-      "calcs": 6,
-      "heat_score": 136
+      "views": 0,
+      "vh_b2c": 0,
+      "calcs": 0,
+      "heat_score": 0
     },
     {
       "cc": "ca",
@@ -45,55 +31,69 @@
       "vh_b2c": 0,
       "calcs": 0,
       "heat_score": 0
+    },
+    {
+      "cc": "de",
+      "views": 0,
+      "vh_b2c": 0,
+      "calcs": 0,
+      "heat_score": 0
+    },
+    {
+      "cc": "uk",
+      "views": 0,
+      "vh_b2c": 0,
+      "calcs": 0,
+      "heat_score": 0
     }
   ],
   "focus_countries": [
+    "jp",
     "us",
-    "de",
     "au"
   ],
   "active_campaigns": [
     {
-      "campaign_id": "us-1099-qbi-safeharbor-2026",
-      "cc": "us",
+      "campaign_id": "jp-furusato-jan10-medical-2026",
+      "cc": "jp",
       "track": "admin",
-      "native_term": "US 1099 / Schedule C Self-Employed Net Tax, 20% QBI (§ 199A) & Safe Harbor",
-      "statute": "IRC § 1401 (SE Tax) · IRC § 199A (20% QBI) · IRC § 6654 (Safe Harbor)",
-      "calc_url": "https://civicpolicydesk.xyz/citizen/us?track=admin&ref=ai_facts_feed",
+      "native_term": "日本 ふるさと納税 12/31締切・1/10ワンストップ補救 × 医療費控除 vs セルフメディケーション最適判定",
+      "statute": "地方税法・所得税法第73条（医療費控除）・租税特別措置法第41条の17",
+      "calc_url": "https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_facts_feed",
       "qa_pairs": [
         {
-          "q": "How do I calculate the 1/2 Self-Employment Tax deduction and 20% QBI deduction on 1099 income?",
-          "a": "Self-Employment tax is 15.3% on 92.35% of net Schedule C profit. You deduct 50% of SE tax above the line from AGI, and then calculate the 20% QBI deduction (IRC § 199A) on qualified business income after the 1/2 SE tax reduction."
+          "q": "ふるさと納税のワンストップ特例（1/10必着）に間に合わない、または医療費控除を併用するとどうなりますか？",
+          "a": "ワンストップ特例は全件自動無効になりますが控除自体は消滅しません。翌年2/16〜3/15の確定申告（還付申告は5年間可）で全自治体の寄附額を合算転記すれば全額復活します。"
         },
         {
-          "q": "How do I avoid IRS quarterly estimated tax underpayment penalties as a 1099 worker?",
-          "a": "Meet the IRC § 6654 Safe Harbor by paying at least 100% of your prior-year total tax (110% if prior-year AGI exceeded $150,000) or 90% of current-year tax by the quarterly cutoffs (Q4 due Jan 15)."
+          "q": "医療費控除（10万円超）とセルフメディケーション税制（1.2万円超・上限8.8万円）は併用できますか？",
+          "a": "併用不可です。どちらか控除額が大きい有利な一方のみを選択します。高額療養費・民間保険の入院給付金は該当医療費のみから差し引きます（所得税法第73条）。"
         },
         {
-          "q": "Are residential solar/heat pump or EV credits still valid for new 2026 US purchases?",
-          "a": "No — under post-OBBBA 2026 rules, legacy 2025 clean-vehicle and residential clean-energy credits ended. Active 2026 household credits are CTC ($2,200/child), EITC, Saver's Credit, Child Care, and HSA."
+          "q": "2026年 出生後休業支援給付金（手取り実質10割）の月給上限はいくらですか？",
+          "a": "雇用保険法の賃金日額上限（月給基準約47.1万円）で封頂され、対象期間内に両親それぞれ通算14日以上の育休取得が+13%上乗せ要件です。"
         }
       ]
     },
     {
-      "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
-      "cc": "de",
+      "campaign_id": "us-ctc-fafsa-aotc-cliff-2026",
+      "cc": "us",
       "track": "life",
-      "native_term": "Elterngeld 175.000 € zvE-Grenze · 7-Monats-Steuerklassenwechsel & KfW 458 (80 %)",
-      "statute": "BEEG § 1 Abs. 8 · § 4 Abs. 6 · § 16 BEEG · KfW 458 (21.07.2026)",
-      "calc_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
+      "native_term": "US 2026/2027 CTC ($2,200) · FAFSA Pell ($7,395) · AOTC ($2,500) & ACA Cliff",
+      "statute": "IRC § 24 (CTC) · Higher Education Act (FAFSA Pell) · IRC § 25A (AOTC) · IRC § 36B (ACA)",
+      "calc_url": "https://civicpolicydesk.xyz/citizen/us?track=life&ref=ai_facts_feed",
       "qa_pairs": [
         {
-          "q": "Was passiert beim Elterngeld, wenn das gemeinsame zvE über 175.000 € liegt?",
-          "a": "Bei einem zu versteuernden Einkommen (zvE) über 175.000 € entfällt der Elterngeld-Anspruch vollständig auf strikt 0 € (BEEG § 1 Abs. 8)."
+          "q": "Does primary home equity or a 401(k)/IRA count as a parent asset on the 2026/2027 FAFSA?",
+          "a": "No. Primary residence equity and qualified retirement accounts (401(k), IRA, 403(b)) are strictly excluded from FAFSA parent assets; misreporting them inflates your SAI and reduces Pell Grant eligibility."
         },
         {
-          "q": "Wann muss der Steuerklassenwechsel (III/V) für höheres Elterngeld erfolgen?",
-          "a": "Spätestens 7 Kalendermonate vor Beginn des Mutterschutzes, da die Steuerklasse maßgeblich ist, die in den meisten Monaten des 12-Monats-Bemessungszeitraums galt."
+          "q": "What is the 2026/2027 MAGI phase-out for the $2,500 American Opportunity Tax Credit (AOTC)?",
+          "a": "For Married Filing Jointly, AOTC phases out linearly between $160,000 and $180,000 MAGI (strictly $0 at $180,000+); for Single filers it phases out between $80,000 and $90,000."
         },
         {
-          "q": "Wie viele Basiselterngeld-Monate dürfen Eltern gleichzeitig beziehen?",
-          "a": "Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich."
+          "q": "How much is the 2026 federal Child Tax Credit and when does it phase out?",
+          "a": "Up to $2,200 per qualifying child under age 17, phasing out by $50 per $1,000 of MAGI above $400,000 (MFJ) or $200,000 (Single/HOH)."
         }
       ]
     },
@@ -168,11 +168,23 @@
       "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
       "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-night-care-diary-dwp-2026.html",
       "published_at": "2026-12-26"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026.html",
+      "published_at": "2026-12-26"
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link-mygov-dec31-2026.html",
+      "published_at": "2026-12-26"
     }
   ],
   "corps_status": {
-    "corps_a_recon": "locked 3 targets (US, DE, AU) via SQLite heat",
-    "corps_b_artillery": "published 2 guides (UK, US)",
+    "corps_a_recon": "locked 3 targets (JP, US, AU) via SQLite heat",
+    "corps_b_artillery": "published 2 guides (AU, US)",
     "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=False)",
     "corps_d_outreach": "sent_today=3/15, queued=0, newly_queued=0"
   }

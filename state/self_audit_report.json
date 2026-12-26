@@ -1,8 +1,8 @@
 {
-  "ok": false,
+  "ok": true,
   "syndication_alert": false,
-  "audited_at": "2026-12-26T15:50:04Z",
-  "ntfy_line": "🛡 贾维斯自检门禁：🚨 发现异常 [门禁C线上异常(CA:fetch_err)]",
+  "audited_at": "2026-12-26T19:29:36Z",
+  "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
     "illegal_paths": [],
@@ -19,13 +19,11 @@
     "healed": []
   },
   "gate_c_live": {
-    "ok": false,
+    "ok": true,
     "skipped": false,
-    "passed": 5,
+    "passed": 6,
     "total": 6,
-    "issues": [
-      "CA:fetch_err"
-    ],
+    "issues": [],
     "details": {
       "us": {
         "http": "200",
@@ -44,6 +42,10 @@
         "errors": []
       },
       "au": {
+        "http": "200",
+        "errors": []
+      },
+      "ca": {
         "http": "200",
         "errors": []
       }
