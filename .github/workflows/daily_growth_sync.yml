@@ -65,6 +65,7 @@ jobs:
           python3 scripts/agent9_partner_outreach.py --repo-dir . --send || true
 
       - name: Send <=1,100B iOS-Safe Jarvis Growth Brief (Post-Agent-9 Fresh Numbers)
+        if: always()
         continue-on-error: true
         env:
           NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
