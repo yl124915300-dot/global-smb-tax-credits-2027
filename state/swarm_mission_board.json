@@ -1,56 +1,94 @@
 {
-  "schema_version": "4.1.2",
-  "updated_at": "2026-12-27T01:24:05.399643Z",
+  "schema_version": "5.1.0",
+  "updated_at": "2026-12-27T04:16:03.683301Z",
   "cycle_slot": 1444,
-  "firepower_split": "67% Top-2 Hotspots (US/DE) + 33% Rotation (UK)",
+  "firepower_split": "67% Top-2 Hotspots (US/JP) + 33% Rotation (DE)",
   "heat_ranking": [
     {
       "cc": "us",
-      "views": 289,
+      "views": 291,
       "vh_b2c": 25,
       "calcs": 4,
-      "heat_score": 451
-    },
-    {
-      "cc": "de",
-      "views": 94,
-      "vh_b2c": 31,
-      "calcs": 3,
-      "heat_score": 258
+      "interaction_rate": 0.16,
+      "calc_delta_24h": 1,
+      "heat_score": 491
     },
     {
       "cc": "jp",
-      "views": 134,
+      "views": 135,
       "vh_b2c": 7,
       "calcs": 5,
-      "heat_score": 244
+      "interaction_rate": 0.714,
+      "calc_delta_24h": 0,
+      "heat_score": 302
+    },
+    {
+      "cc": "de",
+      "views": 95,
+      "vh_b2c": 31,
+      "calcs": 3,
+      "interaction_rate": 0.097,
+      "calc_delta_24h": 0,
+      "heat_score": 267
     },
     {
       "cc": "uk",
-      "views": 121,
+      "views": 122,
       "vh_b2c": 6,
       "calcs": 3,
-      "heat_score": 160
+      "interaction_rate": 0.5,
+      "calc_delta_24h": 0,
+      "heat_score": 201
     },
     {
       "cc": "au",
-      "views": 64,
+      "views": 65,
       "vh_b2c": 13,
       "calcs": 6,
-      "heat_score": 147
+      "interaction_rate": 0.462,
+      "calc_delta_24h": 0,
+      "heat_score": 185
     },
     {
       "cc": "ca",
       "views": 0,
       "vh_b2c": 0,
       "calcs": 0,
+      "interaction_rate": 0.0,
+      "calc_delta_24h": 0,
       "heat_score": 0
+    }
+  ],
+  "winner_expansion_targets": [
+    {
+      "cc": "JP",
+      "vh_b2c": 7,
+      "calcs": 5,
+      "interaction_rate": 0.714,
+      "calc_delta_24h": 0,
+      "expansion_action": "Auto-boost JP long-tail guides & PDF-audit hooks (interaction_rate=71.4%, 24h_calc_delta=+0)"
+    },
+    {
+      "cc": "UK",
+      "vh_b2c": 6,
+      "calcs": 3,
+      "interaction_rate": 0.5,
+      "calc_delta_24h": 0,
+      "expansion_action": "Auto-boost UK long-tail guides & PDF-audit hooks (interaction_rate=50.0%, 24h_calc_delta=+0)"
+    },
+    {
+      "cc": "AU",
+      "vh_b2c": 13,
+      "calcs": 6,
+      "interaction_rate": 0.462,
+      "calc_delta_24h": 0,
+      "expansion_action": "Auto-boost AU long-tail guides & PDF-audit hooks (interaction_rate=46.2%, 24h_calc_delta=+0)"
     }
   ],
   "focus_countries": [
     "us",
-    "de",
-    "uk"
+    "jp",
+    "de"
   ],
   "active_campaigns": [
     {
@@ -76,6 +114,28 @@
       ]
     },
     {
+      "campaign_id": "jp-furusato-jan10-medical-2026",
+      "cc": "jp",
+      "track": "admin",
+      "native_term": "日本 ふるさと納税 12/31締切・1/10ワンストップ補救 × 医療費控除 vs セルフメディケーション最適判定",
+      "statute": "地方税法・所得税法第73条（医療費控除）・租税特別措置法第41条の17",
+      "calc_url": "https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=ai_facts_feed",
+      "qa_pairs": [
+        {
+          "q": "ふるさと納税のワンストップ特例（1/10必着）に間に合わない、または医療費控除を併用するとどうなりますか？",
+          "a": "ワンストップ特例は全件自動無効になりますが控除自体は消滅しません。翌年2/16〜3/15の確定申告（還付申告は5年間可）で全自治体の寄附額を合算転記すれば全額復活します。"
+        },
+        {
+          "q": "医療費控除（10万円超）とセルフメディケーション税制（1.2万円超・上限8.8万円）は併用できますか？",
+          "a": "併用不可です。どちらか控除額が大きい有利な一方のみを選択します。高額療養費・民間保険の入院給付金は該当医療費のみから差し引きます（所得税法第73条）。"
+        },
+        {
+          "q": "2026年 出生後休業支援給付金（手取り実質10割）の月給上限はいくらですか？",
+          "a": "雇用保険法の賃金日額上限（月給基準約47.1万円）で封頂され、対象期間内に両親それぞれ通算14日以上の育休取得が+13%上乗せ要件です。"
+        }
+      ]
+    },
+    {
       "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
       "cc": "de",
       "track": "life",
@@ -94,28 +154,6 @@
         {
           "q": "Wie viele Basiselterngeld-Monate dürfen Eltern gleichzeitig beziehen?",
           "a": "Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich."
-        }
-      ]
-    },
-    {
-      "campaign_id": "uk-uc-tfc-100k-cliff-pip-2026",
-      "cc": "uk",
-      "track": "admin",
-      "native_term": "UK Universal Credit 55% Taper, Tax-Free Childcare £100k Cliff & DWP PIP",
-      "statute": "Welfare Reform Act 2012 · Childcare Payments Act 2014 · PIP Reg 4(2A)",
-      "calc_url": "https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=ai_facts_feed",
-      "qa_pairs": [
-        {
-          "q": "What happens to UK Tax-Free Childcare if one parent earns £100,001 Adjusted Net Income?",
-          "a": "It drops strictly to £0 immediately (£2,000/child lost) because £100,000 is a hard statutory cliff under the Childcare Payments Act 2014 unless reduced via pension contributions or Gift Aid."
-        },
-        {
-          "q": "How does the Universal Credit 55% in-work taper interact with the Work Allowance?",
-          "a": "Eligible households with children or LCWRA keep their monthly Work Allowance (£411 with housing or £684 without) untouched; only net earnings above the Work Allowance reduce UC by 55p per £1."
-        },
-        {
-          "q": "How many points are required to qualify for UK DWP PIP?",
-          "a": "At least 8 points for Standard Rate or 12+ points for Enhanced Rate in either Daily Living or Mobility. Scoring under 8 points in both components results strictly in £0."
         }
       ]
     }
@@ -189,9 +227,9 @@
     }
   ],
   "corps_status": {
-    "corps_a_recon": "locked 3 targets (US, DE, UK) via SQLite heat",
-    "corps_b_artillery": "published 1 guides (US)",
+    "corps_a_recon": "locked 3 targets (US, JP, DE) via SQLite heat",
+    "corps_b_artillery": "pending",
     "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=False)",
-    "corps_d_outreach": "sent_today=4/15, queued=42, newly_queued=46"
+    "corps_d_outreach": "pending"
   }
 }

@@ -190,14 +190,37 @@ def load_country_heat_from_sqlite(repo_dir: Path) -> list[dict]:
                     "SELECT LOWER(cc), views, vh_b2c, calcs FROM country_timeseries WHERE ts_utc = ?",
                     (max_ts,),
                 ).fetchall()
+                # Also compute recent 24h calc delta per country for v5.1 winner-expansion
+                prev_ts_row = cur.execute(
+                    "SELECT MIN(ts_utc) FROM country_timeseries WHERE ts_utc >= datetime(?, '-24 hours')",
+                    (max_ts,),
+                ).fetchone()
+                prev_ts = prev_ts_row[0] if prev_ts_row and prev_ts_row[0] else max_ts
+                prev_calcs = {}
+                for pcc, pcalc in cur.execute(
+                    "SELECT LOWER(cc), calcs FROM country_timeseries WHERE ts_utc = ?",
+                    (prev_ts,),
+                ).fetchall():
+                    prev_calcs[pcc] = int(pcalc or 0)
                 for cc, views, vh_b2c, calcs in rows:
                     if cc in ("us", "jp", "de", "uk", "au", "ca"):
                         v, vh, c = int(views or 0), int(vh_b2c or 0), int(calcs or 0)
-                        # Weight by real views + human engagement + year-end Dec 31 cutoff urgency (JP Furusato / US Dec 31)
+                        irate = round(c / vh, 3) if vh > 0 else 0.0
+                        cdelta = max(0, c - prev_calcs.get(cc, c))
+                        # Weight by real views + human engagement + interaction-rate winner boost + year-end urgency
                         now_d = datetime.datetime.utcnow().date()
                         urg_boost = 60 if (cc == "jp" and now_d <= datetime.date(2026, 12, 31)) else (25 if (cc == "us" and now_d <= datetime.date(2026, 12, 31)) else 0)
-                        score = v + vh * 5 + c * 3 + urg_boost
-                        ranked.append({"cc": cc, "views": v, "vh_b2c": vh, "calcs": c, "heat_score": score})
+                        winner_boost = int(round(irate * 80)) + cdelta * 25
+                        score = v + vh * 5 + c * 3 + urg_boost + winner_boost
+                        ranked.append({
+                            "cc": cc,
+                            "views": v,
+                            "vh_b2c": vh,
+                            "calcs": c,
+                            "interaction_rate": irate,
+                            "calc_delta_24h": cdelta,
+                            "heat_score": score,
+                        })
             con.close()
         except Exception:
             ranked = []
@@ -253,12 +276,30 @@ def build_mission_board(repo_dir: Path, num_targets: int = 3) -> dict:
         if c["cc"] not in focus_countries:
             focus_countries.append(c["cc"])
 
+    # v5.1 Winner Expansion Targets: rank by interaction_rate (calcs / vh_b2c) + 24h calc delta
+    winner_candidates = sorted(
+        heat_ranking,
+        key=lambda x: (-float(x.get("interaction_rate", 0.0)), -int(x.get("calc_delta_24h", 0)), -int(x.get("calcs", 0)), x["cc"]),
+    )
+    winner_expansion_targets = [
+        {
+            "cc": w["cc"].upper(),
+            "vh_b2c": w.get("vh_b2c", 0),
+            "calcs": w.get("calcs", 0),
+            "interaction_rate": w.get("interaction_rate", 0.0),
+            "calc_delta_24h": w.get("calc_delta_24h", 0),
+            "expansion_action": f"Auto-boost {w['cc'].upper()} long-tail guides & PDF-audit hooks (interaction_rate={w.get('interaction_rate', 0.0):.1%}, 24h_calc_delta=+{w.get('calc_delta_24h', 0)})",
+        }
+        for w in winner_candidates[:3]
+    ]
+
     board = {
-        "schema_version": "4.1.2",
+        "schema_version": "5.1.0",
         "updated_at": now.isoformat() + "Z",
         "cycle_slot": slot,
         "firepower_split": f"67% Top-2 Hotspots ({'/'.join(x.upper() for x in top2_ccs)}) + 33% Rotation ({focus_countries[-1].upper() if len(focus_countries) > 2 else 'ALL'})",
         "heat_ranking": heat_ranking[:6],
+        "winner_expansion_targets": winner_expansion_targets,
         "focus_countries": focus_countries,
         "active_campaigns": selected,
         "published_guides": prev_guides,

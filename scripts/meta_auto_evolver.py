@@ -1068,7 +1068,23 @@ def main():
         evolved_path.write_text(json.dumps(evolved_store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         proposal_path.write_text(json.dumps(proposal, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-        # v4.1.3: Append structured daily evolution proposal archive to state/daily_brain_proposal.md
+        # v5.1: Compute per-country interaction-rate leaderboard (calcs / vh_b2c) & winner-expansion decision
+        cc_board_rows = []
+        for c_code in ("us", "jp", "de", "uk", "au", "ca"):
+            c_info = (curr_snap.get("by_country") or {}).get(c_code) or {}
+            c_vh = int(c_info.get("vh_b2c") or c_info.get("vh") or 0)
+            c_calc = int(c_info.get("calcs") or c_info.get("calc") or 0)
+            c_rate = round(c_calc / c_vh, 3) if c_vh > 0 else 0.0
+            cc_board_rows.append((c_code.upper(), c_vh, c_calc, c_rate))
+        cc_board_rows.sort(key=lambda r: (-r[3], -r[2], -r[1], r[0]))
+        top_w = cc_board_rows[0] if cc_board_rows else ("US", 0, 0, 0.0)
+        leaderboard_md = " | ".join(f"{cc}: {c}/{v} ({r:.0%})" for cc, v, c, r in cc_board_rows)
+        winner_decision_md = (
+            f"Winner Expansion -> **{top_w[0]}** (interaction_rate={top_w[3]:.1%}, calcs={top_w[2]}/{top_w[1]} humans); "
+            f"auto-tilting 67% Four-Corps firepower + AI PDF-audit hooks toward top interaction-rate markets."
+        )
+
+        # v4.1.3 + v5.1: Append structured daily evolution proposal archive to state/daily_brain_proposal.md
         md_path = state_dir / "daily_brain_proposal.md"
         if not md_path.exists():
             md_path.write_text("# Jarvis Brain Daily Structured Evolution Proposals Archive\n\n", encoding="utf-8")
@@ -1077,6 +1093,8 @@ def main():
             f"## {today_str} ({now_iso})\n"
             f"- **Engine & Diagnosis**: `{engine_used}` · `{proposal['diagnosis_code']}`\n"
             f"- **Data Basis**: B2C Humans={curr_snap['totals'].get('vh_b2c', 0)} · Calcs={curr_snap['totals'].get('calcs', 0)} · Quote Leads={curr_snap['totals'].get('quote_leads', 0)} · Paid={curr_snap['totals'].get('paid', 0)} · PyPI={int((curr_snap['by_channel'].get('pypi_pkg') or {}).get('vh', 0))}\n"
+            f"- **Per-Country Interaction-Rate Leaderboard (`calcs / vh_b2c`)**: {leaderboard_md}\n"
+            f"- **Winner Expansion Decision (v5.1)**: {winner_decision_md}\n"
             f"- **Diagnosis**: {diag_zh}\n"
             f"- **Target Module & Peripheral Action**: {act_zh} (Injected Topics: {topics_md})\n"
             f"- **Main-Site Evolution Proposal**: {ceo_zh}\n"
