@@ -544,17 +544,17 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
             f"同时PyPI开源包首日即破冰送来{pypi_vh}位真实活人，证明开发者/工具类外部入口转化势能极强。"
         )
         ceo_prop = (
-            f"主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；"
-            f"若 48h 后仍 0 留资，建议在 {top_cc.upper()} 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。"
+            f"主站 v4.2（$9.90 划线破冰 + 1秒画像快选胶囊 + 首屏留资已展开 + ❌vs✅对比卡）已全线运行，"
+            f"先静默跑满 15/15 样本验证点击与成交破冰；外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加程序化报错码与城市专页。"
         )
     elif pypi_vh >= 3:
         diag_code = "OSS_CHANNEL_BREAKOUT"
         diag_zh = f"PyPI 开源包渠道率先破冰带来 {pypi_vh} 位真人活人（占借船来客 100%），纯野生 C 端 {vh_b2c} 人。"
-        ceo_prop = f"建议保持主站 v2.1 零改动观察 48h，外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加开发者与高精度报错码长尾页。"
+        ceo_prop = f"建议保持主站 v4.2 ($9.90) 零改动跑满 15/15 样本，外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加高精度报错码与城市长尾页。"
     else:
         diag_code = "TRAFFIC_NO_CALC"
         diag_zh = f"当前 C 端活人 {vh_b2c} 人、精算 {calcs} 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。"
-        ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南，主站保持 v2.1 静默收集漏斗样本。"
+        ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南，主站保持 v4.2 ($9.90) 静默收集 15/15 漏斗样本。"
 
     # Deterministic truth-compliant high-pain long-tail topic catalog
     fallback_catalog = [

@@ -16,3 +16,11 @@
 - **Main-Site Evolution Proposal**: 主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。
 - **Risk Assessment**: Low — peripheral-first execution; main-site proposal requires explicit CEO review & 5/5 Gold-Seal verification before deployment.
 
+## 2026-12-27 (2026-12-27T02:47:38Z)
+- **Engine & Diagnosis**: `gemini-3.5-flash-lite` · `TRAFFIC_NO_CALC`
+- **Data Basis**: B2C Humans=82 · Calcs=21 · Quote Leads=0 · Paid=0 · PyPI=4
+- **Diagnosis**: 全站访客82人但无留资（计算率25.6%），开发者通过pypi带来10次精算，需针对真实痛点增加高转化长尾页。
+- **Target Module & Peripheral Action**: 检索六国真实市民搜索痛点，锁定FAFSA资产及英国Attendance Allowance拒赔申诉高频词。 (Injected Topics: `UK:b2c-uk-attendance-allowance-rejected-appeal-guide`)
+- **Main-Site Evolution Proposal**: 在计算结果页首屏直接渲染PDF A4申报样张的模糊关键字段预览，免去用户盲猜表单恐惧。
+- **Risk Assessment**: Low — peripheral-first execution; main-site proposal requires explicit CEO review & 5/5 Gold-Seal verification before deployment.
+

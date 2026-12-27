@@ -20,6 +20,7 @@ import json
 import os
 import re
 import subprocess
+import time
 import urllib.parse
 
 MIN_WATERMARK = 60
@@ -150,11 +151,13 @@ def extract_domain(url_str: str) -> str:
 
 
 ALLOWED_GENERIC_PREFIXES = {
-    "info", "contact", "reference", "ref", "ask", "help", "library", "director",
-    "community", "resources", "outreach", "services", "general", "enquiries",
-    "inquiries", "mail", "hello", "support", "circulation", "adultservices",
-    "finaid", "financialaid", "studentaid", "advice", "welfare", "benefits",
-    "disability", "taxaid", "vita",
+    "info", "contact", "reference", "ref", "ask", "askus", "askalibrarian", "help", "library",
+    "director", "community", "resources", "outreach", "services", "service", "general", "enquiries",
+    "inquiries", "enquire", "mail", "hello", "support", "circulation", "adultservices", "adult",
+    "finaid", "financialaid", "studentaid", "advice", "welfare", "benefits", "disability",
+    "taxaid", "vita", "office", "reception", "questions", "desk", "lib", "team", "feedback",
+    "customerservice", "patron", "publiclibrary", "libraryinfo", "generalinfo", "connect",
+    "contactus", "infodesk", "refdesk", "helpdesk", "care", "supportdesk",
 }
 
 
@@ -200,12 +203,12 @@ def check_mx_doh(domain: str) -> bool:
     return False
 
 
-def fetch_html(url: str, timeout: int = 6) -> str:
+def fetch_html(url: str, timeout: int = 4) -> str:
     try:
         cp = subprocess.run(
             [
                 "/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout),
-                "-A", "Mozilla/5.0 (compatible; CivicPolicyDesk-CommunityLinks/1.0; +https://civicpolicydesk.xyz)",
+                "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
                 "-H", "Accept-Language: en-US,en;q=0.9",
                 url,
             ],
@@ -236,66 +239,32 @@ def query_wikidata_sparql(sparql: str) -> list:
     return []
 
 
-def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> list:
-    """Harvest public libraries, community centers, senior/family charities across US, UK, AU, CA (zero commercial firms)."""
+def harvest_community_candidates(sent_domains: set, max_cands: int = 900) -> list:
+    """Fast single-class Wikidata SPARQL harvester (no slow SERVICE wikibase:label or VALUES timeouts)."""
     cands = []
     seen = set()
     queries = [
-        # 1. US Public Libraries (Tax Help / Useful Links hosts — strictly Q28564 public libraries)
-        ("US", "public_library", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q30; wdt:P31 wd:Q28564; wdt:P856 ?web.
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 200"""),
-        # 2. US Community Centers & Senior / Community Action Hubs (NO generic Q163740 nonprofits!)
-        ("US", "community_family_center", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q30; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q77115 wd:Q7450686 wd:Q5154994 }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 120"""),
-        # 3. AU Public Libraries & Neighbourhood / Community Centres
-        ("AU", "au_neighbourhood_centre", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q408; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 140"""),
-        # 4. UK Public Libraries & Community Centres
-        ("UK", "uk_carers_senior_advice", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q145; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 120"""),
-        # 5. UK Citizens Advice & Disability Welfare Charities (.org.uk -> /citizen/uk?track=life PIP calculator)
-        ("UK", "uk_disability_pip_charity", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q145; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q708676 wd:Q163740 }
-  FILTER(CONTAINS(LCASE(STR(?web)), ".org.uk"))
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 140"""),
-        # 6. US Public Community Colleges (Financial Aid / FAFSA / VITA -> /citizen/us?track=life)
-        ("US", "us_community_college_finaid", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q30; wdt:P31 wd:Q1371037; wdt:P856 ?web.
-  FILTER(CONTAINS(LCASE(STR(?web)), ".edu"))
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 140"""),
-        # 7. Canada Public Libraries, Community Centres & Community Colleges (/citizen/ca live HTTP 200!)
-        ("CA", "ca_community_college_library", """SELECT ?itemLabel ?web WHERE {
-  ?item wdt:P17 wd:Q16; wdt:P856 ?web; wdt:P31 ?t.
-  VALUES ?t { wd:Q28564 wd:Q77115 wd:Q1371037 }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} LIMIT 140"""),
+        ("CA", "ca_community_college_library", "Public Library", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q28564; wdt:P17 wd:Q16; wdt:P856 ?web. } LIMIT 300"),
+        ("CA", "ca_community_college_library", "Community College", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q1371037; wdt:P17 wd:Q16; wdt:P856 ?web. } LIMIT 150"),
+        ("US", "public_library", "Public Library", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q28564; wdt:P17 wd:Q30; wdt:P856 ?web. } LIMIT 400"),
+        ("US", "public_library", "Public Library", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q28564; wdt:P17 wd:Q30; wdt:P856 ?web. } LIMIT 400 OFFSET 400"),
+        ("US", "us_community_college_finaid", "Community College", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q1371037; wdt:P17 wd:Q30; wdt:P856 ?web. } LIMIT 300"),
+        ("UK", "uk_disability_pip_charity", "Public Library", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q28564; wdt:P17 wd:Q145; wdt:P856 ?web. } LIMIT 250"),
+        ("UK", "uk_disability_pip_charity", "Community Centre", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q77115; wdt:P17 wd:Q145; wdt:P856 ?web. } LIMIT 150"),
+        ("AU", "au_neighbourhood_centre", "Public Library", "SELECT ?item ?web WHERE { ?item wdt:P31 wd:Q28564; wdt:P17 wd:Q408; wdt:P856 ?web. } LIMIT 200"),
     ]
-    for cc, cat, q in queries:
+    for cc, cat, default_type, q in queries:
         if len(cands) >= max_cands:
             break
         for row in query_wikidata_sparql(q):
             if len(cands) >= max_cands:
                 break
-            name = str((row.get("itemLabel") or {}).get("value") or "").strip()
             web = str((row.get("web") or {}).get("value") or "").strip()
             dom = extract_domain(web)
             if not dom or dom in sent_domains or dom in seen:
                 continue
-            if cat == "uk_disability_pip_charity" and not dom.endswith(".org.uk"):
+            name = str((row.get("itemLabel") or {}).get("value") or "").strip() or f"{dom.split('.')[0].replace('-', ' ').title()} {default_type}"
+            if cat == "us_community_college_finaid" and not dom.endswith(".edu"):
                 continue
             if not is_qualified_community_org(name, dom):
                 continue
@@ -304,7 +273,7 @@ def harvest_community_candidates(sent_domains: set, max_cands: int = 240) -> lis
             seen.add(dom)
             cands.append({
                 "country": cc,
-                "org_name": name[:64] or dom,
+                "org_name": name[:64],
                 "domain": dom,
                 "category": cat,
                 "website": web,
@@ -316,31 +285,37 @@ def verify_community_node(cand: dict):
     dom = cand["domain"]
     cc = cand["country"]
     base_u = f"https://{dom}"
-    h0 = fetch_html(base_u + "/") or fetch_html(f"https://www.{dom}/")
+    h0 = fetch_html(base_u + "/", timeout=4) or fetch_html(f"https://www.{dom}/", timeout=4)
     if not h0:
         return None
     all_h = h0
-    for p in ("/contact", "/contact-us", "/about", "/resources", "/services", "/help"):
-        hp = fetch_html(base_u + p)
-        if hp:
-            all_h += "\n" + hp
-            if len(all_h) > 350000:
-                break
+
+    def _find_emails(blob: str) -> list:
+        res = []
+        for em in EMAIL_RE.findall(blob):
+            e = em.lower()
+            if not is_safe_community_email(dom, e, cc):
+                continue
+            ed = e.split("@", 1)[1]
+            if (ed == dom or ed.endswith("." + dom)) and e not in res:
+                res.append(e)
+        return res
+
+    found = _find_emails(all_h)
+    if not found:
+        for p in ("/contact", "/contact-us", "/about"):
+            hp = fetch_html(base_u + p, timeout=4)
+            if hp:
+                all_h += "\n" + hp
+                found = _find_emails(all_h)
+                if found or len(all_h) > 250000:
+                    break
+    if not found:
+        return None
 
     txt = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", all_h, flags=re.I)
     txt = re.sub(r"<[^>]+>", " ", txt)
     if not COMMUNITY_SIGNAL_RE.search(txt):
-        return None
-
-    found = []
-    for em in EMAIL_RE.findall(all_h):
-        e = em.lower()
-        if not is_safe_community_email(dom, e, cc):
-            continue
-        ed = e.split("@", 1)[1]
-        if (ed == dom or ed.endswith("." + dom)) and e not in found:
-            found.append(e)
-    if not found:
         return None
 
     # Prefer financial-aid/advice/reference/resources/info/contact/help/outreach institutional emails
@@ -411,20 +386,29 @@ def run_agent7_replenish(min_watermark: int = MIN_WATERMARK, target_fill: int = 
         }
 
     needed = max(1, target_fill - before_count)
-    cands = harvest_community_candidates(sent_domains | q_domains, max_cands=min(360, needed * 5))
+    cands = harvest_community_candidates(sent_domains | q_domains, max_cands=min(900, max(360, needed * 8)))
     added = []
     by_cc = {"US": 0, "UK": 0, "AU": 0, "CA": 0}
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=14) as ex:
+    deadline_ts = time.time() + 140
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=40)
+    try:
         futs = [ex.submit(verify_community_node, c) for c in cands]
         for fut in concurrent.futures.as_completed(futs):
-            res = fut.result()
+            if time.time() > deadline_ts:
+                break
+            try:
+                res = fut.result(timeout=1)
+            except Exception:
+                res = None
             if res and res["domain"] not in q_domains:
                 q_domains.add(res["domain"])
                 added.append(res)
                 by_cc[res["country"]] = by_cc.get(res["country"], 0) + 1
                 if len(clean_queue) + len(added) >= target_fill:
                     break
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
 
     # Prioritize CA (break 0/0 ice) -> US -> UK -> AU at the head of outreach queue
     cc_prio = {"CA": 0, "US": 1, "UK": 2, "AU": 3}

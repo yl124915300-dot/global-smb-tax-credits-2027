@@ -1,7 +1,23 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T01:47:50Z",
+  "updated_at": "2026-12-27T02:47:38Z",
   "topics": [
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-attendance-allowance-rejected-appeal-guide",
+      "query": "attendance allowance rejected",
+      "title": "UK Attendance Allowance Rejected or Declined: Mandatory Reconsideration & Claim Guide",
+      "h1": "🇬🇧 UK Attendance Allowance Rejected or Declined: Mandatory Reconsideration & Claim Guide",
+      "form_code": "AA1A / Mandatory Reconsideration",
+      "cap": "Up to £108.55/week (Higher Rate) Backdated",
+      "deadline": "2027-04-05",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Addresses high-intent UK claimant search queries for rejected attendance allowance and tribunal re-applications.",
+      "created_at": "2026-12-27T02:47:38Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
     {
       "cc": "us",
       "track": "life",
@@ -439,27 +455,6 @@
       "form_code": "BUS Application",
       "cap": "£9,000 grant",
       "deadline": "2027-03-31",
-      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
-      "supporting_docs": [
-        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-      ],
-      "created_at": "2026-12-25T19:26:19Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "uk",
-      "track": "core",
-      "slug": "b2c-uk-attendance-allowance-aa1a-pension-credit-backdating-2026",
-      "query": "dwp attendance allowance aa1a form pension credit pc1 3 month backdating",
-      "title": "DWP Attendance Allowance (AA1A) & Pension Credit (PC1): Securing 3-Month Backdated Entitlements",
-      "h1": "🇬🇧 DWP Attendance Allowance (AA1A) & Pension Credit (PC1): Securing 3-Month Backdated Entitlements",
-      "form_code": "AA1A / PC1",
-      "cap": "Weekly statutory rate",
-      "deadline": "2027-04-05",
       "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
       "rationale": "Agent 8 OODA 自主诊断注入",
       "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",

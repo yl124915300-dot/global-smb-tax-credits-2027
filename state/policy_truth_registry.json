@@ -7,16 +7,16 @@
       "NEVER generate content or promote any program marked status='sunset', auto_frozen=true, or past its sunset_date.",
       "NEVER blindly sum mutually exclusive or non-stackable subsidies (e.g., JP みらいエコ住宅2026 GX 125万円 vs 東京ゼロエミ住宅 240万円; JP 医療費控除 vs セルフメディケーション税制).",
       "ALWAYS enforce honest statutory zero ($0/£0/0€/0万円) when income exceeds caps or criteria are unmet — ZERO artificial Math.max floors.",
-      "ALWAYS preserve exact Creem fiat settlement prices ($12 / CA$16 / £9.90 / 14 € / ¥980 / A$15) and calm official-free-filing compliance notice (zero scare tactics or fake urgency).",
+      "ALWAYS preserve exact Creem fiat settlement prices ($9.90 / CA$13.90 / £7.90 / 9,90 € / ¥980 / A$14.90) and calm official-free-filing compliance notice (zero scare tactics or fake urgency).",
       "AUTOMATICALLY detect official policy changes every 6 hours and surface ⚡【官方政策变动快速反应预警】 at the top of the boss brief."
     ],
     "creem_prices": {
-      "US": "$12",
-      "CA": "CA$16 ($12 USD)",
-      "UK": "£9.90",
-      "DE": "14 €",
-      "JP": "¥980",
-      "AU": "A$15"
+      "US": "$9.90",
+      "CA": "CA$13.90 ($9.90 USD)",
+      "UK": "£7.90 ($9.90 USD)",
+      "DE": "9,90 € (ca. $10.50 USD)",
+      "JP": "¥980 ($6.90 USD)",
+      "AU": "A$14.90 ($9.90 USD)"
     }
   },
   "countries": {

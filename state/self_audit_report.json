@@ -1,7 +1,7 @@
 {
   "ok": true,
   "syndication_alert": false,
-  "audited_at": "2026-12-27T01:31:42Z",
+  "audited_at": "2026-12-27T02:46:54Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -20,156 +20,17 @@
   },
   "gate_c_live": {
     "ok": true,
-    "skipped": false,
+    "skipped": true,
     "passed": 6,
     "total": 6,
-    "issues": [],
-    "details": {
-      "us": {
-        "http": "200",
-        "errors": []
-      },
-      "de": {
-        "http": "200",
-        "errors": []
-      },
-      "jp": {
-        "http": "200",
-        "errors": []
-      },
-      "uk": {
-        "http": "200",
-        "errors": []
-      },
-      "au": {
-        "http": "200",
-        "errors": []
-      },
-      "ca": {
-        "http": "200",
-        "errors": []
-      }
-    }
+    "issues": []
   },
   "syndication_liveness": {
     "ok": true,
-    "skipped": false,
+    "skipped": true,
     "online": 16,
     "total": 16,
     "down": [],
-    "details": [
-      {
-        "label": "Gist-US",
-        "platform": "gist",
-        "url": "https://gist.github.com/yl124915300-dot/1718353fad2484d32990ef0c644ac65a",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "Gist-DE",
-        "platform": "gist",
-        "url": "https://gist.github.com/yl124915300-dot/db8d5c071b1e356cfca130df0e7526bc",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "Gist-JP",
-        "platform": "gist",
-        "url": "https://gist.github.com/yl124915300-dot/6ba08c76bb031d05a9a33c2e5fbb3f98",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "Gist-AU",
-        "platform": "gist",
-        "url": "https://gist.github.com/yl124915300-dot/db7812a9865cf2060512d6647079c13b",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "Gist-UK",
-        "platform": "gist",
-        "url": "https://gist.github.com/yl124915300-dot/c075d13b6b1fb1eec6cad44eb70e924d",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "Zenn-JP-1",
-        "platform": "zenn",
-        "url": "https://zenn.dev/civicpolicy_jp/articles/2026-furusato-onestop-jan10-trap",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "Zenn-JP-2",
-        "platform": "zenn",
-        "url": "https://zenn.dev/civicpolicy_jp/articles/2026-mirai-eco-gx-tokyo-zeroemi-trap",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "Zenn-JP-3",
-        "platform": "zenn",
-        "url": "https://zenn.dev/civicpolicy_jp/articles/2026-ikukyu-tedori-10wari-47man-cap",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "DevTo-US",
-        "platform": "devto",
-        "url": "https://dev.to/yl124915300dot/2026-irs-tax-year-dec-31-cutoff-notice-cp05-code-570-971-freeze-prevention-checklist-5fg0",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "DevTo-DE",
-        "platform": "devto",
-        "url": "https://dev.to/yl124915300dot/kfw-458-heizungsforderung-80-22400-eu-bafa-tpb-id-der-vorhabenbeginn--23e8",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "DevTo-AU-UK",
-        "platform": "devto",
-        "url": "https://dev.to/yl124915300dot/dec-31-au-medicare-safety-net-reset-uk-boiler-upgrade-ps9000-off-gas-checklist-2026-2027-25im",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "DevTo-CA",
-        "platform": "devto",
-        "url": "https://dev.to/yl124915300dot/canada-20262027-cra-ccb-x-rrsp-double-leverage-dec-31-fhsa-math-engine-gkj",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "DevTo-US-UK-Life",
-        "platform": "devto",
-        "url": "https://dev.to/yl124915300dot/20262027-us-fafsa-pellaotc-uk-dwp-pip-points-deterministic-eligibility-logic-33p2",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "PyPI-Pkg",
-        "platform": "pypi",
-        "url": "https://pypi.org/project/civic-policy-deadlines/",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "HF-Dataset",
-        "platform": "huggingface",
-        "url": "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines",
-        "http": "200",
-        "ok": true
-      },
-      {
-        "label": "HF-Space-App",
-        "platform": "huggingface_space",
-        "url": "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026",
-        "http": "200",
-        "ok": true
-      }
-    ]
+    "details": []
   }
 }

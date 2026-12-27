@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2026-12-27T01:47:50Z",
+  "updated_at": "2026-12-27T02:47:38Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -2404,6 +2404,225 @@
         "a2a_rpc_messages": 1712,
         "widget_loads": 84
       }
+    },
+    {
+      "ts": "2026-12-27T02:47:38Z",
+      "kv_live": true,
+      "totals": {
+        "views": 708,
+        "vh": 130,
+        "vh_b2c": 82,
+        "vh_inst": 48,
+        "calcs": 21,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 291,
+          "vh": 61,
+          "vh_b2c": 25,
+          "vh_inst": 36,
+          "calcs": 4,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 95,
+          "vh": 31,
+          "vh_b2c": 31,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 135,
+          "vh": 7,
+          "vh_b2c": 7,
+          "vh_inst": 0,
+          "calcs": 5,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 122,
+          "vh": 6,
+          "vh_b2c": 6,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 65,
+          "vh": 25,
+          "vh_b2c": 13,
+          "vh_inst": 12,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "CA": {
+          "views": 0,
+          "vh": 0,
+          "vh_b2c": 0,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 18,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "npm_pkg": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "openai_gpt_store": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gh_release": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 8,
+          "vh": 0,
+          "calcs": 2,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 10,
+          "vh": 48,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 672,
+          "vh": 78,
+          "calcs": 9,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 3435,
+        "mcp_tool_calls": 138,
+        "a2a_rpc_messages": 1712,
+        "widget_loads": 85
+      }
     }
   ],
   "active_experiments": [
@@ -2429,7 +2648,7 @@
         "checkouts": 0,
         "paid": 0
       },
-      "status": "observing (0.0h/24h)"
+      "status": "observing (1.0h/24h)"
     }
   ],
   "winning_playbooks": [
@@ -2742,6 +2961,24 @@
       "exp_reviews": [
         "✅ 实验 exp-2026-12-26-de 验效胜出(Δ活人+14/Δ精算+1/Δ留资+0/Δ点击+0)，已归档进经验库",
         "✅ 实验 exp-2026-12-26-au 验效胜出(Δ活人+82/Δ精算+21/Δ留资+0/Δ点击+0)，已归档进经验库"
+      ]
+    },
+    {
+      "ts": "2026-12-27T02:47:38Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "diagnosis_code": "TRAFFIC_NO_CALC",
+      "diagnosis_zh": "全站访客82人但无留资（计算率25.6%），开发者通过pypi带来10次精算，需针对真实痛点增加高转化长尾页。",
+      "accepted_slugs": [
+        "b2c-uk-attendance-allowance-rejected-appeal-guide"
+      ],
+      "rejected_topics": [
+        {
+          "raw_slug": "b2c-us-fafsa-parent-asset-calculation-guide",
+          "reason": "duplicate_slug:b2c-us-fafsa-parent-asset-calculation-guide"
+        }
+      ],
+      "exp_reviews": [
+        "实验 exp-2026-12-27-us 仍在24h观察窗(1.0h)，暂不提前下结论"
       ]
     }
   ]

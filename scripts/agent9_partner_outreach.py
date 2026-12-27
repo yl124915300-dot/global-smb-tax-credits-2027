@@ -26,6 +26,7 @@ Strict Compliance & Safety Guardrails:
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import datetime
 import json
 import os
@@ -33,6 +34,7 @@ import re
 import smtplib
 import ssl
 import subprocess
+import time
 import urllib.parse
 from email.message import EmailMessage
 from pathlib import Path
@@ -128,21 +130,25 @@ def is_candidate_url(url: str) -> bool:
     return not any(b in low for b in BAD_DOMAIN_TOKENS)
 
 
-def harvest_wikidata_firms(cc: str, limit: int = 6) -> list[str]:
+def harvest_wikidata_firms(cc: str, limit: int = 90) -> list[str]:
     qid = WIKIDATA_COUNTRY_QIDS.get(cc)
     if not qid:
         return []
     sparql = (
         "SELECT DISTINCT ?site WHERE { "
         f"?org wdt:P17 wd:{qid} ; wdt:P856 ?site . "
-        "{ ?org wdt:P31/wdt:P279* wd:Q192907 } UNION { ?org wdt:P452 wd:Q4116214 } "
+        "{ ?org wdt:P31/wdt:P279* wd:Q192907 } UNION "
+        "{ ?org wdt:P452 wd:Q4116214 } UNION "
+        "{ ?org wdt:P31 wd:Q613142 } UNION "
+        "{ ?org wdt:P452 wd:Q837171 } UNION "
+        "{ ?org wdt:P452 wd:Q189118 } "
         f"}} LIMIT {limit}"
     )
     url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(sparql)
     try:
         cp = subprocess.run(
-            ["/usr/bin/curl", "-4", "-sS", "--max-time", "8", "-A", "CivicPolicyDesk-PartnerFinder/4.1", url],
-            capture_output=True, text=True, timeout=10,
+            ["/usr/bin/curl", "-4", "-sS", "--max-time", "16", "-A", "CivicPolicyDesk-PartnerFinder/4.2 (mailto:support@civicpolicydesk.xyz)", url],
+            capture_output=True, text=True, timeout=20,
         )
         if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
             bindings = json.loads(cp.stdout).get("results", {}).get("bindings", [])
@@ -305,57 +311,67 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
         except Exception:
             board = {}
 
-    # 1. Multi-source live discovery (Wikidata + Bing + DuckDuckGo), prioritizing focus_countries
+    # 1. Multi-source live discovery (Wikidata 6-country + Bing + DuckDuckGo) with concurrent MX verification
     ordered_queries = sorted(PARTNER_QUERIES, key=lambda x: (0 if x[0] in focus_ccs else 1))
+    all_ccs_ordered = list(dict.fromkeys(focus_ccs + ["us", "de", "jp", "uk", "ca", "au"]))
     newly_queued = 0
     source_hits = {"wikidata": 0, "bing": 0, "ddg": 0}
-    if len(queue) < 40:
-        # 1a. Fast Wikidata SPARQL scan for top focus countries
-        for cc in focus_ccs[:2]:
-            if newly_queued >= max_harvest:
-                break
-            for url in harvest_wikidata_firms(cc, limit=5):
-                if newly_queued >= max_harvest:
-                    break
+    if len(queue) < 60:
+        raw_cands = []
+        cand_seen_doms = set(seen_doms)
+        # 1a. Wikidata SPARQL scan across all 6 countries (high-reliability anti-bot-proof source)
+        for cc in all_ccs_ordered:
+            for url in harvest_wikidata_firms(cc, limit=90):
                 dom = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
-                if not dom or dom in seen_doms:
-                    continue
-                em = extract_email_with_contact_probe(url, cc)
-                if not em:
-                    continue
-                em_dom = em.split("@", 1)[1]
-                if em_dom in seen_doms or not doh_has_mx(em_dom):
-                    continue
-                seen_doms.add(em_dom)
-                queue.append({"cc": cc, "domain": em_dom, "email": em, "source": "wikidata", "source_url": url, "discovered_at": today})
-                newly_queued += 1
-                source_hits["wikidata"] += 1
-
+                if dom and dom not in cand_seen_doms:
+                    cand_seen_doms.add(dom)
+                    raw_cands.append((cc, "wikidata", url))
         # 1b. Bing + DuckDuckGo live web search across 6-country practitioner queries
         for cc, q, tag in ordered_queries:
-            if newly_queued >= max_harvest:
-                break
-            cand_urls = []
-            for u in harvest_bing_urls(q, max_urls=3):
-                cand_urls.append(("bing", u))
-            for u in harvest_ddg_urls(q, max_urls=2):
-                cand_urls.append(("ddg", u))
-            for src_name, url in cand_urls:
-                if newly_queued >= max_harvest:
+            for u in harvest_bing_urls(q, max_urls=5):
+                dom = urllib.parse.urlparse(u).netloc.lower().replace("www.", "")
+                if dom and dom not in cand_seen_doms:
+                    cand_seen_doms.add(dom)
+                    raw_cands.append((cc, f"bing:{tag}", u))
+            for u in harvest_ddg_urls(q, max_urls=4):
+                dom = urllib.parse.urlparse(u).netloc.lower().replace("www.", "")
+                if dom and dom not in cand_seen_doms:
+                    cand_seen_doms.add(dom)
+                    raw_cands.append((cc, f"ddg:{tag}", u))
+
+        def _probe_partner(item):
+            cc_i, src_i, url_i = item
+            em = extract_email_with_contact_probe(url_i, cc_i)
+            if not em:
+                return None
+            em_dom = em.split("@", 1)[1]
+            if not doh_has_mx(em_dom):
+                return None
+            return {"cc": cc_i, "domain": em_dom, "email": em, "source": src_i, "source_url": url_i, "discovered_at": today}
+
+        deadline_a9 = time.time() + 100
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=24)
+        try:
+            futs = [ex.submit(_probe_partner, it) for it in raw_cands[:360]]
+            for fut in concurrent.futures.as_completed(futs):
+                if newly_queued >= max_harvest or time.time() > deadline_a9:
                     break
-                dom = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
-                if not dom or dom in seen_doms:
+                try:
+                    res_item = fut.result(timeout=1)
+                except Exception:
+                    res_item = None
+                if not res_item:
                     continue
-                em = extract_email_with_contact_probe(url, cc)
-                if not em:
+                if res_item["domain"] in seen_doms:
                     continue
-                em_dom = em.split("@", 1)[1]
-                if em_dom in seen_doms or not doh_has_mx(em_dom):
-                    continue
-                seen_doms.add(em_dom)
-                queue.append({"cc": cc, "domain": em_dom, "email": em, "source": f"{src_name}:{tag}", "source_url": url, "discovered_at": today})
+                seen_doms.add(res_item["domain"])
+                queue.append(res_item)
                 newly_queued += 1
-                source_hits[src_name] += 1
+                sk = res_item["source"].split(":", 1)[0]
+                if sk in source_hits:
+                    source_hits[sk] += 1
+        finally:
+            ex.shutdown(wait=False, cancel_futures=True)
 
     # 2. Optional live SMTP send (strictly <= 15/day independent quota, prioritizing focus_countries with full fallback)
     sent_now = 0
