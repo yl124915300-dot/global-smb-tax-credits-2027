@@ -1,7 +1,7 @@
 {
   "ok": true,
   "syndication_alert": false,
-  "audited_at": "2026-12-27T10:09:16Z",
+  "audited_at": "2026-12-27T10:49:13Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -54,8 +54,8 @@
   "syndication_liveness": {
     "ok": true,
     "skipped": false,
-    "online": 16,
-    "total": 16,
+    "online": 17,
+    "total": 17,
     "down": [],
     "details": [
       {
@@ -167,6 +167,13 @@
         "label": "HF-Space-App",
         "platform": "huggingface_space",
         "url": "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "CF-Pages-Mirror",
+        "platform": "cloudflare_pages",
+        "url": "https://civic-policy-guides.pages.dev/",
         "http": "200",
         "ok": true
       }

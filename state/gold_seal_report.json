@@ -2,7 +2,7 @@
   "ok": true,
   "passed_count": 5,
   "total_count": 5,
-  "checked_at": "2026-12-27T04:29:26Z",
+  "checked_at": "2026-12-27T10:49:13Z",
   "runner": "local",
   "chrome_bin": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
   "laws": [
@@ -34,7 +34,7 @@
       "id": 5,
       "name": "5. 生态门禁铁律 (F12零泄漏 & 16/16外部高权重资产200)",
       "ok": true,
-      "detail": "Gate A/B/C 6/6 · 外部大船 16/16 HTTP 200 · 0 F12泄漏"
+      "detail": "Gate A/B/C 6/6 · 外部大船 17/17 HTTP 200 · 0 F12泄漏"
     }
   ],
   "failed_summary": "",

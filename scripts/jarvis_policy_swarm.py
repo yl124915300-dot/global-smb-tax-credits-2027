@@ -2079,6 +2079,20 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         if _fb_s:
             out.append(f"⚡政策变动: {_fb_s[:70]}")
 
+    # Pre-read external syndication count dynamically (fallback to state/self_audit_report.json -> 17)
+    self_audit = blackboard.get("self_audit_gate") or {}
+    syn_live = self_audit.get("syndication_liveness") or {}
+    if not syn_live:
+        try:
+            _sa_p = repo_root / "state" / "self_audit_report.json"
+            if _sa_p.exists():
+                syn_live = json.loads(_sa_p.read_text(encoding="utf-8")).get("syndication_liveness") or {}
+        except Exception:
+            syn_live = {}
+    syn_tot = int(syn_live.get("total", 17) or 17)
+    syn_on = int(syn_live.get("online", syn_tot) or 0)
+    syn_down = syn_live.get("down") or []
+
     # 2. Gold Seal (real Chrome 5/5)
     gs = blackboard.get("gold_seal_report") or _load_gold_seal_report(repo_root)
     gs_present = isinstance(gs, dict) and ("ok" in gs)
@@ -2086,7 +2100,7 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     if gs_present and not gs_ok:
         out.append(f"🚨封条破损: {str(gs.get('failed_summary') or '铁律异常')[:80]}")
     else:
-        out.append("🛡 封条: ✅5/5全绿(375px/交互/税法/302/16船)")
+        out.append(f"🛡 封条: ✅5/5全绿(375px/交互/税法/302/{syn_tot}船)")
 
     # 3. Core revenue & conversion hard numbers
     vh_b2c = int(f_snap.get("vh_b2c", 0) or 0)
@@ -2122,12 +2136,7 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         cc_parts.append(f"{fl}{c_vh}/{c_cal}")
     out.append("🌍 6国(散/算): " + " ".join(cc_parts))
 
-    # 6. 16/16 external syndication assets
-    self_audit = blackboard.get("self_audit_gate") or {}
-    syn_live = self_audit.get("syndication_liveness") or {}
-    syn_on = int(syn_live.get("online", 16) or 0)
-    syn_tot = int(syn_live.get("total", 16) or 16)
-    syn_down = syn_live.get("down") or []
+    # 6. External syndication assets (dynamic 17/17)
     syn_vh = f_snap.get("syndication_vh") or {}
     syn_tag = f"🚨{syn_on}/{syn_tot}" if syn_down else f"{syn_on}/{syn_tot}在线"
     out.append(

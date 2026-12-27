@@ -402,21 +402,27 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
         finally:
             ex.shutdown(wait=False, cancel_futures=True)
 
-    # 2. Optional live send: Resend verified domain (`partners@civicpolicydesk.xyz`) PRIMARY, Gmail SMTP fallback
+    # 2. Optional live send: Resend verified domain (`partners@civicpolicydesk.xyz`) PRIMARY + runtime Gmail SMTP fallback
     sent_now = 0
     send_channel = "none"
     resend_key = os.environ.get("RESEND_API_KEY", "").strip()
     smtp_host = os.environ.get("SMTP_HOST", "").strip()
     smtp_user = os.environ.get("SMTP_USER", "").strip()
     smtp_pass = os.environ.get("SMTP_APP_PASSWORD", "").strip()
-    if send_live and sent_today < DAILY_PARTNER_CAP and queue:
-        remaining = min(15 if resend_key else 6, DAILY_PARTNER_CAP - sent_today)
+    # Cold-domain warm-up ramp: <= 8/run (32/day) during first week (< 2027-01-03), then 15/run (60/day)
+    is_warmup = datetime.datetime.utcnow().date() < datetime.date(2027, 1, 3)
+    effective_daily_cap = min(DAILY_PARTNER_CAP, 32 if is_warmup else DAILY_PARTNER_CAP)
+    per_run_cap = (8 if is_warmup else 15) if resend_key else 6
+    if send_live and sent_today < effective_daily_cap and queue:
+        remaining = min(per_run_cap, effective_daily_cap - sent_today)
         queue.sort(key=lambda it: (0 if str(it.get("cc", "")).lower() in focus_ccs else 1))
+        resend_failed_items = []
         if resend_key:
             send_channel = "resend_verified"
             still_queued = []
+            resend_aborted = False
             for item in queue:
-                if sent_now >= remaining:
+                if sent_now >= remaining or resend_aborted:
                     still_queued.append(item)
                     continue
                 subj, body = build_partner_widget_email(item["cc"], item["domain"], guide_by_cc.get(str(item["cc"]).lower(), ""))
@@ -446,14 +452,20 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
                         contacted.append(item["domain"])
                         sent_now += 1
                         sent_today += 1
-                        time.sleep(0.35)
+                        time.sleep(1.0)  # >= 1.0s pacing (strictly below Resend 2 req/sec limit)
                     else:
-                        still_queued.append(item)
+                        resend_failed_items.append(item)
+                        if "__HTTP__:429" in cp_rs.stdout or "__HTTP__:403" in cp_rs.stdout or "__HTTP__:5" in cp_rs.stdout:
+                            resend_aborted = True
+                        time.sleep(1.0)
                 except Exception:
-                    still_queued.append(item)
-            queue = still_queued
-        elif smtp_host and smtp_user and smtp_pass:
-            send_channel = "gmail_smtp_fallback"
+                    resend_failed_items.append(item)
+                    resend_aborted = True
+            queue = resend_failed_items + still_queued
+
+        # Runtime Gmail SMTP fallback (either no RESEND_API_KEY, or Resend failed/throttled mid-batch)
+        if (not resend_key or resend_failed_items) and sent_now < remaining and smtp_host and smtp_user and smtp_pass and queue:
+            send_channel = "resend+gmail_fallback" if resend_key else "gmail_smtp_fallback"
             try:
                 ctx = ssl.create_default_context()
                 with smtplib.SMTP_SSL(smtp_host, int(os.environ.get("SMTP_PORT", "465")), context=ctx, timeout=15) as srv:
@@ -475,6 +487,7 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
                             contacted.append(item["domain"])
                             sent_now += 1
                             sent_today += 1
+                            time.sleep(0.8)
                         except Exception:
                             still_queued.append(item)
                     queue = still_queued
