@@ -544,17 +544,17 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
             f"同时PyPI开源包首日即破冰送来{pypi_vh}位真实活人，证明开发者/工具类外部入口转化势能极强。"
         )
         ceo_prop = (
-            f"主站 v4.2（$9.90 划线破冰 + 1秒画像快选胶囊 + 首屏留资已展开 + ❌vs✅对比卡）已全线运行，"
-            f"先静默跑满 15/15 样本验证点击与成交破冰；外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加程序化报错码与城市专页。"
+            f"主站 v5.0（$9.90 划线破冰 + 10秒多模态拍照/PDF审单 + 15% 顾问分佣 + 1秒胶囊 + 251篇程序化矩阵）已全线运行，"
+            f"先静默跑满 15/15 样本验证点击与成交破冰；外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加高精度报错码与城市专页。"
         )
     elif pypi_vh >= 3:
         diag_code = "OSS_CHANNEL_BREAKOUT"
         diag_zh = f"PyPI 开源包渠道率先破冰带来 {pypi_vh} 位真人活人（占借船来客 100%），纯野生 C 端 {vh_b2c} 人。"
-        ceo_prop = f"建议保持主站 v4.2 ($9.90) 零改动跑满 15/15 样本，外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加高精度报错码与城市长尾页。"
+        ceo_prop = f"建议保持主站 v5.0 ($9.90 含多模态拍照/PDF审单 + 15% 分佣) 零改动跑满 15/15 样本，外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加高精度报错码与城市长尾页。"
     else:
         diag_code = "TRAFFIC_NO_CALC"
         diag_zh = f"当前 C 端活人 {vh_b2c} 人、精算 {calcs} 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。"
-        ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南，主站保持 v4.2 ($9.90) 静默收集 15/15 漏斗样本。"
+        ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南，主站保持 v5.0 ($9.90 含多模态拍照/PDF审单 + 15% 分佣) 静默收集 15/15 漏斗样本。"
 
     # Deterministic truth-compliant high-pain long-tail topic catalog
     fallback_catalog = [
@@ -576,7 +576,7 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
             "form_code": "KfW 458 Liefer-/Leistungsvertrag + Vorhabenbeginn-Prüfung",
             "cap": "bis 80 % / max. 22.400 €",
             "deadline": "Vor Vertragsunterschrift zwingend",
-            "rationale": "德区签合同前最致命的 Vorhabenbeginn 全额作废坑，精准对接 v2.1 A4 合同条款样张。",
+            "rationale": "德区签合同前最致命的 Vorhabenbeginn 全额作废坑，精准对接 v5.0 拍照/PDF 合同审单与 A4 样张。",
         },
         {
             "cc": "us",
@@ -586,7 +586,7 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
             "form_code": "IRS HSA Deduction & Household Credit Audit Check",
             "cap": "$4,300–$8,550 HSA + $2,200 CTC",
             "deadline": "Dec 31, 2026 Eligibility Cutoff",
-            "rationale": "美区 12/31 截止窗口最高意向现行税法词，100% 规避废止的 5695/EV，直连 v2.1 美区 MAGI 精算。",
+            "rationale": "美区 12/31 截止窗口最高意向现行税法词，100% 规避废止的 5695/EV，直连 v5.0 美区 MAGI 精算。",
         },
         {
             "cc": "us",
@@ -596,7 +596,7 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
             "form_code": "IRS Refund Freeze & Household Credit Self-Check",
             "cap": "$2,200 CTC + EITC up to $8,046",
             "deadline": "Jan–Apr 2027 Filing Season",
-            "rationale": "美区 PyPI 与自然搜索最高频报错码痛点，直击 v2.1 申诉/自检 A4 样张。",
+            "rationale": "美区 PyPI 与自然搜索最高频报错码痛点，直击 v5.0 拍照/PDF 通知信排雷与申诉回执。",
         },
         {
             "cc": "au",
@@ -626,7 +626,7 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
             "form_code": "DWP Attendance Allowance Care-Need Self-Check",
             "cap": "£5,644.60 / year (Tax-Free)",
             "deadline": "Active 2026/27 Claim Window",
-            "rationale": "英国长者护理津贴最容易因口语化描述被拒的核验点，直连 v2.1 护理日志 A4 样张。",
+            "rationale": "英国长者护理津贴最容易因口语化描述被拒的核验点，直连 v5.0 护理日志 A4 样张与拍照排雷。",
         },
     ]
 
