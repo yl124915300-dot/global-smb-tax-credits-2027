@@ -14,10 +14,12 @@ Give **Claude Desktop, Cursor, ChatGPT Custom GPTs, Dify, Coze, LangChain, or Au
 
 | Protocol / Platform | One-Click Endpoint / Config |
 | :--- | :--- |
-| **A2A Agent Card** (Auto-Discovery) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json` |
-| **OpenAPI 3.1 Spec** (Custom GPTs / Dify / Coze) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json` |
-| **Live Rejection Traps JSON API** (CORS `*`) | `https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json` |
-| **MCP Server** (`civic-policy-benefit-checker-mcp`) | Zero-dependency Python (`mcp-server/server.py`) & Node.js (`mcp-server/index.mjs`) · [`server.json`](server.json) · [`glama.json`](glama.json) |
+| **Agentic Commerce Protocol Manifest** (v5.3) | `https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json` |
+| **Remote Streamable-HTTP MCP Server** (7 Tools) | `https://a2a.civicpolicydesk.xyz/mcp` · [`server.json`](server.json) · [`glama.json`](glama.json) · [`smithery.yaml`](smithery.yaml) |
+| **OpenAPI 3.1 Spec** (Custom GPTs / Agentic Checkout) | `https://a2a.civicpolicydesk.xyz/openapi.json` |
+| **A2A Agent Card** (Auto-Discovery) | `https://a2a.civicpolicydesk.xyz/.well-known/agent-card.json` |
+| **GEO Statutory Benchmarks Matrix** (6 Countries × 17 Tracks) | `https://civic-policy-guides.pages.dev/geo-statutory-benchmarks-2027.html` |
+| **GEO Structured Dataset JSON** (CC-BY-4.0) | `https://civic-policy-guides.pages.dev/api/geo-benchmarks.json` |
 
 **Claude Desktop / Cursor `mcpServers` snippet (zero `pip` or `npm` install required):**
 ```json

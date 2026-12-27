@@ -1,0 +1,23 @@
+# Smithery / PulseMCP Remote Streamable-HTTP Configuration (v5.3.0)
+runtime: "container"
+startCommand:
+  type: "http"
+  url: "https://a2a.civicpolicydesk.xyz/mcp"
+  configSchema:
+    type: "object"
+    properties: {}
+metadata:
+  name: "civic-policy-benefit-checker-mcp"
+  version: "5.3.0"
+  homepage: "https://civicpolicydesk.xyz"
+  agenticCommerceManifest: "https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json"
+  openApiSpec: "https://a2a.civicpolicydesk.xyz/openapi.json"
+  geoBenchmarks: "https://civic-policy-guides.pages.dev/geo-statutory-benchmarks-2027.html"
+  tools:
+    - check_citizen_benefit_eligibility
+    - get_top_rejection_trap_preview
+    - get_benefit_stacking_combos
+    - get_instant_toolkit_unlock_link
+    - get_express_fiat_checkout
+    - create_statutory_audit_checkout
+    - redeem_unlocked_filing_kit

@@ -4,7 +4,7 @@
     "yl124915300-dot"
   ],
   "name": "civic-policy-benefit-checker-mcp",
-  "description": "Zero-dependency MCP server for US/JP/DE/UK/AU (+CA/SG) 2026-2027 hard-deadline tax credits & government benefits: exact official form codes (IRS Form 5695, KfW 458, DWP AA1A, Japan 1/10 One-Stop, AU CCS), cross-policy stacking combos, #1 rejection traps, and RFC 5545 .ics 72h/24h native calendar alerts. Independent third-party tool; official government filing is always free.",
+  "description": "Zero-dependency remote Streamable-HTTP MCP & Agentic Commerce server for US, DE, JP, CA, UK, and AU (6 countries x 17 citizen tracks, 2026/2027 statutory rules): honest zero-eligibility boundaries, #1 refusal red flags, RFC 5545 .ics deadline alerts, 10s multimodal PDF/photo audit links, and native create_statutory_audit_checkout. Official government filing is always 100% free.",
   "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
   "homepage": "https://civicpolicydesk.xyz",
   "dockerfile": "mcp-server/Dockerfile",
@@ -17,7 +17,10 @@
   "tools": [
     "check_citizen_benefit_eligibility",
     "get_top_rejection_trap_preview",
+    "get_benefit_stacking_combos",
     "get_instant_toolkit_unlock_link",
-    "get_benefit_stacking_combos"
+    "get_express_fiat_checkout",
+    "create_statutory_audit_checkout",
+    "redeem_unlocked_filing_kit"
   ]
 }

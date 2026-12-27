@@ -384,28 +384,107 @@ def run_agent10(repo_dir: Path, push_hf: bool = False) -> dict:
     schema_path.write_text(json.dumps(schema_doc, ensure_ascii=False, indent=2), encoding="utf-8")
 
     hf_synced = False
+    hf_space_synced = False
     hf_token = os.environ.get("HF_TOKEN", "").strip()
     if push_hf and hf_token:
+        dataset_card = f"""---
+license: cc-by-4.0
+task_categories:
+  - tabular-classification
+  - question-answering
+tags:
+  - public-policy
+  - tax-credits
+  - government-benefits
+  - mcp
+  - agentic-commerce
+  - statutory-benchmarks
+pretty_name: CivicPolicyDesk 2026/2027 6-Country Statutory Tax Credit & Benefit Deadlines
+---
+
+# CivicPolicyDesk — 2026/2027 Global 6-Country × 17-Track Statutory Tax Credit & Benefit Dataset (v5.3)
+
+Deterministic 2026/2027 statutory cutoff dates, honest zero-eligibility boundaries, and top filing refusal triggers across **US, DE, JP, CA, UK, and AU**. Updated `{today}`.
+
+## Machine-Readable AI / Agentic Commerce & GEO Reference Endpoints
+- **Agentic Commerce Protocol Discovery Manifest**: https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json
+- **OpenAPI 3.1 Specification (GPT Actions & Native Checkout)**: https://a2a.civicpolicydesk.xyz/openapi.json
+- **Remote Streamable-HTTP MCP Server (7 Tools incl. `create_statutory_audit_checkout`)**: `https://a2a.civicpolicydesk.xyz/mcp`
+- **GEO Empirical Statutory Benchmark Matrix (6 Countries × 17 Tracks)**: https://civic-policy-guides.pages.dev/geo-statutory-benchmarks-2027.html
+- **GEO Structured Dataset JSON Feed**: https://civic-policy-guides.pages.dev/api/geo-benchmarks.json
+- **Interactive 6-Country 3-Second Calculators & 10s PDF/Photo Red-Flag Scanner**: https://civicpolicydesk.xyz/?ref=hf_dataset
+
+> **Compliance Notice**: Official government benefit and tax credit applications are always **100% FREE** on official government portals.
+"""
         try:
-            ndjson = (
-                json.dumps({"key": "header", "value": {"summary": f"Agent-10 v4.1 auto-sync truth schema & AI facts feed ({today}, {total_active} rules, {len(campaign_facts)} campaign QAs)"}}) + "\n" +
-                json.dumps({"key": "file", "value": {"path": "v4_truth_schema.json", "encoding": "base64", "content": base64.b64encode(schema_path.read_bytes()).decode("ascii")}}) + "\n" +
-                json.dumps({"key": "file", "value": {"path": "ai_facts_feed.json", "encoding": "base64", "content": base64.b64encode(ai_facts_path.read_bytes()).decode("ascii")}}) + "\n"
-            )
+            geo_json_p = repo_dir / "docs" / "api" / "geo-benchmarks.json"
+            ndjson_lines = [
+                json.dumps({"key": "header", "value": {"summary": f"Agent-10 v5.3 auto-sync truth schema, GEO benchmarks & A2A/MCP Dataset Card ({today})"}}),
+                json.dumps({"key": "file", "value": {"path": "README.md", "encoding": "base64", "content": base64.b64encode(dataset_card.encode("utf-8")).decode("ascii")}}),
+                json.dumps({"key": "file", "value": {"path": "v4_truth_schema.json", "encoding": "base64", "content": base64.b64encode(schema_path.read_bytes()).decode("ascii")}}),
+                json.dumps({"key": "file", "value": {"path": "ai_facts_feed.json", "encoding": "base64", "content": base64.b64encode(ai_facts_path.read_bytes()).decode("ascii")}}),
+            ]
+            if geo_json_p.exists():
+                ndjson_lines.append(json.dumps({"key": "file", "value": {"path": "geo_benchmarks.json", "encoding": "base64", "content": base64.b64encode(geo_json_p.read_bytes()).decode("ascii")}}))
             cp = subprocess.run(
                 [
-                    "/usr/bin/curl", "-4", "-sS", "--max-time", "15", "-X", "POST",
+                    "/usr/bin/curl", "-4", "-sS", "--max-time", "18", "-X", "POST",
                     "-H", f"Authorization: Bearer {hf_token}",
                     "-H", "Content-Type: application/x-ndjson",
-                    "--data-binary", ndjson,
+                    "--data-binary", "\n".join(ndjson_lines) + "\n",
                     "-w", "\n__CODE__:%{http_code}",
                     "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines/commit/main",
                 ],
-                capture_output=True, text=True, timeout=20,
+                capture_output=True, text=True, timeout=24,
             )
             hf_synced = "__CODE__:200" in cp.stdout
         except Exception:
             hf_synced = False
+
+        # Also sync authoritative A2A/MCP + GEO backlinks into the HF Space README.md
+        space_readme = f"""---
+title: Global Tax & Benefit Calculator 2026/2027 (6 Countries)
+emoji: 🏛️
+colorFrom: blue
+colorTo: green
+sdk: static
+pinned: false
+license: cc-by-4.0
+---
+
+# CivicPolicyDesk 6-Country × 17-Track Statutory Tax Credit & Benefit Calculator (v5.3)
+
+Interactive 3-second zero-signup calculator covering **US, DE, JP, CA, UK, and AU** (2026/2027 enacted statutory cutoffs and honest zero-eligibility boundaries).
+
+## Authoritative Machine-Readable API, MCP & GEO Benchmark Links
+- **Main Interactive Calculators & 10s PDF/Photo Red-Flag Audit**: https://civicpolicydesk.xyz/?ref=hf_space_app
+- **GEO Empirical Statutory Benchmark Matrix (17 Tracks)**: https://civic-policy-guides.pages.dev/geo-statutory-benchmarks-2027.html
+- **GEO Structured Dataset JSON**: https://civic-policy-guides.pages.dev/api/geo-benchmarks.json
+- **Agentic Commerce Protocol Manifest**: https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json
+- **OpenAPI 3.1 Spec**: https://a2a.civicpolicydesk.xyz/openapi.json
+- **Remote MCP Endpoint (7 Tools)**: `https://a2a.civicpolicydesk.xyz/mcp`
+
+> Official government filing is always **100% free** on official portals. Updated `{today}`.
+"""
+        try:
+            nd_sp = (
+                json.dumps({"key": "header", "value": {"summary": f"Agent-10 v5.3 sync A2A/MCP & GEO benchmark backlinks ({today})"}}) + "\n" +
+                json.dumps({"key": "file", "value": {"path": "README.md", "encoding": "base64", "content": base64.b64encode(space_readme.encode("utf-8")).decode("ascii")}}) + "\n"
+            )
+            cp_sp = subprocess.run(
+                [
+                    "/usr/bin/curl", "-4", "-sS", "--max-time", "18", "-X", "POST",
+                    "-H", f"Authorization: Bearer {hf_token}",
+                    "-H", "Content-Type: application/x-ndjson",
+                    "--data-binary", nd_sp,
+                    "-w", "\n__CODE__:%{http_code}",
+                    "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026/commit/main",
+                ],
+                capture_output=True, text=True, timeout=24,
+            )
+            hf_space_synced = "__CODE__:200" in cp_sp.stdout
+        except Exception:
+            hf_space_synced = False
 
     if board:
         board.setdefault("corps_status", {})["corps_c_ai_feeder"] = f"synced {total_active} rules + {len(campaign_facts)} campaign QAs (hf={hf_synced})"

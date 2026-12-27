@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:25:09.353548Z",
+  "updated_at": "2026-12-27T14:54:34.806476Z",
   "countries": 6,
   "active_entries_synced": 27,
   "campaign_qa_synced": 9,
@@ -11,5 +11,5 @@
     "geo_json": "docs/api/geo-benchmarks.json",
     "rows": 17
   },
-  "hf_dataset_synced": false
+  "hf_dataset_synced": true
 }

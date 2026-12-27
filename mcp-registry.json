@@ -1,41 +1,35 @@
 {
   "name": "civic-policy-benefit-checker-mcp",
-  "displayName": "CivicPolicyDesk Global Benefit & Tax Credit Verifier (MCP + A2A)",
-  "version": "1.0.0",
-  "description": "Zero-dependency MCP & A2A server for US/JP/DE/UK/AU (+CA/SG) 2026-2027 hard-deadline tax credits & government benefits: exact official form codes (Form 5695, KfW 458, AA1A, 1/10 One-Stop, CCS), cross-policy conflict-free stacking combos, #1 rejection traps, and RFC 5545 .ics 72h/24h phone calendar alerts.",
+  "displayName": "CivicPolicyDesk 6-Country x 17-Track Statutory Benefit Verifier & Agentic Commerce MCP",
+  "version": "5.3.0",
+  "description": "Zero-auth remote Streamable-HTTP MCP, OpenAPI 3.1 & A2A server covering 6 countries (US, DE, JP, CA, UK, AU) and 17 citizen tracks (2026/2027): deterministic eligibility cliffs, #1 refusal triggers, 10s PDF/photo red-flag pre-scan, and native create_statutory_audit_checkout. Official government filing is always 100% free.",
   "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
   "homepage": "https://civicpolicydesk.xyz",
   "license": "MIT",
   "runtime": ["python>=3.9", "node>=18"],
-  "transport": ["stdio"],
+  "transport": ["streamable-http", "stdio"],
+  "remoteEndpoint": "https://a2a.civicpolicydesk.xyz/mcp",
   "entrypoints": {
     "python": "python3 mcp-server/server.py",
     "node": "node mcp-server/index.mjs"
   },
   "discovery": {
-    "a2aAgentCard": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json",
-    "openApiSpec": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json",
-    "openDataset": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/2027-policy-deadlines.json",
-    "rejectionTrapsApi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/rejection-traps.json",
-    "stackingCombosApi": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/stacking-combos.json"
+    "agenticCommerceManifest": "https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json",
+    "mcpEndpoint": "https://a2a.civicpolicydesk.xyz/mcp",
+    "a2aAgentCard": "https://a2a.civicpolicydesk.xyz/.well-known/agent-card.json",
+    "openApiSpec": "https://a2a.civicpolicydesk.xyz/openapi.json",
+    "geoBenchmarksHtml": "https://civic-policy-guides.pages.dev/geo-statutory-benchmarks-2027.html",
+    "geoBenchmarksJson": "https://civic-policy-guides.pages.dev/api/geo-benchmarks.json",
+    "openDataset": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/2027-policy-deadlines.json"
   },
   "tools": [
-    {
-      "name": "check_citizen_benefit_eligibility",
-      "parameters": ["country", "household_context"]
-    },
-    {
-      "name": "get_top_rejection_trap_preview",
-      "parameters": ["country", "program_slug"]
-    },
-    {
-      "name": "get_instant_toolkit_unlock_link",
-      "parameters": ["country", "program_slug"]
-    },
-    {
-      "name": "get_benefit_stacking_combos",
-      "parameters": ["country"]
-    }
+    {"name": "check_citizen_benefit_eligibility", "parameters": ["country", "household_context", "income", "household_size"]},
+    {"name": "get_top_rejection_trap_preview", "parameters": ["country", "error_code", "program_slug"]},
+    {"name": "get_benefit_stacking_combos", "parameters": ["country"]},
+    {"name": "get_instant_toolkit_unlock_link", "parameters": ["country", "program_slug"]},
+    {"name": "get_express_fiat_checkout", "parameters": ["country", "mode"]},
+    {"name": "create_statutory_audit_checkout", "parameters": ["country", "track", "household_income", "document_type", "partner_id"]},
+    {"name": "redeem_unlocked_filing_kit", "parameters": ["country", "order_ref", "email"]}
   ],
   "complianceDisclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party self-check & form-wording toolkit — not a government agency, law firm, or CPA."
 }
