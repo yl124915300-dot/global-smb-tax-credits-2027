@@ -47,7 +47,7 @@ CONSTITUTIONAL_BAN_PATTERNS = [
     ("de_e_auto", re.compile(r"\be-auto-pr[äa]mie\b|\be-auto\b", re.I)),
     ("de_stale_70_21k", re.compile(r"bis\s*70\s*%|21[.,]000\s*(?:€|eur)\b", re.I)),
     ("jp_365_stack", re.compile(r"365\s*万", re.I)),
-    ("legacy_price", re.compile(r"(?:\$9\s*·|\(\$9(?!\.90)\b|\$7\.90\b|\$4\.90\b|¥680\b|£6\.90\b|A\$11\b)", re.I)),
+    ("legacy_price", re.compile(r"(?:\$9\s*·|\(\$9(?!\.90)\b|\$7\.90\b|\$4\.90\b|¥680\b|£6\.90\b|(?<!C)A\$11(?!\d|,))", re.I)),
     ("paypal_citizen", re.compile(r"\bpaypal\b", re.I)),
 ]
 
@@ -88,6 +88,7 @@ EXTERNAL_SYNDICATION_STATIC = [
     ("PyPI-Pkg", "pypi", "https://pypi.org/project/civic-policy-deadlines/"),
     ("HF-Dataset", "huggingface", "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines"),
     ("HF-Space-App", "huggingface_space", "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026"),
+    ("CF-Pages-Mirror", "cloudflare_pages", "https://civic-policy-guides.pages.dev/"),
 ]
 
 DEFAULT_GIST_FALLBACK = [

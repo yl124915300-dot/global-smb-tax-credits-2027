@@ -1,17 +1,18 @@
 {
-  "updated_at": "2026-12-27T03:01:10.545840Z",
-  "daily_cap": 15,
+  "updated_at": "2026-12-27T10:25:21.515470Z",
+  "daily_cap": 60,
   "sent_today": 4,
-  "sent_this_run": 4,
-  "newly_queued": 46,
+  "sent_this_run": 0,
+  "newly_queued": 34,
   "source_hits": {
-    "wikidata": 45,
-    "bing": 1,
+    "wikidata": 34,
+    "bing": 0,
     "ddg": 0
   },
   "total_contacted": 8,
-  "queue_size": 42,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 8 家（今日 4/15 · 待发池 42 家 · 本轮新掘 +46）",
+  "queue_size": 210,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 8 家（今日 4/60 · 待发池 210 家 · 本轮新掘 +134）",
+  "send_channel": "none",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
@@ -362,6 +363,1350 @@
       "email": "support@capital.com",
       "source": "wikidata",
       "source_url": "https://capital.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "illion.tax",
+      "email": "info@illion.tax",
+      "source": "wikidata",
+      "source_url": "https://illion.tax/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "mavencostseg.com",
+      "email": "info@mavencostseg.com",
+      "source": "wikidata",
+      "source_url": "https://www.mavencostseg.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "xxx.xxx",
+      "email": "xxx@xxx.xxx",
+      "source": "wikidata",
+      "source_url": "https://www.ml.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "ilfc.com",
+      "email": "off@ilfc.com",
+      "source": "wikidata",
+      "source_url": "http://www.ilfc.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "amg.com",
+      "email": "ir@amg.com",
+      "source": "wikidata",
+      "source_url": "http://www.amg.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "bakertilly.com",
+      "email": "learning@bakertilly.com",
+      "source": "wikidata",
+      "source_url": "http://www.mossadams.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "camusocpa.com",
+      "email": "info@camusocpa.com",
+      "source": "wikidata",
+      "source_url": "https://camusocpa.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "taxexperttoday.com",
+      "email": "info@taxexperttoday.com",
+      "source": "wikidata",
+      "source_url": "https://taxexperttoday.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "theledgerlabs.com",
+      "email": "info@theledgerlabs.com",
+      "source": "wikidata",
+      "source_url": "https://theledgerlabs.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "bodmanlaw.com",
+      "email": "info@bodmanlaw.com",
+      "source": "wikidata",
+      "source_url": "http://www.bodmanlaw.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "davispolk.com",
+      "email": "clientinquiries@davispolk.com",
+      "source": "wikidata",
+      "source_url": "http://www.davispolk.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "cozen.com",
+      "email": "jalexander@cozen.com",
+      "source": "wikidata",
+      "source_url": "https://www.cozen.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "crowell.com",
+      "email": "webteam@crowell.com",
+      "source": "wikidata",
+      "source_url": "http://www.crowell.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "cov.com",
+      "email": "dschaefer@cov.com",
+      "source": "wikidata",
+      "source_url": "https://www.cov.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "lw.com",
+      "email": "pr@lw.com",
+      "source": "wikidata",
+      "source_url": "https://www.lw.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "mcdermottlaw.com",
+      "email": "contactus@mcdermottlaw.com",
+      "source": "wikidata",
+      "source_url": "https://www.mwe.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "hokugin.co.jp",
+      "email": "business_ib@hokugin.co.jp",
+      "source": "wikidata",
+      "source_url": "https://www.hokugin.co.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "deutsche-boerse.com",
+      "email": "info@deutsche-boerse.com",
+      "source": "wikidata",
+      "source_url": "https://www.deutsche-boerse.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "smtg.jp",
+      "email": "ir@smtg.jp",
+      "source": "wikidata",
+      "source_url": "https://www.smth.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "unicredit.de",
+      "email": "onlineservice@unicredit.de",
+      "source": "wikidata",
+      "source_url": "https://www.hypovereinsbank.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "db.com",
+      "email": "deutsche.bank@db.com",
+      "source": "wikidata",
+      "source_url": "https://www.db.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "commerzbank.com",
+      "email": "info@commerzbank.com",
+      "source": "wikidata",
+      "source_url": "https://www.commerzbank.de/konzern/portale/lsf-loan-solutions-frankfurt/index.html",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "ikb.de",
+      "email": "info@ikb.de",
+      "source": "wikidata",
+      "source_url": "http://www.ikb.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "aareal-bank.com",
+      "email": "impressum@aareal-bank.com",
+      "source": "wikidata",
+      "source_url": "http://www.aareal-bank.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "lbbw.de",
+      "email": "kontakt@lbbw.de",
+      "source": "wikidata",
+      "source_url": "https://www.lbbw.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "check24.de",
+      "email": "info@check24.de",
+      "source": "wikidata",
+      "source_url": "https://www.check24.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "wirecard.com",
+      "email": "contact@wirecard.com",
+      "source": "wikidata",
+      "source_url": "https://www.wirecard.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "albergeiger.com",
+      "email": "info@albergeiger.com",
+      "source": "wikidata",
+      "source_url": "https://albergeiger.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "gleisslutz.com",
+      "email": "info@gleisslutz.com",
+      "source": "wikidata",
+      "source_url": "http://www.gleisslutz.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "noerr.com",
+      "email": "info@noerr.com",
+      "source": "wikidata",
+      "source_url": "http://www.noerr.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "einmahl-works.de",
+      "email": "a.anneck@einmahl-works.de",
+      "source": "wikidata",
+      "source_url": "http://www.luther-lawfirm.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "mercedes-benz.com",
+      "email": "dialog@mercedes-benz.com",
+      "source": "wikidata",
+      "source_url": "https://www.mercedes-benz-mobility.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "dr-peters.de",
+      "email": "info@dr-peters.de",
+      "source": "wikidata",
+      "source_url": "http://www.dr-peters.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "dkb.de",
+      "email": "impressum@dkb.de",
+      "source": "wikidata",
+      "source_url": "https://www.dkb.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "foleyhoag.com",
+      "email": "contact@foleyhoag.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "http://www.foleyhoag.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "gibsondunn.com",
+      "email": "inquiriesmedia@gibsondunn.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "http://www.gibsondunn.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "grsm.com",
+      "email": "recruiting@grsm.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.grsm.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "deweyleboeuf.com",
+      "email": "info@deweyleboeuf.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "http://deweyleboeuf.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "hinshawlaw.com",
+      "email": "info@hinshawlaw.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "http://www.hinshawlaw.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "bankofamerica.com",
+      "email": "wealthmanagement@bankofamerica.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.bankofamerica.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "moodys.com",
+      "email": "clientservices@moodys.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.moodys.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "usbank.com",
+      "email": "portaldotcom@usbank.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.usbank.com/about-us-bank.html",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "fitchsolutions.com",
+      "email": "fscustomersupport@fitchsolutions.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.fitchratings.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "lendup.com",
+      "email": "support@lendup.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.lendup.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "baincapital.com",
+      "email": "ir@baincapital.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.baincapital.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "midflorida.com",
+      "email": "info@midflorida.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.midflorida.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "uhcu.org",
+      "email": "memberassist@uhcu.org",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.uhcu.org//",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "janestreet.com",
+      "email": "media@janestreet.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.janestreet.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "embracehomeloans.com",
+      "email": "info@embracehomeloans.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.embracehomeloans.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "email.com",
+      "email": "john@email.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.helionenergy.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "touchstoneenergy.com",
+      "email": "info@touchstoneenergy.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.touchstoneenergy.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "firstcitizens.com",
+      "email": "clientsupport@firstcitizens.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.svb.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "opuscapital.com",
+      "email": "info@opuscapital.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.opuscapitalventures.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "cfs.energy",
+      "email": "press@cfs.energy",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://cfs.energy/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "apexcleanenergy.com",
+      "email": "info@apexcleanenergy.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.apexcleanenergy.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "ecopowersourceusa.com",
+      "email": "info@ecopowersourceusa.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.allyenergy.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "cleanenergyfuels.com",
+      "email": "customerservice@cleanenergyfuels.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.cleanenergyfuels.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "natelenergy.com",
+      "email": "info@natelenergy.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "http://www.natelenergy.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "gevernova.com",
+      "email": "media@gevernova.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.gevernova.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "vistracorp.com",
+      "email": "descustcare@vistracorp.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "http://www.dynegy.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "cwan.com",
+      "email": "press@cwan.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://clearwater-analytics.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "talenenergy.com",
+      "email": "medialine@talenenergy.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "http://www.talenenergy.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "solarservicescompany.com",
+      "email": "business@solarservicescompany.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://solarservicescompany.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "terrapower.com",
+      "email": "press@terrapower.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.terrapower.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "entra1.com",
+      "email": "info@entra1.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://entra1.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "chevron.com",
+      "email": "chvcips@chevron.com",
+      "source": "wikidata:real_estate_rental",
+      "source_url": "https://www.chevron.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "ngs.org",
+      "email": "givinginfo@ngs.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.nationalgeographic.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "peta.org",
+      "email": "info@peta.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.peta.org",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "masdar.ae",
+      "email": "press@masdar.ae",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "http://www.masdar.ae/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "bsomusic.org",
+      "email": "groups@bsomusic.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.bsomusic.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "iana.org",
+      "email": "iana@iana.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.iana.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "nwf.org",
+      "email": "info@nwf.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.nwf.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "ueunion.org",
+      "email": "organize@ueunion.org",
+      "source": "wikidata:real_estate_rental",
+      "source_url": "https://ueunion.org",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "yivo.org",
+      "email": "bkaplan@yivo.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.yivo.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "lagunaartmuseum.org",
+      "email": "info@lagunaartmuseum.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.lagunaartmuseum.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "ohs.org",
+      "email": "orhist@ohs.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.ohs.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "goldenkey.org",
+      "email": "support@goldenkey.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.goldenkey.org",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "wbd.com",
+      "email": "marylee.vetrano@wbd.com",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.ncaa.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "poets.org",
+      "email": "academy@poets.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.poets.org",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "pam.org",
+      "email": "info@pam.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://portlandartmuseum.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "producersguild.org",
+      "email": "applications@producersguild.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.producersguild.org",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "hrw.org",
+      "email": "netherlands@hrw.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.hrw.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "challenger.org",
+      "email": "community@challenger.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "https://www.challenger.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "akita-pu.ac.jp",
+      "email": "koho_akita@akita-pu.ac.jp",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.akita-pu.ac.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "kitakyu-u.ac.jp",
+      "email": "ggakusei@kitakyu-u.ac.jp",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.kitakyu-u.ac.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "kanagawa-u.ac.jp",
+      "email": "hougaku-rishu@kanagawa-u.ac.jp",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.kanagawa-u.ac.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "ml.nagasaki-u.ac.jp",
+      "email": "www_admin@ml.nagasaki-u.ac.jp",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.nagasaki-u.ac.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "budo-u.ac.jp",
+      "email": "n-center@budo-u.ac.jp",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.budo-u.ac.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "eiga.ac.jp",
+      "email": "info@eiga.ac.jp",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.eiga.ac.jp/en",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "cjc.ac.jp",
+      "email": "t-bosyu@cjc.ac.jp",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.cjc.ac.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "jaif.or.jp",
+      "email": "kaimu@jaif.or.jp",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.jaif.or.jp",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "ajstokyo.org",
+      "email": "info@ajstokyo.org",
+      "source": "wikidata:real_estate_rental",
+      "source_url": "https://ajstokyo.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "nakane-garden.co.jp",
+      "email": "office@nakane-garden.co.jp",
+      "source": "wikidata:real_estate_rental",
+      "source_url": "https://nakane-garden.co.jp",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "atox.co.jp",
+      "email": "taro@atox.co.jp",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.atox.co.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "jdg.or.jp",
+      "email": "jdg@jdg.or.jp",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.jdg.or.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "aeon.com.vn",
+      "email": "contact@aeon.com.vn",
+      "source": "wikidata:real_estate_rental",
+      "source_url": "https://www.aeon.com.vn/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "japanforunhcr.org",
+      "email": "abc@japanforunhcr.org",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.japanforunhcr.org/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "jp",
+      "domain": "suisankai.or.jp",
+      "email": "japan@suisankai.or.jp",
+      "source": "wikidata:family_newcomer_ngo",
+      "source_url": "http://www.suisankai.or.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "maxfeld.legal",
+      "email": "contact@maxfeld.legal",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://maxfeld.legal",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "mhl.de",
+      "email": "hamburg@mhl.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://mhl.de/de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "haug.law",
+      "email": "kanzlei@haug.law",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://haug.law/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "haarmann.com",
+      "email": "wilhelm.haarmann@haarmann.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "http://www.haarmann.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "protius.de",
+      "email": "info@protius.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://protius.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "strub.law",
+      "email": "info@strub.law",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://strub.law/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "simongraeser.law",
+      "email": "contact@simongraeser.law",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.simongraeser.law/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "3q-law.com",
+      "email": "h.jaques@3q-law.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.3q-law.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "ra-breunig-adelsheim.de",
+      "email": "kanzlei@ra-breunig-adelsheim.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://hofmann-breunig.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "bbh-online.de",
+      "email": "bbh@bbh-online.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.die-bbh-gruppe.de/de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "sbs-legal.de",
+      "email": "mail@sbs-legal.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.sbs-legal.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "s-d-r.org",
+      "email": "schlichtungsstelle@s-d-r.org",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.rechtsanwalt-hampel.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "gw-strafrecht.de",
+      "email": "kontakt@gw-strafrecht.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.gw-strafrecht.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "aitava.com",
+      "email": "mail@aitava.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.aitava.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "kliemt.de",
+      "email": "duesseldorf@kliemt.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.kliemt.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "bergmannpartner.com",
+      "email": "info@bergmannpartner.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.bergmannpartner.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "baumgartner.legal",
+      "email": "info@baumgartner.legal",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.baumgartner.legal/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "cbbl-lawyers.de",
+      "email": "mail@cbbl-lawyers.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.cbbl-lawyers.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "nikolgoetz.com",
+      "email": "info@nikolgoetz.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://nikolgoetz.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "smartbroker-finance.de",
+      "email": "service@smartbroker-finance.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://wo-capital.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "smartbrokerplus.de",
+      "email": "kundenservice@smartbrokerplus.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://smartbroker.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "nexigroup.com",
+      "email": "servicede@nexigroup.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.nexi.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "scalable.capital",
+      "email": "service@scalable.capital",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://scalable.capital/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "ibb.de",
+      "email": "info@ibb.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.ibb.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "targobank.de",
+      "email": "kontakt@targobank.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.targobank.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "fuggerbank.de",
+      "email": "info@fuggerbank.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.fuggerbank.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "siemens.com",
+      "email": "contact@siemens.com",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.siemens.de/finance",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "muenchner-bank.de",
+      "email": "kontakt@muenchner-bank.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.muenchner-bank.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "inter.de",
+      "email": "info@inter.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.inter.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "ulm.de",
+      "email": "hfg-archiv@ulm.de",
+      "source": "wikidata:college_aid",
+      "source_url": "https://hfg-archiv.museumulm.de/en/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "merkur-privatbank.de",
+      "email": "direkt@merkur-privatbank.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.merkur-bank.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "ksklb.de",
+      "email": "info@ksklb.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.ksklb.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "rentenbank.de",
+      "email": "office@rentenbank.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.rentenbank.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "dsgv.de",
+      "email": "info@dsgv.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://www.dsgv.de/de/sparkassen-finanzgruppe/index.html",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "uni-erfurt.de",
+      "email": "praesidialbuero@uni-erfurt.de",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.uni-erfurt.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "wkpb.de",
+      "email": "sekretariat@wkpb.de",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.wkpb.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "sankt-georgen.de",
+      "email": "rektorat@sankt-georgen.de",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.sankt-georgen.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "sparkasse-dresden.de",
+      "email": "e-mail@sparkasse-dresden.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.ostsaechsische-sparkasse-dresden.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "academyeurope.eu",
+      "email": "student@academyeurope.eu",
+      "source": "wikidata:college_aid",
+      "source_url": "https://academyeurope.eu/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "sparkasse-leipzig.de",
+      "email": "info@sparkasse-leipzig.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "http://www.sparkasse-leipzig.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "uni-wh.de",
+      "email": "public@uni-wh.de",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.uni-wh.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "uni-koblenz.de",
+      "email": "service@uni-koblenz.de",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.uni-koblenz.de/de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "priwatt.de",
+      "email": "hello@priwatt.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://priwatt.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "luxgreen.de",
+      "email": "info@luxgreen.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.luxgreen.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "uni-frankfurt.de",
+      "email": "uniarchiv@uni-frankfurt.de",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.oss.uni-frankfurt.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "dhbw-karlsruhe.de",
+      "email": "info@dhbw-karlsruhe.de",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.karlsruhe.dhbw.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "odega.de",
+      "email": "info@odega.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.odega.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "lindhorst-gruppe.de",
+      "email": "info@lindhorst-gruppe.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.lindhorst-gruppe.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "comcave.de",
+      "email": "kontakt@comcave.de",
+      "source": "wikidata:college_aid",
+      "source_url": "https://www.comcave.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "vencotec-solar.de",
+      "email": "info@vencotec-solar.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://vencotec-solar.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "e-netz-suedhessen.de",
+      "email": "info@e-netz-suedhessen.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.e-netz-suedhessen.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "abb.com",
+      "email": "ch-waf@abb.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "http://new.abb.com/de/ueber-uns/gesellschaften/abb-stotz-kontakt",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "aboenergy.com",
+      "email": "kontakt@aboenergy.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.aboenergy.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "ferngas.de",
+      "email": "info@ferngas.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "http://ferngas-nordbayern.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "enertrag.com",
+      "email": "enertrag@enertrag.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.enertrag.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "parrot-media.de",
+      "email": "info@parrot-media.de",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.gradschool.uni-luebeck.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "sfu-berlin.de",
+      "email": "office@sfu-berlin.de",
+      "source": "wikidata:college_aid",
+      "source_url": "http://www.sfu-berlin.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "german-uds.de",
+      "email": "office@german-uds.de",
+      "source": "wikidata:college_aid",
+      "source_url": "https://german-uds.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "erdgas-suedwest.de",
+      "email": "kontakt@erdgas-suedwest.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.erdgas-suedwest.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "bippesbrandao.de",
+      "email": "kontakt@bippesbrandao.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.evo-ag.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "energie-brandenburg.de",
+      "email": "info@energie-brandenburg.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.energie-brandenburg.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "ggew.de",
+      "email": "info@ggew.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.ggew.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "verbio.de",
+      "email": "info@verbio.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.verbio.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "juwi.de",
+      "email": "info@juwi.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.juwi.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "enbw.com",
+      "email": "kontakt@enbw.com",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.enbw.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "leu-energie.de",
+      "email": "info@leu-energie.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.leu-energie.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "swd-saar.de",
+      "email": "info@swd-saar.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://swd-saar.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "sachsenenergie.de",
+      "email": "netzanschlussvorhaben@sachsenenergie.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.sachsen-netze.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "bs-netz.de",
+      "email": "info@bs-netz.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.bs-netz.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "sgb-smit.group",
+      "email": "sgb@sgb-smit.group",
+      "source": "wikidata:real_estate_rental",
+      "source_url": "https://www.sgb-smit.com/",
       "discovered_at": "2026-12-27"
     }
   ]

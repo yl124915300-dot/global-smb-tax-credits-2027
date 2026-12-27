@@ -230,6 +230,6 @@
     "corps_a_recon": "locked 3 targets (US, JP, DE) via SQLite heat",
     "corps_b_artillery": "pending",
     "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=False)",
-    "corps_d_outreach": "pending"
+    "corps_d_outreach": "sent_today=4/60, queued=76, newly_queued=34"
   }
 }

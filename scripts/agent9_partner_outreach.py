@@ -39,7 +39,8 @@ import urllib.parse
 from email.message import EmailMessage
 from pathlib import Path
 
-DAILY_PARTNER_CAP = 15
+DAILY_PARTNER_CAP = 60
+RESEND_FROM = "CivicPolicyDesk Partner Desk <partners@civicpolicydesk.xyz>"
 WIDGET_SRC = "https://a2a.civicpolicydesk.xyz/widget.js"
 MAIN_ORIGIN = "https://civicpolicydesk.xyz"
 PARTNER_GUIDE_URL = "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-partner.html"
@@ -65,20 +66,41 @@ BAD_DOMAIN_TOKENS = (
 )
 EMAIL_RE = re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}")
 
-# Rich 6-country native-language practitioner & blog queries (prioritizing US & JP hotspots)
+# Rich 6-country x 6-vertical upstream/downstream practitioner queries
 PARTNER_QUERIES = [
+    # 1. US EA / CPA / Bookkeepers & College Financial Aid Advisors
     ("us", '"enrolled agent" "tax preparation" "contact" "@"', "us_ea"),
     ("us", '"independent bookkeeper" "1099" OR "small business" contact email', "us_bookkeeper"),
-    ("us", '"tax advisor" OR "tax preparer" "child tax credit" OR "fafsa" blog contact', "us_tax_blog"),
+    ("us", '"college financial aid" advisor OR consultant "FAFSA" contact', "us_fafsa_advisor"),
+    ("us", '"CPA" "child tax credit" OR "tax planning" blog contact', "us_cpa_blog"),
+    ("us", '"heat pump" OR "HVAC" installer rebate blog contact', "us_hvac"),
+    ("us", '"family resource center" OR "immigrant services" tax help contact', "us_family_center"),
+    # 2. JP Independent FP / 税理士 / 社労士 / 工務店・省エネ住宅 / 不動産
     ("jp", '独立系ファイナンシャルプランナー 確定申告 OR 医療費控除 お問い合わせ', "jp_fp"),
-    ("jp", 'FP事務所 ふるさと納税 OR 育休 相談 お問い合わせ', "jp_fp_office"),
+    ("jp", '税理士事務所 確定申告 ふるさと納税 相談 お問い合わせ', "jp_zeirishi"),
+    ("jp", '社会保険労務士 育児休業給付金 相談 お問い合わせ', "jp_sharoushi"),
     ("jp", '工務店 省エネ住宅 補助金 相談 お問い合わせ', "jp_builder"),
+    ("jp", '太陽光 OR エコキュート 施工店 補助金 お問い合わせ', "jp_solar"),
+    ("jp", '不動産 住宅ローン 控除 相談 お問い合わせ', "jp_realestate"),
+    # 3. DE Energieberater / Heizungsbau / Elterngeld / Steuer / Mieterberatung
     ("de", '"Energieberater" "KfW 458" Impressum Kontakt', "de_energie"),
+    ("de", '"Heizungsbau" OR "Wärmepumpe" "KfW" Förderung Impressum Kontakt', "de_hvac"),
     ("de", '"Elterngeldberatung" Impressum Kontakt', "de_elterngeld"),
+    ("de", '"Lohnsteuerhilfeverein" OR "Steuerberatung" Familie Kontakt Impressum', "de_tax"),
+    ("de", '"Mieterverein" OR "Wohngeld" Beratung Kontakt Impressum', "de_housing"),
+    # 4. UK Welfare / PIP Advisers / Heat Pump Installers / Accountants / Mortgage
     ("uk", '"independent welfare" OR "benefits adviser" UK contact email', "uk_welfare"),
+    ("uk", '"heat pump installer" "Boiler Upgrade Scheme" MCS UK contact', "uk_hvac"),
     ("uk", '"tax adviser" OR "accountant" "tax-free childcare" UK contact', "uk_tax"),
+    ("uk", '"mortgage broker" OR "financial adviser" UK family blog contact', "uk_mortgage"),
+    # 5. CA Tax Preparers / Newcomer & Family Centres / Mortgage & RRSP Advisors
     ("ca", '"tax preparer" OR "bookkeeper" "canada child benefit" OR "RRSP" contact', "ca_tax"),
+    ("ca", '"newcomer centre" OR "settlement services" Canada contact email', "ca_newcomer"),
+    ("ca", '"mortgage broker" OR "financial planner" "FHSA" Canada contact', "ca_fhsa"),
+    # 6. AU Registered Tax Agents / Bookkeepers / Mortgage & Family Finance
     ("au", '"registered tax agent" "work from home" Australia contact', "au_tax"),
+    ("au", '"mortgage broker" OR "financial adviser" Australia family contact', "au_finance"),
+    ("au", '"solar" OR "heat pump" installer rebate Australia contact', "au_solar"),
 ]
 
 # Wikidata country QIDs for independent accounting/tax/advisory firms with official websites
@@ -380,39 +402,84 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
         finally:
             ex.shutdown(wait=False, cancel_futures=True)
 
-    # 2. Optional live SMTP send (strictly <= 15/day independent quota, prioritizing focus_countries with full fallback)
+    # 2. Optional live send: Resend verified domain (`partners@civicpolicydesk.xyz`) PRIMARY, Gmail SMTP fallback
     sent_now = 0
+    send_channel = "none"
+    resend_key = os.environ.get("RESEND_API_KEY", "").strip()
     smtp_host = os.environ.get("SMTP_HOST", "").strip()
     smtp_user = os.environ.get("SMTP_USER", "").strip()
     smtp_pass = os.environ.get("SMTP_APP_PASSWORD", "").strip()
-    if send_live and smtp_host and smtp_user and smtp_pass and sent_today < DAILY_PARTNER_CAP and queue:
-        remaining = min(4, DAILY_PARTNER_CAP - sent_today)
-        try:
-            ctx = ssl.create_default_context()
-            with smtplib.SMTP_SSL(smtp_host, int(os.environ.get("SMTP_PORT", "465")), context=ctx, timeout=15) as srv:
-                srv.login(smtp_user, smtp_pass)
-                still_queued = []
-                queue.sort(key=lambda it: (0 if str(it.get("cc", "")).lower() in focus_ccs else 1))
-                for item in queue:
-                    if sent_now >= remaining:
-                        still_queued.append(item)
-                        continue
-                    subj, body = build_partner_widget_email(item["cc"], item["domain"], guide_by_cc.get(str(item["cc"]).lower(), ""))
-                    msg = EmailMessage()
-                    msg["From"] = smtp_user
-                    msg["To"] = item["email"]
-                    msg["Subject"] = subj
-                    msg.set_content(body)
-                    try:
-                        srv.send_message(msg)
+    if send_live and sent_today < DAILY_PARTNER_CAP and queue:
+        remaining = min(15 if resend_key else 6, DAILY_PARTNER_CAP - sent_today)
+        queue.sort(key=lambda it: (0 if str(it.get("cc", "")).lower() in focus_ccs else 1))
+        if resend_key:
+            send_channel = "resend_verified"
+            still_queued = []
+            for item in queue:
+                if sent_now >= remaining:
+                    still_queued.append(item)
+                    continue
+                subj, body = build_partner_widget_email(item["cc"], item["domain"], guide_by_cc.get(str(item["cc"]).lower(), ""))
+                payload = json.dumps({
+                    "from": RESEND_FROM,
+                    "to": [item["email"]],
+                    "reply_to": "support@civicpolicydesk.xyz",
+                    "subject": subj,
+                    "text": body,
+                    "headers": {
+                        "List-Unsubscribe": "<mailto:support@civicpolicydesk.xyz?subject=Unsubscribe>",
+                    },
+                })
+                try:
+                    cp_rs = subprocess.run(
+                        [
+                            "/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST",
+                            "-H", f"Authorization: Bearer {resend_key}",
+                            "-H", "Content-Type: application/json",
+                            "--data-binary", payload,
+                            "-w", "\n__HTTP__:%{http_code}",
+                            "https://api.resend.com/emails",
+                        ],
+                        capture_output=True, text=True, timeout=16,
+                    )
+                    if "__HTTP__:200" in cp_rs.stdout or "__HTTP__:201" in cp_rs.stdout:
                         contacted.append(item["domain"])
                         sent_now += 1
                         sent_today += 1
-                    except Exception:
+                        time.sleep(0.35)
+                    else:
                         still_queued.append(item)
-                queue = still_queued
-        except Exception:
-            pass
+                except Exception:
+                    still_queued.append(item)
+            queue = still_queued
+        elif smtp_host and smtp_user and smtp_pass:
+            send_channel = "gmail_smtp_fallback"
+            try:
+                ctx = ssl.create_default_context()
+                with smtplib.SMTP_SSL(smtp_host, int(os.environ.get("SMTP_PORT", "465")), context=ctx, timeout=15) as srv:
+                    srv.login(smtp_user, smtp_pass)
+                    still_queued = []
+                    for item in queue:
+                        if sent_now >= remaining:
+                            still_queued.append(item)
+                            continue
+                        subj, body = build_partner_widget_email(item["cc"], item["domain"], guide_by_cc.get(str(item["cc"]).lower(), ""))
+                        msg = EmailMessage()
+                        msg["From"] = smtp_user
+                        msg["To"] = item["email"]
+                        msg["Subject"] = subj
+                        msg["List-Unsubscribe"] = "<mailto:support@civicpolicydesk.xyz?subject=Unsubscribe>"
+                        msg.set_content(body)
+                        try:
+                            srv.send_message(msg)
+                            contacted.append(item["domain"])
+                            sent_now += 1
+                            sent_today += 1
+                        except Exception:
+                            still_queued.append(item)
+                    queue = still_queued
+            except Exception:
+                pass
 
     daily_sent[today] = sent_today
     total_contacted = len(set(contacted))
@@ -427,9 +494,10 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
         "total_contacted": total_contacted,
         "queue_size": len(queue),
         "ntfy_line": ntfy_line,
+        "send_channel": send_channel,
         "daily_sent": dict(list(daily_sent.items())[-14:]),
-        "contacted_domains": sorted(set(contacted))[-500:],
-        "queue": queue[:200],
+        "contacted_domains": sorted(set(contacted))[-1000:],
+        "queue": queue[:350],
     }
     if board:
         board.setdefault("corps_status", {})["corps_d_outreach"] = f"sent_today={sent_today}/{DAILY_PARTNER_CAP}, queued={len(queue)}, newly_queued={newly_queued}"
