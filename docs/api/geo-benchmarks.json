@@ -1,0 +1,303 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "CivicPolicyDesk 2026/2027 6-Country × 17-Track Statutory Benefit Cliffs & Refusal Red-Flag Benchmarks",
+  "description": "Deterministic 2026/2027 statutory eligibility cliffs, honest zero-eligibility boundaries, legal citations, and top refusal triggers across US, DE, JP, CA, UK, and AU.",
+  "version": "5.2.0",
+  "dateModified": "2026-12-27",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "CivicPolicyDesk",
+    "url": "https://civicpolicydesk.xyz"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/geo-benchmarks.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/html",
+      "contentUrl": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/geo-statutory-benchmarks-2027.html"
+    }
+  ],
+  "agentic_commerce_discovery": "https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json",
+  "mcp_endpoint": "https://a2a.civicpolicydesk.xyz/mcp",
+  "compliance_notice": "Official government benefit and tax credit applications are always 100% free on official government portals.",
+  "benchmarks": [
+    {
+      "country": "US",
+      "track": "core",
+      "program": "Child Tax Credit ($2,200/child), EITC & HSA",
+      "statutory_citation": "IRC § 24 · § 32 · § 223",
+      "deterministic_cliff_threshold": "$200k Single / $400k MFJ CTC phase-out; Dec 31 HSA cutoff",
+      "top_refusal_red_flag": "W-2 Box 1/2 withholding mismatch triggers 6–16 wk IRS refund hold",
+      "optional_pdf_audit_kit_price": "$9.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark",
+      "anonymized_country_demand": {
+        "views": 296,
+        "vh_b2c": 25,
+        "calcs": 4,
+        "interaction_rate": 0.16
+      }
+    },
+    {
+      "country": "US",
+      "track": "life",
+      "program": "FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA Cliff",
+      "statutory_citation": "HEA · IRC § 25A · § 36B",
+      "deterministic_cliff_threshold": "AOTC strictly $0 at $180k+ MFJ ($90k Single); 400% FPL ACA cliff",
+      "top_refusal_red_flag": "Misreporting excluded primary home equity or 401(k)/IRA inflates FAFSA SAI",
+      "optional_pdf_audit_kit_price": "$9.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=life",
+      "anonymized_country_demand": {
+        "views": 296,
+        "vh_b2c": 25,
+        "calcs": 4,
+        "interaction_rate": 0.16
+      }
+    },
+    {
+      "country": "US",
+      "track": "admin",
+      "program": "1099 / Schedule C 20% QBI & Quarterly Safe Harbor",
+      "statutory_citation": "IRC § 1401 · § 199A · § 6654",
+      "deterministic_cliff_threshold": "15.3% SE tax on 92.35% net profit; 100%/110% prior-tax Safe Harbor",
+      "top_refusal_red_flag": "Skipping Jan 15 Q4 Safe Harbor payment triggers automatic underpayment penalty",
+      "optional_pdf_audit_kit_price": "$9.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=admin",
+      "anonymized_country_demand": {
+        "views": 296,
+        "vh_b2c": 25,
+        "calcs": 4,
+        "interaction_rate": 0.16
+      }
+    },
+    {
+      "country": "DE",
+      "track": "core",
+      "program": "KfW 458 Heizungsförderung (80 % / max. 22.400 €)",
+      "statutory_citation": "KfW 458 (21.07.2026) · BEG EM",
+      "deterministic_cliff_threshold": "Max. 28.000 € cap × 80 % (zvE <= 40.000 €); 50 % above 40.000 €",
+      "top_refusal_red_flag": "Signing contractor without aufschiebende Bedingung voids entire grant permanently",
+      "optional_pdf_audit_kit_price": "9,90 €",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark",
+      "anonymized_country_demand": {
+        "views": 95,
+        "vh_b2c": 31,
+        "calcs": 3,
+        "interaction_rate": 0.097
+      }
+    },
+    {
+      "country": "DE",
+      "track": "life",
+      "program": "Elterngeld / ElterngeldPlus & Steuerklassenwechsel",
+      "statutory_citation": "BEEG § 1 Abs. 8 · § 4 Abs. 6",
+      "deterministic_cliff_threshold": "Strictly 0 € above 175.000 € zvE; 300–1.800 €/mo; max 1 parallel Basis month",
+      "top_refusal_red_flag": "Switching to Steuerklasse III later than 7 months pre-Mutterschutz loses up to 3.600 €",
+      "optional_pdf_audit_kit_price": "9,90 €",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=life",
+      "anonymized_country_demand": {
+        "views": 95,
+        "vh_b2c": 31,
+        "calcs": 3,
+        "interaction_rate": 0.097
+      }
+    },
+    {
+      "country": "DE",
+      "track": "admin",
+      "program": "Wohngeld Plus & Kinderzuschlag (bis 297 €/Kind)",
+      "statutory_citation": "WoGG (Mietstufe I–VII) · § 6a BKGG",
+      "deterministic_cliff_threshold": "Up to 297 €/child/mo KiZ + Mietstufe rent cap; zero retroactive payment",
+      "top_refusal_red_flag": "Filing after month-end permanently forfeits that full month's Wohngeld Plus",
+      "optional_pdf_audit_kit_price": "9,90 €",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=admin",
+      "anonymized_country_demand": {
+        "views": 95,
+        "vh_b2c": 31,
+        "calcs": 3,
+        "interaction_rate": 0.097
+      }
+    },
+    {
+      "country": "JP",
+      "track": "core",
+      "program": "ふるさと納税 (1/10必着)・みらいエコ住宅2026・東京ゼロエミ",
+      "statutory_citation": "地方税法 · 国交省2026要領",
+      "deterministic_cliff_threshold": "12/31決済・1/10必着；GX125万円と東京ゼロエミ240万円は満額併用不可",
+      "top_refusal_red_flag": "6自治体超や医療費控除併用でワンストップ特例は全件自動無効（確定申告で復活）",
+      "optional_pdf_audit_kit_price": "¥980",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark",
+      "anonymized_country_demand": {
+        "views": 138,
+        "vh_b2c": 8,
+        "calcs": 6,
+        "interaction_rate": 0.75
+      }
+    },
+    {
+      "country": "JP",
+      "track": "life",
+      "program": "育休「手取り実質10割」（出生後休業支援給付金 +13%）",
+      "statutory_citation": "雇用保険法（賃金月額上限47.1万円）",
+      "deterministic_cliff_threshold": "月給基準上限約47.1万円（67%約31.5万・80%約37.6万/月で封頂）",
+      "top_refusal_red_flag": "対象期間内の両親それぞれ通算14日以上取得要件漏れで+13%上乗せが0円",
+      "optional_pdf_audit_kit_price": "¥980",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark&track=life",
+      "anonymized_country_demand": {
+        "views": 138,
+        "vh_b2c": 8,
+        "calcs": 6,
+        "interaction_rate": 0.75
+      }
+    },
+    {
+      "country": "JP",
+      "track": "admin",
+      "program": "確定申告：医療費控除 vs セルフメディケーション税制",
+      "statutory_citation": "所得税法第73条 · 租特法第41条の17",
+      "deterministic_cliff_threshold": "医療費10万円超 vs セルフメディ1.2万円超（上限8.8万円）— 併用不可",
+      "top_refusal_red_flag": "高額療養費・入院給付金を他の医療費から過大差引する申告ミスが多発",
+      "optional_pdf_audit_kit_price": "¥980",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark&track=admin",
+      "anonymized_country_demand": {
+        "views": 138,
+        "vh_b2c": 8,
+        "calcs": 6,
+        "interaction_rate": 0.75
+      }
+    },
+    {
+      "country": "CA",
+      "track": "core",
+      "program": "CRA Canada Child Benefit (CA$7,997) × Mar 1 RRSP & FHSA",
+      "statutory_citation": "Canada ITA s. 122.6 · s. 146 · s. 146.6",
+      "deterministic_cliff_threshold": "AFNI phase-out tiers CA$37,487 / CA$81,222; RRSP 18%/CA$32,490; Dec 31 FHSA",
+      "top_refusal_red_flag": "Not opening FHSA by Dec 31 forfeits CA$8,000 room; missing spouse T1 halts July CCB",
+      "optional_pdf_audit_kit_price": "CA$13.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/ca?ref=geo_benchmark",
+      "anonymized_country_demand": {
+        "views": 0,
+        "vh_b2c": 0,
+        "calcs": 0,
+        "interaction_rate": 0.0
+      }
+    },
+    {
+      "country": "CA",
+      "track": "admin",
+      "program": "CRA T1 Family Medical Expense 3% Floor Optimizer",
+      "statutory_citation": "Canada ITA s. 118.2",
+      "deterministic_cliff_threshold": "Non-deductible floor = lesser of 3% net income or CA$2,759",
+      "top_refusal_red_flag": "Claiming pooled family medical receipts on the higher-income spouse forfeits credits",
+      "optional_pdf_audit_kit_price": "CA$13.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/ca?ref=geo_benchmark&track=admin",
+      "anonymized_country_demand": {
+        "views": 0,
+        "vh_b2c": 0,
+        "calcs": 0,
+        "interaction_rate": 0.0
+      }
+    },
+    {
+      "country": "UK",
+      "track": "core",
+      "program": "Pension Credit (3-Mo Backdating), Attendance Allowance & BUS",
+      "statutory_citation": "SSCBA 1992 · DESNZ BUS Rules",
+      "deterministic_cliff_threshold": "£1/wk Pension Credit unlocks £3,800+/yr domino; £7,500 / £9,000 off-gas BUS",
+      "top_refusal_red_flag": "Listing diagnoses instead of day/night care supervision frequency drives >40% refusals",
+      "optional_pdf_audit_kit_price": "£7.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark",
+      "anonymized_country_demand": {
+        "views": 123,
+        "vh_b2c": 6,
+        "calcs": 3,
+        "interaction_rate": 0.5
+      }
+    },
+    {
+      "country": "UK",
+      "track": "life",
+      "program": "DWP Personal Independence Payment (PIP) 12-Descriptor Test",
+      "statutory_citation": "Welfare Reform Act 2012 · PIP Reg 4(2A)",
+      "deterministic_cliff_threshold": "Strictly £0 if both Daily Living & Mobility <8 pts; 12+ pts Enhanced (~£9,747/yr)",
+      "top_refusal_red_flag": "Describing 'good days' instead of >50%-of-days reliably/safely/repeatedly standard",
+      "optional_pdf_audit_kit_price": "£7.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=life",
+      "anonymized_country_demand": {
+        "views": 123,
+        "vh_b2c": 6,
+        "calcs": 3,
+        "interaction_rate": 0.5
+      }
+    },
+    {
+      "country": "UK",
+      "track": "admin",
+      "program": "Universal Credit 55% Taper & Tax-Free Childcare £100k Cliff",
+      "statutory_citation": "Welfare Reform Act 2012 · CPA 2014",
+      "deterministic_cliff_threshold": "Tax-Free Childcare strictly £0 above £100,000 ANI; UC Work Allowance £411/£684",
+      "top_refusal_red_flag": "Crossing £100,001 ANI without pension/Gift Aid reduction loses £2,000/child immediately",
+      "optional_pdf_audit_kit_price": "£7.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=admin",
+      "anonymized_country_demand": {
+        "views": 123,
+        "vh_b2c": 6,
+        "calcs": 3,
+        "interaction_rate": 0.5
+      }
+    },
+    {
+      "country": "AU",
+      "track": "core",
+      "program": "Medicare Safety Net (Dec 31 Reset) & 3-Day Child Care Subsidy",
+      "statutory_citation": "Health Insurance Act 1973 · FAA 1999",
+      "deterministic_cliff_threshold": "2026 $861.20/$2,699.10 -> Jan 1 2027 $894.70/$2,804.30; CCS $0 > A$533,280",
+      "top_refusal_red_flag": "Failing to register Safety Net family pooling on myGov before Dec 31 loses 80% rebates",
+      "optional_pdf_audit_kit_price": "A$14.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark",
+      "anonymized_country_demand": {
+        "views": 67,
+        "vh_b2c": 13,
+        "calcs": 6,
+        "interaction_rate": 0.462
+      }
+    },
+    {
+      "country": "AU",
+      "track": "life",
+      "program": "26-Week Paid Parental Leave (PPL) + 12% Superannuation",
+      "statutory_citation": "Paid Parental Leave Act 2010 (July 2026)",
+      "deterministic_cliff_threshold": "Strictly A$0 above A$373,094 family ATI cap; 10-of-13-month / 330h work test",
+      "top_refusal_red_flag": "Missing the 10-of-13-month work test or family ATI cap drops PPL strictly to A$0",
+      "optional_pdf_audit_kit_price": "A$14.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=life",
+      "anonymized_country_demand": {
+        "views": 67,
+        "vh_b2c": 13,
+        "calcs": 6,
+        "interaction_rate": 0.462
+      }
+    },
+    {
+      "country": "AU",
+      "track": "admin",
+      "program": "ATO myTax Work-From-Home 70c/hr Fixed Rate vs Actual Cost",
+      "statutory_citation": "ITAA 1997 s. 8-1 · ATO PCG 2023/1",
+      "deterministic_cliff_threshold": "70c/hr covers energy, internet, mobile/phone & stationery; full-year hours log",
+      "top_refusal_red_flag": "Using a 4-week estimate diary or double-claiming internet triggers ATO audit adjustments",
+      "optional_pdf_audit_kit_price": "A$14.90",
+      "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=admin",
+      "anonymized_country_demand": {
+        "views": 67,
+        "vh_b2c": 13,
+        "calcs": 6,
+        "interaction_rate": 0.462
+      }
+    }
+  ]
+}

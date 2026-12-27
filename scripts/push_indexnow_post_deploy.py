@@ -115,8 +115,8 @@ def collect_whitehat_batch(repo_dir: Path, pages_origin: str, batch_size: int = 
         if len(batch) >= batch_size:
             break
 
-    # Always include hub homepage & sitemap
-    for core_u in (f"{pages_origin}/", f"{pages_origin}/sitemap.xml"):
+    # Always include hub homepage, GEO benchmark page & sitemap
+    for core_u in (f"{pages_origin}/", f"{pages_origin}/geo-statutory-benchmarks-2027.html", f"{pages_origin}/sitemap.xml"):
         if core_u not in batch:
             batch.append(core_u)
 

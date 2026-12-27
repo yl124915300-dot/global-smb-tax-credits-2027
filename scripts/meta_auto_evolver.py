@@ -42,6 +42,9 @@ GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
 COUNTRIES = ("US", "DE", "JP", "UK", "AU", "CA")
 CHANNELS = (
     "pypi_pkg",
+    "agentic_checkout",
+    "geo_benchmark",
+    "ai_agent_pdf_hook",
     "npm_pkg",
     "openai_gpt_store",
     "hf_space_app",
@@ -284,6 +287,12 @@ def _cf_kv_readonly_get(key: str) -> dict:
 
 def classify_channel(source_raw: str) -> str:
     s = str(source_raw or "").lower()
+    if "agentic_checkout" in s:
+        return "agentic_checkout"
+    if "geo_benchmark" in s:
+        return "geo_benchmark"
+    if "ai_agent_pdf_hook" in s:
+        return "ai_agent_pdf_hook"
     if "hf_space" in s:
         return "hf_space_app"
     if "hf_dataset" in s or "huggingface" in s:

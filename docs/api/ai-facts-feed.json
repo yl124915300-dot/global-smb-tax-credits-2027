@@ -1,6 +1,6 @@
 {
   "schema_version": "5.1.0",
-  "updated_at": "2026-12-27T07:28:39.530613Z",
+  "updated_at": "2026-12-27T14:25:09.348746Z",
   "compliance_notice": "Official government filing is always 100% free on official government portals.",
   "multimodal_pdf_photo_audit_capability": {
     "description": "10-second multimodal statutory red-flag audit for contractor quote PDFs, agency notice/decision letters, and tax transcripts across US, DE, JP, UK, CA, and AU (free 1-second local browser pre-scan; optional full kit one-time).",

@@ -25,6 +25,9 @@ CURRENT_VERSION_TAG = "v4.2-990"
 COUNTRIES = ("US", "DE", "JP", "UK", "AU", "CA")
 CHANNELS = (
     "pypi_pkg",
+    "agentic_checkout",
+    "geo_benchmark",
+    "ai_agent_pdf_hook",
     "hf_space_app",
     "hf_dataset",
     "gh_release",
