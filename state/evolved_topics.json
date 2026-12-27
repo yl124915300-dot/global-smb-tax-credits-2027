@@ -1,7 +1,39 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T15:05:01Z",
+  "updated_at": "2026-12-27T01:47:50Z",
   "topics": [
+    {
+      "cc": "us",
+      "track": "life",
+      "slug": "b2c-us-fafsa-parent-asset-calculation-guide",
+      "query": "fafsa parent asset calculation",
+      "title": "2026/2027 FAFSA Parent Asset Protection & Contribution Calculation Guide",
+      "h1": "🇺🇸 2026/2027 FAFSA Parent Asset Protection & Contribution Calculation Guide",
+      "form_code": "FAFSA Form 2026-2027",
+      "cap": "Pell Grant up to $7,395",
+      "deadline": "2027-06-30",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Directly resolves high-frequency Google autocomplete pain queries regarding parent asset percentage and protection allowances under federal FAFSA rules.",
+      "created_at": "2026-12-27T01:47:50Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
+    {
+      "cc": "uk",
+      "track": "life",
+      "slug": "b2c-uk-dwp-pip-mandatory-reconsideration-guide",
+      "query": "dwp pip mandatory reconsideration phone number",
+      "title": "UK DWP Personal Independence Payment (PIP) Mandatory Reconsideration & 12-Descriptor Scoring Guide",
+      "h1": "🇬🇧 UK DWP Personal Independence Payment (PIP) Mandatory Reconsideration & 12-Descriptor Scoring Guide",
+      "form_code": "PIP1 / MR Form",
+      "cap": "Up to £184.30/week",
+      "deadline": "2027-06-30",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Addresses UK citizens searching for mandatory reconsideration procedures and contact numbers after PIP initial claim rejections.",
+      "created_at": "2026-12-27T01:47:50Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
     {
       "cc": "uk",
       "track": "core",
@@ -435,48 +467,6 @@
         "7-day care & supervision frequency log documenting both daytime and night-time assistance",
         "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
         "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-      ],
-      "created_at": "2026-12-25T19:26:19Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "life",
-      "slug": "b2c-de-elterngeld-beeg-175000-zve-grenze-7-monats-regel-2026",
-      "query": "elterngeld beeg 175000 zve grenze 7 monats regel optimierung 2026",
-      "title": "Elterngeld & Tax Class Optimization: Navigating the 175,000 € zvE Cap and the 7-Month Rule",
-      "h1": "🇩🇪 Elterngeld & Tax Class Optimization: Navigating the 175,000 € zvE Cap and the 7-Month Rule",
-      "form_code": "Elterngeldantrag",
-      "cap": "Statutory maximum monthly allowance",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-      ],
-      "created_at": "2026-12-25T19:26:19Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "core",
-      "slug": "b2c-de-wohngeld-plus-kinderzuschlag-bkgg-but-2026",
-      "query": "wohngeld plus wogg kinderzuschlag 6a bkgg but anrechnung 2026",
-      "title": "Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG): Combining Education and Participation (BuT) Benefits",
-      "h1": "🇩🇪 Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG): Combining Education and Participation (BuT) Benefits",
-      "form_code": "Wohngeld / KiZ Antrag",
-      "cap": "Up to 297 €/child KiZ",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2026-12-25T19:26:19Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"

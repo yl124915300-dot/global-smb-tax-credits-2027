@@ -1,23 +1,28 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-26T15:05:01Z",
-  "engine_used": "bayesian_funnel_fallback(gemini_unavailable)",
+  "generated_at": "2026-12-27T01:47:50Z",
+  "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
-  "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
-  "diagnosis_zh": "核心病灶=高精算互动(20次，贝叶斯精算率26.6%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。",
-  "autonomous_action_zh": "已向动态选题池注入 1 个针对 DE/US 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
-  "main_site_ceo_proposal_zh": "主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。",
+  "diagnosis_code": "TRAFFIC_NO_CALC",
+  "diagnosis_zh": "全站累计活人访问82人，精算21次(占比25.6%)，留资和付购仍为0。需针对真实搜索痛点强化长尾落地页。",
+  "autonomous_action_zh": "正依据各国最新真实搜索热词与政策事实注册表，生成兼具高准确度与强合规性的长尾行政申报指引。",
+  "main_site_ceo_proposal_zh": "在计算结果页增加“政策合规红线与漏报罚息预警”动态提示卡，以真实政策时效促动公民现场打印A4申报表。",
   "injected_topics": [
     {
+      "cc": "us",
+      "slug": "b2c-us-fafsa-parent-asset-calculation-guide",
+      "title": "2026/2027 FAFSA Parent Asset Protection & Contribution Calculation Guide"
+    },
+    {
       "cc": "uk",
-      "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
-      "title": "UK Attendance Allowance: How to Document Night-Time Supervision Episodes Without DWP Rejection"
+      "slug": "b2c-uk-dwp-pip-mandatory-reconsideration-guide",
+      "title": "UK DWP Personal Independence Payment (PIP) Mandatory Reconsideration & 12-Descriptor Scoring Guide"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "实验 exp-2026-12-26-de 仍在24h观察窗(13.3h)，暂不提前下结论",
-    "实验 exp-2026-12-26-au 仍在24h观察窗(10.9h)，暂不提前下结论"
+    "✅ 实验 exp-2026-12-26-de 验效胜出(Δ活人+14/Δ精算+1/Δ留资+0/Δ点击+0)，已归档进经验库",
+    "✅ 实验 exp-2026-12-26-au 验效胜出(Δ活人+82/Δ精算+21/Δ留资+0/Δ点击+0)，已归档进经验库"
   ],
-  "ntfy_one_liner": "核心病灶=高精算互动(20次，贝叶斯精算率26.6%)但0点击0留资；同时PyPI开源包首日即破冰送来4位真实活人，证明开发者/工具类外部入口转化势能极强。｜已自主注入1个高痛点长尾词；主站建议：主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。"
+  "ntfy_one_liner": "全站累计活人访问82人，精算21次(占比25.6%)，留资和付购仍为0。需针对真实搜索痛点强化长尾落地页。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页增加“政策合规红线与漏报罚息预警”动态提示卡，以真实政策时效促动公民现场打印A4申报表。"
 }
