@@ -1,33 +1,109 @@
 {
-  "updated_at": "2026-12-27T03:01:10.545840Z",
+  "updated_at": "2026-12-27T07:28:32.770440Z",
   "daily_cap": 15,
-  "sent_today": 4,
+  "sent_today": 8,
   "sent_this_run": 4,
-  "newly_queued": 46,
+  "newly_queued": 12,
   "source_hits": {
-    "wikidata": 45,
-    "bing": 1,
+    "wikidata": 12,
+    "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 8,
-  "queue_size": 42,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 8 家（今日 4/15 · 待发池 42 家 · 本轮新掘 +46）",
+  "total_contacted": 12,
+  "queue_size": 50,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 12 家（今日 8/15 · 待发池 50 家 · 本轮新掘 +12）",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
-    "2026-12-27": 4
+    "2026-12-27": 8
   },
   "contacted_domains": [
+    "bankofamerica.com",
     "capserv.com",
+    "crash2.zhihu.com",
     "enrolledagent.com",
     "indexworld.net",
+    "moodys.com",
     "numica.com",
     "riveredgeadvisors.com",
     "tmi.gr.jp",
+    "usbank.com",
     "yoii.jp",
     "zimarkdigital.com"
   ],
   "queue": [
+    {
+      "cc": "us",
+      "domain": "illion.tax",
+      "email": "info@illion.tax",
+      "source": "wikidata",
+      "source_url": "https://illion.tax/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "zionsbancorp.com",
+      "email": "investor@zionsbancorp.com",
+      "source": "wikidata",
+      "source_url": "http://www.zionsbancorporation.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "ilfc.com",
+      "email": "off@ilfc.com",
+      "source": "wikidata",
+      "source_url": "http://www.ilfc.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "xxx.xxx",
+      "email": "xxx@xxx.xxx",
+      "source": "wikidata",
+      "source_url": "https://www.ml.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "mavencostseg.com",
+      "email": "info@mavencostseg.com",
+      "source": "wikidata",
+      "source_url": "https://www.mavencostseg.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "bakertilly.com",
+      "email": "learning@bakertilly.com",
+      "source": "wikidata",
+      "source_url": "http://www.mossadams.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "arcandledger.com",
+      "email": "info@arcandledger.com",
+      "source": "wikidata",
+      "source_url": "https://www.arcandledger.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "myvitruvio.com",
+      "email": "contact@myvitruvio.com",
+      "source": "wikidata",
+      "source_url": "https://www.myvitruvio.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "domain": "cov.com",
+      "email": "dschaefer@cov.com",
+      "source": "wikidata",
+      "source_url": "https://www.cov.com/",
+      "discovered_at": "2026-12-27"
+    },
     {
       "cc": "ca",
       "domain": "ledgerlogic.ca",
@@ -346,14 +422,6 @@
       "email": "justin@compareforexbrokers.com",
       "source": "wikidata",
       "source_url": "https://www.compareforexbrokers.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "jp",
-      "domain": "crash2.zhihu.com",
-      "email": "2d8d764432cc4f6fb3bc78ab9528299d@crash2.zhihu.com",
-      "source": "bing:jp_fp_office",
-      "source_url": "https://zhuanlan.zhihu.com/p/1893362582502487971",
       "discovered_at": "2026-12-27"
     },
     {
