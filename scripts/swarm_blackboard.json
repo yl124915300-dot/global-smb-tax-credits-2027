@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-26",
-  "run_ts": "2026-12-26T19:26:02Z",
+  "run_date": "2026-12-27",
+  "run_ts": "2026-12-27T01:26:15Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 7,
   "agent1_scouts": [
@@ -19,7 +19,7 @@
       "cc": "ca",
       "country": "Canada",
       "agency": "Canada Revenue Agency (CRA)",
-      "feed_http": 200,
+      "feed_http": 0,
       "live_signal": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31) (Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff))",
       "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
       "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
@@ -124,20 +124,20 @@
     },
     {
       "cc": "us",
-      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026",
-      "seed_query": "schedule c qbi deduction safe harbor 199a calculation 2026",
+      "slug": "b2c-us-form-8880-savers-credit-agi-cliff-2026",
+      "seed_query": "form 8880 retirement savings contributions credit agi limits 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "schedule c qbi deduction safe harbor 199a calculation 2026",
+      "best_query": "form 8880 retirement savings contributions credit agi limits 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026",
-        "query": "schedule c qbi deduction safe harbor 199a calculation 2026",
-        "title": "Schedule C 20% QBI Deduction Safe Harbor IRC 199A Guide 2026",
-        "h1": "🇺🇸 Schedule C 20% QBI Deduction Safe Harbor IRC 199A Guide 2026",
-        "form_code": "Schedule C / IRC § 199A",
-        "cap": "20% of QBI",
-        "deadline": "2027-04-15",
+        "slug": "b2c-us-form-8880-savers-credit-agi-cliff-2026",
+        "query": "form 8880 retirement savings contributions credit agi limits 2026",
+        "title": "2026 Saver's Credit Guide: Form 8880 Retirement Contributions AGI Limits and Matching Rules",
+        "h1": "🇺🇸 2026 Saver's Credit Guide: Form 8880 Retirement Contributions AGI Limits and Matching Rules",
+        "form_code": "Form 8880",
+        "cap": "$2,000 credit base",
+        "deadline": "2026-12-31",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
@@ -148,27 +148,27 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
-      "seed_query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-onestop-dashiwasure",
+      "seed_query": "ふるさと納税 ワンストップ 出し忘れ",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
+      "best_query": "ふるさと納税 ワンストップ 出し忘れ",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
-        "query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
-        "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
-        "h1": "🇦🇺 Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
-        "form_code": "Services Australia Medicare Safety Net Family Registration",
-        "cap": "80% Out-of-Pocket Rebate",
-        "deadline": "Dec 31, 2026 Reset (Rises Jan 1, 2027)",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "slug": "b2c-jp-furusato-onestop-dashiwasure",
+        "query": "ふるさと納税 ワンストップ 出し忘れ",
+        "title": "日本故乡税ワンストップ特例申请书错过1月10日截止日期？申告所得税修正全指引",
+        "h1": "🇯🇵 日本故乡税ワンストップ特例申请书错过1月10日截止日期？申告所得税修正全指引",
+        "form_code": "所得税確定申告・寄付金控除",
+        "cap": "全额退还（扣除2000日元）",
+        "deadline": "2027-01-10",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ]
       }
     }
@@ -196,7 +196,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026",
+      "slug": "b2c-us-form-8880-savers-credit-agi-cliff-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -205,40 +205,34 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
-      "score": 100,
-      "passed": true,
+      "cc": "JP",
+      "slug": "b2c-jp-furusato-onestop-dashiwasure",
+      "score": 75,
+      "passed": false,
       "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
+      "slug": "b2c-us-form-8880-savers-credit-agi-cliff-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-c-qbi-safe-harbor-deduction-calculator-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-family-link-mygov-dec31-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-form-8880-savers-credit-agi-cliff-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 2
+    "submitted": 1
   },
   "_funnel_snap": {
-    "views": 702,
+    "views": 707,
     "vh": 130,
     "vh_b2c": 82,
     "vh_inst": 48,
@@ -262,7 +256,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 289,
+        "views": 291,
         "vh": 61,
         "vh_b2c": 25,
         "vh_inst": 36,
@@ -271,7 +265,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 134,
+        "views": 135,
         "vh": 7,
         "vh_b2c": 7,
         "vh_inst": 0,
@@ -280,7 +274,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 94,
+        "views": 95,
         "vh": 31,
         "vh_b2c": 31,
         "vh_inst": 0,
@@ -298,7 +292,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 64,
+        "views": 65,
         "vh": 25,
         "vh_b2c": 13,
         "vh_inst": 12,
@@ -310,15 +304,15 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 3337,
-    "mcp_calls": 67,
-    "mcp_real_calls": 45,
+    "agent_card_fetches": 3415,
+    "mcp_calls": 68,
+    "mcp_real_calls": 46,
     "mcp_probe_calls": 22,
-    "a2a_msgs": 1705,
-    "widget_loads": 83,
+    "a2a_msgs": 1712,
+    "widget_loads": 84,
     "by_country": {
       "GITH": 2,
-      "US": 1693,
+      "US": 1700,
       "DE": 17,
       "PROBE_OR_OTHER": 5,
       "JP": 2,
@@ -331,7 +325,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-26T19:26:02Z",
+    "ts_utc": "2026-12-27T01:26:15Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -357,11 +351,11 @@
         "uk": 63.0
       }
     },
-    "updated_at": "2026-12-26T19:26:02Z",
+    "updated_at": "2026-12-27T01:26:16Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
-    "checked_date": "2026-12-26",
+    "checked_date": "2026-12-27",
     "zero_expired_confirmed": true,
     "frozen_program_ids": [
       "us_obbba_sunset_ev_clean_energy_2025"
@@ -374,7 +368,7 @@
         "closure_signal": "",
         "active_programs": 4,
         "sunset_blocked": 1,
-        "nearest_days": 5,
+        "nearest_days": 4,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
       },
       "JP": {
@@ -383,7 +377,7 @@
         "closure_signal": "",
         "active_programs": 6,
         "sunset_blocked": 0,
-        "nearest_days": 5,
+        "nearest_days": 4,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
       },
       "AU": {
@@ -392,7 +386,7 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": 5,
+        "nearest_days": 4,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
       },
       "UK": {
@@ -401,7 +395,7 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": 57,
+        "nearest_days": 56,
         "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
       },
       "DE": {
@@ -410,16 +404,16 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": 5,
+        "nearest_days": 4,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
       },
       "CA": {
         "flag": "🇨🇦",
-        "http": 200,
+        "http": 0,
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
-        "nearest_days": 65,
+        "nearest_days": 64,
         "budget_note": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 dead"
       }
     }
@@ -822,7 +816,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-26T19:26:04Z",
+    "checked_at": "2026-12-27T01:26:18Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
     "unchanged": 22,
@@ -850,7 +844,12 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "au"
+    "explore": "jp"
+  },
+  "topic_fission": {
+    "triggered": true,
+    "added_count": 0,
+    "slugs": []
   },
   "agent6_l5_proposal": {
     "title": "主站 v2.1 A4 样张与留资框刚上线，先静默观察 48h 验证点击与留资破零；若 48h 后仍 0 留资，建议在 DE 主站将 A4 样张免费预览行扩至 5 行并把留资框默认轻展开。",
@@ -858,9 +857,9 @@
     "breakthrough_play": "已向动态选题池注入 1 个针对 DE/US 的高痛点长尾词，下轮 6h 蜂群将优先生产并秒推 IndexNow。",
     "conversion_lift_logic": "SQLite v2.1 进化脑 (bayesian_funnel_fallback(gemini_unavailable))",
     "countdowns": {
-      "dec25": -1,
-      "dec31": 5,
-      "jan10": 15
+      "dec25": -2,
+      "dec31": 4,
+      "jan10": 14
     },
     "source": "bayesian_funnel_fallback(gemini_unavailable)"
   },
@@ -873,7 +872,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-26T19:26:20Z",
+    "audited_at": "2026-12-27T01:27:15Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1077,7 +1076,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-26T19:26:01Z",
+    "checked_at": "2026-12-27T01:26:15Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
