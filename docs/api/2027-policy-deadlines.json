@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-27",
-  "updated_at": "2026-12-27T13:23:50Z",
+  "updated_at": "2026-12-27T19:23:51Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 133,
+  "total_policies": 131,
   "countries": [
     "AU",
     "CA",
@@ -16,39 +16,15 @@
   ],
   "policies": [
     {
-      "id": "b2c-au-medicare-safety-net-concessional-threshold-2026",
-      "country": "AU",
-      "title": "2026 Medicare Safety Net Thresholds: Claim Your $861.20 Concessional Rebate",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-concessional-threshold-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "cap": "Varies by tier ($861.20 concessional)",
-      "eligibility": "Medicare Claim Form",
-      "deadline": "2026-12-31",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
-    {
-      "id": "b2c-us-irs-child-tax-credit-schedule-8812-2026",
+      "id": "b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027",
       "country": "US",
-      "title": "2026 Family Tax Credits & Deductions Guide: Maximize Schedule 8812, EITC & HSA Savings Before December 31",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-child-tax-credit-schedule-8812-2026.html",
+      "title": "2026 Tax Credits & FAFSA Income Limits Guide",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027.html",
       "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "cap": "$2,200 per child",
-      "eligibility": "Schedule 8812",
-      "deadline": "2026-12-31",
+      "cap": "$7,395 Pell / $2,500 AOTC",
+      "eligibility": "FAFSA / Form 8863",
+      "deadline": "2027-06-30",
       "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
-      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
-    },
-    {
-      "id": "b2c-de-estg-handwerkerleistungen-energetisch-sanierung-2026",
-      "country": "DE",
-      "title": "Germany §35a & §35c EStG Tax Bonus: Deducting Handyman Costs and Energetic Renovation Expenses",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-handwerkerleistungen-energetisch-sanierung-2026.html",
-      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
-      "cap": "€40,000 tax deduction",
-      "eligibility": "Einkommensteuererklärung",
-      "deadline": "2026-12-31",
-      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
       "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
     },
     {

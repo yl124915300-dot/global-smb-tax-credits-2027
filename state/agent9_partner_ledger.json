@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T13:27:39.774859Z",
+  "updated_at": "2026-12-27T19:27:30.437559Z",
   "daily_cap": 60,
-  "sent_today": 16,
+  "sent_today": 24,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,20 +9,23 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 20,
-  "queue_size": 210,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 20 家（今日 16/60 · 待发池 210 家 · 本轮新掘 +0）",
+  "total_contacted": 23,
+  "queue_size": 202,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 23 家（今日 24/60 · 待发池 202 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
-    "2026-12-27": 16
+    "2026-12-27": 24
   },
   "contacted_domains": [
+    "amg.com",
     "arcandledger.com",
     "bakertilly.com",
     "bankofamerica.com",
+    "camusocpa.com",
     "capserv.com",
+    "cov.com",
     "crash2.zhihu.com",
     "enrolledagent.com",
     "ilfc.com",
@@ -41,254 +44,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "us",
-      "domain": "cov.com",
-      "email": "dschaefer@cov.com",
-      "source": "wikidata",
-      "source_url": "https://www.cov.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "ledgerlogic.ca",
-      "email": "info@ledgerlogic.ca",
-      "source": "wikidata",
-      "source_url": "https://www.ledgerlogic.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "axialaccounting.com",
-      "email": "info@axialaccounting.com",
-      "source": "wikidata",
-      "source_url": "https://axialaccounting.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "brookfield.com",
-      "email": "bn.enquiries@brookfield.com",
-      "source": "wikidata",
-      "source_url": "https://www.brookfield.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "gowlingwlg.com",
-      "email": "mail@gowlingwlg.com",
-      "source": "wikidata",
-      "source_url": "https://gowlingwlg.com/en/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "bcf.ca",
-      "email": "info.bcf@bcf.ca",
-      "source": "wikidata",
-      "source_url": "https://www.bcf.ca/en",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "tailorlaw.com",
-      "email": "info@tailorlaw.com",
-      "source": "wikidata",
-      "source_url": "https://tailorlaw.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "bennettjones.com",
-      "email": "basrah@bennettjones.com",
-      "source": "wikidata",
-      "source_url": "http://www.bennettjones.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "bdc.ca",
-      "email": "info@bdc.ca",
-      "source": "wikidata",
-      "source_url": "https://www.bdc.ca/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "alterna.ca",
-      "email": "getintouch@alterna.ca",
-      "source": "wikidata",
-      "source_url": "https://www.alterna.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "interac.ca",
-      "email": "socialmedia@interac.ca",
-      "source": "wikidata",
-      "source_url": "https://www.interac.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "morningstar.com",
-      "email": "info-dbrs@morningstar.com",
-      "source": "wikidata",
-      "source_url": "http://dbrs.morningstar.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "evolveetfs.com",
-      "email": "info@evolveetfs.com",
-      "source": "wikidata",
-      "source_url": "https://evolveetfs.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "acu.ca",
-      "email": "fraudalertusers@acu.ca",
-      "source": "wikidata",
-      "source_url": "https://acu.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "affinitycu.ca",
-      "email": "questions@affinitycu.ca",
-      "source": "wikidata",
-      "source_url": "https://www.affinitycu.ca/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "bcaresearch.com",
-      "email": "clientsuccess@bcaresearch.com",
-      "source": "wikidata",
-      "source_url": "http://bcaresearch.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "valleyfirst.com",
-      "email": "contact@valleyfirst.com",
-      "source": "wikidata",
-      "source_url": "https://www.valleyfirst.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "wealthsimple.com",
-      "email": "w4bsupport@wealthsimple.com",
-      "source": "wikidata",
-      "source_url": "https://www.wealthsimple.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "kinridge.ca",
-      "email": "info@kinridge.ca",
-      "source": "wikidata",
-      "source_url": "https://kinridge.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "ig.ca",
-      "email": "shconte@ig.ca",
-      "source": "wikidata",
-      "source_url": "https://www.ig.ca/en",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "doylesalewski.ca",
-      "email": "info@doylesalewski.ca",
-      "source": "wikidata",
-      "source_url": "https://www.doylesalewski.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "islandsavings.ca",
-      "email": "contact@islandsavings.ca",
-      "source": "wikidata",
-      "source_url": "https://www.islandsavings.ca/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "cartaworldwide.com",
-      "email": "info@cartaworldwide.com",
-      "source": "wikidata",
-      "source_url": "http://www.cartaworldwide.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "domain.com",
-      "email": "email@domain.com",
-      "source": "wikidata",
-      "source_url": "https://www.libro.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "illion.tax",
-      "email": "info@illion.tax",
-      "source": "wikidata",
-      "source_url": "https://illion.tax/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "mavencostseg.com",
-      "email": "info@mavencostseg.com",
-      "source": "wikidata",
-      "source_url": "https://www.mavencostseg.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "xxx.xxx",
-      "email": "xxx@xxx.xxx",
-      "source": "wikidata",
-      "source_url": "https://www.ml.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "ilfc.com",
-      "email": "off@ilfc.com",
-      "source": "wikidata",
-      "source_url": "http://www.ilfc.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "amg.com",
-      "email": "ir@amg.com",
-      "source": "wikidata",
-      "source_url": "http://www.amg.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "bakertilly.com",
-      "email": "learning@bakertilly.com",
-      "source": "wikidata",
-      "source_url": "http://www.mossadams.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "camusocpa.com",
-      "email": "info@camusocpa.com",
-      "source": "wikidata",
-      "source_url": "https://camusocpa.com/",
-      "discovered_at": "2026-12-27"
-    },
     {
       "cc": "us",
       "domain": "taxexperttoday.com",
@@ -1031,6 +786,190 @@
       "email": "support@capital.com",
       "source": "wikidata",
       "source_url": "https://capital.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "ledgerlogic.ca",
+      "email": "info@ledgerlogic.ca",
+      "source": "wikidata",
+      "source_url": "https://www.ledgerlogic.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "axialaccounting.com",
+      "email": "info@axialaccounting.com",
+      "source": "wikidata",
+      "source_url": "https://axialaccounting.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "brookfield.com",
+      "email": "bn.enquiries@brookfield.com",
+      "source": "wikidata",
+      "source_url": "https://www.brookfield.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "gowlingwlg.com",
+      "email": "mail@gowlingwlg.com",
+      "source": "wikidata",
+      "source_url": "https://gowlingwlg.com/en/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "bcf.ca",
+      "email": "info.bcf@bcf.ca",
+      "source": "wikidata",
+      "source_url": "https://www.bcf.ca/en",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "tailorlaw.com",
+      "email": "info@tailorlaw.com",
+      "source": "wikidata",
+      "source_url": "https://tailorlaw.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "bennettjones.com",
+      "email": "basrah@bennettjones.com",
+      "source": "wikidata",
+      "source_url": "http://www.bennettjones.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "bdc.ca",
+      "email": "info@bdc.ca",
+      "source": "wikidata",
+      "source_url": "https://www.bdc.ca/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "alterna.ca",
+      "email": "getintouch@alterna.ca",
+      "source": "wikidata",
+      "source_url": "https://www.alterna.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "interac.ca",
+      "email": "socialmedia@interac.ca",
+      "source": "wikidata",
+      "source_url": "https://www.interac.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "morningstar.com",
+      "email": "info-dbrs@morningstar.com",
+      "source": "wikidata",
+      "source_url": "http://dbrs.morningstar.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "evolveetfs.com",
+      "email": "info@evolveetfs.com",
+      "source": "wikidata",
+      "source_url": "https://evolveetfs.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "acu.ca",
+      "email": "fraudalertusers@acu.ca",
+      "source": "wikidata",
+      "source_url": "https://acu.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "affinitycu.ca",
+      "email": "questions@affinitycu.ca",
+      "source": "wikidata",
+      "source_url": "https://www.affinitycu.ca/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "bcaresearch.com",
+      "email": "clientsuccess@bcaresearch.com",
+      "source": "wikidata",
+      "source_url": "http://bcaresearch.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "valleyfirst.com",
+      "email": "contact@valleyfirst.com",
+      "source": "wikidata",
+      "source_url": "https://www.valleyfirst.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "wealthsimple.com",
+      "email": "w4bsupport@wealthsimple.com",
+      "source": "wikidata",
+      "source_url": "https://www.wealthsimple.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "kinridge.ca",
+      "email": "info@kinridge.ca",
+      "source": "wikidata",
+      "source_url": "https://kinridge.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "ig.ca",
+      "email": "shconte@ig.ca",
+      "source": "wikidata",
+      "source_url": "https://www.ig.ca/en",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "doylesalewski.ca",
+      "email": "info@doylesalewski.ca",
+      "source": "wikidata",
+      "source_url": "https://www.doylesalewski.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "islandsavings.ca",
+      "email": "contact@islandsavings.ca",
+      "source": "wikidata",
+      "source_url": "https://www.islandsavings.ca/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "cartaworldwide.com",
+      "email": "info@cartaworldwide.com",
+      "source": "wikidata",
+      "source_url": "http://www.cartaworldwide.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "domain.com",
+      "email": "email@domain.com",
+      "source": "wikidata",
+      "source_url": "https://www.libro.ca",
       "discovered_at": "2026-12-27"
     },
     {

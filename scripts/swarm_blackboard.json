@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-27",
-  "run_ts": "2026-12-27T13:26:10Z",
+  "run_ts": "2026-12-27T19:26:03Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 5,
+  "llm_calls_used": 7,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -74,31 +74,6 @@
   "agent2_snipers": [
     {
       "cc": "de",
-      "slug": "b2c-de-estg-handwerkerleistungen-energetisch-sanierung-2026",
-      "seed_query": "estg 35a 35c steuerbonus handwerkerkosten energetische sanierung absetzen",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "estg 35a 35c steuerbonus handwerkerkosten energetische sanierung absetzen",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-de-estg-handwerkerleistungen-energetisch-sanierung-2026",
-        "query": "estg 35a 35c steuerbonus handwerkerkosten energetische sanierung absetzen",
-        "title": "Germany §35a & §35c EStG Tax Bonus: Deducting Handyman Costs and Energetic Renovation Expenses",
-        "h1": "🇩🇪 Germany §35a & §35c EStG Tax Bonus: Deducting Handyman Costs and Energetic Renovation Expenses",
-        "form_code": "Einkommensteuererklärung",
-        "cap": "€40,000 tax deduction",
-        "deadline": "2026-12-31",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-        "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
-      }
-    },
-    {
-      "cc": "de",
       "slug": "b2c-de-elterngeld-beeg-zv-grenze-optimierung-2027",
       "seed_query": "elterngeld 175000 euro grenze beeg optimierung steuerklassenwechsel",
       "suggest_http": 200,
@@ -123,21 +98,46 @@
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026",
-      "seed_query": "how to claim 2026 child tax credit schedule 8812 maximum refund",
+      "cc": "de",
+      "slug": "b2c-de-elterngeld-zve-grenze-steuerklassen-optimierung-2026",
+      "seed_query": "elterngeld 175000 zve grenze 7 monats regel 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "how to claim 2026 child tax credit schedule 8812 maximum refund",
+      "best_query": "elterngeld 175000 zve grenze 7 monats regel 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026",
-        "query": "how to claim 2026 child tax credit schedule 8812 maximum refund",
-        "title": "2026 IRS Child Tax Credit Guide: Maximizing Your $2,200 Refund with Schedule 8812",
-        "h1": "🇺🇸 2026 IRS Child Tax Credit Guide: Maximizing Your $2,200 Refund with Schedule 8812",
-        "form_code": "Schedule 8812",
-        "cap": "$2,200 per child",
-        "deadline": "2026-12-31",
+        "slug": "b2c-de-elterngeld-zve-grenze-steuerklassen-optimierung-2026",
+        "query": "elterngeld 175000 zve grenze 7 monats regel 2026",
+        "title": "Elterngeld 175.000 € zvE-Grenze & Steuerklassen-Optimierung 2026",
+        "h1": "🇩🇪 Elterngeld 175.000 € zvE-Grenze & Steuerklassen-Optimierung 2026",
+        "form_code": "BEEG Antrag",
+        "cap": "1.800 € / Monat",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
+      }
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027",
+      "seed_query": "fafsa pell grant 7395 income limits aotc 2500 credit qualification",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "fafsa pell grant 7395 income limits aotc 2500 credit qualification",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027",
+        "query": "fafsa pell grant 7395 income limits aotc 2500 credit qualification",
+        "title": "2026/2027 FAFSA Pell Grant & AOTC Tax Credit: Income Limits and Cliff Guard Strategies",
+        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant & AOTC Tax Credit: Income Limits and Cliff Guard Strategies",
+        "form_code": "FAFSA / Form 8863",
+        "cap": "$7,395 Pell / $2,500 AOTC",
+        "deadline": "2027-06-30",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
@@ -148,42 +148,32 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-concessional-threshold-2026",
-      "seed_query": "2026 medicare safety net concessional threshold ftba 861.20",
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-onestop-dashiwasure",
+      "seed_query": "ふるさと納税 ワンストップ 出し忘れ",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "2026 medicare safety net concessional threshold ftba 861.20",
+      "best_query": "ふるさと納税 ワンストップ 出し忘れ",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-au-medicare-safety-net-concessional-threshold-2026",
-        "query": "2026 medicare safety net concessional threshold ftba 861.20",
-        "title": "2026 Medicare Safety Net Guide: Concessional and FTB-A Threshold Optimization ($861.20 limit)",
-        "h1": "🇦🇺 2026 Medicare Safety Net Guide: Concessional and FTB-A Threshold Optimization ($861.20 limit)",
-        "form_code": "Medicare Claim Form",
-        "cap": "Varies by tier ($861.20 concessional)",
-        "deadline": "2026-12-31",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "slug": "b2c-jp-furusato-onestop-dashiwasure",
+        "query": "ふるさと納税 ワンストップ 出し忘れ",
+        "title": "日本故乡税ワンストップ特例申请书错过1月10日截止日期？申告所得税修正全指引",
+        "h1": "🇯🇵 日本故乡税ワンストップ特例申请书错过1月10日截止日期？申告所得税修正全指引",
+        "form_code": "所得税確定申告・寄付金控除",
+        "cap": "全额退还（扣除2000日元）",
+        "deadline": "2027-01-10",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ]
       }
     }
   ],
   "agent3_critic_reviews": [
-    {
-      "cc": "DE",
-      "slug": "b2c-de-estg-handwerkerleistungen-energetisch-sanierung-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
     {
       "cc": "DE",
       "slug": "b2c-de-elterngeld-beeg-zv-grenze-optimierung-2027",
@@ -195,8 +185,18 @@
       ]
     },
     {
+      "cc": "DE",
+      "slug": "b2c-de-elterngeld-zve-grenze-steuerklassen-optimierung-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
+      "notes": [
+        "MISSING(+25): Exact official form code in headline/title"
+      ]
+    },
+    {
       "cc": "US",
-      "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -205,49 +205,37 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-medicare-safety-net-concessional-threshold-2026",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
+      "cc": "JP",
+      "slug": "b2c-jp-furusato-onestop-dashiwasure",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-estg-handwerkerleistungen-energetisch-sanierung-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-medicare-safety-net-concessional-threshold-2026",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-handwerkerleistungen-energetisch-sanierung-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-child-tax-credit-schedule-8812-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-concessional-threshold-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 1
   },
   "_funnel_snap": {
-    "views": 764,
-    "vh": 133,
-    "vh_b2c": 85,
-    "vh_inst": 48,
+    "views": 815,
+    "vh": 144,
+    "vh_b2c": 95,
+    "vh_inst": 49,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -268,16 +256,16 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 309,
-        "vh": 63,
-        "vh_b2c": 27,
-        "vh_inst": 36,
+        "views": 321,
+        "vh": 67,
+        "vh_b2c": 30,
+        "vh_inst": 37,
         "calcs": 4,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 147,
+        "views": 158,
         "vh": 8,
         "vh_b2c": 8,
         "vh_inst": 0,
@@ -286,36 +274,36 @@
         "paid": 0
       },
       "DE": {
-        "views": 103,
-        "vh": 31,
-        "vh_b2c": 31,
+        "views": 112,
+        "vh": 34,
+        "vh_b2c": 34,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 131,
-        "vh": 6,
-        "vh_b2c": 6,
+        "views": 142,
+        "vh": 7,
+        "vh_b2c": 7,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 72,
-        "vh": 25,
-        "vh_b2c": 13,
+        "views": 78,
+        "vh": 27,
+        "vh_b2c": 15,
         "vh_inst": 12,
         "calcs": 6,
         "checkouts": 0,
         "paid": 0
       },
       "CA": {
-        "views": 2,
-        "vh": 0,
-        "vh_b2c": 0,
+        "views": 4,
+        "vh": 1,
+        "vh_b2c": 1,
         "vh_inst": 0,
         "calcs": 0,
         "checkouts": 0,
@@ -325,19 +313,19 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 3579,
-    "mcp_calls": 75,
-    "mcp_real_calls": 52,
+    "agent_card_fetches": 3656,
+    "mcp_calls": 85,
+    "mcp_real_calls": 62,
     "mcp_probe_calls": 23,
-    "a2a_msgs": 1715,
-    "widget_loads": 108,
+    "a2a_msgs": 1719,
+    "widget_loads": 116,
     "by_country": {
       "GITH": 2,
-      "US": 1705,
-      "DE": 19,
+      "US": 1712,
+      "DE": 24,
       "PROBE_OR_OTHER": 5,
-      "JP": 2,
-      "AU": 1,
+      "JP": 3,
+      "AU": 2,
       "UK": 4,
       "CA": 3
     },
@@ -346,7 +334,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-27T13:26:10Z",
+    "ts_utc": "2026-12-27T19:26:03Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -356,23 +344,23 @@
     "target_country": "de",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.359,
+    "top_share": 0.357,
     "price_test_recommended": false,
     "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 22 次），优先补齐高频办理步骤与官方变动快讯",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 22,
-      "vh": 85,
+      "vh": 95,
       "heat": {
-        "de": 313.0,
-        "us": 274.0,
-        "au": 136.0,
+        "de": 343.0,
+        "us": 304.0,
+        "au": 156.0,
         "jp": 86.0,
-        "uk": 63.0
+        "uk": 73.0
       }
     },
-    "updated_at": "2026-12-27T13:26:11Z",
+    "updated_at": "2026-12-27T19:26:04Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -837,7 +825,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-27T13:26:13Z",
+    "checked_at": "2026-12-27T19:26:06Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
     "unchanged": 22,
@@ -853,11 +841,11 @@
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "CIVIC_SERVICE_V4",
     "scores": {
-      "de": 313.1,
-      "us": 274.1,
-      "au": 136.1,
+      "de": 343.1,
+      "us": 304.1,
+      "au": 156.1,
       "jp": 86.1,
-      "uk": 63.1
+      "uk": 73.1
     },
     "top2": [
       "de",
@@ -865,7 +853,7 @@
     ],
     "winner": "de",
     "runner_up": "us",
-    "explore": "au"
+    "explore": "jp"
   },
   "agent6_l5_proposal": {
     "title": "在计算结果页首屏直接渲染PDF A4申报样张的模糊关键字段预览，免去用户盲猜表单恐惧。",
@@ -888,7 +876,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-27T13:26:42Z",
+    "audited_at": "2026-12-27T19:26:23Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1082,30 +1070,95 @@
     "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
-    "queue_before": 32,
-    "added_today": 1,
+    "queue_before": 8,
+    "added_today": 6,
     "by_country": {
-      "US": 0,
+      "US": 4,
       "UK": 0,
       "AU": 0,
-      "CA": 1
+      "CA": 2
     },
-    "queue_after": 33,
+    "queue_after": 14,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 33 个社区/图书馆节点 (今日新筛 +1: CA+1 · 日限≤25封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 14 个社区/图书馆节点 (今日新筛 +6: US+4 / CA+2 · 日限≤25封)",
     "sample_added": [
       {
         "country": "CA",
-        "org_name": "Wpl Public Library",
-        "domain": "wpl.ca",
-        "email": "hello@wpl.ca",
+        "org_name": "Ville Public Library",
+        "domain": "ville.mont-royal.qc.ca",
+        "email": "info@ville.mont-royal.qc.ca",
+        "category": "ca_community_college_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
+        "mx_verified": true,
+        "captured_at": "2026-12-27T19:26:36Z"
+      },
+      {
+        "country": "CA",
+        "org_name": "Michipicoten Public Library",
+        "domain": "michipicoten.com",
+        "email": "reception@michipicoten.com",
         "category": "ca_community_college_library",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/ca?ref=community_resource_ca",
         "mx_verified": true,
-        "captured_at": "2026-12-27T13:26:52Z"
+        "captured_at": "2026-12-27T19:26:40Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Williamfogglibrary Public Library",
+        "domain": "williamfogglibrary.org",
+        "email": "info@williamfogglibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-27T19:27:00Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Westervillelibrary Public Library",
+        "domain": "westervillelibrary.org",
+        "email": "ask@westervillelibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-27T19:27:01Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Indianatech Community College",
+        "domain": "indianatech.edu",
+        "email": "financialaid@indianatech.edu",
+        "category": "us_community_college_finaid",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?track=life&ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-27T19:27:09Z"
+      },
+      {
+        "country": "US",
+        "org_name": "Fit Community College",
+        "domain": "fit.edu",
+        "email": "finaid@fit.edu",
+        "category": "us_community_college_finaid",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?track=life&ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-27T19:27:09Z"
       }
     ]
   },
@@ -1113,7 +1166,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-27T13:26:10Z",
+    "checked_at": "2026-12-27T19:26:03Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
