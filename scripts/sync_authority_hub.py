@@ -597,6 +597,15 @@ pre{{background:#0b1120;border:1px solid #334155;border-radius:8px;padding:10px;
     <h1 style="font-size:21px;margin:8px 0 8px;line-height:1.35">Embed Our Free 3-Second Statutory Benefit &amp; Tax Estimator in 1 Line</h1>
     <p style="font-size:13.5px;color:#cbd5e1;margin:0">Zero development cost · Zero ads · Zero signup for your clients. Built for independent Energieberater, Japanese FP / 工務店 blogs, US Enrolled Agents &amp; bookkeepers, UK welfare advisers, Canadian tax preparers, Australian tax agents, and public libraries.</p>
   </div>
+  <div class="card" style="border-color:#38bdf8;background:linear-gradient(135deg,rgba(14,165,233,.10),rgba(16,185,129,.08))">
+    <div style="color:#7dd3fc;font-size:12px;font-weight:900;letter-spacing:.03em">🤝 15% REFERRAL PARTNER PROGRAM (OPTIONAL · MONTHLY SETTLEMENT)</div>
+    <h2 style="font-size:17px;margin:6px 0 8px;color:#f8fafc">Serve Your Readers Free + Earn 15% Standard Referral Commission</h2>
+    <p style="font-size:13px;color:#cbd5e1;margin:0 0 8px">Embedding the 3-second statutory calculator is always <strong>100% free</strong> for your readers (and official government filing is always 100% free). When a reader voluntarily unlocks our optional complete filing checklist &amp; AI photo-audit workbench ($9.90 / 9,90 € / ¥980 / £7.90 / CA$13.90 / A$14.90 one-time), verified partners earn a clean <strong>15% standard referral commission</strong> tracked automatically via 30-day first-party attribution and settled monthly.</p>
+    <div style="font-size:12px;color:#93c5fd;line-height:1.6">
+      ✓ <strong>How to activate:</strong> Enter your firm domain or handle below to generate your personal <code>data-partner</code> embed tag (no account required to start tracking).<br>
+      ✓ <strong>Monthly payout:</strong> Email <a href="mailto:support@civicpolicydesk.xyz" style="color:#34d399">support@civicpolicydesk.xyz</a> with your <code>data-partner</code> ID to claim monthly Wise / SEPA / bank transfer settlement.
+    </div>
+  </div>
   <div class="card">
     <h2 style="font-size:16px;margin:0 0 8px;color:#38bdf8">1. Personalized Partner Tracking Code Generator (Optional)</h2>
     <p style="font-size:12.5px;color:#94a3b8;margin:0 0 10px">Enter your firm, practice, or blog name to auto-embed your <code>data-partner</code> attribution tag into all 6 country snippets below (leave blank for pure clean code):</p>
@@ -635,9 +644,17 @@ function cp(id,btn){{var t=(document.getElementById(id)||{{}}).textContent||'';i
     if f"{pages_origin}/embed-partner.html" not in sitemap_urls:
         sitemap_urls.append(f"{pages_origin}/embed-partner.html")
 
-    # 6. GitHub Pages sitemap.xml, robots.txt & IndexNow key file
+    # 6. GitHub Pages sitemap.xml (preserve ALL guides/alerts/checklists + hub pages)
+    for _sub in ("guides", "alerts", "checklists"):
+        _sp = docs_dir / _sub
+        if _sp.exists():
+            for _f in sorted(_sp.glob("*")):
+                if _f.suffix.lower() in (".html", ".pdf"):
+                    _u = f"{pages_origin}/{_sub}/{_f.name}"
+                    if _u not in sitemap_urls:
+                        sitemap_urls.append(_u)
     sm_xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(
-        f"  <url><loc>{u}</loc><lastmod>{today_str}</lastmod></url>" for u in sitemap_urls
+        f"  <url><loc>{u}</loc><lastmod>{today_str}</lastmod></url>" for u in sorted(set(sitemap_urls))
     ) + "\n</urlset>\n"
     (docs_dir / "sitemap.xml").write_text(sm_xml, encoding="utf-8")
     (docs_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {pages_origin}/sitemap.xml\n", encoding="utf-8")

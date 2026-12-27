@@ -232,44 +232,51 @@ def extract_email_with_contact_probe(url: str, cc: str) -> str:
 
 def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tuple[str, str]:
     cc_u = cc.upper()
-    snippet = f'<script src="{WIDGET_SRC}" data-country="{cc_u}" data-mode="b2c" data-ref="partner_{domain}"></script>'
+    partner_slug = re.sub(r"[^a-z0-9._-]+", "-", str(domain or "").lower()).strip("-")[:40] or "partner"
+    snippet = f'<script src="{WIDGET_SRC}" data-country="{cc_u}" data-mode="b2c" data-partner="{partner_slug}" data-ref="partner_{partner_slug}"></script>'
     guide_line = (
         f"\n最新解説ガイド：{guide_url}" if (guide_url and cc == "jp")
         else (f"\nAktueller Leitfaden: {guide_url}" if (guide_url and cc == "de")
               else (f"\nLatest step-by-step guide: {guide_url}" if guide_url else ""))
     )
     if cc == "jp":
-        subj = "【無料ツール連携のご提案】貴社サイト向け 3秒公的給付・控除シミュレーター埋込ウィジェット"
+        subj = "【無料ツール連携＋15%紹介パートナーのご案内】貴社サイト向け 3秒公的給付・控除シミュレーター"
         body = (
             f"{domain} ご担当者様\n\n"
             "個人世帯向け公的制度シミュレーター CivicPolicyDesk よりご連絡申し上げます。\n"
-            "住宅補助・ふるさと納税・育休手取り10割・医療費控除の3秒無料試算ウィジェットを、"
+            "法令根拠付きの「3秒無料試算ウィジェット」（住宅補助・ふるさと納税・育休手取り10割・医療費控除）を、"
             "貴社ブログ・お客様向けページに1行で無料設置いただけます（登録不要・広告なし）：\n\n"
             f"  {snippet}\n\n"
-            f"パートナー設置ガイド（6か国語・プレビュー付）：{PARTNER_GUIDE_URL}{guide_line}\n"
+            "【任意・15% パートナー紹介プログラム】\n"
+            "上記コードには貴社専用の data-partner 計測タグが含まれております。読者様が任意で詳細チェックリスト＆AI文書チェックパック（買い切り¥980）を利用された場合、実決済額の15%を月次紹介報酬としてお支払い可能です（報酬不要の純粋な無料設置も大歓迎です）。\n\n"
+            f"パートナー設置ガイド（6か国語・15%詳細＆プレビュー）：{PARTNER_GUIDE_URL}{guide_line}\n"
             f"デモ確認：{MAIN_ORIGIN}/citizen/jp\n"
             "※公的窓口への申請自体はすべて100%無料です。今後このようなご案内が不要な場合は「配信停止」とご返信ください。"
         )
         return subj, body
     if cc == "de":
-        subj = "Kostenloses 3-Sek.-Förderrechner-Widget (KfW 458 / Elterngeld / Wohngeld) für Ihre Website"
+        subj = "Kostenloses 3-Sek.-Förderrechner-Widget (KfW 458 / Elterngeld / Wohngeld) + 15 % Partner-Option"
         body = (
             f"Guten Tag liebes Team von {domain},\n\n"
-            "für Ihre Kunden-Informationsseite bieten wir ein kostenfreies, werbefreies 3-Sekunden-Rechner-Widget "
-            "(KfW 458 80 %/22.400 €, Elterngeld & Wohngeld Plus) zur einfachen Einbindung per 1-Zeilen-Code:\n\n"
+            "für Ihre Leser- und Mandantenseite bieten wir ein kostenfreies, werbefreies 3-Sekunden-Rechner-Widget "
+            "mit gesetzlichen Schwellenwerten (KfW 458 80 %/22.400 €, Elterngeld & Wohngeld Plus) zur Einbindung per 1-Zeilen-Code:\n\n"
             f"  {snippet}\n\n"
-            f"Partner-Einbindungsguide & Vorschau: {PARTNER_GUIDE_URL}{guide_line}\n"
-            f"Live-Vorschau: {MAIN_ORIGIN}/citizen/de\n"
+            "Optionales 15 % Empfehlungs-Partnerprogramm:\n"
+            "Ihr persönliches data-partner Tracking-Attribut ist bereits hinterlegt (30-Tage-Attribution). Schaltet ein Leser freiwillig unser optionales Prüf- & KI-Musterpaket (einmalig 9,90 €) frei, erhalten Partner eine transparente Standard-Empfehlungsprovision von 15 % bei monatlicher Abrechnung (oder nutzen Sie das Widget einfach komplett kostenlos ohne Provision).\n\n"
+            f"Partner-Guide, 15 %-Details & Live-Vorschau: {PARTNER_GUIDE_URL}{guide_line}\n"
+            f"Live-Rechner: {MAIN_ORIGIN}/citizen/de\n"
             "Hinweis: Offizielle Behördenanträge sind immer 100 % kostenlos. Für eine Abmeldung genügt eine kurze Antwort mit 'Abmelden'."
         )
         return subj, body
-    subj = f"Free 1-Line 3-Second {cc_u} Tax & Benefit Estimator Widget for {domain} Clients"
+    subj = f"Free 1-Line 3-Second {cc_u} Tax & Benefit Estimator Widget + Optional 15% Partner Program"
     body = (
         f"Hello {domain} team,\n\n"
         f"We built a zero-signup, ad-free 3-second {cc_u} 2026/2027 statutory benefit & tax-credit estimator "
-        f"(covering core credits, life-event programs & administrative filing) that independent practitioners can embed free with 1 line of HTML:\n\n"
+        f"(with exact statutory citations across core credits, life-event programs & administrative filing) that independent practitioners and bloggers can embed free with 1 line of HTML:\n\n"
         f"  {snippet}\n\n"
-        f"Partner Embed Guide & Live Preview: {PARTNER_GUIDE_URL}{guide_line}\n"
+        "Optional 15% Referral Partner Program:\n"
+        f"Your dedicated `data-partner=\"{partner_slug}\"` attribution tag is pre-configured (30-day first-party attribution). Whenever a reader voluntarily unlocks our optional printable checklist & AI document-audit workbench, verified partners earn a transparent 15% standard referral commission settled monthly (or embed purely as a free public service).\n\n"
+        f"Partner Embed Guide, 15% Program & Live Preview: {PARTNER_GUIDE_URL}{guide_line}\n"
         f"Live calculator: {MAIN_ORIGIN}/citizen/{cc}\n"
         "Note: Official government filing is always 100% free. Reply 'Unsubscribe' anytime to opt out of future partnership notes."
     )
