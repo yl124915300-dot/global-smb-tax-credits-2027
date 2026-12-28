@@ -1,14 +1,27 @@
 {
   "ok": true,
-  "checked_at": "2026-12-28T07:26:19Z",
+  "checked_at": "2026-12-28T13:26:08Z",
   "targets_monitored": 25,
   "baseline_initialized": 0,
-  "unchanged": 18,
+  "unchanged": 17,
   "unreachable_skipped": 7,
-  "flashes_published": 0,
-  "flashes": [],
-  "ntfy_banners": [],
+  "flashes_published": 1,
+  "flashes": [
+    {
+      "target_id": "jp_tokyo_zero_emi_2026",
+      "cc": "JP",
+      "flag": "🇯🇵",
+      "file": "alerts/flash-jp-jp-tokyo-zero-emi-2026-20261228.html",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-jp-jp-tokyo-zero-emi-2026-20261228.html",
+      "diff_summary": "Official Date / Cutoff Markers: — -> 2026年12月28日, 2027年1月4日"
+    }
+  ],
+  "ntfy_banners": [
+    "【⚡ 捕捉到官方政策动态变动，已自动首发 0h 快讯】🇯🇵JP (Official Date / Cutoff Markers: — -> 2026年12月28日, 2027年1月4日) → https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-jp-jp-tokyo-zero-emi-2026-20261228.html"
+  ],
   "indexnow": {
-    "skipped": true
+    "ok": true,
+    "http": 200,
+    "submitted": 1
   }
 }
