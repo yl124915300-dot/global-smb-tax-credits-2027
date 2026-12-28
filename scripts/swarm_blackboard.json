@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-28",
-  "run_ts": "2026-12-28T13:26:05Z",
+  "run_ts": "2026-12-28T19:26:16Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 5,
+  "llm_calls_used": 4,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -74,21 +74,21 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-pell-grant-aotc-aca-magi-cliff-guard-2026-2027",
-      "seed_query": "fafsa pell grant limit 2026 and aotc form 8863 income limits",
+      "slug": "b2c-us-fafsa-pell-grant-aca-cliff-2026",
+      "seed_query": "2026 fafsa pell grant maximum amount and aca magi cliff guard",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "fafsa pell grant limit 2026 and aotc form 8863 income limits",
+      "best_query": "2026 fafsa pell grant maximum amount and aca magi cliff guard",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
         "track": "life",
-        "slug": "b2c-us-pell-grant-aotc-aca-magi-cliff-guard-2026-2027",
-        "query": "fafsa pell grant limit 2026 and aotc form 8863 income limits",
-        "title": "2026/2027 FAFSA Pell Grant, AOTC $2,500 Credit & ACA MAGI Cliff Guard Strategy",
-        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant, AOTC $2,500 Credit & ACA MAGI Cliff Guard Strategy",
-        "form_code": "Form 8863 / FAFSA",
-        "cap": "$7,395 Pell Grant / $2,500 AOTC",
+        "slug": "b2c-us-fafsa-pell-grant-aca-cliff-2026",
+        "query": "2026 fafsa pell grant maximum amount and aca magi cliff guard",
+        "title": "2026/2027 FAFSA Pell Grant, AOTC & ACA MAGI Cliff Guard Strategy Guide",
+        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant, AOTC & ACA MAGI Cliff Guard Strategy Guide",
+        "form_code": "Form 1040",
+        "cap": "$7,395",
         "deadline": "2027-06-30",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -98,57 +98,52 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2026-12-28T13:26:18Z",
+        "created_at": "2026-12-28T19:26:25Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "us",
-      "slug": "b2c-us-schedule-8812-form-8880-credit-guard-2026-2027",
-      "seed_query": "how to claim 2026 child tax credit schedule 8812 and savers credit form 8880",
+      "slug": "b2c-us-irs-notice-cp05-review",
+      "seed_query": "irs notice cp05 past 60 days",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "how to claim 2026 child tax credit schedule 8812 and savers credit form 8880",
+      "best_query": "irs notice cp05 past 60 days",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "track": "core",
-        "slug": "b2c-us-schedule-8812-form-8880-credit-guard-2026-2027",
-        "query": "how to claim 2026 child tax credit schedule 8812 and savers credit form 8880",
-        "title": "2026 IRS Child Tax Credit Schedule 8812 and Saver's Credit Form 8880 Optimization Guide",
-        "h1": "🇺🇸 2026 IRS Child Tax Credit Schedule 8812 and Saver's Credit Form 8880 Optimization Guide",
-        "form_code": "Schedule 8812 / Form 8880",
-        "cap": "$2,200 per child / $2,000 credit cap",
-        "deadline": "2026-12-31",
+        "slug": "b2c-us-irs-notice-cp05-review",
+        "query": "irs notice cp05 past 60 days",
+        "title": "IRS Notice CP05 Past 60 Days: What Triggers Additional Review & How to Expedite",
+        "h1": "🇺🇸 IRS Notice CP05 Past 60 Days: What Triggers Additional Review & How to Expedite",
+        "form_code": "Notice CP05 / 4464C",
+        "cap": "Standard 60-120 Days Hold",
+        "deadline": "2027-04-15",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-28T13:26:18Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-elterngeld-steuerklassen-opt-beeg-grenze-2026-2027",
-      "seed_query": "elterngeld 175000 zve grenze 7 monats regel optimierung 2026",
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung",
+      "seed_query": "elterngeld optimierung steuerwechsel bbeg zvend grenze 2026",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "elterngeld 175000 zve grenze 7 monats regel optimierung 2026",
+      "best_query": "elterngeld optimierung steuerwechsel bbeg zvend grenze 2026",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
         "track": "life",
-        "slug": "b2c-de-elterngeld-steuerklassen-opt-beeg-grenze-2026-2027",
-        "query": "elterngeld 175000 zve grenze 7 monats regel optimierung 2026",
-        "title": "Elterngeld & Steuerklassen-Optimierung: BEEG €175.000 zvE-Grenze & 7-Monats-Regel",
-        "h1": "🇩🇪 Elterngeld & Steuerklassen-Optimierung: BEEG €175.000 zvE-Grenze & 7-Monats-Regel",
+        "slug": "b2c-de-elterngeld-steuerklassen-optimierung",
+        "query": "elterngeld optimierung steuerwechsel bbeg zvend grenze 2026",
+        "title": "German Elterngeld & Tax Class Optimization: BEEG 175k€ Limit Strategy",
+        "h1": "🇩🇪 German Elterngeld & Tax Class Optimization: BEEG 175k€ Limit Strategy",
         "form_code": "Elterngeldantrag",
-        "cap": "Legal Statutory Max",
+        "cap": "1,800 EUR/mo",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -158,37 +153,37 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2026-12-28T13:26:18Z",
+        "created_at": "2026-12-28T19:26:25Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-attendance-allowance-pension-credit-backdating-2026-2027",
-      "seed_query": "dwp attendance allowance aa1a form and pension credit pc1 3 month backdating",
+      "cc": "jp",
+      "slug": "b2c-jp-ikukyu-childcare-leave-benefit-2026",
+      "seed_query": "post birth childcare support benefit Japan salary ceiling rules",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "dwp attendance allowance aa1a form and pension credit pc1 3 month backdating",
+      "best_query": "post birth childcare support benefit Japan salary ceiling rules",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "uk",
-        "track": "core",
-        "slug": "b2c-uk-attendance-allowance-pension-credit-backdating-2026-2027",
-        "query": "dwp attendance allowance aa1a form and pension credit pc1 3 month backdating",
-        "title": "DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
-        "h1": "🇬🇧 DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
-        "form_code": "AA1A / PC1",
-        "cap": "Full Statutory Rate",
-        "deadline": "2027-04-05",
-        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+        "cc": "jp",
+        "track": "admin",
+        "slug": "b2c-jp-ikukyu-childcare-leave-benefit-2026",
+        "query": "post birth childcare support benefit Japan salary ceiling rules",
+        "title": "Japan Post-Birth Childcare Support Benefit & Shinjitankyu Allowance Guide",
+        "h1": "🇯🇵 Japan Post-Birth Childcare Support Benefit & Shinjitankyu Allowance Guide",
+        "form_code": "Employment Ins.",
+        "cap": "471,000 JPY/mo",
+        "deadline": "2027-06-30",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
         "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ],
-        "created_at": "2026-12-28T13:26:18Z",
+        "created_at": "2026-12-28T19:26:25Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
@@ -196,7 +191,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-pell-grant-aotc-aca-magi-cliff-guard-2026-2027",
+      "slug": "b2c-us-fafsa-pell-grant-aca-cliff-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -206,7 +201,7 @@
     },
     {
       "cc": "US",
-      "slug": "b2c-us-schedule-8812-form-8880-credit-guard-2026-2027",
+      "slug": "b2c-us-irs-notice-cp05-review",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -216,17 +211,17 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-elterngeld-steuerklassen-opt-beeg-grenze-2026-2027",
-      "score": 75,
-      "passed": false,
-      "rewritten": true,
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
       "notes": [
-        "MISSING(+25): Exact official form code in headline/title"
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-attendance-allowance-pension-credit-backdating-2026-2027",
+      "cc": "JP",
+      "slug": "b2c-jp-ikukyu-childcare-leave-benefit-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -237,37 +232,43 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-pell-grant-aotc-aca-magi-cliff-guard-2026-2027",
+      "slug": "b2c-us-fafsa-pell-grant-aca-cliff-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-schedule-8812-form-8880-credit-guard-2026-2027",
+      "slug": "b2c-us-irs-notice-cp05-review",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-uk-attendance-allowance-pension-credit-backdating-2026-2027",
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung",
+      "vetoed": false,
+      "reason": "COMPLIANT_PASS"
+    },
+    {
+      "slug": "b2c-jp-ikukyu-childcare-leave-benefit-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-pell-grant-aotc-aca-magi-cliff-guard-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-form-8880-credit-guard-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-pension-credit-backdating-2026-2027.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aca-cliff-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-notice-cp05-review.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-steuerklassen-optimierung.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-jp-ikukyu-childcare-leave-benefit-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 4
   },
   "_funnel_snap": {
-    "views": 872,
-    "vh": 152,
-    "vh_b2c": 103,
-    "vh_inst": 49,
+    "views": 874,
+    "vh": 157,
+    "vh_b2c": 106,
+    "vh_inst": 51,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -288,10 +289,10 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 348,
-        "vh": 73,
-        "vh_b2c": 36,
-        "vh_inst": 37,
+        "views": 349,
+        "vh": 76,
+        "vh_b2c": 37,
+        "vh_inst": 39,
         "calcs": 5,
         "checkouts": 0,
         "paid": 0
@@ -315,9 +316,9 @@
         "paid": 0
       },
       "UK": {
-        "views": 145,
-        "vh": 9,
-        "vh_b2c": 9,
+        "views": 146,
+        "vh": 11,
+        "vh_b2c": 11,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
@@ -345,15 +346,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 3880,
-    "mcp_calls": 90,
-    "mcp_real_calls": 66,
-    "mcp_probe_calls": 24,
-    "a2a_msgs": 1726,
-    "widget_loads": 150,
+    "agent_card_fetches": 3943,
+    "mcp_calls": 92,
+    "mcp_real_calls": 67,
+    "mcp_probe_calls": 25,
+    "a2a_msgs": 1737,
+    "widget_loads": 156,
+    "swarm_board_reads": 0,
     "by_country": {
       "GITH": 2,
-      "US": 1719,
+      "US": 1730,
       "DE": 25,
       "PROBE_OR_OTHER": 5,
       "JP": 3,
@@ -366,7 +368,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-28T13:26:05Z",
+    "ts_utc": "2026-12-28T19:26:16Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -376,23 +378,23 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.35,
+    "top_share": 0.349,
     "price_test_recommended": false,
     "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 23 次），优先补齐高频办理步骤与官方变动快讯",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 23,
-      "vh": 103,
+      "vh": 106,
       "heat": {
         "de": 343.0,
-        "us": 365.0,
+        "us": 375.0,
         "au": 156.0,
         "jp": 86.0,
-        "uk": 93.0
+        "uk": 113.0
       }
     },
-    "updated_at": "2026-12-28T13:26:06Z",
+    "updated_at": "2026-12-28T19:26:17Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -936,29 +938,16 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-28T13:26:08Z",
+    "checked_at": "2026-12-28T19:26:19Z",
     "targets_monitored": 25,
     "baseline_initialized": 0,
-    "unchanged": 17,
+    "unchanged": 18,
     "unreachable_skipped": 7,
-    "flashes_published": 1,
-    "flashes": [
-      {
-        "target_id": "jp_tokyo_zero_emi_2026",
-        "cc": "JP",
-        "flag": "🇯🇵",
-        "file": "alerts/flash-jp-jp-tokyo-zero-emi-2026-20261228.html",
-        "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-jp-jp-tokyo-zero-emi-2026-20261228.html",
-        "diff_summary": "Official Date / Cutoff Markers: — -> 2026年12月28日, 2027年1月4日"
-      }
-    ],
-    "ntfy_banners": [
-      "【⚡ 捕捉到官方政策动态变动，已自动首发 0h 快讯】🇯🇵JP (Official Date / Cutoff Markers: — -> 2026年12月28日, 2027年1月4日) → https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-jp-jp-tokyo-zero-emi-2026-20261228.html"
-    ],
+    "flashes_published": 0,
+    "flashes": [],
+    "ntfy_banners": [],
     "indexnow": {
-      "ok": true,
-      "http": 200,
-      "submitted": 1
+      "skipped": true
     }
   },
   "winner_takes_all": {
@@ -966,10 +955,10 @@
     "regime": "CIVIC_SERVICE_V4",
     "scores": {
       "de": 343.1,
-      "us": 365.1,
+      "us": 375.1,
       "au": 156.1,
       "jp": 86.1,
-      "uk": 93.1
+      "uk": 113.1
     },
     "top2": [
       "us",
@@ -977,20 +966,19 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "uk"
+    "explore": "jp"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 8,
+    "added_count": 7,
     "slugs": [
-      "b2c-us-schedule-8812-form-8880-credit-guard-2026-2027",
-      "b2c-us-pell-grant-aotc-aca-magi-cliff-guard-2026-2027",
-      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-boost-2026-2027",
-      "b2c-uk-attendance-allowance-pension-credit-backdating-2026-2027",
-      "b2c-de-estg-kinderzuschlag-wohngeld-plus-anrechnung-2026-2027",
-      "b2c-de-elterngeld-steuerklassen-opt-beeg-grenze-2026-2027",
-      "b2c-jp-tokyo-zero-emi-jutaku-max-subsidy-2026-2027",
-      "b2c-au-medicare-safety-net-threshold-optimization-2026-2027"
+      "b2c-us-fafsa-pell-grant-aca-cliff-2026",
+      "b2c-jp-tokyo-zero-emi-housing-subsidy",
+      "b2c-jp-ikukyu-childcare-leave-benefit-2026",
+      "b2c-de-estg-handwerker-dienstleistungen-bonus",
+      "b2c-de-elterngeld-steuerklassen-optimierung",
+      "b2c-au-medicare-safety-net-thresholds-2026",
+      "b2c-uk-attendance-allowance-pension-credit-backdate"
     ]
   },
   "agent6_l5_proposal": {
@@ -1014,7 +1002,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-28T13:26:35Z",
+    "audited_at": "2026-12-28T19:26:37Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1205,27 +1193,54 @@
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "NO_NEW_VERIFIED",
+    "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
-    "queue_before": 14,
-    "added_today": 0,
+    "queue_before": 8,
+    "added_today": 2,
     "by_country": {
-      "US": 0,
-      "UK": 0,
+      "US": 1,
+      "UK": 1,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 14,
-    "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 14 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤25封)",
-    "sample_added": []
+    "queue_after": 10,
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +2: US+1 / UK+1 · 日限≤25封)",
+    "sample_added": [
+      {
+        "country": "US",
+        "org_name": "Chboothlibrary Public Library",
+        "domain": "chboothlibrary.org",
+        "email": "help@chboothlibrary.org",
+        "category": "public_library",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
+        "mx_verified": true,
+        "captured_at": "2026-12-28T19:27:16Z"
+      },
+      {
+        "country": "UK",
+        "org_name": "Culturepk Public Library",
+        "domain": "culturepk.org.uk",
+        "email": "library@culturepk.org.uk",
+        "category": "uk_disability_pip_charity",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?track=life&ref=community_resource_uk",
+        "mx_verified": true,
+        "captured_at": "2026-12-28T19:27:17Z"
+      }
+    ]
   },
   "gold_seal_report": {
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-28T13:26:05Z",
+    "checked_at": "2026-12-28T19:26:16Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1264,5 +1279,5 @@
     "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
   "ntfy_http": 200,
-  "ntfy_bytes": 967
+  "ntfy_bytes": 836
 }

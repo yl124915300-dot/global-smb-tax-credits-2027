@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T13:27:34.092023Z",
+  "updated_at": "2026-12-28T19:27:45.934894Z",
   "daily_cap": 60,
-  "sent_today": 24,
+  "sent_today": 32,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,18 +9,19 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 43,
-  "queue_size": 178,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 43 家（今日 24/60 · 待发池 178 家 · 本轮新掘 +0）",
+  "total_contacted": 51,
+  "queue_size": 170,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 51 家（今日 32/60 · 待发池 170 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 24,
-    "2026-12-28": 24
+    "2026-12-28": 32
   },
   "contacted_domains": [
     "amg.com",
+    "apexcleanenergy.com",
     "arcandledger.com",
     "baincapital.com",
     "bakertilly.com",
@@ -28,13 +29,17 @@
     "bodmanlaw.com",
     "camusocpa.com",
     "capserv.com",
+    "cfs.energy",
     "cov.com",
     "cozen.com",
     "crash2.zhihu.com",
     "crowell.com",
     "davispolk.com",
     "deweyleboeuf.com",
+    "email.com",
+    "embracehomeloans.com",
     "enrolledagent.com",
+    "firstcitizens.com",
     "fitchsolutions.com",
     "foleyhoag.com",
     "gibsondunn.com",
@@ -44,6 +49,7 @@
     "ilfc.com",
     "illion.tax",
     "indexworld.net",
+    "janestreet.com",
     "lendup.com",
     "lw.com",
     "mavencostseg.com",
@@ -52,11 +58,13 @@
     "moodys.com",
     "myvitruvio.com",
     "numica.com",
+    "opuscapital.com",
     "riveredgeadvisors.com",
     "smtg.jp",
     "taxexperttoday.com",
     "theledgerlabs.com",
     "tmi.gr.jp",
+    "touchstoneenergy.com",
     "uhcu.org",
     "usbank.com",
     "xxx.xxx",
@@ -65,70 +73,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "us",
-      "domain": "janestreet.com",
-      "email": "media@janestreet.com",
-      "source": "wikidata:financial_advisory",
-      "source_url": "https://www.janestreet.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "embracehomeloans.com",
-      "email": "info@embracehomeloans.com",
-      "source": "wikidata:financial_advisory",
-      "source_url": "http://www.embracehomeloans.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "email.com",
-      "email": "john@email.com",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://www.helionenergy.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "touchstoneenergy.com",
-      "email": "info@touchstoneenergy.com",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://www.touchstoneenergy.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "firstcitizens.com",
-      "email": "clientsupport@firstcitizens.com",
-      "source": "wikidata:financial_advisory",
-      "source_url": "https://www.svb.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "opuscapital.com",
-      "email": "info@opuscapital.com",
-      "source": "wikidata:financial_advisory",
-      "source_url": "http://www.opuscapitalventures.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "cfs.energy",
-      "email": "press@cfs.energy",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://cfs.energy/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "apexcleanenergy.com",
-      "email": "info@apexcleanenergy.com",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://www.apexcleanenergy.com/",
-      "discovered_at": "2026-12-27"
-    },
     {
       "cc": "us",
       "domain": "ecopowersourceusa.com",
@@ -471,6 +415,150 @@
       "email": "japan@suisankai.or.jp",
       "source": "wikidata:family_newcomer_ngo",
       "source_url": "http://www.suisankai.or.jp/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "digit.business",
+      "email": "andrew@digit.business",
+      "source": "wikidata",
+      "source_url": "https://digit.business",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "smsfcentral.com.au",
+      "email": "admin@smsfcentral.com.au",
+      "source": "wikidata",
+      "source_url": "https://www.smsfcentral.com.au",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "primepartners.com.au",
+      "email": "enquiries@primepartners.com.au",
+      "source": "wikidata",
+      "source_url": "https://pp.tax",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "allens.com.au",
+      "email": "contactus@allens.com.au",
+      "source": "wikidata",
+      "source_url": "http://www.allens.com.au",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "minterellison.com",
+      "email": "mail@minterellison.com",
+      "source": "wikidata",
+      "source_url": "http://www.minterellison.com",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "oxfordpartners.com.au",
+      "email": "admin@oxfordpartners.com.au",
+      "source": "wikidata",
+      "source_url": "https://oxfordpartners.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "attwoodmarshall.com.au",
+      "email": "info@attwoodmarshall.com.au",
+      "source": "wikidata",
+      "source_url": "https://attwoodmarshall.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "heritage.com.au",
+      "email": "hr.support@heritage.com.au",
+      "source": "wikidata",
+      "source_url": "https://www.heritage.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "carbonelawyers.com.au",
+      "email": "info@carbonelawyers.com.au",
+      "source": "wikidata",
+      "source_url": "https://www.carbonelawyers.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "stratton.com.au",
+      "email": "info@stratton.com.au",
+      "source": "wikidata",
+      "source_url": "https://www.strattonfinance.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "stockspot.com.au",
+      "email": "enquiries@stockspot.com.au",
+      "source": "wikidata",
+      "source_url": "https://www.stockspot.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "communityfirst.com.au",
+      "email": "askus@communityfirst.com.au",
+      "source": "wikidata",
+      "source_url": "http://www.communityfirst.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "pstanton.com.au",
+      "email": "reception@pstanton.com.au",
+      "source": "wikidata",
+      "source_url": "https://pentanastanton.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "hellostake.com",
+      "email": "support@hellostake.com",
+      "source": "wikidata",
+      "source_url": "https://hellostake.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "bbam.com",
+      "email": "info@bbam.com",
+      "source": "wikidata",
+      "source_url": "https://www.bbam.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "sandhursttrustees.com.au",
+      "email": "managedfunds@sandhursttrustees.com.au",
+      "source": "wikidata",
+      "source_url": "https://www.bendigobank.com.au/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "compareforexbrokers.com",
+      "email": "justin@compareforexbrokers.com",
+      "source": "wikidata",
+      "source_url": "https://www.compareforexbrokers.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "au",
+      "domain": "capital.com",
+      "email": "support@capital.com",
+      "source": "wikidata",
+      "source_url": "https://capital.com/",
       "discovered_at": "2026-12-27"
     },
     {
@@ -1343,150 +1431,6 @@
       "email": "sgb@sgb-smit.group",
       "source": "wikidata:real_estate_rental",
       "source_url": "https://www.sgb-smit.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "digit.business",
-      "email": "andrew@digit.business",
-      "source": "wikidata",
-      "source_url": "https://digit.business",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "smsfcentral.com.au",
-      "email": "admin@smsfcentral.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.smsfcentral.com.au",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "primepartners.com.au",
-      "email": "enquiries@primepartners.com.au",
-      "source": "wikidata",
-      "source_url": "https://pp.tax",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "allens.com.au",
-      "email": "contactus@allens.com.au",
-      "source": "wikidata",
-      "source_url": "http://www.allens.com.au",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "minterellison.com",
-      "email": "mail@minterellison.com",
-      "source": "wikidata",
-      "source_url": "http://www.minterellison.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "oxfordpartners.com.au",
-      "email": "admin@oxfordpartners.com.au",
-      "source": "wikidata",
-      "source_url": "https://oxfordpartners.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "attwoodmarshall.com.au",
-      "email": "info@attwoodmarshall.com.au",
-      "source": "wikidata",
-      "source_url": "https://attwoodmarshall.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "heritage.com.au",
-      "email": "hr.support@heritage.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.heritage.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "carbonelawyers.com.au",
-      "email": "info@carbonelawyers.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.carbonelawyers.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "stratton.com.au",
-      "email": "info@stratton.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.strattonfinance.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "stockspot.com.au",
-      "email": "enquiries@stockspot.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.stockspot.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "communityfirst.com.au",
-      "email": "askus@communityfirst.com.au",
-      "source": "wikidata",
-      "source_url": "http://www.communityfirst.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "pstanton.com.au",
-      "email": "reception@pstanton.com.au",
-      "source": "wikidata",
-      "source_url": "https://pentanastanton.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "hellostake.com",
-      "email": "support@hellostake.com",
-      "source": "wikidata",
-      "source_url": "https://hellostake.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "bbam.com",
-      "email": "info@bbam.com",
-      "source": "wikidata",
-      "source_url": "https://www.bbam.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "sandhursttrustees.com.au",
-      "email": "managedfunds@sandhursttrustees.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.bendigobank.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "compareforexbrokers.com",
-      "email": "justin@compareforexbrokers.com",
-      "source": "wikidata",
-      "source_url": "https://www.compareforexbrokers.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "capital.com",
-      "email": "support@capital.com",
-      "source": "wikidata",
-      "source_url": "https://capital.com/",
       "discovered_at": "2026-12-27"
     }
   ]

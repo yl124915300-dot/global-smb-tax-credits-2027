@@ -37,10 +37,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 347,
-        "vh_b2c": 36,
+        "views": 349,
+        "vh_b2c": 37,
         "calcs": 5,
-        "interaction_rate": 0.139
+        "interaction_rate": 0.135
       }
     },
     {
@@ -53,10 +53,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 347,
-        "vh_b2c": 36,
+        "views": 349,
+        "vh_b2c": 37,
         "calcs": 5,
-        "interaction_rate": 0.139
+        "interaction_rate": 0.135
       }
     },
     {
@@ -69,10 +69,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 347,
-        "vh_b2c": 36,
+        "views": 349,
+        "vh_b2c": 37,
         "calcs": 5,
-        "interaction_rate": 0.139
+        "interaction_rate": 0.135
       }
     },
     {
@@ -213,10 +213,10 @@
       "optional_pdf_audit_kit_price": "£7.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 145,
-        "vh_b2c": 9,
+        "views": 146,
+        "vh_b2c": 11,
         "calcs": 3,
-        "interaction_rate": 0.333
+        "interaction_rate": 0.273
       }
     },
     {
@@ -229,10 +229,10 @@
       "optional_pdf_audit_kit_price": "£7.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 145,
-        "vh_b2c": 9,
+        "views": 146,
+        "vh_b2c": 11,
         "calcs": 3,
-        "interaction_rate": 0.333
+        "interaction_rate": 0.273
       }
     },
     {
@@ -245,10 +245,10 @@
       "optional_pdf_audit_kit_price": "£7.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 145,
-        "vh_b2c": 9,
+        "views": 146,
+        "vh_b2c": 11,
         "calcs": 3,
-        "interaction_rate": 0.333
+        "interaction_rate": 0.273
       }
     },
     {
