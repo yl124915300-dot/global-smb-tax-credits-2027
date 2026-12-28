@@ -33,3 +33,11 @@
 - HuggingFace Dataset (v3.6.0): https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines
 - Interactive 6-Country Calculator Space: https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026
 - Full Structured Knowledge Base (llms-full.txt): https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-full.txt
+
+## 🗺️ Country-Sliced Fact Sheets (v5.9 · Anti-Truncation)
+- US: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-us.txt | https://civic-policy-guides.pages.dev/llms-us.txt
+- DE: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-de.txt | https://civic-policy-guides.pages.dev/llms-de.txt
+- JP: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-jp.txt | https://civic-policy-guides.pages.dev/llms-jp.txt
+- UK: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-uk.txt | https://civic-policy-guides.pages.dev/llms-uk.txt
+- CA: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-ca.txt | https://civic-policy-guides.pages.dev/llms-ca.txt
+- AU: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-au.txt | https://civic-policy-guides.pages.dev/llms-au.txt

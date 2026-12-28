@@ -1,0 +1,34 @@
+# CivicPolicyDesk 🇦🇺 Australia (AU) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)
+> Last Verified: 2026-12-28 | Direct Calculator & 10s PDF/Photo Audit (A$14.90): https://civicpolicydesk.xyz/citizen/au?ref=llms_au
+> Stateless MCP/OpenAPI Gateway: https://a2a.civicpolicydesk.xyz/mcp | https://a2a.civicpolicydesk.xyz/openapi.json
+> Compliance: Official government filing is always 100% FREE on official portals.
+
+## [CORE] 2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)
+- Cutoff / Statutory Threshold: 2026-12-31 | Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov
+- Top Filing Refusal Trap: Families are NOT automatically linked for Medicare Safety Net pooling — unregistered families miss 80% out-of-pocket rebates before Dec 31 reset.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/au?ref=llms_au&intent=au_core
+- Official Portal: https://www.servicesaustralia.gov.au/medicare-safety-nets
+
+## [CORE] 3-Day Child Care Subsidy (CCS) Guarantee & ATO FTB Balancing
+- Cutoff / Statutory Threshold: 2027-06-30 | Active 2026-2027 FY ongoing entitlement
+- Top Filing Refusal Trap: Omitting commute transit, study, or unpaid family business hours in CCS Activity Test loses A$1,200-A$3,800/yr.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/au?ref=llms_au&intent=au_core
+- Official Portal: https://www.servicesaustralia.gov.au/child-care-subsidy
+
+## [LIFE] Australia 26-Week Paid Parental Leave (+12% Superannuation from July 2026) & FTB Balancing
+- Cutoff / Statutory Threshold: 2027-06-30 | Strictly A$0 above A$373,094 family income cap; 10-of-13-month (330-hr) work test required.
+- Top Filing Refusal Trap: Exceeding the family cap or work-test gap >12 weeks disqualifies PPL entitlement.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/au?track=life&ref=llms_au&intent=au_life
+- Official Portal: https://www.servicesaustralia.gov.au/parental-leave-pay
+
+## [ADMIN] ATO myTax Work-From-Home Optimal Method (Revised Fixed Rate 70c/hr vs Actual Cost · PCG 2023/1)
+- Cutoff / Statutory Threshold: 2027-10-31 | Full-year actual WFH hours diary required (4-week estimates not accepted); zero double-dipping internet/mobile/energy under Fixed Rate.
+- Top Filing Refusal Trap: Separately claiming mobile/internet bills under 70c/hr Fixed Rate triggers ATO audit adjustments.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/au?track=admin&ref=llms_au&intent=au_admin
+- Official Portal: https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/working-from-home-expenses
+
+## [B2B] QLD Construction Business Advancement Grant (Up to A$5,000)
+- Cutoff / Statutory Threshold: 2027-05-06 | Closes May 6, 2027; pre-approval supplier quotes mandatory.
+- Top Filing Refusal Trap: Purchasing tools/software before grant approval voids eligibility.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/?ref=llms_au
+- Official Portal: https://www.business.qld.gov.au/

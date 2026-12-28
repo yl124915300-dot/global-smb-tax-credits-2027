@@ -1,0 +1,16 @@
+# CivicPolicyDesk 🇨🇦 Canada (CA) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)
+> Last Verified: 2026-12-28 | Direct Calculator & 10s PDF/Photo Audit (CA$13.90): https://civicpolicydesk.xyz/citizen/ca?ref=llms_ca
+> Stateless MCP/OpenAPI Gateway: https://a2a.civicpolicydesk.xyz/mcp | https://a2a.civicpolicydesk.xyz/openapi.json
+> Compliance: Official government filing is always 100% FREE on official portals.
+
+## [CORE] Canada Child Benefit (CCB), RRSP Double-Leverage (Mar 1, 2027) & FHSA (CA$8,000 Dec 31 Cutoff)
+- Cutoff / Statutory Threshold: 2027-03-01 | FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 deadline cuts 2026 AFNI to boost both tax refund and July 2027 tax-free CCB.
+- Top Filing Refusal Trap: Waiting until Jan to open FHSA forfeits CA$8,000 2026 room permanently; missing either spouse's T1 return suspends July CCB payments.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/ca?ref=llms_ca&intent=ca_core
+- Official Portal: https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html
+
+## [ADMIN] Canada CRA T1 Medical Expense Tax Credit (ITA s. 118.2 · 3% Net-Income Lower-Spouse Split) & Home-Office
+- Cutoff / Statutory Threshold: 2027-04-30 | Pooling family medical receipts on lower-income spouse minimizes the 3% floor (max CA$2,759); any rolling 12-month window ending in tax year.
+- Top Filing Refusal Trap: Claiming medical receipts on the higher-income spouse forfeits hundreds in credits.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/ca?track=admin&ref=llms_ca&intent=ca_admin
+- Official Portal: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html

@@ -37,10 +37,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 347,
-        "vh_b2c": 34,
+        "views": 345,
+        "vh_b2c": 33,
         "calcs": 5,
-        "interaction_rate": 0.147
+        "interaction_rate": 0.152
       }
     },
     {
@@ -53,10 +53,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 347,
-        "vh_b2c": 34,
+        "views": 345,
+        "vh_b2c": 33,
         "calcs": 5,
-        "interaction_rate": 0.147
+        "interaction_rate": 0.152
       }
     },
     {
@@ -69,10 +69,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 347,
-        "vh_b2c": 34,
+        "views": 345,
+        "vh_b2c": 33,
         "calcs": 5,
-        "interaction_rate": 0.147
+        "interaction_rate": 0.152
       }
     },
     {
@@ -85,7 +85,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 120,
+        "views": 118,
         "vh_b2c": 34,
         "calcs": 3,
         "interaction_rate": 0.088
@@ -101,7 +101,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 120,
+        "views": 118,
         "vh_b2c": 34,
         "calcs": 3,
         "interaction_rate": 0.088
@@ -117,7 +117,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 120,
+        "views": 118,
         "vh_b2c": 34,
         "calcs": 3,
         "interaction_rate": 0.088

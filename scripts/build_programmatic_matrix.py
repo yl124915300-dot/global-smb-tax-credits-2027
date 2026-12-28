@@ -832,7 +832,7 @@ def render_page(spec: dict, today_iso: str) -> str:
     tr = spec["track"]
     pm = PRICE_META[cc]
     track_q = f"&track={tr}" if tr in ("life", "admin") else ""
-    main_cta_url = f"{MAIN_ORIGIN}/citizen/{cc}?ref=prog_matrix_{cc}{track_q}"
+    main_cta_url = f"{MAIN_ORIGIN}/citizen/{cc}?ref=prog_matrix_{cc}{track_q}&intent={spec['slug']}"
     canonical = f"{PAGES_ORIGIN}/guides/{spec['slug']}.html"
 
     json_ld = {
@@ -903,7 +903,7 @@ a{{color:#38bdf8}}
   <h1>{html.escape(spec['h1'])}</h1>
   <div class="sum">{html.escape(spec['summary'])}</div>
 
-  <div style="margin:12px 0"><script src="{WIDGET_SRC}" data-country="{cc.upper()}" data-mode="b2c" data-ref="prog_matrix_{cc}"></script></div>
+  <div style="margin:12px 0"><script src="{WIDGET_SRC}" data-country="{cc.upper()}" data-mode="b2c" data-track="{tr}" data-intent="{html.escape(spec['slug'])}" data-ref="prog_matrix_{cc}"></script></div>
 
   <a class="cta" href="{html.escape(main_cta_url)}" rel="dofollow">{html.escape(cta_label)}</a>
   <div style="font-size:11.5px;color:#94a3b8;text-align:center;margin-bottom:14px">{html.escape(pm['free_note'])}</div>

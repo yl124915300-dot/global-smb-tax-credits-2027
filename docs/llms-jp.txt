@@ -1,0 +1,40 @@
+# CivicPolicyDesk 🇯🇵 Japan (JP) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)
+> Last Verified: 2026-12-28 | Direct Calculator & 10s PDF/Photo Audit (¥980): https://civicpolicydesk.xyz/citizen/jp?ref=llms_jp
+> Stateless MCP/OpenAPI Gateway: https://a2a.civicpolicydesk.xyz/mcp | https://a2a.civicpolicydesk.xyz/openapi.json
+> Compliance: Official government filing is always 100% FREE on official portals.
+
+## [CORE] みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済
+- Cutoff / Statutory Threshold: 2026-12-31 | 第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済
+- Top Filing Refusal Trap: GX志向型125万円は東京ゼロエミ住宅（最大240万円）と満額併用不可（長期優良80万円等は要件内併用可）。
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/jp?ref=llms_jp&intent=jp_core
+- Official Portal: https://mirai-eco-jutaku2026.mlit.go.jp/
+
+## [CORE] 東京ゼロエミ住宅（最大240万円・2027/3/31締切）
+- Cutoff / Statutory Threshold: 2027-03-31 | 現行受付期限 2027-03-31（着工前の事前設計確認が必須）
+- Top Filing Refusal Trap: 国GX125万円との満額併用不可トラップ、および着工後申請による失格。
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/jp?ref=llms_jp&intent=jp_core
+- Official Portal: https://www.tokyo-co2down.jp/
+
+## [CORE] 住宅取得資金贈与非課税（12/31締切）＆ ふるさと納税ワンストップ特例（1/10必着）
+- Cutoff / Statutory Threshold: 2027-01-10 | 12/31寄附・贈与締切 → 1/10ワンストップ必着（逃したら2/16-3/15確定申告切替）
+- Top Filing Refusal Trap: 6自治体以上寄附・医療費控除・住宅ローン初年度確定申告併用によるワンストップ特例全件自動無効化。
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/jp?ref=llms_jp&intent=jp_core
+- Official Portal: https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4508.htm
+
+## [LIFE] 出生後休業支援給付金（手取り実質10割・賃金月額上限47.1万円）＆育児時短就業給付金（10%）
+- Cutoff / Statutory Threshold: 2027-06-30 | 雇用保険法の賃金月額上限（約47.1万円）封頂・両親それぞれ対象期間内14日以上取得要件。
+- Top Filing Refusal Trap: 両親14日要件の期間ズレや月末社保免除日の計算ミスで数十万円単位の減額が発生。
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/jp?track=life&ref=llms_jp&intent=jp_life
+- Official Portal: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html
+
+## [ADMIN] 確定申告「医療費控除（所得税法第73条）vs セルフメディケーション税制」最適自動判定×高額療養費差引×転職年末調整漏れ
+- Cutoff / Statutory Threshold: 2027-03-15 | 還付申告は対象年の翌年1月1日から5年間提出可能（医療費控除とセルフメディケーション税制は併用不可）。
+- Top Filing Refusal Trap: 両制度の重複申告や高額療養費・民間保険補填額の誤差引が還付遅延の原因。
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=llms_jp&intent=jp_admin
+- Official Portal: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm
+
+## [B2B] 東京都 中小企業 事業承継・省力化成長支援事業（最大800万円・2027年Q1公募）
+- Cutoff / Statutory Threshold: 2027-03-31 | 2027年Q1公募対応・事業計画書＆省力化投資準備。
+- Top Filing Refusal Trap: 交付決定前の発注・契約は対象外となるため事前審査スケジュール厳守が必須。
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/?ref=llms_jp
+- Official Portal: https://www.tokyo-kosha.or.jp/

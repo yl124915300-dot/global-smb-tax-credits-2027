@@ -1,0 +1,34 @@
+# CivicPolicyDesk 🇩🇪 Germany (DE) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)
+> Last Verified: 2026-12-28 | Direct Calculator & 10s PDF/Photo Audit (9,90 €): https://civicpolicydesk.xyz/citizen/de?ref=llms_de
+> Stateless MCP/OpenAPI Gateway: https://a2a.civicpolicydesk.xyz/mcp | https://a2a.civicpolicydesk.xyz/openapi.json
+> Compliance: Official government filing is always 100% FREE on official portals.
+
+## [CORE] KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (official agency form)
+- Cutoff / Statutory Threshold: 2026-12-31 | Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert official agency form
+- Top Filing Refusal Trap: Vertragsunterschrift vor official agency form/official agency form oder ohne aufschiebende Bedingung führt zur unwiderruflichen Vollablehnung.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/de?ref=llms_de&intent=de_core
+- Official Portal: https://www.kfw.de/458
+
+## [CORE] §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung
+- Cutoff / Statutory Threshold: 2026-12-31 | Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)
+- Top Filing Refusal Trap: Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/de?ref=llms_de&intent=de_core
+- Official Portal: https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen
+
+## [LIFE] Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel)
+- Cutoff / Statutory Threshold: 2027-06-30 | Strikt 0 € über 175.000 € zvE; max. 1 gemeinsamer Basiselterngeld-Monat.
+- Top Filing Refusal Trap: Zu später Steuerklassenwechsel (<7 Monate vor Mutterschutz) oder Überschreiten der 175.000 € Grenze.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/de?track=life&ref=llms_de&intent=de_life
+- Official Portal: https://familienportal.de/familienportal/familienleistungen/elterngeld
+
+## [ADMIN] Wohngeld Plus (WoGG) & Kinderzuschlag (§ 6a BKGG · bis 297 €/Kind) + BuT
+- Cutoff / Statutory Threshold: 2027-06-30 | Wirkung ab dem 1. des Antragsmonats (keine rückwirkende Zahlung).
+- Top Filing Refusal Trap: Heizkosten fälschlich in Bruttokaltmiete eingerechnet oder verspäteter Monatsantrag.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/de?track=admin&ref=llms_de&intent=de_admin
+- Official Portal: https://www.bmwsb.bund.de/DE/wohnen/wohngeld/wohngeld_node.html
+
+## [B2B] BAFA KMU Digitalisierung & KI Beratungsförderung (50%–80% ab 01.01.2027)
+- Cutoff / Statutory Threshold: 2027-12-31 | Förderfähige Beratung bis 3.500 € · BundID & De-minimis-Erklärung erforderlich.
+- Top Filing Refusal Trap: Vertragsabschluss vor BAFA-Inaussichtstellung führt zur Ablehnung.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/?ref=llms_de
+- Official Portal: https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html

@@ -1,0 +1,28 @@
+# CivicPolicyDesk 🇺🇸 United States (US) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)
+> Last Verified: 2026-12-28 | Direct Calculator & 10s PDF/Photo Audit ($9.90): https://civicpolicydesk.xyz/citizen/us?ref=llms_us
+> Stateless MCP/OpenAPI Gateway: https://a2a.civicpolicydesk.xyz/mcp | https://a2a.civicpolicydesk.xyz/openapi.json
+> Compliance: Official government filing is always 100% FREE on official portals.
+
+## [CORE] 2026 IRS Child Tax Credit ($2,200, official agency form), EITC (official agency form / official agency form), Saver's Credit (official agency form), Care Credit (official agency form) & HSA (official agency form)
+- Cutoff / Statutory Threshold: 2026-12-31 | Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)
+- Top Filing Refusal Trap: IRS official agency form / Code 570-971 6-16 week refund freeze triggered by W-2 Box 1 mismatch, missing official agency form recertification, or dependent SSN/residency tie-breaker errors.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/us?ref=llms_us&intent=us_core
+- Official Portal: https://www.irs.gov/credits-deductions/individuals/child-tax-credit
+
+## [LIFE] 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard
+- Cutoff / Statutory Threshold: 2027-06-30 | AOTC phases out $160k–$180k MFJ (strictly $0 above $180k); FAFSA excludes primary home equity & 401(k)/IRA.
+- Top Filing Refusal Trap: Misreporting exempt home/retirement assets inflates SAI; unadjusted MAGI above ACA cutoff triggers subsidy clawback.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/us?track=life&ref=llms_us&intent=us_life
+- Official Portal: https://studentaid.gov/understand-aid/types/grants/pell
+
+## [ADMIN] US 1099 / Schedule C Self-Employed Net Tax, 20% QBI (IRC § 199A) & Quarterly Safe Harbor (IRC § 6654)
+- Cutoff / Statutory Threshold: 2027-04-15 | Q4 estimated tax due Jan 15, 2027; 100%/110% prior-year Safe Harbor prevents underpayment penalties.
+- Top Filing Refusal Trap: Omitting the 1/2 SE tax deduction or 20% QBI (§ 199A) deduction overpays income tax.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/us?track=admin&ref=llms_us&intent=us_admin
+- Official Portal: https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center
+
+## [B2B] US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation
+- Cutoff / Statutory Threshold: 2026-12-31 | Equipment must be placed in service on or before Dec 31 to qualify for current tax year.
+- Top Filing Refusal Trap: Claiming ordered equipment not yet delivered/placed in service fails IRS audit.
+- Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/?ref=llms_us
+- Official Portal: https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act

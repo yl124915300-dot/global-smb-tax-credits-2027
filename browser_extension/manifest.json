@@ -1,11 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "CivicPolicyDesk 2026/2027 Statutory Tax & Benefit Verifier",
-  "version": "5.1.0",
-  "description": "3-second deterministic 6-country (US/DE/JP/CA/UK/AU) tax credit, parental leave & benefit calculator + 10s PDF/photo red-flag scanner.",
+  "name": "CivicPolicyDesk 2026/2027 Statutory Tax & Benefit Calculator",
+  "version": "5.8.0",
+  "description": "3-second deterministic 6-country (US, DE, JP, CA, UK, AU) tax credit, parental leave & benefit calculator + 12-point checklist & 10s PDF audit.",
   "action": {
     "default_popup": "popup.html",
-    "default_title": "CivicPolicyDesk 2026/2027 Verifier",
+    "default_title": "CivicPolicyDesk 2026/2027 Calculator",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",
@@ -18,5 +18,5 @@
     "128": "icons/icon128.png"
   },
   "permissions": [],
-  "homepage_url": "https://civicpolicydesk.xyz/?ref=browser_ext"
+  "homepage_url": "https://civicpolicydesk.xyz/?ref=browser_extension"
 }

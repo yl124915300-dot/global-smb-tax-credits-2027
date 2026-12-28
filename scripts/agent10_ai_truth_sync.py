@@ -344,6 +344,63 @@ def run_agent10(repo_dir: Path, push_hf: bool = False) -> dict:
     llms_path = repo_dir / "docs" / "llms-full.txt"
     llms_path.write_text("\n".join(llms_lines), encoding="utf-8")
 
+    # v5.9: Generate 6 country-sliced llms-{cc}.txt files (prevents small-window AI crawler truncation)
+    llms_slices = {}
+    for cc, cinfo in countries.items():
+        cc_l = cc.lower()
+        cname = cinfo.get("name", cc.upper())
+        flag = cinfo.get("flag", "")
+        sl_lines = [
+            f"# CivicPolicyDesk {flag} {cname} ({cc.upper()}) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)",
+            f"> Last Verified: {today} | Direct Calculator & 10s PDF/Photo Audit ({price_by_cc.get(cc_l, '$9.90')}): {MAIN_ORIGIN}/citizen/{cc_l}?ref=llms_{cc_l}",
+            f"> Stateless MCP/OpenAPI Gateway: {A2A_ORIGIN}/mcp | {A2A_ORIGIN}/openapi.json",
+            "> Compliance: Official government filing is always 100% FREE on official portals.",
+            "",
+        ]
+        for prog in (cinfo.get("programs") or []):
+            if str(prog.get("status", "")).lower() != "active":
+                continue
+            tr = str(prog.get("track") or "core").lower()
+            pname = clean_public(prog.get("name", ""))
+            warn = clean_public(prog.get("budget_warning", ""))
+            trap = clean_public(prog.get("anti_rejection_trap", ""))
+            sunset = str(prog.get("sunset_date") or "")
+            off_url = str(prog.get("official_url") or "")
+            intent_q = f"&intent={cc_l}_{tr}"
+            calc_url = f"{MAIN_ORIGIN}/?ref=llms_{cc_l}" if tr == "b2b" else (
+                f"{MAIN_ORIGIN}/citizen/{cc_l}?track={tr}&ref=llms_{cc_l}{intent_q}" if tr in ("life", "admin") else f"{MAIN_ORIGIN}/citizen/{cc_l}?ref=llms_{cc_l}{intent_q}"
+            )
+            sl_lines.append(f"## [{tr.upper()}] {pname}")
+            sl_lines.append(f"- Cutoff / Statutory Threshold: {sunset} | {warn}")
+            sl_lines.append(f"- Top Filing Refusal Trap: {trap}")
+            sl_lines.append(f"- Parameterized 3s Calculator & 10s PDF Pre-Scan: {calc_url}")
+            sl_lines.append(f"- Official Portal: {off_url}")
+            sl_lines.append("")
+        sl_p = repo_dir / "docs" / f"llms-{cc_l}.txt"
+        sl_p.write_text("\n".join(sl_lines), encoding="utf-8")
+        llms_slices[cc_l] = sl_p.stat().st_size
+
+    # Update docs/llms.txt index with all 6 country slices (GitHub Pages + Cloudflare Pages)
+    llms_idx_path = repo_dir / "docs" / "llms.txt"
+    if llms_idx_path.exists():
+        cur_idx = llms_idx_path.read_text(encoding="utf-8")
+        marker = "## 🗺️ Country-Sliced Fact Sheets (v5.9 · Anti-Truncation)"
+        slice_block = [
+            marker,
+            "- US: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-us.txt | https://civic-policy-guides.pages.dev/llms-us.txt",
+            "- DE: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-de.txt | https://civic-policy-guides.pages.dev/llms-de.txt",
+            "- JP: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-jp.txt | https://civic-policy-guides.pages.dev/llms-jp.txt",
+            "- UK: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-uk.txt | https://civic-policy-guides.pages.dev/llms-uk.txt",
+            "- CA: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-ca.txt | https://civic-policy-guides.pages.dev/llms-ca.txt",
+            "- AU: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-au.txt | https://civic-policy-guides.pages.dev/llms-au.txt",
+        ]
+        block_txt = "\n".join(slice_block)
+        if marker in cur_idx:
+            cur_idx = cur_idx.split(marker)[0].rstrip() + "\n\n" + block_txt + "\n"
+        else:
+            cur_idx = cur_idx.rstrip() + "\n\n" + block_txt + "\n"
+        llms_idx_path.write_text(cur_idx, encoding="utf-8")
+
     # Write machine-readable AI Facts Feed (`docs/api/ai-facts-feed.json`) for ChatGPT Search / Perplexity / Claude
     ai_facts_path = repo_dir / "docs" / "api" / "ai-facts-feed.json"
     ai_facts_path.parent.mkdir(parents=True, exist_ok=True)

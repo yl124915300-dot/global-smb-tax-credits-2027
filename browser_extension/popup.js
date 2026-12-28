@@ -10,7 +10,7 @@
     uk: { core: [18000, 1, "Annual Income (£)", "Off-Gas Property (0/1)"], life: [8, 8, "Daily Living Points (0-20)", "Mobility Points (0-12)"], admin: [102000, 2, "Adjusted Net Income (£)", "Children in Childcare"] },
     au: { core: [110000, 36, "Family ATI (A$)", "Fortnight CCS Activity Hours"], life: [140000, 26, "Family ATI (A$)", "PPL Weeks (max 26)"], admin: [960, 850, "Annual WFH Hours", "Actual WFH Cost (A$)"] }
   };
-  var PRICE = { us: "$9.90", de: "9,90 €", jp: "¥980", ca: "CA$13.90", uk: "£7.90", au: "A$14.90" };
+  var PRICE = { us: "$9.90", de: "9,90 € EUR", jp: "¥980", ca: "CA$13.90", uk: "£7.90", au: "A$14.90" };
 
   function compute() {
     var v1 = Math.max(0, Number(document.getElementById("inVal").value) || 0);
@@ -129,9 +129,9 @@
     document.getElementById("estOut").textContent = est;
     document.getElementById("ruleNote").textContent = note;
     var trQs = (tr === "life" || tr === "admin") ? ("&track=" + tr) : "";
-    var url = ORIGIN + "/citizen/" + cc + "?ref=browser_ext" + trQs + "&income=" + encodeURIComponent(Math.round(v1));
+    var url = ORIGIN + "/citizen/" + cc + "?ref=browser_extension" + trQs + "&income=" + encodeURIComponent(Math.round(v1));
     document.getElementById("scanCta").href = url;
-    document.getElementById("scanCta").textContent = "📄 Upload PDF / Letter Photo (10s Audit · " + PRICE[cc] + ") →";
+    document.getElementById("scanCta").textContent = "📋 12-Point Checklist + 10s PDF Audit (" + PRICE[cc] + ") →";
     document.getElementById("calcCta").href = url;
   }
 
