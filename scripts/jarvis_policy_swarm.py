@@ -2181,7 +2181,7 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
             brain_txt = ""
     if brain_txt:
         base_str = "\n".join(out)
-        rem = 1090 - len(base_str.encode("utf-8")) - len("\n🧠 进化脑: ".encode("utf-8"))
+        rem = 910 - len(base_str.encode("utf-8")) - len("\n🧠 进化脑: ".encode("utf-8"))
         if rem >= 30:
             b_clean = brain_txt.replace("\n", " ").strip()
             b_raw = b_clean.encode("utf-8")
@@ -2189,7 +2189,7 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
                 b_clean = b_raw[: max(18, rem - 3)].decode("utf-8", errors="ignore").rstrip("，。、；： ") + "…"
             out.append(f"🧠 进化脑: {b_clean}")
 
-    return _utf8_safe_truncate("\n".join(out), 1100)
+    return _utf8_safe_truncate("\n".join(out), 920)
 
 
 def send_swarm_ntfy_brief(blackboard: dict) -> int:
