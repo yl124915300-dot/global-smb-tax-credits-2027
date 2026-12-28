@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T01:27:29.109184Z",
+  "updated_at": "2026-12-28T07:27:36.123753Z",
   "daily_cap": 60,
-  "sent_today": 8,
+  "sent_today": 16,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,15 +9,15 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 30,
-  "queue_size": 194,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 30 家（今日 8/60 · 待发池 194 家 · 本轮新掘 +0）",
+  "total_contacted": 38,
+  "queue_size": 186,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 38 家（今日 16/60 · 待发池 186 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 24,
-    "2026-12-28": 8
+    "2026-12-28": 16
   },
   "contacted_domains": [
     "amg.com",
@@ -32,16 +32,24 @@
     "crash2.zhihu.com",
     "crowell.com",
     "davispolk.com",
+    "deweyleboeuf.com",
     "enrolledagent.com",
+    "foleyhoag.com",
+    "gibsondunn.com",
+    "grsm.com",
+    "hinshawlaw.com",
+    "hokugin.co.jp",
     "ilfc.com",
     "illion.tax",
     "indexworld.net",
     "lw.com",
     "mavencostseg.com",
+    "mcdermottlaw.com",
     "moodys.com",
     "myvitruvio.com",
     "numica.com",
     "riveredgeadvisors.com",
+    "smtg.jp",
     "taxexperttoday.com",
     "theledgerlabs.com",
     "tmi.gr.jp",
@@ -52,70 +60,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "us",
-      "domain": "mcdermottlaw.com",
-      "email": "contactus@mcdermottlaw.com",
-      "source": "wikidata",
-      "source_url": "https://www.mwe.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "jp",
-      "domain": "hokugin.co.jp",
-      "email": "business_ib@hokugin.co.jp",
-      "source": "wikidata",
-      "source_url": "https://www.hokugin.co.jp/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "jp",
-      "domain": "smtg.jp",
-      "email": "ir@smtg.jp",
-      "source": "wikidata",
-      "source_url": "https://www.smth.jp/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "foleyhoag.com",
-      "email": "contact@foleyhoag.com",
-      "source": "wikidata:accounting_tax",
-      "source_url": "http://www.foleyhoag.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "gibsondunn.com",
-      "email": "inquiriesmedia@gibsondunn.com",
-      "source": "wikidata:accounting_tax",
-      "source_url": "http://www.gibsondunn.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "grsm.com",
-      "email": "recruiting@grsm.com",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.grsm.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "deweyleboeuf.com",
-      "email": "info@deweyleboeuf.com",
-      "source": "wikidata:accounting_tax",
-      "source_url": "http://deweyleboeuf.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "us",
-      "domain": "hinshawlaw.com",
-      "email": "info@hinshawlaw.com",
-      "source": "wikidata:accounting_tax",
-      "source_url": "http://www.hinshawlaw.com",
-      "discovered_at": "2026-12-27"
-    },
     {
       "cc": "us",
       "domain": "bankofamerica.com",

@@ -1,27 +1,14 @@
 {
   "ok": true,
-  "checked_at": "2026-12-28T01:26:02Z",
+  "checked_at": "2026-12-28T07:26:19Z",
   "targets_monitored": 25,
   "baseline_initialized": 0,
-  "unchanged": 17,
+  "unchanged": 18,
   "unreachable_skipped": 7,
-  "flashes_published": 1,
-  "flashes": [
-    {
-      "target_id": "au_b2b_qld_construction_2027",
-      "cc": "AU",
-      "flag": "🇦🇺",
-      "file": "alerts/flash-au-au-b2b-qld-construction-2027-20261228.html",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-au-au-b2b-qld-construction-2027-20261228.html",
-      "diff_summary": "Statutory Amounts / Thresholds: (None) -> $10,000; Official Date / Cutoff Markers: (None) -> 1 January 2027"
-    }
-  ],
-  "ntfy_banners": [
-    "【⚡ 捕捉到官方政策动态变动，已自动首发 0h 快讯】🇦🇺AU (Statutory Amounts / Thresholds: (None) -> $10,000; Official Date / Cutoff Markers: (None) -> 1 January 2027) → https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-au-au-b2b-qld-construction-2027-20261228.html"
-  ],
+  "flashes_published": 0,
+  "flashes": [],
+  "ntfy_banners": [],
   "indexnow": {
-    "ok": true,
-    "http": 200,
-    "submitted": 1
+    "skipped": true
   }
 }
