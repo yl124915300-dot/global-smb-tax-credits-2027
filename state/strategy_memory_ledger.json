@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2026-12-27T02:47:38Z",
+  "updated_at": "2026-12-28T01:47:51Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -2623,32 +2623,275 @@
         "a2a_rpc_messages": 1712,
         "widget_loads": 85
       }
-    }
-  ],
-  "active_experiments": [
+    },
     {
-      "exp_id": "exp-2026-12-27-us",
-      "started_at": "2026-12-27T01:47:50Z",
-      "hypothesis": "针对美德英澳加的真实高痛点搜索词（如FAFSA资产核算与PIP复议）建立长尾解析页，可直接提升搜索引擎流量到精算的转化率。",
-      "target_country": "US",
-      "target_channel": "seo",
-      "expected_metric": "calc_rate_pct",
-      "injected_slugs": [
-        "b2c-us-fafsa-parent-asset-calculation-guide",
-        "b2c-uk-dwp-pip-mandatory-reconsideration-guide"
-      ],
-      "baseline_totals": {
-        "views": 708,
-        "vh": 130,
-        "vh_b2c": 82,
-        "vh_inst": 48,
-        "calcs": 21,
+      "ts": "2026-12-28T01:47:51Z",
+      "kv_live": true,
+      "totals": {
+        "views": 863,
+        "vh": 148,
+        "vh_b2c": 99,
+        "vh_inst": 49,
+        "calcs": 23,
         "quote_leads": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
-      "status": "observing (1.0h/24h)"
+      "by_country": {
+        "US": {
+          "views": 345,
+          "vh": 70,
+          "vh_b2c": 33,
+          "vh_inst": 37,
+          "calcs": 5,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 118,
+          "vh": 34,
+          "vh_b2c": 34,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 168,
+          "vh": 8,
+          "vh_b2c": 8,
+          "vh_inst": 0,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 145,
+          "vh": 8,
+          "vh_b2c": 8,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 83,
+          "vh": 27,
+          "vh_b2c": 15,
+          "vh_inst": 12,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "CA": {
+          "views": 4,
+          "vh": 1,
+          "vh_b2c": 1,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 18,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "agentic_checkout": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "geo_benchmark": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "ai_agent_pdf_hook": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "npm_pkg": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "openai_gpt_store": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gh_release": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 8,
+          "vh": 0,
+          "calcs": 4,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 10,
+          "vh": 49,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 827,
+          "vh": 95,
+          "calcs": 9,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 3731,
+        "mcp_tool_calls": 174,
+        "a2a_rpc_messages": 1723,
+        "widget_loads": 128
+      }
+    }
+  ],
+  "active_experiments": [
+    {
+      "exp_id": "exp-2026-12-28-uk",
+      "started_at": "2026-12-28T01:47:51Z",
+      "hypothesis": "针对英国 Attendance Allowance 拒签申诉与美国 CP05 审核的高频真实搜索词部署精准指南页，可有效提升精准用户进入精算与样张预览的深度。",
+      "target_country": "UK",
+      "target_channel": "seo",
+      "expected_metric": "24小时内带来新增活人试算与精算准备页留存",
+      "injected_slugs": [
+        "b2c-uk-attendance-allowance-rejection-appeal-guide-2026",
+        "b2c-us-irs-notice-cp05-review-preparation-2026"
+      ],
+      "baseline_totals": {
+        "views": 863,
+        "vh": 148,
+        "vh_b2c": 99,
+        "vh_inst": 49,
+        "calcs": 23,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "status": "observing (0.0h/24h)"
     }
   ],
   "winning_playbooks": [
@@ -2676,6 +2919,21 @@
       "result_delta": {
         "vh_b2c": 82,
         "calcs": 21,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "paid": 0
+      },
+      "verdict": "WINNING_PLAYBOOK"
+    },
+    {
+      "exp_id": "exp-2026-12-27-us",
+      "evaluated_at": "2026-12-28T01:47:51Z",
+      "hypothesis": "针对美德英澳加的真实高痛点搜索词（如FAFSA资产核算与PIP复议）建立长尾解析页，可直接提升搜索引擎流量到精算的转化率。",
+      "target_country": "US",
+      "target_channel": "seo",
+      "result_delta": {
+        "vh_b2c": 17,
+        "calcs": 2,
         "quote_leads": 0,
         "cta_attempts": 0,
         "paid": 0
@@ -2979,6 +3237,20 @@
       ],
       "exp_reviews": [
         "实验 exp-2026-12-27-us 仍在24h观察窗(1.0h)，暂不提前下结论"
+      ]
+    },
+    {
+      "ts": "2026-12-28T01:47:51Z",
+      "engine_used": "gemini-3.5-flash",
+      "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+      "diagnosis_zh": "累计活人访客99且试算23次(精算率23.2%)，但留资与付购仍未破零。精算工具高频被使用，但向A4准备指南与留资环节转化存在断层。",
+      "accepted_slugs": [
+        "b2c-uk-attendance-allowance-rejection-appeal-guide-2026",
+        "b2c-us-irs-notice-cp05-review-preparation-2026"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "✅ 实验 exp-2026-12-27-us 验效胜出(Δ活人+17/Δ精算+2/Δ留资+0/Δ点击+0)，已归档进经验库"
       ]
     }
   ]
