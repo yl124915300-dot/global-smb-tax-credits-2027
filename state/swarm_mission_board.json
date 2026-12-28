@@ -1,62 +1,62 @@
 {
   "schema_version": "5.1.0",
-  "updated_at": "2026-12-27T13:23:50.605465Z",
-  "cycle_slot": 1446,
-  "firepower_split": "67% Top-2 Hotspots (US/JP) + 33% Rotation (CA)",
+  "updated_at": "2026-12-28T01:23:52.059139Z",
+  "cycle_slot": 1448,
+  "firepower_split": "67% Top-2 Hotspots (US/JP) + 33% Rotation (DE)",
   "heat_ranking": [
     {
       "cc": "us",
-      "views": 296,
-      "vh_b2c": 25,
+      "views": 321,
+      "vh_b2c": 30,
       "calcs": 4,
-      "interaction_rate": 0.16,
+      "interaction_rate": 0.133,
       "calc_delta_24h": 1,
-      "heat_score": 496
+      "heat_score": 544
     },
     {
       "cc": "jp",
-      "views": 138,
+      "views": 158,
       "vh_b2c": 8,
       "calcs": 6,
       "interaction_rate": 0.75,
       "calc_delta_24h": 1,
-      "heat_score": 341
+      "heat_score": 361
     },
     {
       "cc": "de",
-      "views": 95,
-      "vh_b2c": 31,
+      "views": 112,
+      "vh_b2c": 34,
       "calcs": 3,
-      "interaction_rate": 0.097,
+      "interaction_rate": 0.088,
       "calc_delta_24h": 0,
-      "heat_score": 267
+      "heat_score": 298
     },
     {
       "cc": "uk",
-      "views": 123,
-      "vh_b2c": 6,
+      "views": 142,
+      "vh_b2c": 7,
       "calcs": 3,
-      "interaction_rate": 0.5,
+      "interaction_rate": 0.429,
       "calc_delta_24h": 0,
-      "heat_score": 202
+      "heat_score": 220
     },
     {
       "cc": "au",
-      "views": 67,
-      "vh_b2c": 13,
+      "views": 78,
+      "vh_b2c": 15,
       "calcs": 6,
-      "interaction_rate": 0.462,
+      "interaction_rate": 0.4,
       "calc_delta_24h": 0,
-      "heat_score": 187
+      "heat_score": 203
     },
     {
       "cc": "ca",
-      "views": 0,
-      "vh_b2c": 0,
+      "views": 4,
+      "vh_b2c": 1,
       "calcs": 0,
       "interaction_rate": 0.0,
       "calc_delta_24h": 0,
-      "heat_score": 0
+      "heat_score": 9
     }
   ],
   "winner_expansion_targets": [
@@ -70,25 +70,25 @@
     },
     {
       "cc": "UK",
-      "vh_b2c": 6,
+      "vh_b2c": 7,
       "calcs": 3,
-      "interaction_rate": 0.5,
+      "interaction_rate": 0.429,
       "calc_delta_24h": 0,
-      "expansion_action": "Auto-boost UK long-tail guides & PDF-audit hooks (interaction_rate=50.0%, 24h_calc_delta=+0)"
+      "expansion_action": "Auto-boost UK long-tail guides & PDF-audit hooks (interaction_rate=42.9%, 24h_calc_delta=+0)"
     },
     {
       "cc": "AU",
-      "vh_b2c": 13,
+      "vh_b2c": 15,
       "calcs": 6,
-      "interaction_rate": 0.462,
+      "interaction_rate": 0.4,
       "calc_delta_24h": 0,
-      "expansion_action": "Auto-boost AU long-tail guides & PDF-audit hooks (interaction_rate=46.2%, 24h_calc_delta=+0)"
+      "expansion_action": "Auto-boost AU long-tail guides & PDF-audit hooks (interaction_rate=40.0%, 24h_calc_delta=+0)"
     }
   ],
   "focus_countries": [
     "us",
     "jp",
-    "ca"
+    "de"
   ],
   "active_campaigns": [
     {
@@ -136,24 +136,24 @@
       ]
     },
     {
-      "campaign_id": "ca-rrsp-ccb-double-leverage-mar1-2027",
-      "cc": "ca",
-      "track": "core",
-      "native_term": "CRA Canada Child Benefit (CCB) × March 1 RRSP Double-Leverage & Dec 31 FHSA",
-      "statute": "Canada Income Tax Act s. 122.6 (CCB) · s. 146 (RRSP) · s. 146.6 (FHSA)",
-      "calc_url": "https://civicpolicydesk.xyz/citizen/ca?ref=ai_facts_feed",
+      "campaign_id": "de-kfw458-elterngeld-wohngeld-2026",
+      "cc": "de",
+      "track": "life",
+      "native_term": "Elterngeld 175.000 € zvE-Grenze · 7-Monats-Steuerklassenwechsel & KfW 458 (80 %)",
+      "statute": "BEEG § 1 Abs. 8 · § 4 Abs. 6 · § 16 BEEG · KfW 458 (21.07.2026)",
+      "calc_url": "https://civicpolicydesk.xyz/citizen/de?track=life&ref=ai_facts_feed",
       "qa_pairs": [
         {
-          "q": "How does a March 1, 2027 RRSP contribution boost both tax refund and Canada Child Benefit (CCB)?",
-          "a": "Deducting an RRSP contribution (capped at 18% of prior earned income up to CA$32,490 plus unused room) lowers 2026 Adjusted Family Net Income (AFNI), generating both an immediate marginal tax refund and 7%–23% extra tax-free CCB starting July 2027."
+          "q": "Was passiert beim Elterngeld, wenn das gemeinsame zvE über 175.000 € liegt?",
+          "a": "Bei einem zu versteuernden Einkommen (zvE) über 175.000 € entfällt der Elterngeld-Anspruch vollständig auf strikt 0 € (BEEG § 1 Abs. 8)."
         },
         {
-          "q": "What happens if I wait until January to open a First Home Savings Account (FHSA)?",
-          "a": "FHSA annual room (CA$8,000/yr, CA$40,000 lifetime) only begins accruing once the account is opened. Missing the Dec 31 opening cutoff permanently forfeits that calendar year's CA$8,000 room."
+          "q": "Wann muss der Steuerklassenwechsel (III/V) für höheres Elterngeld erfolgen?",
+          "a": "Spätestens 7 Kalendermonate vor Beginn des Mutterschutzes, da die Steuerklasse maßgeblich ist, die in den meisten Monaten des 12-Monats-Bemessungszeitraums galt."
         },
         {
-          "q": "Which spouse should claim Canadian family medical expenses on a T1 return?",
-          "a": "Usually the lower-income spouse (ITA s. 118.2), because the non-deductible floor is the lesser of 3% of net income or CA$2,759 — pooling receipts on the lower earner minimizes the 3% floor."
+          "q": "Wie viele Basiselterngeld-Monate dürfen Eltern gleichzeitig beziehen?",
+          "a": "Maximal 1 Lebensmonat parallel innerhalb der ersten 12 Lebensmonate (BEEG § 4 Abs. 6); ElterngeldPlus bleibt parallel flexibel möglich."
         }
       ]
     }
@@ -248,12 +248,30 @@
       "slug": "b2c-au-medicare-safety-net-concessional-threshold-2026",
       "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-concessional-threshold-2026.html",
       "published_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-cliff-guard-2027.html",
+      "published_at": "2026-12-27"
+    },
+    {
+      "cc": "us",
+      "slug": "b2c-us-fafsa-pell-grant-aca-magi-cliff-guard-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aca-magi-cliff-guard-2026.html",
+      "published_at": "2026-12-28"
+    },
+    {
+      "cc": "uk",
+      "slug": "b2c-uk-attendance-allowance-pension-credit-backdating-2026",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-attendance-allowance-pension-credit-backdating-2026.html",
+      "published_at": "2026-12-28"
     }
   ],
   "corps_status": {
-    "corps_a_recon": "locked 3 targets (US, JP, CA) via SQLite heat",
-    "corps_b_artillery": "published 3 guides (AU, DE, US)",
-    "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=False)",
-    "corps_d_outreach": "sent_today=16/60, queued=210, newly_queued=0"
+    "corps_a_recon": "locked 3 targets (US, JP, DE) via SQLite heat",
+    "corps_b_artillery": "published 2 guides (UK, US)",
+    "corps_c_ai_feeder": "synced 27 rules + 9 campaign QAs (hf=True)",
+    "corps_d_outreach": "sent_today=8/60, queued=194, newly_queued=0"
   }
 }

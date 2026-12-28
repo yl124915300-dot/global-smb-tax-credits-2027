@@ -24,7 +24,12 @@
       "name": "United States",
       "flag": "🇺🇸",
       "watcher_url": "https://www.irs.gov/credits-and-deductions-for-individuals",
-      "closure_signals": ["program ended", "credit expired", "repealed", "no longer available"],
+      "closure_signals": [
+        "program ended",
+        "credit expired",
+        "repealed",
+        "no longer available"
+      ],
       "programs": [
         {
           "id": "us_ctc_eitc_hsa_2026",
@@ -34,7 +39,10 @@
           "official_url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
           "budget_warning": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)",
           "anti_rejection_trap": "IRS Notice CP05 / Code 570-971 6-16 week refund freeze triggered by W-2 Box 1 mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors.",
-          "rollover_2027": "2027 Tax Filing Season (Jan-Apr 2027) IRS Schedule 8812 / Schedule EIC / Form 8889 & CP05 Refund-Freeze Rescue"
+          "rollover_2027": "2027 Tax Filing Season (Jan-Apr 2027) IRS Schedule 8812 / Schedule EIC / Form 8889 & CP05 Refund-Freeze Rescue",
+          "auto_frozen": true,
+          "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
+          "frozen_at": "2026-12-28"
         },
         {
           "id": "us_obbba_sunset_ev_clean_energy_2025",
@@ -77,7 +85,10 @@
           "official_url": "https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act",
           "budget_warning": "Equipment must be placed in service on or before Dec 31 to qualify for current tax year.",
           "anti_rejection_trap": "Claiming ordered equipment not yet delivered/placed in service fails IRS audit.",
-          "rollover_2027": "2027 Section 179 & Bonus Depreciation Equipment Planning"
+          "rollover_2027": "2027 Section 179 & Bonus Depreciation Equipment Planning",
+          "auto_frozen": true,
+          "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
+          "frozen_at": "2026-12-28"
         }
       ]
     },
@@ -85,7 +96,12 @@
       "name": "Japan",
       "flag": "🇯🇵",
       "watcher_url": "https://mirai-eco-jutaku2026.mlit.go.jp/",
-      "closure_signals": ["受付を終了しました", "予算上限に達しました", "交付申請の受付終了", "新規受付終了"],
+      "closure_signals": [
+        "受付を終了しました",
+        "予算上限に達しました",
+        "交付申請の受付終了",
+        "新規受付終了"
+      ],
       "programs": [
         {
           "id": "jp_mirai_eco_gx_2026",
@@ -95,7 +111,10 @@
           "official_url": "https://mirai-eco-jutaku2026.mlit.go.jp/",
           "budget_warning": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済",
           "anti_rejection_trap": "GX志向型125万円は東京ゼロエミ住宅（最大240万円）と満額併用不可（長期優良80万円等は要件内併用可）。",
-          "rollover_2027": "東京ゼロエミ住宅（2027/3/31締切）＆ 2027年度国交省省エネ住宅新補助枠"
+          "rollover_2027": "東京ゼロエミ住宅（2027/3/31締切）＆ 2027年度国交省省エネ住宅新補助枠",
+          "auto_frozen": true,
+          "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
+          "frozen_at": "2026-12-28"
         },
         {
           "id": "jp_tokyo_zero_emi_2026",
@@ -156,7 +175,12 @@
       "name": "Australia",
       "flag": "🇦🇺",
       "watcher_url": "https://www.servicesaustralia.gov.au/medicare-safety-nets",
-      "closure_signals": ["scheme has closed", "program closed", "no longer open", "ended on"],
+      "closure_signals": [
+        "scheme has closed",
+        "program closed",
+        "no longer open",
+        "ended on"
+      ],
       "programs": [
         {
           "id": "au_medicare_safety_net_2026",
@@ -166,7 +190,10 @@
           "official_url": "https://www.servicesaustralia.gov.au/medicare-safety-nets",
           "budget_warning": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov",
           "anti_rejection_trap": "Families are NOT automatically linked for Medicare Safety Net pooling — unregistered families miss 80% out-of-pocket rebates before Dec 31 reset.",
-          "rollover_2027": "2027 Medicare Safety Net ($894.70 Concessional / $2,804.30 General) Family Registration + 3-Day Child Care Subsidy (CCS)"
+          "rollover_2027": "2027 Medicare Safety Net ($894.70 Concessional / $2,804.30 General) Family Registration + 3-Day Child Care Subsidy (CCS)",
+          "auto_frozen": true,
+          "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
+          "frozen_at": "2026-12-28"
         },
         {
           "id": "au_ccs_3day_2026",
@@ -217,7 +244,11 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "watcher_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
-      "closure_signals": ["scheme has closed", "applications are closed", "no longer accepting applications"],
+      "closure_signals": [
+        "scheme has closed",
+        "applications are closed",
+        "no longer accepting applications"
+      ],
       "programs": [
         {
           "id": "uk_bus_2026_2027",
@@ -278,7 +309,12 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "watcher_url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Heizungsf%C3%B6rderung-f%C3%BCr-Privatpersonen-Wohngeb%C3%A4ude-(458)/",
-      "closure_signals": ["Antragsstopp", "Mittel erschöpft", "Förderung eingestellt", "nicht mehr verfügbar"],
+      "closure_signals": [
+        "Antragsstopp",
+        "Mittel erschöpft",
+        "Förderung eingestellt",
+        "nicht mehr verfügbar"
+      ],
       "programs": [
         {
           "id": "de_kfw458_bafa_2026",
@@ -288,7 +324,10 @@
           "official_url": "https://www.kfw.de/458",
           "budget_warning": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert TPB-ID",
           "anti_rejection_trap": "Vertragsunterschrift vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung führt zur unwiderruflichen Vollablehnung.",
-          "rollover_2027": "2027 KfW 458 / BAFA TPB-ID Richtlinie, §35a/§35c EStG & Kinderzuschlag/Wohngeld-Anpassung"
+          "rollover_2027": "2027 KfW 458 / BAFA TPB-ID Richtlinie, §35a/§35c EStG & Kinderzuschlag/Wohngeld-Anpassung",
+          "auto_frozen": true,
+          "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
+          "frozen_at": "2026-12-28"
         },
         {
           "id": "de_estg_kiz_wohngeld_2026",
@@ -298,7 +337,10 @@
           "official_url": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen",
           "budget_warning": "Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)",
           "anti_rejection_trap": "Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.",
-          "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
+          "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag",
+          "auto_frozen": true,
+          "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
+          "frozen_at": "2026-12-28"
         },
         {
           "id": "de_elterngeld_life_2026",
@@ -339,7 +381,11 @@
       "name": "Canada",
       "flag": "🇨🇦",
       "watcher_url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html",
-      "closure_signals": ["program closed", "no longer accepting", "discontinued"],
+      "closure_signals": [
+        "program closed",
+        "no longer accepting",
+        "discontinued"
+      ],
       "programs": [
         {
           "id": "ca_ccb_rrsp_fhsa_2026_2027",

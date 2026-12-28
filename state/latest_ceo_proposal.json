@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-27T02:47:38Z",
-  "engine_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-28T01:47:51Z",
+  "engine_used": "gemini-3.5-flash",
   "is_day0_baseline": false,
-  "diagnosis_code": "TRAFFIC_NO_CALC",
-  "diagnosis_zh": "全站访客82人但无留资（计算率25.6%），开发者通过pypi带来10次精算，需针对真实痛点增加高转化长尾页。",
-  "autonomous_action_zh": "检索六国真实市民搜索痛点，锁定FAFSA资产及英国Attendance Allowance拒赔申诉高频词。",
-  "main_site_ceo_proposal_zh": "在计算结果页首屏直接渲染PDF A4申报样张的模糊关键字段预览，免去用户盲猜表单恐惧。",
+  "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+  "diagnosis_zh": "累计活人访客99且试算23次(精算率23.2%)，但留资与付购仍未破零。精算工具高频被使用，但向A4准备指南与留资环节转化存在断层。",
+  "autonomous_action_zh": "基于谷歌实时高痛点搜索词（如UK Attendance Allowance被拒申诉与US CP05审核），生成100%合规的极简申诉指南长尾页。",
+  "main_site_ceo_proposal_zh": "在精算结果下方引入带水印的A4核查准备清单实时预览，用户无需预先留资即可看见动态生成的3条法定审查要点，降低引导信任门槛。",
   "injected_topics": [
     {
       "cc": "uk",
-      "slug": "b2c-uk-attendance-allowance-rejected-appeal-guide",
-      "title": "UK Attendance Allowance Rejected or Declined: Mandatory Reconsideration & Claim Guide"
-    }
-  ],
-  "rejected_topics": [
+      "slug": "b2c-uk-attendance-allowance-rejection-appeal-guide-2026",
+      "title": "UK Attendance Allowance Rejection Appeal Guide (Form AA1A Mandatory Reconsideration)"
+    },
     {
-      "raw_slug": "b2c-us-fafsa-parent-asset-calculation-guide",
-      "reason": "duplicate_slug:b2c-us-fafsa-parent-asset-calculation-guide"
+      "cc": "us",
+      "slug": "b2c-us-irs-notice-cp05-review-preparation-2026",
+      "title": "US IRS Notice CP05 Income & Withholding Verification Preparation Guide"
     }
   ],
+  "rejected_topics": [],
   "exp_reviews": [
-    "实验 exp-2026-12-27-us 仍在24h观察窗(1.0h)，暂不提前下结论"
+    "✅ 实验 exp-2026-12-27-us 验效胜出(Δ活人+17/Δ精算+2/Δ留资+0/Δ点击+0)，已归档进经验库"
   ],
-  "ntfy_one_liner": "全站访客82人但无留资（计算率25.6%），开发者通过pypi带来10次精算，需针对真实痛点增加高转化长尾页。｜已自主注入1个高痛点长尾词；主站建议：在计算结果页首屏直接渲染PDF A4申报样张的模糊关键字段预览，免去用户盲猜表单恐惧。"
+  "ntfy_one_liner": "累计活人访客99且试算23次(精算率23.2%)，但留资与付购仍未破零。精算工具高频被使用，但向A4准备指南与留资环节转化存在断层。｜已自主注入2个高痛点长尾词；主站建议：在精算结果下方引入带水印的A4核查准备清单实时预览，用户无需预先留资即可看见动态生成的3条法定审查要点，降低引导信任门槛。"
 }

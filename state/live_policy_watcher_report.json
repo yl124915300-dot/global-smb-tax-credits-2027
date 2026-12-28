@@ -1,10 +1,71 @@
 {
-  "checked_date": "2026-12-27",
-  "zero_expired_confirmed": true,
+  "checked_date": "2026-12-28",
+  "zero_expired_confirmed": false,
   "frozen_program_ids": [
+    "au_medicare_safety_net_2026",
+    "de_estg_kiz_wohngeld_2026",
+    "de_kfw458_bafa_2026",
+    "jp_mirai_eco_gx_2026",
+    "us_b2b_sec179_2026",
+    "us_ctc_eitc_hsa_2026",
     "us_obbba_sunset_ev_clean_energy_2025"
   ],
-  "action_cards": [],
+  "action_cards": [
+    {
+      "cc": "US",
+      "program_id": "us_ctc_eitc_hsa_2026",
+      "program_name": "2026 IRS Child Tax Credit ($2,200, Schedule 8812), EITC (Schedule EIC / Form 8862), Saver's Credit (Form 8880), Care Credit (Form 2441) & HSA (Form 8889)",
+      "reason": "sunset_within_3d(3d:2026-12-31)",
+      "sunset_date": "2026-12-31",
+      "days_left": 3,
+      "rollover_2027": "2027 Tax Filing Season (Jan-Apr 2027) IRS Schedule 8812 / Schedule EIC / Form 8889 & CP05 Refund-Freeze Rescue"
+    },
+    {
+      "cc": "US",
+      "program_id": "us_b2b_sec179_2026",
+      "program_name": "US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation",
+      "reason": "sunset_within_3d(3d:2026-12-31)",
+      "sunset_date": "2026-12-31",
+      "days_left": 3,
+      "rollover_2027": "2027 Section 179 & Bonus Depreciation Equipment Planning"
+    },
+    {
+      "cc": "JP",
+      "program_id": "jp_mirai_eco_gx_2026",
+      "program_name": "みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済",
+      "reason": "sunset_within_3d(3d:2026-12-31)",
+      "sunset_date": "2026-12-31",
+      "days_left": 3,
+      "rollover_2027": "東京ゼロエミ住宅（2027/3/31締切）＆ 2027年度国交省省エネ住宅新補助枠"
+    },
+    {
+      "cc": "AU",
+      "program_id": "au_medicare_safety_net_2026",
+      "program_name": "2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)",
+      "reason": "sunset_within_3d(3d:2026-12-31)",
+      "sunset_date": "2026-12-31",
+      "days_left": 3,
+      "rollover_2027": "2027 Medicare Safety Net ($894.70 Concessional / $2,804.30 General) Family Registration + 3-Day Child Care Subsidy (CCS)"
+    },
+    {
+      "cc": "DE",
+      "program_id": "de_kfw458_bafa_2026",
+      "program_name": "KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (TPB-ID)",
+      "reason": "sunset_within_3d(3d:2026-12-31)",
+      "sunset_date": "2026-12-31",
+      "days_left": 3,
+      "rollover_2027": "2027 KfW 458 / BAFA TPB-ID Richtlinie, §35a/§35c EStG & Kinderzuschlag/Wohngeld-Anpassung"
+    },
+    {
+      "cc": "DE",
+      "program_id": "de_estg_kiz_wohngeld_2026",
+      "program_name": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
+      "reason": "sunset_within_3d(3d:2026-12-31)",
+      "sunset_date": "2026-12-31",
+      "days_left": 3,
+      "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
+    }
+  ],
   "countries": {
     "US": {
       "flag": "🇺🇸",
@@ -12,7 +73,7 @@
       "closure_signal": "",
       "active_programs": 4,
       "sunset_blocked": 1,
-      "nearest_days": 4,
+      "nearest_days": 3,
       "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
     },
     "JP": {
@@ -21,7 +82,7 @@
       "closure_signal": "",
       "active_programs": 6,
       "sunset_blocked": 0,
-      "nearest_days": 4,
+      "nearest_days": 3,
       "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
     },
     "AU": {
@@ -30,7 +91,7 @@
       "closure_signal": "",
       "active_programs": 5,
       "sunset_blocked": 0,
-      "nearest_days": 4,
+      "nearest_days": 3,
       "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
     },
     "UK": {
@@ -39,7 +100,7 @@
       "closure_signal": "",
       "active_programs": 5,
       "sunset_blocked": 0,
-      "nearest_days": 56,
+      "nearest_days": 55,
       "budget_note": "Off-gas-grid £9,000 boost active 2026-07-21 to 2027-03-31 (MCS-certified installer must ap"
     },
     "DE": {
@@ -48,7 +109,7 @@
       "closure_signal": "",
       "active_programs": 5,
       "sunset_blocked": 0,
-      "nearest_days": 4,
+      "nearest_days": 3,
       "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
     },
     "CA": {
@@ -57,7 +118,7 @@
       "closure_signal": "",
       "active_programs": 2,
       "sunset_blocked": 0,
-      "nearest_days": 64,
+      "nearest_days": 63,
       "budget_note": "FHSA account must open by Dec 31, 2026 to lock CA$8,000 annual room; RRSP Mar 1, 2027 dead"
     }
   }
