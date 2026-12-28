@@ -1584,7 +1584,7 @@ def fetch_a2a_mcp_radar_snapshot() -> dict:
     if not isinstance(d, dict) or not d:
         return {
             "agent_card_fetches": 0, "mcp_calls": 0, "mcp_real_calls": 0, "mcp_probe_calls": 0,
-            "a2a_msgs": 0, "widget_loads": 0, "by_country": {}, "ready": False,
+            "a2a_msgs": 0, "widget_loads": 0, "swarm_board_reads": 0, "by_country": {}, "ready": False,
         }
     mcp_dict = d.get("mcp_tool_calls") if isinstance(d.get("mcp_tool_calls"), dict) else {}
     real_calls = 0
@@ -1604,6 +1604,7 @@ def fetch_a2a_mcp_radar_snapshot() -> dict:
         "mcp_probe_calls": probe_calls,
         "a2a_msgs": int(d.get("a2a_rpc_messages", 0) or 0),
         "widget_loads": int(d.get("widget_loads", 0) or 0),
+        "swarm_board_reads": int(d.get("swarm_board_reads", 0) or 0),
         "by_country": d.get("by_country") if isinstance(d.get("by_country"), dict) else {},
         "ready": True,
     }
@@ -2148,9 +2149,10 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     mcp_c = int(ai_snap.get("mcp_calls", 0) or 0)
     a2a_m = int(ai_snap.get("a2a_msgs", 0) or 0)
     w_l = int(ai_snap.get("widget_loads", 0) or 0)
+    sb_r = int(ai_snap.get("swarm_board_reads", 0) or 0)
     urls = blackboard.get("agent5_published_pages") or []
     idx_http = (blackboard.get("indexnow_result") or {}).get("http", "-")
-    out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/对话{a2a_m}/挂件{w_l} | 新发{len(urls)}篇·Idx{idx_http}")
+    out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/对话{a2a_m}/挂件{w_l}/黑板{sb_r} | 新发{len(urls)}篇·Idx{idx_http}")
 
     # 8. Agent-7 (libraries) + Agent-9 (B2B2C partners, read fresh post-Corps-D ledger)
     a7 = blackboard.get("agent7_lead_replenisher") or {}

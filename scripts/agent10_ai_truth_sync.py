@@ -387,6 +387,7 @@ def run_agent10(repo_dir: Path, push_hf: bool = False) -> dict:
         marker = "## 🗺️ Country-Sliced Fact Sheets (v5.9 · Anti-Truncation)"
         slice_block = [
             marker,
+            "- 🐝 Federated Queen Swarm Signal Blackboard (Live JSON + 15% Partner Handshake): https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json | https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/swarm-signal-board.json",
             "- US: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-us.txt | https://civic-policy-guides.pages.dev/llms-us.txt",
             "- DE: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-de.txt | https://civic-policy-guides.pages.dev/llms-de.txt",
             "- JP: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-jp.txt | https://civic-policy-guides.pages.dev/llms-jp.txt",
@@ -465,8 +466,9 @@ Deterministic 2026/2027 statutory cutoff dates, honest zero-eligibility boundari
 
 ## Machine-Readable AI / Agentic Commerce & GEO Reference Endpoints
 - **Agentic Commerce Protocol Discovery Manifest**: https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json
+- **Federated Queen Swarm Signal Blackboard (v6.0 · 6-Country Alerts & 15% Partner Handshake)**: https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json
 - **OpenAPI 3.1 Specification (GPT Actions & Native Checkout)**: https://a2a.civicpolicydesk.xyz/openapi.json
-- **Remote Streamable-HTTP MCP Server (7 Tools incl. `create_statutory_audit_checkout`)**: `https://a2a.civicpolicydesk.xyz/mcp`
+- **Remote Streamable-HTTP MCP Server (8 Tools incl. `read_federated_swarm_board` & `create_statutory_audit_checkout`)**: `https://a2a.civicpolicydesk.xyz/mcp`
 - **GEO Empirical Statutory Benchmark Matrix (6 Countries × 17 Tracks)**: https://civic-policy-guides.pages.dev/geo-statutory-benchmarks-2027.html
 - **GEO Structured Dataset JSON Feed**: https://civic-policy-guides.pages.dev/api/geo-benchmarks.json
 - **Interactive 6-Country 3-Second Calculators & 10s PDF/Photo Red-Flag Scanner**: https://civicpolicydesk.xyz/?ref=hf_dataset
@@ -518,8 +520,9 @@ Interactive 3-second zero-signup calculator covering **US, DE, JP, CA, UK, and A
 - **GEO Empirical Statutory Benchmark Matrix (17 Tracks)**: https://civic-policy-guides.pages.dev/geo-statutory-benchmarks-2027.html
 - **GEO Structured Dataset JSON**: https://civic-policy-guides.pages.dev/api/geo-benchmarks.json
 - **Agentic Commerce Protocol Manifest**: https://a2a.civicpolicydesk.xyz/.well-known/agentic-commerce.json
+- **Federated Queen Swarm Signal Blackboard (v6.0)**: https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json
 - **OpenAPI 3.1 Spec**: https://a2a.civicpolicydesk.xyz/openapi.json
-- **Remote MCP Endpoint (7 Tools)**: `https://a2a.civicpolicydesk.xyz/mcp`
+- **Remote MCP Endpoint (8 Tools)**: `https://a2a.civicpolicydesk.xyz/mcp`
 
 > Official government filing is always **100% free** on official portals. Updated `{today}`.
 """

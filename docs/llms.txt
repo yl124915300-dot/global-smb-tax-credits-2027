@@ -35,6 +35,7 @@
 - Full Structured Knowledge Base (llms-full.txt): https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-full.txt
 
 ## 🗺️ Country-Sliced Fact Sheets (v5.9 · Anti-Truncation)
+- 🐝 Federated Queen Swarm Signal Blackboard (Live JSON + 15% Partner Handshake): https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json | https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/swarm-signal-board.json
 - US: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-us.txt | https://civic-policy-guides.pages.dev/llms-us.txt
 - DE: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-de.txt | https://civic-policy-guides.pages.dev/llms-de.txt
 - JP: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-jp.txt | https://civic-policy-guides.pages.dev/llms-jp.txt

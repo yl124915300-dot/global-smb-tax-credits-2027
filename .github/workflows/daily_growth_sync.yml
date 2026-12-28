@@ -91,13 +91,14 @@ jobs:
         run: |
           python3 scripts/gazette_hash_sniper.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
 
-      - name: Refresh A2A Agent Card, OpenAPI 3.1, llms.txt & Corps C AI Fact-Base Sync (Channel B)
+      - name: Refresh A2A Agent Card, OpenAPI 3.1, Queen Swarm Blackboard, llms.txt & Corps C AI Fact-Base Sync (Channel B)
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           python3 scripts/build_agent_protocols.py --repo-dir . --gh-user "$GH_USER" --gh-repo "$GH_REPO" --push-indexnow
+          python3 scripts/queen_swarm_broadcaster.py --repo-dir .
           python3 scripts/agent10_ai_truth_sync.py --repo-dir . --push-hf
 
       - name: Check Glama Listing & Auto-Inject Badge for punkpeye 99k PR
