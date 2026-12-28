@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2026-12-28T01:47:51Z",
+  "updated_at": "2026-12-28T08:38:41Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -2866,6 +2866,249 @@
         "a2a_rpc_messages": 1723,
         "widget_loads": 128
       }
+    },
+    {
+      "ts": "2026-12-28T08:38:41Z",
+      "kv_live": true,
+      "totals": {
+        "views": 869,
+        "vh": 152,
+        "vh_b2c": 103,
+        "vh_inst": 49,
+        "calcs": 23,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 347,
+          "vh": 73,
+          "vh_b2c": 36,
+          "vh_inst": 37,
+          "calcs": 5,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 120,
+          "vh": 34,
+          "vh_b2c": 34,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 169,
+          "vh": 8,
+          "vh_b2c": 8,
+          "vh_inst": 0,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 145,
+          "vh": 9,
+          "vh_b2c": 9,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 84,
+          "vh": 27,
+          "vh_b2c": 15,
+          "vh_inst": 12,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "CA": {
+          "views": 4,
+          "vh": 1,
+          "vh_b2c": 1,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 18,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "agentic_checkout": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "geo_benchmark": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "ai_agent_pdf_hook": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "npm_pkg": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "openai_gpt_store": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gh_release": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 8,
+          "vh": 0,
+          "calcs": 4,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 10,
+          "vh": 49,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 833,
+          "vh": 99,
+          "calcs": 9,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 3820,
+        "mcp_tool_calls": 178,
+        "a2a_rpc_messages": 1726,
+        "widget_loads": 147
+      }
     }
   ],
   "active_experiments": [
@@ -2884,6 +3127,30 @@
         "views": 863,
         "vh": 148,
         "vh_b2c": 99,
+        "vh_inst": 49,
+        "calcs": 23,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "status": "observing (6.8h/24h)"
+    },
+    {
+      "exp_id": "exp-2026-12-28-us",
+      "started_at": "2026-12-28T08:38:41Z",
+      "hypothesis": "针对美国IRS CP05审核与德国Elterngeld Steuerklasse期限等真实搜索痛点部署长尾指南页，可有效缩短用户进入交互精算并促成后续转化的路径。",
+      "target_country": "US",
+      "target_channel": "seo",
+      "expected_metric": "calc_rate_pct > 25.0%",
+      "injected_slugs": [
+        "b2c-us-irs-notice-cp05-review",
+        "b2c-uk-attendance-allowance-rejected"
+      ],
+      "baseline_totals": {
+        "views": 869,
+        "vh": 152,
+        "vh_b2c": 103,
         "vh_inst": 49,
         "calcs": 23,
         "quote_leads": 0,
@@ -3251,6 +3518,20 @@
       "rejected_topics": [],
       "exp_reviews": [
         "✅ 实验 exp-2026-12-27-us 验效胜出(Δ活人+17/Δ精算+2/Δ留资+0/Δ点击+0)，已归档进经验库"
+      ]
+    },
+    {
+      "ts": "2026-12-28T08:38:41Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "diagnosis_code": "TRAFFIC_NO_CALC",
+      "diagnosis_zh": "总访问量103，精算量23（整体精算率22.3%），其中JP表现最优（75%），但DE与US分别仅有8.8%与13.9%，Checkout与付费转化暂未打通。",
+      "accepted_slugs": [
+        "b2c-us-irs-notice-cp05-review",
+        "b2c-uk-attendance-allowance-rejected"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "实验 exp-2026-12-28-uk 仍在24h观察窗(6.8h)，暂不提前下结论"
       ]
     }
   ]

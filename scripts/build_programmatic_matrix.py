@@ -960,10 +960,28 @@ def main():
         by_cc[sp["cc"]] = by_cc.get(sp["cc"], 0) + 1
         urls.append(f"{PAGES_ORIGIN}/guides/{sp['slug']}.html")
 
+    # v5.9.1: Backfill &intent=<slug> on all legacy guides in docs/guides/*.html so 100% of 1,249 guides pass intent
+    backfilled = 0
+    for g_p in guides_dir.glob("*.html"):
+        slug = g_p.stem
+        raw = g_p.read_text(encoding="utf-8", errors="ignore")
+        if "civicpolicydesk.xyz/citizen/" not in raw:
+            continue
+        def _add_intent(m):
+            u = m.group(1)
+            if "intent=" in u:
+                return m.group(0)
+            sep = "&amp;" if "&amp;" in u else ("&" if "?" in u else "?")
+            return f'href="{u}{sep}intent={slug}"'
+        patched = re.sub(r'href="(https://civicpolicydesk\.xyz/citizen/[a-z]{2}[^"]*)"', _add_intent, raw)
+        if patched != raw:
+            g_p.write_text(patched, encoding="utf-8")
+            backfilled += 1
+
     manifest_p = repo_dir / "state" / "programmatic_matrix_urls.json"
     manifest_p.parent.mkdir(parents=True, exist_ok=True)
-    manifest_p.write_text(json.dumps({"generated_at": today_iso, "count": created, "by_country": by_cc, "urls": urls}, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(json.dumps({"ok": True, "generated": created, "by_country": by_cc, "total_guides_now": len(list(guides_dir.glob("*.html")))}, ensure_ascii=False))
+    manifest_p.write_text(json.dumps({"generated_at": today_iso, "count": created, "legacy_backfilled": backfilled, "by_country": by_cc, "urls": urls}, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(json.dumps({"ok": True, "generated": created, "legacy_backfilled": backfilled, "by_country": by_cc, "total_guides_now": len(list(guides_dir.glob("*.html")))}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

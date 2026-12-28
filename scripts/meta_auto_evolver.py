@@ -553,17 +553,17 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
             f"同时PyPI开源包首日即破冰送来{pypi_vh}位真实活人，证明开发者/工具类外部入口转化势能极强。"
         )
         ceo_prop = (
-            f"主站 v5.0（$9.90 划线破冰 + 10秒多模态拍照/PDF审单 + 15% 顾问分佣 + 1秒胶囊 + 251篇程序化矩阵）已全线运行，"
-            f"先静默跑满 15/15 样本验证点击与成交破冰；外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加高精度报错码与城市专页。"
+            f"v5.9.1全栈已就位（极简双卡+揭晓锁+10秒PDF/照片审单+原生EUR/USD+意图直达+1,249篇双阵地矩阵），"
+            f"当前最高ROI聚焦：重点排查低精算率国（如DE）进店→首屏动手算断点，同时用高意向报错码/城市页拉升 {top_cc.upper()}/{second_cc.upper()} 点击与成交破冰。"
         )
     elif pypi_vh >= 3:
         diag_code = "OSS_CHANNEL_BREAKOUT"
         diag_zh = f"PyPI 开源包渠道率先破冰带来 {pypi_vh} 位真人活人（占借船来客 100%），纯野生 C 端 {vh_b2c} 人。"
-        ceo_prop = f"建议保持主站 v5.0 ($9.90 含多模态拍照/PDF审单 + 15% 分佣) 零改动跑满 15/15 样本，外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加高精度报错码与城市长尾页。"
+        ceo_prop = f"建议保持 v5.9.1 极简主站静默验证，外围优先向 {top_cc.upper()}/{second_cc.upper()} 追加高精度报错码与城市长尾页（含 track=admin）。"
     else:
         diag_code = "TRAFFIC_NO_CALC"
         diag_zh = f"当前 C 端活人 {vh_b2c} 人、精算 {calcs} 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。"
-        ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南，主站保持 v5.0 ($9.90 含多模态拍照/PDF审单 + 15% 分佣) 静默收集 15/15 漏斗样本。"
+        ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南（含 track=admin），跟踪5段微漏斗找出首屏动手算流失原因。"
 
     # Deterministic truth-compliant high-pain long-tail topic catalog
     fallback_catalog = [
@@ -701,9 +701,14 @@ def validate_evolved_topic(topic: dict, existing_slugs: set, truth: dict) -> tup
 
     meta = COUNTRY_META[cc]
     raw_track = str(topic.get("track") or "").strip().lower()
-    if raw_track not in ("core", "life"):
-        raw_track = "life" if (cc != "ca" and LIFE_TRACK_SIGNAL_RE.search(f"{title} {query} {slug}")) else "core"
-    if cc == "ca":
+    if raw_track not in ("core", "life", "admin"):
+        if re.search(r"(?:wohngeld|kinderzuschlag|kiz|1099|qbi|schedule.?c|universal.?credit|childcare|100k|医療費|セルフメディ|年末調整|medical.*3%|mytax|wfh)", f"{title} {query} {slug}", re.I):
+            raw_track = "admin"
+        elif cc != "ca" and LIFE_TRACK_SIGNAL_RE.search(f"{title} {query} {slug}"):
+            raw_track = "life"
+        else:
+            raw_track = "core"
+    if cc == "ca" and raw_track == "life":
         raw_track = "core"
     clean = {
         "cc": cc,
@@ -892,6 +897,15 @@ def main():
         [(int(r.get("calcs", 0)) * 3 + int(r.get("vh_b2c", 0)) * 2, cc, r) for cc, r in curr_snap["by_country"].items()],
         key=lambda x: (-x[0], x[1]),
     )
+    per_country_calc_rates = {}
+    for cc, r in curr_snap["by_country"].items():
+        v_c = int(r.get("vh_b2c", 0) or 0)
+        c_c = int(r.get("calcs", 0) or 0)
+        per_country_calc_rates[cc] = {
+            "vh_b2c": v_c,
+            "calcs": c_c,
+            "calc_rate_pct": round((c_c * 100.0 / v_c), 1) if v_c > 0 else 0.0,
+        }
     funnel_ratios = {
         "vh_b2c_cumulative": int(t_now.get("vh_b2c", 0)),
         "calcs_cumulative": calcs_now,
@@ -900,6 +914,8 @@ def main():
         "cta_attempts_cumulative": int(t_now.get("cta_attempts", 0)),
         "paid_cumulative": int(t_now.get("paid", 0)),
         "pypi_pkg_vh": pypi_now,
+        "per_country_calc_rates": per_country_calc_rates,
+        "five_stage_micro_funnel": "Visit(vh_b2c) -> Interactive Calc(calcs) -> PDF Pre-Scan -> Checkout Click(cta_attempts) -> Paid(paid)",
         "top_countries_ranked": [
             {"cc": cc, "vh_b2c": r["vh_b2c"], "calcs": r["calcs"]} for _, cc, r in cc_ranked[:3]
         ],
@@ -909,27 +925,31 @@ def main():
     ac_pain_data = fetch_google_autocomplete_pain_queries(timeout_per_req=4, max_per_seed=4)
 
     sys_prompt = (
-        "You are Agent 8 (Jarvis Commercial Evolution Brain) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "MISSION & IDENTITY (v4.0 UNIFIED CITIZEN ADMINISTRATIVE SERVICE BRAIN):\n"
+        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v2) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
+        "MISSION & IDENTITY (v5.9.1 AUTONOMOUS FUNNEL DIAGNOSTICIAN):\n"
         "You serve ordinary citizens across 6 countries (US, DE, JP, UK, AU, CA — 17 statutory tracks: core + life + admin) with 100% statutorily accurate, calm, high-completion administrative filing guides.\n"
         "Tracks: core (main tax/energy credits), life (US FAFSA/AOTC/ACA, DE Elterngeld, UK DWP PIP, JP 育休実質10割, AU 26-wk PPL), "
         "admin (US 1099/QBI/Safe Harbor, DE Wohngeld Plus & Kinderzuschlag, UK Universal Credit 55% Taper & Tax-Free Childcare £100k cliff, JP 医療費控除 vs セルフメディケーション・年末調整漏れ, CA CRA T1 Medical 3% Lower-Spouse Split, AU ATO myTax WFH 70c/hr vs Actual Cost).\n"
-        "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, or hard-sell popups! Focus 100% on real administrative pain points, statutory accuracy, official policy change response, and step-by-step completion clarity.\n"
-        "ALREADY LIVE ON MAIN SITE v4.0 (DO NOT re-propose these!):\n"
-        "- 6-country × 17-track deterministic statutory calculator with honest 0/statutory caps, #v4StatuteBadge citations, and two-way exact numeric input\n"
-        "- Calm Official Filing Preparation Guide tone, WYSIWYG 3-line dynamic A4 document preview, free email quote snapshot, and post-sale AI Document Workbench\n"
-        "DIAGNOSIS RULES:\n"
-        "- On Day-0 (is_day0_baseline=true), deltas are 0 by definition — ALWAYS diagnose from `funnel_ratios` cumulative numbers!\n"
-        "- NEVER propose touching cloud_worker/src/index.js directly; main-site suggestions go ONLY in main_site_ceo_proposal_zh.\n"
-        "- NEVER use sunset/banned programs (US Form 5695 25C/25D, US EV 25E/30D Form 8936, DE E-Auto, DE KfW 70%/21.000€, JP 365万円 blind stack, Smithery.ai, B2B cold spam, DE/EU email, PayPal).\n"
-        "- Prioritize real human administrative queries from `google_autocomplete_pain_queries`! Tag each evolved_topic with exact `cc` (us|de|jp|uk|au|ca) and `track` (core|life|admin).\n"
-        "- Every evolved_topic MUST target active 2026/2027 programs from truth_registry, lowercase ASCII hyphenated slug `b2c-<cc>-...`, zero slashes/spaces.\n"
+        "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, refund guarantees, or hard-sell popups!\n"
+        "ALREADY LIVE ON PRODUCTION v5.9.1 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
+        "- v5.8 Ultra-clean 2-card institutional UI (375px zero overflow, single primary checkout CTA, payslip field guide)\n"
+        "- v5.4 Interactive Reveal Lock (cold visit shows placeholder until 1s preset click or slider drag)\n"
+        "- v5.5 Zero-PII Trust Strip + dynamic post-reveal Rejection Risk Alert + v5.7 Over-Cap Legal Pre-Tax Rescue Card\n"
+        "- v5.0/v5.1 Free 1-second local browser PDF/photo pre-scan (with 1-tap checkout jump) + post-sale 10s Gemini Multimodal PDF/Photo Audit Workbench\n"
+        "- v5.9 Dynamic Intent Landing (H1 & track auto-tailored to city/state/error-code/AI intent across all 1,249 guides)\n"
+        "- Native Creem live pricing ($9.90 USD / native 9,90 € EUR / ¥980 / £7.90 / CA$13.90 / A$14.90) + 15% Partner Affiliate Resend outreach + 6-country llms-{cc}.txt slices + 17 external high-authority ships\n"
+        "INDEPENDENT THINKING FRAMEWORK:\n"
+        "1. Compare `per_country_calc_rates` across all 6 countries to spot the largest engagement gap (e.g., high visitors but low calc_rate_pct).\n"
+        "2. Diagnose the exact bottleneck across the 5-stage micro-funnel: Visit -> Interactive Calc -> PDF Pre-Scan -> Checkout Click -> Paid.\n"
+        "3. Propose ONE brand-new, highest-ROI, concrete UX/product/distribution improvement NOT in the v5.9.1 already-live list!\n"
+        "4. Prioritize real human queries from `google_autocomplete_pain_queries` and tag evolved_topics with exact `cc` and `track` ('core'|'life'|'admin').\n"
+        "NEVER use sunset/banned programs (US Form 5695 25C/25D, US EV 25E/30D Form 8936, DE E-Auto, DE KfW 70%/21.000€, JP 365万円 blind stack, Smithery.ai, B2B cold spam, DE/EU email, PayPal).\n"
         "Return ONLY valid JSON with exact keys:\n"
         "{\n"
         "  \"diagnosis_code\": \"HIGH_CALC_ZERO_CLICK_ZERO_LEAD | TRAFFIC_NO_CALC | OSS_CHANNEL_BREAKOUT | LEAD_TO_PAID_GAP | SCALING_WINNER\",\n"
-        "  \"diagnosis_zh\": \"Concise plain-Chinese civic-service diagnosis citing exact numbers (<=110 chars)\",\n"
+        "  \"diagnosis_zh\": \"Concise plain-Chinese 5-stage funnel & per-country calc-rate gap diagnosis citing exact numbers (<=110 chars)\",\n"
         "  \"autonomous_action_zh\": \"What peripheral civic-guide action you are taking right now (<=100 chars)\",\n"
-        "  \"main_site_ceo_proposal_zh\": \"Single NEW highest-value citizen-accuracy/UX idea NOT already live in v4.0 (<=120 chars)\",\n"
+        "  \"main_site_ceo_proposal_zh\": \"Single BRAND-NEW highest-ROI UX/commercial improvement NOT already live in v5.9.1 (<=120 chars)\",\n"
         "  \"new_experiment\": {\"hypothesis\": \"...\", \"target_country\": \"DE|US|JP|UK|AU|CA\", \"target_channel\": \"...\", \"expected_metric\": \"...\"},\n"
         "  \"evolved_topics\": [\n"
         "    {\"cc\": \"de|us|jp|uk|au|ca\", \"track\": \"core|life|admin\", \"slug\": \"b2c-cc-...\", \"query\": \"...\", \"title\": \"...\", \"form_code\": \"...\", \"cap\": \"...\", \"deadline\": \"...\", \"rationale\": \"...\"}\n"
@@ -956,9 +976,9 @@ def main():
             "google_autocomplete_pain_queries": ac_pain_data.get("by_country") or {},
             "truth_registry": truth_brief,
             "instruction": (
-                "Perform 4-step OODA analysis using `sql_comparison_matrix` and `google_autocomplete_pain_queries` "
+                "Perform 4-step OODA analysis using `sql_comparison_matrix`, `funnel_ratios.per_country_calc_rates`, and `google_autocomplete_pain_queries` "
                 "(real human search error codes, appeal triggers, and cutoff queries across 6 countries) and output "
-                "1-2 brand-new high-pain long-tail topics tagged with accurate `cc` and `track` ('core'|'life')."
+                "1-2 brand-new high-pain long-tail topics tagged with accurate `cc` and `track` ('core'|'life'|'admin')."
             ),
         },
         ensure_ascii=False,
@@ -1080,7 +1100,7 @@ def main():
         # v5.1: Compute per-country interaction-rate leaderboard (calcs / vh_b2c) & winner-expansion decision
         cc_board_rows = []
         for c_code in ("us", "jp", "de", "uk", "au", "ca"):
-            c_info = (curr_snap.get("by_country") or {}).get(c_code) or {}
+            c_info = (curr_snap.get("by_country") or {}).get(c_code.upper()) or (curr_snap.get("by_country") or {}).get(c_code) or {}
             c_vh = int(c_info.get("vh_b2c") or c_info.get("vh") or 0)
             c_calc = int(c_info.get("calcs") or c_info.get("calc") or 0)
             c_rate = round(c_calc / c_vh, 3) if c_vh > 0 else 0.0

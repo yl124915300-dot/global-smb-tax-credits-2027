@@ -24,3 +24,13 @@
 - **Main-Site Evolution Proposal**: 在计算结果页首屏直接渲染PDF A4申报样张的模糊关键字段预览，免去用户盲猜表单恐惧。
 - **Risk Assessment**: Low — peripheral-first execution; main-site proposal requires explicit CEO review & 5/5 Gold-Seal verification before deployment.
 
+## 2026-12-28 (2026-12-28T08:38:41Z)
+- **Engine & Diagnosis**: `gemini-3.5-flash-lite` · `TRAFFIC_NO_CALC`
+- **Data Basis**: B2C Humans=103 · Calcs=23 · Quote Leads=0 · Paid=0 · PyPI=4
+- **Per-Country Interaction-Rate Leaderboard (`calcs / vh_b2c`)**: JP: 6/8 (75%) | AU: 6/15 (40%) | UK: 3/9 (33%) | US: 5/36 (14%) | DE: 3/34 (9%) | CA: 0/1 (0%)
+- **Winner Expansion Decision (v5.1)**: Winner Expansion -> **JP** (interaction_rate=75.0%, calcs=6/8 humans); auto-tilting 67% Four-Corps firepower + AI PDF-audit hooks toward top interaction-rate markets.
+- **Diagnosis**: 总访问量103，精算量23（整体精算率22.3%），其中JP表现最优（75%），但DE与US分别仅有8.8%与13.9%，Checkout与付费转化暂未打通。
+- **Target Module & Peripheral Action**: 正实时追踪6国高频搜索痛点，部署精准长尾指南，并对各渠道精算漏斗进行微调。 (Injected Topics: `US:b2c-us-irs-notice-cp05-review`, `UK:b2c-uk-attendance-allowance-rejected`)
+- **Main-Site Evolution Proposal**: 在计算结果页引入1秒极速PDF预览和合规状态徽章，提升用户对样张价值的即时感知并直接推动付费转化。
+- **Risk Assessment**: Low — peripheral-first execution; main-site proposal requires explicit CEO review & 5/5 Gold-Seal verification before deployment.
+
