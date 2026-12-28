@@ -123,6 +123,13 @@ def strip_html_noise(raw_html: str) -> str:
 def extract_semantic_features(cc: str, raw_html: str, closure_signals: list) -> dict:
     m_title = re.search(r"<title[^>]*>(.*?)</title>", raw_html, re.I | re.S)
     page_title = re.sub(r"\s+", " ", html.unescape(m_title.group(1))).strip()[:140] if m_title else ""
+    if not page_title or page_title.lower() in ("none", "(none)", "null"):
+        m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", raw_html, re.I | re.S)
+        if m_h1:
+            page_title = re.sub(r"<[^>]+>", " ", m_h1.group(1))
+            page_title = re.sub(r"\s+", " ", html.unescape(page_title)).strip()[:140]
+    if page_title.lower() in ("none", "(none)", "null"):
+        page_title = ""
 
     clean_txt = strip_html_noise(raw_html)
     low_txt = clean_txt.lower()
@@ -317,8 +324,8 @@ def compute_feature_diffs(old_feat: dict, new_feat: dict) -> list:
             diffs.append({
                 "field": key,
                 "label": label,
-                "before": ", ".join(ov) if ov else "(None)",
-                "after": ", ".join(nv) if nv else "(None)",
+                "before": ", ".join(ov) if ov else "—",
+                "after": ", ".join(nv) if nv else "—",
             })
     if not diffs and old_feat.get("business_hash") != new_feat.get("business_hash"):
         diffs.append({
