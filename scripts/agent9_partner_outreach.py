@@ -55,14 +55,38 @@ PERSONAL_DOMAINS = {
 BAD_PREFIXES = (
     "noreply", "no-reply", "donotreply", "privacy@", "dpo@", "abuse@", "postmaster@",
     "webmaster@", "legal@", "dmca@", "security@", "billing@", "invoices@", "sample@", "example@",
-    "support@wix", "support@wordpress", "filler@", "name@", "user@",
+    "support@wix", "support@wordpress", "filler@", "name@", "user@", "test@", "admin@",
+    "www_admin@", "press@", "media@", "pr@", "socialmedia@", "fraud", "hr.", "careers@",
+    "jobs@", "email@", "unsubscribe@", "uniarchiv@",
 )
 BAD_DOMAIN_TOKENS = (
     "duckduckgo", "bing.com", "microsoft.com", "youtube", "facebook", "linkedin", "reddit",
     "wikipedia", "wikidata", "instagram", "twitter", "x.com", "tiktok", "amazon", "apple.com",
-    "google.", "gov.", ".gov", ".edu", ".mil", "irs.gov", "nta.go.jp", "kfw.de", "bafa.de",
-    "wixpress.", "sentry.", "cloudflare.", "example.", "schema.org", "w3.org", "yelp.com",
+    "google.", "gov.", ".gov", ".edu", ".mil", ".ac.jp", "irs.gov", "nta.go.jp", "kfw.de", "bafa.de",
+    "wixpress.", "sentry.", "cloudflare.", "example.", "domain.com", "schema.org", "w3.org", "yelp.com",
     "trustpilot.", "yellowpages.", "bbb.org", "forbes.com", "nerdwallet.com", "investopedia.com",
+    # Unrelated mega-corps, oil/auto, arts/museums, animal/music NGOs, universities, utilities
+    "chevron.", "mercedes-benz", "wirecard", "peta.org", "bsomusic", "ngs.org", "nationalgeographic",
+    "artmuseum", "museum", "poets.org", "producersguild", "hrw.org", "iana.org", "nwf.org",
+    "wbd.com", "terrapower", "masdar.ae", "abb.com", "suisankai", "unhcr", "ohs.org", "yivo.org",
+    "pam.org", "challenger.org", "goldenkey.org", "ueunion.org", "deutsche-boerse", "db.com",
+    "commerzbank", "unicredit", "aareal-bank", "lbbw.de", "dkb.de", "check24", "enbw.com",
+    "ferngas", "erdgas", "e-netz", "bs-netz", "sachsenenergie", "swd-saar", "ggew.de", "verbio",
+    "juwi.", "enertrag", "aboenergy", "brookfield", "interac.ca", "morningstar", "wealthsimple",
+    "capital.com", "hellostake", "compareforex", "aeon.com", "uni-wh.de", "uni-koblenz",
+    "uni-frankfurt", "dhbw-", "sfu-berlin", "german-uds", "comcave", "parrot-media", "jaif.or.jp",
+    "atox.co.jp", "nakane-garden", "jdg.or.jp", "ajstokyo", "sgb-smit", "bbc.", "cnn.", "nytimes",
+    "reuters.", "bloomberg.", "siemens.", "entra1.com", "albergeiger", "einmahl-works", "dr-peters", "ikb.de",
+    "bbam.com", "bcaresearch", "cartaworldwide", "evolveetfs", "ig.ca", "bdc.ca", "odega.de",
+    "lindhorst-gruppe", "bippesbrandao",
+)
+PARTNER_INDUSTRY_WHITELIST_RE = re.compile(
+    r"(?:tax|cpa|account|ledger|bookkeep|audit|payroll|fiscal|steuer|kanzlei|recht|law|legal|lawyer|"
+    r"partner|advis|consult|trustee|smsf|insolv|financ|wealth|plan|mortgag|credit|saving|alterna|"
+    r"affinity|valleyfirst|communityfirst|stockspot|stratton|kinridge|doyle|digit\.business|"
+    r"solar|energ|heat|hvac|waerme|klima|priwatt|luxgreen|mieter|wohngeld|elterngeld|welfare|"
+    r"benefit|family|newcomer|settlement|citizen|zeirishi|kaikei|税理|会計|社労|行政書士|司法書士|工務|住宅|省エネ|不動産)",
+    re.I,
 )
 EMAIL_RE = re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}")
 
@@ -143,6 +167,13 @@ def is_valid_business_email(email: str) -> bool:
     if any(bad in dom for bad in BAD_DOMAIN_TOKENS):
         return False
     return True
+
+
+def is_relevant_partner_domain(domain: str, title_or_source: str = "") -> bool:
+    blob = f"{domain} {title_or_source}".lower()
+    if any(bad in domain.lower() for bad in BAD_DOMAIN_TOKENS):
+        return False
+    return bool(PARTNER_INDUSTRY_WHITELIST_RE.search(blob))
 
 
 def is_candidate_url(url: str) -> bool:
@@ -374,6 +405,8 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
             if not em:
                 return None
             em_dom = em.split("@", 1)[1]
+            if not is_relevant_partner_domain(em_dom, url_i):
+                return None
             if not doh_has_mx(em_dom):
                 return None
             return {"cc": cc_i, "domain": em_dom, "email": em, "source": src_i, "source_url": url_i, "discovered_at": today}
