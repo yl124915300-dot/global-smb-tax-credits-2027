@@ -57,13 +57,13 @@ BAD_PREFIXES = (
     "webmaster@", "legal@", "dmca@", "security@", "billing@", "invoices@", "sample@", "example@",
     "support@wix", "support@wordpress", "filler@", "name@", "user@", "test@", "admin@",
     "www_admin@", "press@", "media@", "pr@", "socialmedia@", "fraud", "hr.", "careers@",
-    "jobs@", "email@", "unsubscribe@", "uniarchiv@",
+    "jobs@", "email@", "your@", "unsubscribe@", "uniarchiv@",
 )
 BAD_DOMAIN_TOKENS = (
     "duckduckgo", "bing.com", "microsoft.com", "youtube", "facebook", "linkedin", "reddit",
     "wikipedia", "wikidata", "instagram", "twitter", "x.com", "tiktok", "amazon", "apple.com",
     "google.", "gov.", ".gov", ".edu", ".mil", ".ac.jp", "irs.gov", "nta.go.jp", "kfw.de", "bafa.de",
-    "wixpress.", "sentry.", "cloudflare.", "example.", "domain.com", "schema.org", "w3.org", "yelp.com",
+    "wixpress.", "sentry.", "cloudflare.", "example.", "domain.com", "emailaddress.com", "schema.org", "w3.org", "yelp.com",
     "trustpilot.", "yellowpages.", "bbb.org", "forbes.com", "nerdwallet.com", "investopedia.com",
     # Unrelated mega-corps, oil/auto, arts/museums, animal/music NGOs, universities, utilities
     "chevron.", "mercedes-benz", "wirecard", "peta.org", "bsomusic", "ngs.org", "nationalgeographic",
