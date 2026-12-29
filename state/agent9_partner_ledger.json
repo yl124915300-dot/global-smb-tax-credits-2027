@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T07:26:03.920724Z",
+  "updated_at": "2026-12-29T13:27:51.116147Z",
   "daily_cap": 60,
-  "sent_today": 16,
+  "sent_today": 24,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,16 +9,16 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 67,
-  "queue_size": 65,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 67 家（今日 16/60 · 待发池 65 家 · 本轮新掘 +0）",
+  "total_contacted": 75,
+  "queue_size": 57,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 75 家（今日 24/60 · 待发池 57 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 24,
     "2026-12-28": 32,
-    "2026-12-29": 16
+    "2026-12-29": 24
   },
   "contacted_domains": [
     "aflcioefcu.org",
@@ -54,11 +54,13 @@
     "gevernova.com",
     "gibsondunn.com",
     "grsm.com",
+    "guggenheimpartners.com",
     "hinshawlaw.com",
     "hokugin.co.jp",
     "ilfc.com",
     "illion.tax",
     "indexworld.net",
+    "ithinkfi.org",
     "janestreet.com",
     "lendup.com",
     "lfcu.org",
@@ -82,8 +84,14 @@
     "tmi.gr.jp",
     "touchstoneenergy.com",
     "uhcu.org",
+    "umcu.org",
+    "unofcu.org",
     "usbank.com",
+    "veritycu.com",
+    "virtu.com",
     "vistracorp.com",
+    "wescom.org",
+    "wsecu.org",
     "xxx.xxx",
     "yoii.jp",
     "zimarkdigital.com",
@@ -92,67 +100,83 @@
   "queue": [
     {
       "cc": "us",
-      "domain": "guggenheimpartners.com",
-      "email": "gsinfo@guggenheimpartners.com",
-      "source": "wikidata:us_vertical",
-      "source_url": "http://www.guggenheimpartners.com",
+      "domain": "bakerlaw.com",
+      "email": "cbfletcher@bakerlaw.com",
+      "source": "wikidata:us_tax_fin",
+      "source_url": "http://www.bakerlaw.com/",
       "discovered_at": "2026-12-29"
     },
     {
-      "cc": "us",
-      "domain": "ithinkfi.org",
-      "email": "serviceplus@ithinkfi.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.ibmsecu.org/",
-      "discovered_at": "2026-12-29"
+      "cc": "ca",
+      "domain": "ledgerlogic.ca",
+      "email": "info@ledgerlogic.ca",
+      "source": "wikidata",
+      "source_url": "https://www.ledgerlogic.ca",
+      "discovered_at": "2026-12-27"
     },
     {
-      "cc": "us",
-      "domain": "veritycu.com",
-      "email": "marketingdept@veritycu.com",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.veritycu.com",
-      "discovered_at": "2026-12-29"
+      "cc": "ca",
+      "domain": "axialaccounting.com",
+      "email": "info@axialaccounting.com",
+      "source": "wikidata",
+      "source_url": "https://axialaccounting.com",
+      "discovered_at": "2026-12-27"
     },
     {
-      "cc": "us",
-      "domain": "wescom.org",
-      "email": "mail@wescom.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.wescom.org/",
-      "discovered_at": "2026-12-29"
+      "cc": "ca",
+      "domain": "tailorlaw.com",
+      "email": "info@tailorlaw.com",
+      "source": "wikidata",
+      "source_url": "https://tailorlaw.com/",
+      "discovered_at": "2026-12-27"
     },
     {
-      "cc": "us",
-      "domain": "unofcu.org",
-      "email": "unofcu@unofcu.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "http://www.unofcu.org/",
-      "discovered_at": "2026-12-29"
+      "cc": "ca",
+      "domain": "alterna.ca",
+      "email": "getintouch@alterna.ca",
+      "source": "wikidata",
+      "source_url": "https://www.alterna.ca",
+      "discovered_at": "2026-12-27"
     },
     {
-      "cc": "us",
-      "domain": "virtu.com",
-      "email": "info@virtu.com",
-      "source": "wikidata:us_vertical",
-      "source_url": "http://www.virtu.com/",
-      "discovered_at": "2026-12-29"
+      "cc": "ca",
+      "domain": "affinitycu.ca",
+      "email": "questions@affinitycu.ca",
+      "source": "wikidata",
+      "source_url": "https://www.affinitycu.ca/",
+      "discovered_at": "2026-12-27"
     },
     {
-      "cc": "us",
-      "domain": "umcu.org",
-      "email": "umcu@umcu.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "http://www.umcu.org/",
-      "discovered_at": "2026-12-29"
+      "cc": "ca",
+      "domain": "valleyfirst.com",
+      "email": "contact@valleyfirst.com",
+      "source": "wikidata",
+      "source_url": "https://www.valleyfirst.com/",
+      "discovered_at": "2026-12-27"
     },
     {
-      "cc": "us",
-      "domain": "wsecu.org",
-      "email": "phishing@wsecu.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "http://wsecu.org",
-      "discovered_at": "2026-12-29"
+      "cc": "ca",
+      "domain": "kinridge.ca",
+      "email": "info@kinridge.ca",
+      "source": "wikidata",
+      "source_url": "https://kinridge.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "doylesalewski.ca",
+      "email": "info@doylesalewski.ca",
+      "source": "wikidata",
+      "source_url": "https://www.doylesalewski.ca",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "ca",
+      "domain": "islandsavings.ca",
+      "email": "contact@islandsavings.ca",
+      "source": "wikidata",
+      "source_url": "https://www.islandsavings.ca/",
+      "discovered_at": "2026-12-27"
     },
     {
       "cc": "uk",
@@ -312,14 +336,6 @@
       "email": "info@cashbookfinance.co.uk",
       "source": "wikidata:uk_vertical",
       "source_url": "https://www.cashbookfinance.co.uk",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "bakerlaw.com",
-      "email": "cbfletcher@bakerlaw.com",
-      "source": "wikidata:us_tax_fin",
-      "source_url": "http://www.bakerlaw.com/",
       "discovered_at": "2026-12-29"
     },
     {
@@ -536,78 +552,6 @@
       "email": "managedfunds@sandhursttrustees.com.au",
       "source": "wikidata",
       "source_url": "https://www.bendigobank.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "ledgerlogic.ca",
-      "email": "info@ledgerlogic.ca",
-      "source": "wikidata",
-      "source_url": "https://www.ledgerlogic.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "axialaccounting.com",
-      "email": "info@axialaccounting.com",
-      "source": "wikidata",
-      "source_url": "https://axialaccounting.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "tailorlaw.com",
-      "email": "info@tailorlaw.com",
-      "source": "wikidata",
-      "source_url": "https://tailorlaw.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "alterna.ca",
-      "email": "getintouch@alterna.ca",
-      "source": "wikidata",
-      "source_url": "https://www.alterna.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "affinitycu.ca",
-      "email": "questions@affinitycu.ca",
-      "source": "wikidata",
-      "source_url": "https://www.affinitycu.ca/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "valleyfirst.com",
-      "email": "contact@valleyfirst.com",
-      "source": "wikidata",
-      "source_url": "https://www.valleyfirst.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "kinridge.ca",
-      "email": "info@kinridge.ca",
-      "source": "wikidata",
-      "source_url": "https://kinridge.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "doylesalewski.ca",
-      "email": "info@doylesalewski.ca",
-      "source": "wikidata",
-      "source_url": "https://www.doylesalewski.ca",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "ca",
-      "domain": "islandsavings.ca",
-      "email": "contact@islandsavings.ca",
-      "source": "wikidata",
-      "source_url": "https://www.islandsavings.ca/",
       "discovered_at": "2026-12-27"
     }
   ]
