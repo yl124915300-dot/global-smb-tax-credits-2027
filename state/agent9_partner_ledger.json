@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-29T13:27:51.116147Z",
+  "updated_at": "2026-12-29T19:28:31.770601Z",
   "daily_cap": 60,
-  "sent_today": 24,
+  "sent_today": 32,
   "sent_this_run": 8,
-  "newly_queued": 0,
+  "newly_queued": 5,
   "source_hits": {
-    "wikidata": 0,
+    "wikidata": 5,
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 75,
-  "queue_size": 57,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 75 家（今日 24/60 · 待发池 57 家 · 本轮新掘 +0）",
+  "total_contacted": 83,
+  "queue_size": 54,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 83 家（今日 32/60 · 待发池 54 家 · 本轮新掘 +5）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 24,
     "2026-12-28": 32,
-    "2026-12-29": 24
+    "2026-12-29": 32
   },
   "contacted_domains": [
     "aflcioefcu.org",
@@ -27,13 +27,16 @@
     "apexcleanenergy.com",
     "arcandledger.com",
     "baincapital.com",
+    "bakerlaw.com",
     "bakertilly.com",
     "bankofamerica.com",
     "bodmanlaw.com",
     "camusocpa.com",
     "capserv.com",
+    "carbonelawyers.com.au",
     "cfs.energy",
     "cleanenergyfuels.com",
+    "communityfirst.com.au",
     "cov.com",
     "cozen.com",
     "crash2.zhihu.com",
@@ -41,6 +44,7 @@
     "cwan.com",
     "davispolk.com",
     "deweyleboeuf.com",
+    "digit.business",
     "ecopowersourceusa.com",
     "email.com",
     "embracehomeloans.com",
@@ -74,9 +78,13 @@
     "ncsecu.org",
     "numica.com",
     "opuscapital.com",
+    "primepartners.com.au",
     "riveredgeadvisors.com",
+    "sandhursttrustees.com.au",
     "smtg.jp",
     "solarservicescompany.com",
+    "stockspot.com.au",
+    "stratton.com.au",
     "talenenergy.com",
     "taxexperttoday.com",
     "tegfcu.com",
@@ -99,11 +107,11 @@
   ],
   "queue": [
     {
-      "cc": "us",
-      "domain": "bakerlaw.com",
-      "email": "cbfletcher@bakerlaw.com",
-      "source": "wikidata:us_tax_fin",
-      "source_url": "http://www.bakerlaw.com/",
+      "cc": "jp",
+      "domain": "atsumi-law.com",
+      "email": "info_kojimachi@atsumi-law.com",
+      "source": "wikidata",
+      "source_url": "https://atsumi-law.com/",
       "discovered_at": "2026-12-29"
     },
     {
@@ -499,60 +507,36 @@
       "discovered_at": "2026-12-27"
     },
     {
-      "cc": "au",
-      "domain": "digit.business",
-      "email": "andrew@digit.business",
+      "cc": "de",
+      "domain": "kanzlei-leu.de",
+      "email": "info@kanzlei-leu.de",
       "source": "wikidata",
-      "source_url": "https://digit.business",
-      "discovered_at": "2026-12-27"
+      "source_url": "https://kanzlei-leu.de",
+      "discovered_at": "2026-12-29"
     },
     {
-      "cc": "au",
-      "domain": "primepartners.com.au",
-      "email": "enquiries@primepartners.com.au",
+      "cc": "uk",
+      "domain": "auditconsultinggroup.co.uk",
+      "email": "info@auditconsultinggroup.co.uk",
       "source": "wikidata",
-      "source_url": "https://pp.tax",
-      "discovered_at": "2026-12-27"
+      "source_url": "https://auditconsultinggroup.co.uk/",
+      "discovered_at": "2026-12-29"
     },
     {
-      "cc": "au",
-      "domain": "carbonelawyers.com.au",
-      "email": "info@carbonelawyers.com.au",
+      "cc": "ca",
+      "domain": "hjwucpa.com",
+      "email": "inquiry@hjwucpa.com",
       "source": "wikidata",
-      "source_url": "https://www.carbonelawyers.com.au/",
-      "discovered_at": "2026-12-27"
+      "source_url": "https://www.hjwucpa.com/",
+      "discovered_at": "2026-12-29"
     },
     {
-      "cc": "au",
-      "domain": "stratton.com.au",
-      "email": "info@stratton.com.au",
+      "cc": "ca",
+      "domain": "accountor.ca",
+      "email": "info@accountor.ca",
       "source": "wikidata",
-      "source_url": "https://www.strattonfinance.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "stockspot.com.au",
-      "email": "enquiries@stockspot.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.stockspot.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "communityfirst.com.au",
-      "email": "askus@communityfirst.com.au",
-      "source": "wikidata",
-      "source_url": "http://www.communityfirst.com.au/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "au",
-      "domain": "sandhursttrustees.com.au",
-      "email": "managedfunds@sandhursttrustees.com.au",
-      "source": "wikidata",
-      "source_url": "https://www.bendigobank.com.au/",
-      "discovered_at": "2026-12-27"
+      "source_url": "https://accountor.ca",
+      "discovered_at": "2026-12-29"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "schema_version": "6.0.0",
   "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/1.0",
-  "updated_at": "2026-12-29T13:27:55Z",
+  "updated_at": "2026-12-29T19:28:38Z",
   "ttl_seconds": 21600,
   "compliance_notice": "Independent statutory preparation tool. Official government applications are always 100% FREE on official government portals.",
   "meta_queen": {
     "queen_id": "meta_queen_orchestrator",
-    "cycle_slot": 1454,
+    "cycle_slot": 1455,
     "focus_countries": [
       "us",
       "jp",
-      "ca"
+      "au"
     ],
     "latest_brain_diagnosis": "当前5日累计vh_b2c访客113人，精算次数23次（整体计算率20.4%，其中JP高达75%·AU达40%），但留资与结账仍为0，漏斗底端断裂。",
     "recent_0h_gazette_alerts": [],

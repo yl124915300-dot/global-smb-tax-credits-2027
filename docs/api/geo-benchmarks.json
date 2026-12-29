@@ -37,10 +37,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 365,
+        "views": 367,
         "vh_b2c": 45,
-        "calcs": 5,
-        "interaction_rate": 0.111
+        "calcs": 6,
+        "interaction_rate": 0.133
       }
     },
     {
@@ -53,10 +53,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 365,
+        "views": 367,
         "vh_b2c": 45,
-        "calcs": 5,
-        "interaction_rate": 0.111
+        "calcs": 6,
+        "interaction_rate": 0.133
       }
     },
     {
@@ -69,10 +69,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 365,
+        "views": 367,
         "vh_b2c": 45,
-        "calcs": 5,
-        "interaction_rate": 0.111
+        "calcs": 6,
+        "interaction_rate": 0.133
       }
     },
     {
@@ -214,9 +214,9 @@
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark",
       "anonymized_country_demand": {
         "views": 149,
-        "vh_b2c": 12,
+        "vh_b2c": 15,
         "calcs": 3,
-        "interaction_rate": 0.25
+        "interaction_rate": 0.2
       }
     },
     {
@@ -230,9 +230,9 @@
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
         "views": 149,
-        "vh_b2c": 12,
+        "vh_b2c": 15,
         "calcs": 3,
-        "interaction_rate": 0.25
+        "interaction_rate": 0.2
       }
     },
     {
@@ -246,9 +246,9 @@
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
         "views": 149,
-        "vh_b2c": 12,
+        "vh_b2c": 15,
         "calcs": 3,
-        "interaction_rate": 0.25
+        "interaction_rate": 0.2
       }
     },
     {

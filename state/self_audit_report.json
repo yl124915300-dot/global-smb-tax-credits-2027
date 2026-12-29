@@ -1,7 +1,7 @@
 {
   "ok": true,
   "syndication_alert": false,
-  "audited_at": "2026-12-29T13:28:04Z",
+  "audited_at": "2026-12-29T19:28:49Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
   "gate_a_paths": {
     "ok": true,
@@ -54,8 +54,8 @@
   "syndication_liveness": {
     "ok": true,
     "skipped": false,
-    "online": 17,
-    "total": 17,
+    "online": 23,
+    "total": 23,
     "down": [],
     "details": [
       {
@@ -174,6 +174,48 @@
         "label": "CF-Pages-Mirror",
         "platform": "cloudflare_pages",
         "url": "https://civic-policy-guides.pages.dev/",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-JP-Furusato-2027",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/03d6b7b23e8e4648f75623a59f28e0ad",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-JP-Fuyo-Medical-2027",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/878078720befdc0fb5b94ded80a1a808",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-DE-KfW458-2027",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/4be63c071221a21c46ec97f02fc183cd",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-DE-Elterngeld-2027",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/6ebc2c602ef655d9070dfcc12f21a51e",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-EN-US-UK-2027",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/3cb894ccaa28c77d4404ffcbae3a7e1b",
+        "http": "200",
+        "ok": true
+      },
+      {
+        "label": "Gist-EN-CA-AU-2027",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/5c9ce3bff1004d9eb01b5bad7d8e96ad",
         "http": "200",
         "ok": true
       }
