@@ -1,27 +1,28 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-28T08:38:41Z",
+  "generated_at": "2026-12-29T01:47:51Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
-  "diagnosis_code": "TRAFFIC_NO_CALC",
-  "diagnosis_zh": "总访问量103，精算量23（整体精算率22.3%），其中JP表现最优（75%），但DE与US分别仅有8.8%与13.9%，Checkout与付费转化暂未打通。",
-  "autonomous_action_zh": "正实时追踪6国高频搜索痛点，部署精准长尾指南，并对各渠道精算漏斗进行微调。",
-  "main_site_ceo_proposal_zh": "在计算结果页引入1秒极速PDF预览和合规状态徽章，提升用户对样张价值的即时感知并直接推动付费转化。",
+  "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+  "diagnosis_zh": "当前5日累计vh_b2c访客113人，精算次数23次（整体计算率20.4%，其中JP高达75%·AU达40%），但留资与结账仍为0，漏斗底端断裂。",
+  "autonomous_action_zh": "正在自动抓取美、英、加等国的最新官方真实高痛点搜索词，为1,249个指南页注入长尾合规检索拦截入口。",
+  "main_site_ceo_proposal_zh": "引入无感一键解锁PDF预览防线：用户输入简单合规参数即可本地浏览器免PII直出带有防伪水印的合规申报表样张。",
   "injected_topics": [
     {
-      "cc": "us",
-      "slug": "b2c-us-irs-notice-cp05-review",
-      "title": "IRS Notice CP05 Past 60 Days: What Triggers Additional Review & How to Expedite"
+      "cc": "uk",
+      "slug": "b2c-uk-attendance-allowance-rejected-reconsideration-guide",
+      "title": "UK Attendance Allowance Rejected: 12-Descriptor Reconsideration & Tribunal Appeal Guide"
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-attendance-allowance-rejected",
-      "title": "Attendance Allowance Rejected: How to Structure a Successful Mandatory Reconsideration"
+      "cc": "us",
+      "slug": "b2c-us-irs-notice-cp05-past-60-days-resolution",
+      "title": "IRS Notice CP05 Refund Delay Past 60 Days: Taxpayer Advocate & Income Verification Relief"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "实验 exp-2026-12-28-uk 仍在24h观察窗(6.8h)，暂不提前下结论"
+    "❌ 实验 exp-2026-12-28-uk 24h无显著提升(Δ活人+14/Δ精算+0)，已打入避坑清单",
+    "实验 exp-2026-12-28-us 仍在24h观察窗(17.2h)，暂不提前下结论"
   ],
-  "ntfy_one_liner": "总访问量103，精算量23（整体精算率22.3%），其中JP表现最优（75%），但DE与US分别仅有8.8%与13.9%，Checkout与付费转化暂未打通。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页引入1秒极速PDF预览和合规状态徽章，提升用户对样张价值的即时感知并直接推动付费转化。"
+  "ntfy_one_liner": "当前5日累计vh_b2c访客113人，精算次数23次（整体计算率20.4%，其中JP高达75%·AU达40%），但留资与结账仍为0，漏斗底端断裂。｜已自主注入2个高痛点长尾词；主站建议：引入无感一键解锁PDF预览防线：用户输入简单合规参数即可本地浏览器免PII直出带有防伪水印的合规申报表样张。"
 }
