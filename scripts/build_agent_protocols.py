@@ -1156,8 +1156,17 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         f"- OpenAPI 3.1 Spec: {pages_origin}/api/openapi.json",
         f"- PyPI Python Package (v3.6.0): https://pypi.org/project/civic-policy-deadlines/",
         f"- HuggingFace Dataset (v3.6.0): https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines",
+        f"- HuggingFace Open Policy Thresholds Dataset 2027 (US/DE/JP/UK/AU/CA): https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027",
         f"- Interactive 6-Country Calculator Space: https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026",
         f"- Full Structured Knowledge Base (llms-full.txt): {llms_full_url}",
+        "",
+        "## 📚 2027 High-Intent Statutory Q&A Guides (Main Site · 18 FAQPage Endpoints)",
+        f"- US: {MAIN_ORIGIN}/guides/us-2027-ctc-eitc-income-thresholds-refund-freeze-qa | {MAIN_ORIGIN}/guides/us-2027-fafsa-pell-aotc-aca-magi-cliff-qa | {MAIN_ORIGIN}/guides/us-2027-1099-qbi-deduction-safe-harbor-qa",
+        f"- DE: {MAIN_ORIGIN}/guides/de-2027-kfw-458-heizungsfoerderung-vertrag-qa | {MAIN_ORIGIN}/guides/de-2027-elterngeld-175000-grenze-steuerklasse-qa | {MAIN_ORIGIN}/guides/de-2027-wohngeld-plus-kinderzuschlag-kiz-qa",
+        f"- JP: {MAIN_ORIGIN}/guides/jp-2027-furusato-nozei-onestop-limit-qa | {MAIN_ORIGIN}/guides/jp-2027-ikukyu-tedori-10wari-cap-qa | {MAIN_ORIGIN}/guides/jp-2027-iryouhi-koujo-self-medication-qa",
+        f"- UK: {MAIN_ORIGIN}/guides/uk-2027-pension-credit-attendance-allowance-qa | {MAIN_ORIGIN}/guides/uk-2027-dwp-pip-points-mandatory-reconsideration-qa | {MAIN_ORIGIN}/guides/uk-2027-tax-free-childcare-100k-cliff-uc-taper-qa",
+        f"- AU: {MAIN_ORIGIN}/guides/au-2027-medicare-safety-net-childcare-ccs-qa | {MAIN_ORIGIN}/guides/au-2027-26-week-ppl-super-income-cap-qa | {MAIN_ORIGIN}/guides/au-2027-ato-mytax-wfh-70c-fixed-rate-qa",
+        f"- CA: {MAIN_ORIGIN}/guides/ca-2027-ccb-rrsp-double-leverage-fhsa-qa | {MAIN_ORIGIN}/guides/ca-2027-rrsp-march-1-deadline-afni-clawback-qa | {MAIN_ORIGIN}/guides/ca-2027-cra-t1-medical-expense-3-percent-qa",
         "",
     ]
     (docs_dir / "llms.txt").write_text("\n".join(llms_lines), encoding="utf-8")
