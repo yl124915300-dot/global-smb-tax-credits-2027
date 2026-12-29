@@ -1,0 +1,38 @@
+{
+  "name": "civicpolicydesk-policy-thresholds-2027",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2026-2027 statutory benefit caps, income phase-out cliffs, filing deadlines & refusal redlines across 6 countries (US, DE, JP, UK, AU, CA) x 18 citizen tracks.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "tax-credits",
+    "government-benefits",
+    "public-policy",
+    "civic-tech",
+    "statutory-thresholds",
+    "irs",
+    "kfw-458",
+    "elterngeld",
+    "furusato-nozei",
+    "dwp-pip",
+    "cra-ccb",
+    "medicare-safety-net",
+    "2027"
+  ],
+  "homepage": "https://civicpolicydesk.xyz/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027.git",
+    "directory": "npm_package"
+  },
+  "license": "CC-BY-4.0",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "data.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

@@ -198,6 +198,21 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **Sachsen — 2026 Wohngeld Plus, Kinderzuschlag (KiZ) & §35a/§35c Steuerbonus** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-sachsen-wohngeld-kinderzuschlag-steuerbonus-2026?ref=gh_authority) |
 | **Sachsen — KfW 458 Heizungsförderung (bis 80 % / 22.400 €) & BAFA TPB-ID 2026** | Regional 2026 Program Cap | `31.12.2026` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/de-sachsen-kfw-458-heizung-80-2026?ref=gh_authority) |
 
+## 🤗 Open Policy Dataset (2027), Zero-Dependency npm Package & 18 Structured Q&A Guides
+
+- **HuggingFace Open Dataset (CC-BY-4.0)**: [civicpolicydesk/global-citizen-policy-thresholds-2027](https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027) — 6-country × 18-track deterministic 2027 thresholds JSONL + Dataset Card
+- **Node.js / TypeScript Package**: [`npm_package/`](./npm_package) (`civicpolicydesk-policy-thresholds-2027`, zero dependencies)
+- **PyPI Python Package**: [civic-policy-deadlines](https://pypi.org/project/civic-policy-deadlines/)
+- **Live MCP & A2A Gateway**: `https://a2a.civicpolicydesk.xyz/mcp` | `https://a2a.civicpolicydesk.xyz/.well-known/agent.json`
+
+### 📚 2027 Six-Country Statutory Thresholds & Refusal-Trap Q&A (18 Guides)
+- 🇺🇸 **US**: [CTC/EITC Thresholds](https://civicpolicydesk.xyz/guides/us-2027-ctc-eitc-income-thresholds-refund-freeze-qa) · [FAFSA/AOTC/ACA Cliff](https://civicpolicydesk.xyz/guides/us-2027-fafsa-pell-aotc-aca-magi-cliff-qa) · [1099 QBI & Safe Harbor](https://civicpolicydesk.xyz/guides/us-2027-1099-qbi-deduction-safe-harbor-qa)
+- 🇩🇪 **DE**: [KfW 458 (bis 22.400 €)](https://civicpolicydesk.xyz/guides/de-2027-kfw-458-heizungsfoerderung-vertrag-qa) · [Elterngeld (175.000 € zvE)](https://civicpolicydesk.xyz/guides/de-2027-elterngeld-175000-grenze-steuerklasse-qa) · [Wohngeld Plus & KiZ](https://civicpolicydesk.xyz/guides/de-2027-wohngeld-plus-kinderzuschlag-kiz-qa)
+- 🇯🇵 **JP**: [ふるさと納税 (1/10必着)](https://civicpolicydesk.xyz/guides/jp-2027-furusato-nozei-onestop-limit-qa) · [育休実質10割 (47.1万上限)](https://civicpolicydesk.xyz/guides/jp-2027-ikukyu-tedori-10wari-cap-qa) · [医療費控除 vs セルフメディケーション](https://civicpolicydesk.xyz/guides/jp-2027-iryouhi-koujo-self-medication-qa)
+- 🇬🇧 **UK**: [Pension Credit & AA](https://civicpolicydesk.xyz/guides/uk-2027-pension-credit-attendance-allowance-qa) · [DWP PIP (8/12 Points)](https://civicpolicydesk.xyz/guides/uk-2027-dwp-pip-points-mandatory-reconsideration-qa) · [£100k Childcare Cliff & UC](https://civicpolicydesk.xyz/guides/uk-2027-tax-free-childcare-100k-cliff-uc-taper-qa)
+- 🇦🇺 **AU**: [Medicare Safety Net & CCS](https://civicpolicydesk.xyz/guides/au-2027-medicare-safety-net-childcare-ccs-qa) · [26-Week PPL (+12% Super)](https://civicpolicydesk.xyz/guides/au-2027-26-week-ppl-super-income-cap-qa) · [ATO myTax WFH 70c/hr](https://civicpolicydesk.xyz/guides/au-2027-ato-mytax-wfh-70c-fixed-rate-qa)
+- 🇨🇦 **CA**: [CRA CCB × RRSP & FHSA](https://civicpolicydesk.xyz/guides/ca-2027-ccb-rrsp-double-leverage-fhsa-qa) · [RRSP Mar 1 (18% Cap)](https://civicpolicydesk.xyz/guides/ca-2027-rrsp-march-1-deadline-afni-clawback-qa) · [T1 Medical 3% Floor](https://civicpolicydesk.xyz/guides/ca-2027-cra-t1-medical-expense-3-percent-qa)
+
 ## 🧩 Embed Free 3-Second Tax Credit Calculator on Your Accounting / Advisory Blog
 
 Bookkeepers, tax advisors, and SMB blogs can embed our zero-login 3-second estimator with 1 line of HTML:
