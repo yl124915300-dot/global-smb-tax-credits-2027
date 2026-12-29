@@ -303,7 +303,7 @@ def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tup
             "【任意・15% パートナー紹介プログラム】\n"
             "上記コードには貴社専用の data-partner 計測タグが含まれております。読者様が任意で詳細チェックリスト＆AI文書チェックパック（買い切り¥980）を利用された場合、実決済額の15%を月次紹介報酬としてお支払い可能です（報酬不要の純粋な無料設置も大歓迎です）。\n\n"
             f"パートナー設置ガイド（6か国語・15%詳細＆プレビュー）：{PARTNER_GUIDE_URL}{guide_line}\n"
-            f"デモ確認：{MAIN_ORIGIN}/citizen/jp\n"
+            f"デモ確認（貴社専用15%計測リンク）：{MAIN_ORIGIN}/citizen/jp?partner={partner_slug}&ref=partner_outreach\n"
             "※公的窓口への申請自体はすべて100%無料です。今後このようなご案内が不要な場合は「配信停止」とご返信ください。"
         )
         return subj, body
@@ -317,7 +317,7 @@ def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tup
             "Optionales 15 % Empfehlungs-Partnerprogramm:\n"
             "Ihr persönliches data-partner Tracking-Attribut ist bereits hinterlegt (30-Tage-Attribution). Schaltet ein Leser freiwillig unser optionales Prüf- & KI-Musterpaket (einmalig 9,90 €) frei, erhalten Partner eine transparente Standard-Empfehlungsprovision von 15 % bei monatlicher Abrechnung (oder nutzen Sie das Widget einfach komplett kostenlos ohne Provision).\n\n"
             f"Partner-Guide, 15 %-Details & Live-Vorschau: {PARTNER_GUIDE_URL}{guide_line}\n"
-            f"Live-Rechner: {MAIN_ORIGIN}/citizen/de\n"
+            f"Live-Rechner (Ihr 15 %-Partnerlink): {MAIN_ORIGIN}/citizen/de?partner={partner_slug}&ref=partner_outreach\n"
             "Hinweis: Offizielle Behördenanträge sind immer 100 % kostenlos. Für eine Abmeldung genügt eine kurze Antwort mit 'Abmelden'."
         )
         return subj, body
@@ -330,7 +330,7 @@ def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tup
         "Optional 15% Referral Partner Program:\n"
         f"Your dedicated `data-partner=\"{partner_slug}\"` attribution tag is pre-configured (30-day first-party attribution). Whenever a reader voluntarily unlocks our optional printable checklist & AI document-audit workbench, verified partners earn a transparent 15% standard referral commission settled monthly (or embed purely as a free public service).\n\n"
         f"Partner Embed Guide, 15% Program & Live Preview: {PARTNER_GUIDE_URL}{guide_line}\n"
-        f"Live calculator: {MAIN_ORIGIN}/citizen/{cc}\n"
+        f"Live calculator (your 15% partner link): {MAIN_ORIGIN}/citizen/{cc}?partner={partner_slug}&ref=partner_outreach\n"
         "Note: Official government filing is always 100% free. Reply 'Unsubscribe' anytime to opt out of future partnership notes."
     )
     return subj, body
