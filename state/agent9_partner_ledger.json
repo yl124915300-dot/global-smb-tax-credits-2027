@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T03:51:44.865062Z",
+  "updated_at": "2026-12-29T07:26:03.920724Z",
   "daily_cap": 60,
-  "sent_today": 8,
+  "sent_today": 16,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,18 +9,20 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 59,
-  "queue_size": 73,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 59 家（今日 8/60 · 待发池 162 家 · 本轮新掘 +0）",
+  "total_contacted": 67,
+  "queue_size": 65,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 67 家（今日 16/60 · 待发池 65 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 24,
     "2026-12-28": 32,
-    "2026-12-29": 8
+    "2026-12-29": 16
   },
   "contacted_domains": [
+    "aflcioefcu.org",
+    "alerus.com",
     "amg.com",
     "apexcleanenergy.com",
     "arcandledger.com",
@@ -44,8 +46,11 @@
     "embracehomeloans.com",
     "enrolledagent.com",
     "firstcitizens.com",
+    "firstmarkcu.org",
     "fitchsolutions.com",
     "foleyhoag.com",
+    "fsforum.com",
+    "genworth.com",
     "gevernova.com",
     "gibsondunn.com",
     "grsm.com",
@@ -56,6 +61,7 @@
     "indexworld.net",
     "janestreet.com",
     "lendup.com",
+    "lfcu.org",
     "lw.com",
     "mavencostseg.com",
     "mcdermottlaw.com",
@@ -63,6 +69,7 @@
     "moodys.com",
     "myvitruvio.com",
     "natelenergy.com",
+    "ncsecu.org",
     "numica.com",
     "opuscapital.com",
     "riveredgeadvisors.com",
@@ -70,6 +77,7 @@
     "solarservicescompany.com",
     "talenenergy.com",
     "taxexperttoday.com",
+    "tegfcu.com",
     "theledgerlabs.com",
     "tmi.gr.jp",
     "touchstoneenergy.com",
@@ -82,70 +90,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "us",
-      "domain": "aflcioefcu.org",
-      "email": "lending@aflcioefcu.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.aflcioefcu.org/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "alerus.com",
-      "email": "alerus@alerus.com",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.alerus.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "genworth.com",
-      "email": "webassist.genworth@genworth.com",
-      "source": "wikidata:us_vertical",
-      "source_url": "http://www.genworth.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "fsforum.com",
-      "email": "contact@fsforum.com",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://fsforum.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "firstmarkcu.org",
-      "email": "alamoranchfinancialcenter1@firstmarkcu.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.firstmarkcu.org",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "ncsecu.org",
-      "email": "info@ncsecu.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.ncsecu.org/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "lfcu.org",
-      "email": "memberservice@lfcu.org",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.lfcu.org/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "us",
-      "domain": "tegfcu.com",
-      "email": "commercebranch@tegfcu.com",
-      "source": "wikidata:us_vertical",
-      "source_url": "https://www.tegfcu.com/",
-      "discovered_at": "2026-12-29"
-    },
     {
       "cc": "us",
       "domain": "guggenheimpartners.com",

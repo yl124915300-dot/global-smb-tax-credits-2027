@@ -1,7 +1,91 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T01:47:51Z",
+  "updated_at": "2026-12-29T07:24:26Z",
   "topics": [
+    {
+      "cc": "us",
+      "track": "life",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-cliff-guard-2026-2027",
+      "query": "fafsa pell grant 7395 aotc credit income cliff guard strategy",
+      "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC & ACA MAGI Cliff Guard Guide",
+      "h1": "🇺🇸 2026/2027 FAFSA Pell Grant ($7,395), AOTC & ACA MAGI Cliff Guard Guide",
+      "form_code": "FAFSA / Form 8863",
+      "cap": "$7,395 Pell + $2,500 AOTC",
+      "deadline": "2027-06-30",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2026-12-29T07:24:26Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-boiler-upgrade-scheme-standard-grant-2026-2027",
+      "query": "uk boiler upgrade scheme 7500 standard grant application process",
+      "title": "UK Boiler Upgrade Scheme (£7,500 Standard & £9,000 Off-Gas-Grid Boost Guide)",
+      "h1": "🇬🇧 UK Boiler Upgrade Scheme (£7,500 Standard & £9,000 Off-Gas-Grid Boost Guide)",
+      "form_code": "BUS Voucher",
+      "cap": "£9,000 max",
+      "deadline": "2027-03-31",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2026-12-29T07:24:26Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "jp",
+      "track": "core",
+      "slug": "b2c-jp-jp-b2c-tokyo-zero-emi-jutaku-grant-2026-2027",
+      "query": "tokyo zero emi jutaku grant application requirements deadline",
+      "title": "東京ゼロエミ住宅助成金申請ガイド（最大240万円）",
+      "h1": "🇯🇵 東京ゼロエミ住宅助成金申請ガイド（最大240万円）",
+      "form_code": "ゼロエミ申請書",
+      "cap": "最大240万円",
+      "deadline": "2027-03-31",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+      "supporting_docs": [
+        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+      ],
+      "created_at": "2026-12-29T07:24:26Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "track": "core",
+      "slug": "b2c-au-au-b2c-medicare-safety-net-threshold-optimisation-2026-2027",
+      "query": "medicare safety net threshold concessional general threshold strategy",
+      "title": "2026/2027 Medicare Safety Net Threshold Optimisation Guide",
+      "h1": "🇦🇺 2026/2027 Medicare Safety Net Threshold Optimisation Guide",
+      "form_code": "Medicare Claim Form",
+      "cap": "Threshold based refund",
+      "deadline": "2026-12-31",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2026-12-29T07:24:26Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "uk",
       "track": "core",
