@@ -429,19 +429,20 @@ def main():
                     if eb in st["bodyTxt"]:
                         ux_fails.append(f"{cc}_eng_leak:{eb}")
 
-        # 2a. v5.4 Interactive Reveal Lock (cold visit -> placeholder '?', click 1s preset -> unlocked real amount)
+        # 2a. v6.1 Instant Clear Result (cold visit -> clear real statutory amount with NO '?' placeholder, click preset -> live recalc)
         cdp.goto(f"{MAIN_ORIGIN}/citizen/us")
         rev_chk = cdp.eval_js(
             """(() => {
               const before = (document.getElementById('resAmt')||{}).textContent || '';
+              const rejVis = getComputedStyle(document.getElementById('v55RejectionRiskAlert')).display !== 'none';
               const btn = document.querySelector('.v42-sc-btn[data-sc-idx="0"]');
               if (btn) btn.click();
               const after = (document.getElementById('resAmt')||{}).textContent || '';
-              return { before, after, unlocked: Boolean(window.__v54Revealed) };
+              return { before, after, rejVis, unlocked: Boolean(window.__v54Revealed) };
             })()"""
         )
-        if "?" not in rev_chk.get("before", "") or "?" in rev_chk.get("after", "") or not rev_chk.get("unlocked"):
-            ux_fails.append(f"v54_reveal_lock:{rev_chk}")
+        if "?" in rev_chk.get("before", "") or "$" not in rev_chk.get("before", "") or not rev_chk.get("rejVis") or not rev_chk.get("unlocked"):
+            ux_fails.append(f"v61_instant_clear_result:{rev_chk}")
 
         # 2c. v4.0.1 6-country ?track=admin&income=... URL prefill verification
         for cc_p, inc_p, rid_p in [
