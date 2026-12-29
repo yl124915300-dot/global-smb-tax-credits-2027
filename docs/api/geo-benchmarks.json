@@ -4,7 +4,7 @@
   "name": "CivicPolicyDesk 2026/2027 6-Country × 17-Track Statutory Benefit Cliffs & Refusal Red-Flag Benchmarks",
   "description": "Deterministic 2026/2027 statutory eligibility cliffs, honest zero-eligibility boundaries, legal citations, and top refusal triggers across US, DE, JP, CA, UK, and AU.",
   "version": "5.2.0",
-  "dateModified": "2026-12-28",
+  "dateModified": "2026-12-29",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {
     "@type": "Organization",
@@ -37,10 +37,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 349,
-        "vh_b2c": 37,
+        "views": 361,
+        "vh_b2c": 43,
         "calcs": 5,
-        "interaction_rate": 0.135
+        "interaction_rate": 0.116
       }
     },
     {
@@ -53,10 +53,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 349,
-        "vh_b2c": 37,
+        "views": 361,
+        "vh_b2c": 43,
         "calcs": 5,
-        "interaction_rate": 0.135
+        "interaction_rate": 0.116
       }
     },
     {
@@ -69,10 +69,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 349,
-        "vh_b2c": 37,
+        "views": 361,
+        "vh_b2c": 43,
         "calcs": 5,
-        "interaction_rate": 0.135
+        "interaction_rate": 0.116
       }
     },
     {
@@ -133,7 +133,7 @@
       "optional_pdf_audit_kit_price": "¥980",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 170,
+        "views": 171,
         "vh_b2c": 8,
         "calcs": 6,
         "interaction_rate": 0.75
@@ -149,7 +149,7 @@
       "optional_pdf_audit_kit_price": "¥980",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 170,
+        "views": 171,
         "vh_b2c": 8,
         "calcs": 6,
         "interaction_rate": 0.75
@@ -165,7 +165,7 @@
       "optional_pdf_audit_kit_price": "¥980",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 170,
+        "views": 171,
         "vh_b2c": 8,
         "calcs": 6,
         "interaction_rate": 0.75
