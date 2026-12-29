@@ -12,6 +12,7 @@ Post-Deploy IndexNow White-Hat Drip-Queue Submitter (v5.1)
 import argparse
 import datetime
 import json
+import re
 import subprocess
 import time
 import urllib.request
@@ -21,6 +22,7 @@ INDEXNOW_KEY = "a7f9c3e1b4d820569a1f4c7e2b8d3065"
 ENDPOINTS = [
     "https://api.indexnow.org/indexnow",
     "https://www.bing.com/indexnow",
+    "https://yandex.com/indexnow",
 ]
 
 MAIN_SITE_HOST = "civicpolicydesk.xyz"
@@ -130,6 +132,32 @@ def collect_whitehat_batch(repo_dir: Path, pages_origin: str, batch_size: int = 
     return batch, meta
 
 
+def collect_main_site_sitemap_urls() -> list[str]:
+    """Fetch live https://civicpolicydesk.xyz/sitemap.xml (Googlebot UA) and merge with core routes."""
+    merged: list[str] = list(MAIN_SITE_CORE_URLS)
+    seen = set(merged)
+    xml = ""
+    ua = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+    try:
+        req = urllib.request.Request(f"https://{MAIN_SITE_HOST}/sitemap.xml", headers={"User-Agent": ua})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            xml = resp.read().decode("utf-8", errors="ignore")
+    except Exception:
+        try:
+            xml = subprocess.check_output(
+                ["curl", "-4", "-sS", "--max-time", "15", "-A", ua, f"https://{MAIN_SITE_HOST}/sitemap.xml"],
+                text=True, timeout=20,
+            )
+        except Exception:
+            xml = ""
+    for loc in re.findall(r"<loc>\s*(https?://[^<\s]+)\s*</loc>", xml, flags=re.I):
+        u = loc.strip()
+        if u.startswith(f"https://{MAIN_SITE_HOST}/") and u not in seen:
+            seen.add(u)
+            merged.append(u)
+    return merged
+
+
 def submit_indexnow(host: str, key_location: str, url_list: list) -> list:
     if not url_list:
         return []
@@ -179,7 +207,8 @@ def main():
 
     urls, meta = collect_whitehat_batch(repo_dir, pages_origin, batch_size=args.batch_size)
     res_pages = submit_indexnow(host, key_location, urls)
-    res_main = submit_indexnow(MAIN_SITE_HOST, f"https://{MAIN_SITE_HOST}/{INDEXNOW_KEY}.txt", MAIN_SITE_CORE_URLS)
+    main_urls = collect_main_site_sitemap_urls()
+    res_main = submit_indexnow(MAIN_SITE_HOST, f"https://{MAIN_SITE_HOST}/{INDEXNOW_KEY}.txt", main_urls)
 
     # Record pushed URLs in white-hat ledger if at least one endpoint accepted
     if any(r.get("ok") for r in res_pages):
@@ -204,7 +233,7 @@ def main():
             "remaining_in_queue": meta["remaining_after_batch"],
             "results": res_pages,
         },
-        "main_site": {"host": MAIN_SITE_HOST, "urls_count": len(MAIN_SITE_CORE_URLS), "results": res_main},
+        "main_site": {"host": MAIN_SITE_HOST, "urls_count": len(main_urls), "results": res_main},
     }, indent=2, ensure_ascii=False))
 
 

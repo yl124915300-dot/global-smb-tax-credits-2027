@@ -89,6 +89,12 @@ EXTERNAL_SYNDICATION_STATIC = [
     ("HF-Dataset", "huggingface", "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines"),
     ("HF-Space-App", "huggingface_space", "https://huggingface.co/api/spaces/civicpolicydesk/global-tax-benefit-calculator-2026"),
     ("CF-Pages-Mirror", "cloudflare_pages", "https://civic-policy-guides.pages.dev/"),
+    ("Gist-JP-Furusato-2027", "gist", "https://gist.github.com/yl124915300-dot/03d6b7b23e8e4648f75623a59f28e0ad"),
+    ("Gist-JP-Fuyo-Medical-2027", "gist", "https://gist.github.com/yl124915300-dot/878078720befdc0fb5b94ded80a1a808"),
+    ("Gist-DE-KfW458-2027", "gist", "https://gist.github.com/yl124915300-dot/4be63c071221a21c46ec97f02fc183cd"),
+    ("Gist-DE-Elterngeld-2027", "gist", "https://gist.github.com/yl124915300-dot/6ebc2c602ef655d9070dfcc12f21a51e"),
+    ("Gist-EN-US-UK-2027", "gist", "https://gist.github.com/yl124915300-dot/3cb894ccaa28c77d4404ffcbae3a7e1b"),
+    ("Gist-EN-CA-AU-2027", "gist", "https://gist.github.com/yl124915300-dot/5c9ce3bff1004d9eb01b5bad7d8e96ad"),
 ]
 
 DEFAULT_GIST_FALLBACK = [
