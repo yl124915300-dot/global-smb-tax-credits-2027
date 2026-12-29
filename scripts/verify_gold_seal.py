@@ -211,43 +211,90 @@ class MiniCDP:
 
 def launch_chrome(port: int, start_url: str = "about:blank"):
     chrome_bin = CHROME_BIN or find_chrome_bin()
-    tmpdir = tempfile.mkdtemp(prefix="gold_seal_cdp_")
-    proc = subprocess.Popen(
-        [
-            chrome_bin,
-            "--headless=new",
-            "--disable-gpu",
-            "--no-sandbox",
-            "--disable-dev-shm-usage",
-            "--disable-quic",
-            "--ignore-certificate-errors",
-            f"--remote-debugging-port={port}",
-            f"--user-data-dir={tmpdir}",
-            "--window-size=375,812",
-            start_url,
-        ],
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
-    )
-    ws_url = None
-    for _ in range(40):
-        try:
-            with urllib.request.urlopen(f"http://127.0.0.1:{port}/json", timeout=2) as r:
-                for t in json.loads(r.read().decode()):
-                    if t.get("type") == "page" and t.get("webSocketDebuggerUrl"):
-                        ws_url = t["webSocketDebuggerUrl"]
-                        break
-            if ws_url:
+    last_err = ""
+    for launch_try in range(2):
+        cur_port = port + launch_try
+        tmpdir = tempfile.mkdtemp(prefix="gold_seal_cdp_")
+        err_path = os.path.join(tmpdir, "chrome_stderr.log")
+        err_fp = open(err_path, "wb")
+        proc = subprocess.Popen(
+            [
+                chrome_bin,
+                "--headless=new",
+                "--disable-gpu",
+                "--no-sandbox",
+                "--disable-dev-shm-usage",
+                "--no-first-run",
+                "--no-default-browser-check",
+                "--disable-extensions",
+                "--disable-background-networking",
+                "--disable-sync",
+                "--disable-quic",
+                "--ignore-certificate-errors",
+                "--remote-debugging-address=127.0.0.1",
+                f"--remote-debugging-port={cur_port}",
+                f"--user-data-dir={tmpdir}",
+                "--window-size=375,812",
+                start_url,
+            ],
+            stdout=subprocess.DEVNULL,
+            stderr=err_fp,
+        )
+        ws_url = None
+        deadline = time.time() + 10.0
+        while time.time() < deadline:
+            if proc.poll() is not None:
                 break
-        except Exception:
+            try:
+                with urllib.request.urlopen(f"http://127.0.0.1:{cur_port}/json/version", timeout=1.5) as rv:
+                    rv.read()
+                with urllib.request.urlopen(f"http://127.0.0.1:{cur_port}/json", timeout=1.5) as r:
+                    targets = json.loads(r.read().decode())
+                    for t in targets:
+                        if t.get("type") == "page" and t.get("webSocketDebuggerUrl"):
+                            ws_url = t["webSocketDebuggerUrl"]
+                            break
+                if not ws_url:
+                    try:
+                        req_new = urllib.request.Request(
+                            f"http://127.0.0.1:{cur_port}/json/new?about:blank",
+                            method="PUT",
+                        )
+                        with urllib.request.urlopen(req_new, timeout=1.5) as rn:
+                            t_new = json.loads(rn.read().decode())
+                            ws_url = t_new.get("webSocketDebuggerUrl")
+                    except Exception:
+                        pass
+                if ws_url:
+                    break
+            except Exception as e:
+                last_err = str(e)
             time.sleep(0.25)
-    if not ws_url:
-        proc.kill()
+        try:
+            err_fp.close()
+        except Exception:
+            pass
+        if ws_url:
+            cdp = MiniCDP(ws_url, timeout=45)
+            cdp.cmd("Page.enable")
+            cdp.cmd("Runtime.enable")
+            break
+        try:
+            with open(err_path, "rb") as ef:
+                tail = ef.read().decode("utf-8", errors="ignore").strip()[-240:]
+                if tail:
+                    last_err = f"{last_err} | stderr: {tail}"
+        except Exception:
+            pass
+        try:
+            proc.kill()
+            proc.wait(timeout=3)
+        except Exception:
+            pass
         shutil.rmtree(tmpdir, ignore_errors=True)
-        raise RuntimeError("Failed to connect to local Headless Chrome CDP")
-    cdp = MiniCDP(ws_url, timeout=45)
-    cdp.cmd("Page.enable")
-    cdp.cmd("Runtime.enable")
+        if launch_try == 1:
+            raise RuntimeError(f"Failed to connect to local Headless Chrome CDP after 2x10s: {last_err}")
+        time.sleep(0.5)
     cdp.cmd("Network.enable")
     # Strictly set Googlebot UA + block telemetry endpoints -> ZERO KV funnel pollution
     cdp.cmd("Network.setUserAgentOverride", {"userAgent": GOOGLEBOT_UA})
