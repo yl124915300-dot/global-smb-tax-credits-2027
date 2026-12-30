@@ -95,6 +95,8 @@ EXTERNAL_SYNDICATION_STATIC = [
     ("Gist-DE-Elterngeld-2027", "gist", "https://gist.github.com/yl124915300-dot/6ebc2c602ef655d9070dfcc12f21a51e"),
     ("Gist-EN-US-UK-2027", "gist", "https://gist.github.com/yl124915300-dot/3cb894ccaa28c77d4404ffcbae3a7e1b"),
     ("Gist-EN-CA-AU-2027", "gist", "https://gist.github.com/yl124915300-dot/5c9ce3bff1004d9eb01b5bad7d8e96ad"),
+    ("Telegraph-JP-2027", "telegraph", "https://telegra.ph/2027%E5%B9%B4%E7%89%88%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E7%89%B9%E4%BE%8B-110%E5%BF%85%E7%9D%80%E8%87%AA%E5%8B%95%E7%84%A1%E5%8A%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%97%E3%81%A8%E5%8C%BB%E7%99%82%E8%B2%BB%E6%8E%A7%E9%99%A4-vs-%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%A8%8E%E5%88%B6-12-30"),
+    ("Telegraph-DE-2027", "telegraph", "https://telegra.ph/2027-KfW-458-Heizungsf%C3%B6rderung-bis-22400---Elterngeld-175000--zvE-4-teure-Formfehler-vermeiden-12-30"),
 ]
 
 DEFAULT_GIST_FALLBACK = [
