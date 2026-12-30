@@ -1,5 +1,5 @@
 # CivicPolicyDesk 🇩🇪 Germany (DE) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)
-> Last Verified: 2026-12-29 | Direct Calculator & 10s PDF/Photo Audit (9,90 €): https://civicpolicydesk.xyz/citizen/de?ref=llms_de
+> Last Verified: 2026-12-30 | Direct Calculator & 10s PDF/Photo Audit (9,90 €): https://civicpolicydesk.xyz/citizen/de?ref=llms_de
 > Stateless MCP/OpenAPI Gateway: https://a2a.civicpolicydesk.xyz/mcp | https://a2a.civicpolicydesk.xyz/openapi.json
 > Compliance: Official government filing is always 100% FREE on official portals.
 

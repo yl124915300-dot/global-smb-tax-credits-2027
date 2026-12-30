@@ -1,31 +1,34 @@
 {
-  "updated_at": "2026-12-29T19:28:31.770601Z",
+  "updated_at": "2026-12-30T01:28:21.409917Z",
   "daily_cap": 60,
-  "sent_today": 32,
+  "sent_today": 8,
   "sent_this_run": 8,
-  "newly_queued": 5,
+  "newly_queued": 1,
   "source_hits": {
-    "wikidata": 5,
+    "wikidata": 1,
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 83,
-  "queue_size": 54,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 83 家（今日 32/60 · 待发池 54 家 · 本轮新掘 +5）",
+  "total_contacted": 91,
+  "queue_size": 47,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 91 家（今日 8/60 · 待发池 47 家 · 本轮新掘 +1）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 24,
     "2026-12-28": 32,
-    "2026-12-29": 32
+    "2026-12-29": 32,
+    "2026-12-30": 8
   },
   "contacted_domains": [
+    "3q-law.com",
     "aflcioefcu.org",
     "alerus.com",
     "amg.com",
     "apexcleanenergy.com",
     "arcandledger.com",
+    "atsumi-law.com",
     "baincapital.com",
     "bakerlaw.com",
     "bakertilly.com",
@@ -59,6 +62,7 @@
     "gibsondunn.com",
     "grsm.com",
     "guggenheimpartners.com",
+    "haug.law",
     "hinshawlaw.com",
     "hokugin.co.jp",
     "ilfc.com",
@@ -70,6 +74,7 @@
     "lfcu.org",
     "lw.com",
     "mavencostseg.com",
+    "maxfeld.legal",
     "mcdermottlaw.com",
     "midflorida.com",
     "moodys.com",
@@ -80,11 +85,15 @@
     "opuscapital.com",
     "primepartners.com.au",
     "riveredgeadvisors.com",
+    "s-d-r.org",
     "sandhursttrustees.com.au",
+    "sbs-legal.de",
+    "simongraeser.law",
     "smtg.jp",
     "solarservicescompany.com",
     "stockspot.com.au",
     "stratton.com.au",
+    "strub.law",
     "talenenergy.com",
     "taxexperttoday.com",
     "tegfcu.com",
@@ -107,11 +116,91 @@
   ],
   "queue": [
     {
-      "cc": "jp",
-      "domain": "atsumi-law.com",
-      "email": "info_kojimachi@atsumi-law.com",
+      "cc": "de",
+      "domain": "gw-strafrecht.de",
+      "email": "kontakt@gw-strafrecht.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.gw-strafrecht.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "bergmannpartner.com",
+      "email": "info@bergmannpartner.com",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.bergmannpartner.com/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "baumgartner.legal",
+      "email": "info@baumgartner.legal",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.baumgartner.legal/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "cbbl-lawyers.de",
+      "email": "mail@cbbl-lawyers.de",
+      "source": "wikidata:accounting_tax",
+      "source_url": "https://www.cbbl-lawyers.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "smartbroker-finance.de",
+      "email": "service@smartbroker-finance.de",
+      "source": "wikidata:financial_advisory",
+      "source_url": "https://wo-capital.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "priwatt.de",
+      "email": "hello@priwatt.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://priwatt.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "luxgreen.de",
+      "email": "info@luxgreen.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.luxgreen.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "vencotec-solar.de",
+      "email": "info@vencotec-solar.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://vencotec-solar.de",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "energie-brandenburg.de",
+      "email": "info@energie-brandenburg.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.energie-brandenburg.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "leu-energie.de",
+      "email": "info@leu-energie.de",
+      "source": "wikidata:hvac_solar_energy",
+      "source_url": "https://www.leu-energie.de/",
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "cc": "de",
+      "domain": "kanzlei-leu.de",
+      "email": "info@kanzlei-leu.de",
       "source": "wikidata",
-      "source_url": "https://atsumi-law.com/",
+      "source_url": "https://kanzlei-leu.de",
       "discovered_at": "2026-12-29"
     },
     {
@@ -371,150 +460,6 @@
       "discovered_at": "2026-12-29"
     },
     {
-      "cc": "de",
-      "domain": "maxfeld.legal",
-      "email": "contact@maxfeld.legal",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://maxfeld.legal",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "haug.law",
-      "email": "kanzlei@haug.law",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://haug.law/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "strub.law",
-      "email": "info@strub.law",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://strub.law/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "simongraeser.law",
-      "email": "contact@simongraeser.law",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.simongraeser.law/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "3q-law.com",
-      "email": "h.jaques@3q-law.com",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.3q-law.com",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "sbs-legal.de",
-      "email": "mail@sbs-legal.de",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.sbs-legal.de/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "s-d-r.org",
-      "email": "schlichtungsstelle@s-d-r.org",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.rechtsanwalt-hampel.de/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "gw-strafrecht.de",
-      "email": "kontakt@gw-strafrecht.de",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.gw-strafrecht.de",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "bergmannpartner.com",
-      "email": "info@bergmannpartner.com",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.bergmannpartner.com/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "baumgartner.legal",
-      "email": "info@baumgartner.legal",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.baumgartner.legal/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "cbbl-lawyers.de",
-      "email": "mail@cbbl-lawyers.de",
-      "source": "wikidata:accounting_tax",
-      "source_url": "https://www.cbbl-lawyers.de/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "smartbroker-finance.de",
-      "email": "service@smartbroker-finance.de",
-      "source": "wikidata:financial_advisory",
-      "source_url": "https://wo-capital.de/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "priwatt.de",
-      "email": "hello@priwatt.de",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://priwatt.de/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "luxgreen.de",
-      "email": "info@luxgreen.de",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://www.luxgreen.de",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "vencotec-solar.de",
-      "email": "info@vencotec-solar.de",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://vencotec-solar.de",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "energie-brandenburg.de",
-      "email": "info@energie-brandenburg.de",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://www.energie-brandenburg.de/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "leu-energie.de",
-      "email": "info@leu-energie.de",
-      "source": "wikidata:hvac_solar_energy",
-      "source_url": "https://www.leu-energie.de/",
-      "discovered_at": "2026-12-27"
-    },
-    {
-      "cc": "de",
-      "domain": "kanzlei-leu.de",
-      "email": "info@kanzlei-leu.de",
-      "source": "wikidata",
-      "source_url": "https://kanzlei-leu.de",
-      "discovered_at": "2026-12-29"
-    },
-    {
       "cc": "uk",
       "domain": "auditconsultinggroup.co.uk",
       "email": "info@auditconsultinggroup.co.uk",
@@ -537,6 +482,14 @@
       "source": "wikidata",
       "source_url": "https://accountor.ca",
       "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "globaladvisoryexperts.com",
+      "email": "office@globaladvisoryexperts.com",
+      "source": "wikidata",
+      "source_url": "https://globaladvisoryexperts.com/",
+      "discovered_at": "2026-12-30"
     }
   ]
 }
