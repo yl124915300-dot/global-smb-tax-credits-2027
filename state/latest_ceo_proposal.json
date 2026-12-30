@@ -1,28 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-30T01:47:49Z",
+  "generated_at": "2026-12-30T13:47:52Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
-  "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
-  "diagnosis_zh": "当前总体精算率达22.5%（JP 66.7%、AU 46.7%表现抢眼），但微漏斗后半程断层：访客120人、精算27人，而样张留资、结账点击及付费数仍为0，急需打通交互后转化路径。",
-  "autonomous_action_zh": "基于各国的最新真实搜索痛点与法规截止日期，动态部署6国多维长尾精算指南页，强化样张预览吸引力。",
-  "main_site_ceo_proposal_zh": "在计算结果页引入「合规截止日期倒计时及字段错误拦截提示条」，直击用户焦虑以拉动留资与结账转化。",
+  "diagnosis_code": "LEAD_TO_PAID_GAP",
+  "diagnosis_zh": "访问量122人、精算29次(整体转化率23.8%)，其中JP达66.7%、AU达46.7%、DE达20.6%，但留资与付费仍滞后为0。",
+  "autonomous_action_zh": "基于美德日英澳加真实搜索痛点，动态增补高意向长尾指南，优化精算到样张预览转化。",
+  "main_site_ceo_proposal_zh": "在交互计算结果页嵌入「零PII合规本地实时PDF样张预览滑块」，让用户无须留资即可直视加密盲区。",
   "injected_topics": [
     {
       "cc": "us",
-      "slug": "b2c-us-fafsa-parent-asset-calculation-guide",
-      "title": "2026/2027 FAFSA Parent Asset Protection Allowance & Net Worth Calculation Guide"
+      "slug": "b2c-us-fafsa-parent-asset-allowance-2027",
+      "title": "2027 FAFSA Parent Asset Protection Allowance & Net Worth Calculation Guide"
     },
     {
       "cc": "jp",
-      "slug": "b2c-jp-medical-selfmed-decision-guide",
-      "title": "2026年分 確定申告「医療費控除 vs セルフメディケーション税制」最適自動判定ガイド"
+      "slug": "b2c-jp-medical-expense-vs-selfmed-2027",
+      "title": "2027年確定申告：医療費控除とセルフメディケーション税制の損益分岐点・最適自動判定ガイド"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "✅ 实验 exp-2026-12-28-us 验效胜出(Δ活人+17/Δ精算+4/Δ留资+0/Δ点击+0)，已归档进经验库",
-    "✅ 实验 exp-2026-12-29-uk 验效胜出(Δ活人+7/Δ精算+4/Δ留资+0/Δ点击+0)，已归档进经验库"
+    "实验 exp-2026-12-30-de 仍在24h观察窗(12.0h)，暂不提前下结论"
   ],
-  "ntfy_one_liner": "当前总体精算率达22.5%（JP 66.7%、AU 46.7%表现抢眼），但微漏斗后半程断层：访客120人、精算27人，而样张留资、结账点击及付费数仍为0，急需打通交互后转化路径。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页引入「合规截止日期倒计时及字段错误拦截提示条」，直击用户焦虑以拉动留资与结账转化。"
+  "ntfy_one_liner": "访问量122人、精算29次(整体转化率23.8%)，其中JP达66.7%、AU达46.7%、DE达20.6%，但留资与付费仍滞后为0。｜已自主注入2个高痛点长尾词；主站建议：在交互计算结果页嵌入「零PII合规本地实时PDF样张预览滑块」，让用户无须留资即可直视加密盲区。"
 }
