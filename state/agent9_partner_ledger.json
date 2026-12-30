@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T13:27:47.013639Z",
+  "updated_at": "2026-12-30T19:28:15.306147Z",
   "daily_cap": 60,
-  "sent_today": 24,
+  "sent_today": 32,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,9 +9,9 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 107,
-  "queue_size": 82,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 107 家（今日 24/60 · 待发池 82 家 · 本轮新掘 +0）",
+  "total_contacted": 115,
+  "queue_size": 74,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 115 家（今日 32/60 · 待发池 74 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -19,7 +19,7 @@
     "2026-12-27": 24,
     "2026-12-28": 32,
     "2026-12-29": 32,
-    "2026-12-30": 24
+    "2026-12-30": 32
   },
   "contacted_domains": [
     "3q-law.com",
@@ -30,6 +30,7 @@
     "amg.com",
     "apexcleanenergy.com",
     "arcandledger.com",
+    "atadvisors.law",
     "atsumi-law.com",
     "baincapital.com",
     "bakerlaw.com",
@@ -52,6 +53,7 @@
     "cwan.com",
     "davispolk.com",
     "deweyleboeuf.com",
+    "dgo.legal",
     "digit.business",
     "ecopowersourceusa.com",
     "email.com",
@@ -67,8 +69,10 @@
     "genworth.com",
     "gevernova.com",
     "gibsondunn.com",
+    "goro.law",
     "grsm.com",
     "guggenheimpartners.com",
+    "hasnerlaw.com",
     "haug.law",
     "hinshawlaw.com",
     "hokugin.co.jp",
@@ -93,9 +97,11 @@
     "natelenergy.com",
     "ncsecu.org",
     "numica.com",
+    "odgerslegal.com",
     "opuscapital.com",
     "primepartners.com.au",
     "riveredgeadvisors.com",
+    "rwellslaw.com",
     "s-d-r.org",
     "sandhursttrustees.com.au",
     "sbs-legal.de",
@@ -105,11 +111,13 @@
     "sperr-notruf.de",
     "steuerzahler.de",
     "stockspot.com.au",
+    "storylawgroup.com",
     "stratton.com.au",
     "strub.law",
     "talenenergy.com",
     "tax1099.com",
     "taxexperttoday.com",
+    "taxsmith.com",
     "tegfcu.com",
     "theater-chemnitz.de",
     "theledgerlabs.com",
@@ -131,70 +139,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "us",
-      "domain": "rwellslaw.com",
-      "email": "rwells@rwellslaw.com",
-      "source": "wikidata:us_b1",
-      "source_url": "https://rwellslaw.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "atadvisors.law",
-      "email": "johnlee@atadvisors.law",
-      "source": "wikidata:us_b1",
-      "source_url": "https://www.aviationtransactionadvisors.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "dgo.legal",
-      "email": "info@dgo.legal",
-      "source": "wikidata:us_b1",
-      "source_url": "https://dgo.legal/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "taxsmith.com",
-      "email": "info@taxsmith.com",
-      "source": "wikidata:us_b1",
-      "source_url": "https://www.taxsmith.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "goro.law",
-      "email": "info@goro.law",
-      "source": "wikidata:us_b1",
-      "source_url": "https://goro.law/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "hasnerlaw.com",
-      "email": "contact@hasnerlaw.com",
-      "source": "wikidata:us_b1",
-      "source_url": "https://www.hasnerlaw.com",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "odgerslegal.com",
-      "email": "matthew@odgerslegal.com",
-      "source": "wikidata:us_b1",
-      "source_url": "https://odgerslawgroup.com",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "storylawgroup.com",
-      "email": "max@storylawgroup.com",
-      "source": "wikidata:us_b1",
-      "source_url": "https://maxstorylaw.com/",
-      "discovered_at": "2026-12-30"
-    },
     {
       "cc": "us",
       "domain": "alexanderlaw.com",

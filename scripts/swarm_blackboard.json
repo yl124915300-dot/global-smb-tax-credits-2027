@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-30",
-  "run_ts": "2026-12-30T13:26:08Z",
+  "run_ts": "2026-12-30T19:26:07Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 5,
+  "llm_calls_used": 6,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "UKHSA cold-health alerts winter 2026/27",
+      "live_signal": "\"Standing up for Wales\": Welsh Secretary Stephen Kinnock looks ahead to 2027",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -74,62 +74,27 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-pell-grant-aotc-magi-cliff-guard-2026-2027",
-      "seed_query": "fafsa pell grant 7395 and aotc 2500 magi cliff guard strategies",
+      "slug": "b2c-us-fafsa-parent-asset-allowance-2027",
+      "seed_query": "fafsa parent asset protection allowance 2025",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "fafsa pell grant 7395 and aotc 2500 magi cliff guard strategies",
+      "best_query": "fafsa parent asset protection allowance 2025",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "track": "life",
-        "slug": "b2c-us-pell-grant-aotc-magi-cliff-guard-2026-2027",
-        "query": "fafsa pell grant 7395 and aotc 2500 magi cliff guard strategies",
-        "title": "Navigating the 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500), and ACA MAGI Cliff",
-        "h1": "🇺🇸 Navigating the 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500), and ACA MAGI Cliff",
-        "form_code": "FAFSA / Form 8863",
-        "cap": "$7,395 Pell + $2,500 AOTC",
+        "slug": "b2c-us-fafsa-parent-asset-allowance-2027",
+        "query": "fafsa parent asset protection allowance 2025",
+        "title": "2027 FAFSA Parent Asset Protection Allowance & Net Worth Calculation Guide",
+        "h1": "🇺🇸 2027 FAFSA Parent Asset Protection Allowance & Net Worth Calculation Guide",
+        "form_code": "FAFSA-2027",
+        "cap": "Pell Grant $7,395",
         "deadline": "2027-06-30",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-30T13:26:20Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "us",
-      "slug": "b2c-us-schedule-8812-form-2441-2026-2027",
-      "seed_query": "how to claim 2026 child tax credit schedule 8812 and child care credit form 2441",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "how to claim 2026 child tax credit schedule 8812 and child care credit form 2441",
-      "intent_score": 96,
-      "b2c_spec": {
-        "cc": "us",
-        "track": "core",
-        "slug": "b2c-us-schedule-8812-form-2441-2026-2027",
-        "query": "how to claim 2026 child tax credit schedule 8812 and child care credit form 2441",
-        "title": "Maximizing the 2026 IRS Child Tax Credit ($2,200 Schedule 8812) and Form 2441 Care Credit",
-        "h1": "🇺🇸 Maximizing the 2026 IRS Child Tax Credit ($2,200 Schedule 8812) and Form 2441 Care Credit",
-        "form_code": "Schedule 8812 / Form 2441",
-        "cap": "$2,200 per child",
-        "deadline": "2026-12-31",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-30T13:26:20Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
@@ -141,8 +106,6 @@
       "best_query": "estg 35a 35c tax bonus and kinderzuschlag wohngeld plus offset 2026",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "de",
-        "track": "admin",
         "slug": "b2c-de-estg-35a-35c-kinderzuschlag-wohngeld-2026",
         "query": "estg 35a 35c tax bonus and kinderzuschlag wohngeld plus offset 2026",
         "title": "Combining §§ 35a/35c EStG Tax Bonuses with Kinderzuschlag and Wohngeld Plus Allocations",
@@ -151,62 +114,69 @@
         "cap": "Maximum Tax Credit Limits",
         "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ],
-        "created_at": "2026-12-30T13:26:20Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-pension-credit-backdating-attendance-allowance-2026",
-      "seed_query": "dwp attendance allowance aa1a and pension credit pc1 3 month backdating 2026",
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-concessional-ftb-2026",
+      "seed_query": "australia medicare safety net threshold 2026 concessional ftb a general limit",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "dwp attendance allowance aa1a and pension credit pc1 3 month backdating 2026",
+      "best_query": "australia medicare safety net threshold 2026 concessional ftb a general limit",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "uk",
-        "track": "core",
-        "slug": "b2c-uk-pension-credit-backdating-attendance-allowance-2026",
-        "query": "dwp attendance allowance aa1a and pension credit pc1 3 month backdating 2026",
-        "title": "Claiming DWP Attendance Allowance (AA1A) and Pension Credit (PC1) with 3-Month Backdating",
-        "h1": "🇬🇧 Claiming DWP Attendance Allowance (AA1A) and Pension Credit (PC1) with 3-Month Backdating",
-        "form_code": "AA1A / PC1",
-        "cap": "Full Statutory Entitlement",
-        "deadline": "2027-04-05",
-        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+        "slug": "b2c-au-medicare-safety-net-concessional-ftb-2026",
+        "query": "australia medicare safety net threshold 2026 concessional ftb a general limit",
+        "title": "Unlocking the 2026 Medicare Safety Net Thresholds Before January 1, 2027 Resets",
+        "h1": "🇦🇺 Unlocking the 2026 Medicare Safety Net Thresholds Before January 1, 2027 Resets",
+        "form_code": "Medicare Claim Form",
+        "cap": "Threshold-based reimbursement",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
         "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-        ],
-        "created_at": "2026-12-30T13:26:20Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ]
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026",
+      "seed_query": "paragraf 35a estg steuerbonus kinderzuschlag wohngeld plus",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "paragraf 35a estg steuerbonus kinderzuschlag wohngeld plus",
+      "intent_score": 96,
+      "b2c_spec": {
+        "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026",
+        "query": "paragraf 35a estg steuerbonus kinderzuschlag wohngeld plus",
+        "title": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
+        "h1": "🇩🇪 §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
+        "form_code": "Anlage Haushaltsnahe Aufwendungen",
+        "cap": "Variable tax bonus",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
       }
     }
   ],
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-pell-grant-aotc-magi-cliff-guard-2026-2027",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "US",
-      "slug": "b2c-us-schedule-8812-form-2441-2026-2027",
+      "slug": "b2c-us-fafsa-parent-asset-allowance-2027",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -225,49 +195,53 @@
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-pension-credit-backdating-attendance-allowance-2026",
+      "cc": "AU",
+      "slug": "b2c-au-medicare-safety-net-concessional-ftb-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
+      "notes": [
+        "MISSING(+25): Exact official form code in headline/title"
+      ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-pell-grant-aotc-magi-cliff-guard-2026-2027",
+      "slug": "b2c-us-fafsa-parent-asset-allowance-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-schedule-8812-form-2441-2026-2027",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-uk-pension-credit-backdating-attendance-allowance-2026",
+      "slug": "b2c-au-medicare-safety-net-concessional-ftb-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-pell-grant-aotc-magi-cliff-guard-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-form-2441-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-pension-credit-backdating-attendance-allowance-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-parent-asset-allowance-2027.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-concessional-ftb-2026.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 2
   },
   "_funnel_snap": {
-    "views": 914,
-    "vh": 173,
-    "vh_b2c": 121,
-    "vh_inst": 52,
+    "views": 919,
+    "vh": 176,
+    "vh_b2c": 123,
+    "vh_inst": 53,
     "ai_human_clicks": 0,
     "syndication_vh": {
       "gist": 0,
@@ -282,22 +256,22 @@
       "hf_space": 0,
       "oss": 4
     },
-    "calcs": 28,
+    "calcs": 29,
     "cta_attempts": 0,
     "checkouts": 0,
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 372,
-        "vh": 85,
+        "views": 374,
+        "vh": 86,
         "vh_b2c": 45,
-        "vh_inst": 40,
+        "vh_inst": 41,
         "calcs": 6,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 174,
+        "views": 175,
         "vh": 9,
         "vh_b2c": 9,
         "vh_inst": 0,
@@ -306,18 +280,18 @@
         "paid": 0
       },
       "DE": {
-        "views": 123,
-        "vh": 34,
-        "vh_b2c": 34,
+        "views": 124,
+        "vh": 35,
+        "vh_b2c": 35,
         "vh_inst": 0,
-        "calcs": 6,
+        "calcs": 7,
         "checkouts": 0,
         "paid": 0
       },
       "UK": {
-        "views": 150,
-        "vh": 17,
-        "vh_b2c": 17,
+        "views": 151,
+        "vh": 18,
+        "vh_b2c": 18,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
@@ -345,16 +319,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 4466,
-    "mcp_calls": 105,
-    "mcp_real_calls": 78,
+    "agent_card_fetches": 4538,
+    "mcp_calls": 106,
+    "mcp_real_calls": 79,
     "mcp_probe_calls": 27,
-    "a2a_msgs": 1802,
-    "widget_loads": 227,
+    "a2a_msgs": 1817,
+    "widget_loads": 231,
     "swarm_board_reads": 0,
     "by_country": {
       "GITH": 2,
-      "US": 1792,
+      "US": 1807,
       "DE": 27,
       "PROBE_OR_OTHER": 6,
       "JP": 3,
@@ -367,7 +341,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-30T13:26:08Z",
+    "ts_utc": "2026-12-30T19:26:07Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -377,23 +351,23 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.371,
+    "top_share": 0.365,
     "price_test_recommended": false,
-    "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 28 次），优先补齐高频办理步骤与官方变动快讯",
+    "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 29 次），优先补齐高频办理步骤与官方变动快讯",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
-      "calcs": 28,
-      "vh": 121,
+      "calcs": 29,
+      "vh": 123,
       "heat": {
-        "de": 346.0,
+        "de": 357.0,
         "us": 456.0,
         "au": 157.0,
         "jp": 96.0,
-        "uk": 173.0
+        "uk": 183.0
       }
     },
-    "updated_at": "2026-12-30T13:26:09Z",
+    "updated_at": "2026-12-30T19:26:08Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -937,27 +911,40 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-30T13:26:11Z",
+    "checked_at": "2026-12-30T19:26:09Z",
     "targets_monitored": 25,
     "baseline_initialized": 0,
-    "unchanged": 18,
+    "unchanged": 17,
     "unreachable_skipped": 7,
-    "flashes_published": 0,
-    "flashes": [],
-    "ntfy_banners": [],
+    "flashes_published": 1,
+    "flashes": [
+      {
+        "target_id": "us-watcher-hub",
+        "cc": "US",
+        "flag": "🇺🇸",
+        "file": "alerts/flash-us-us-watcher-hub-20261230.html",
+        "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-us-us-watcher-hub-20261230.html",
+        "diff_summary": "Statutory Amounts / Thresholds: $16,600, $24,925, $33,200 -> $16,100, $24,150, $32,200"
+      }
+    ],
+    "ntfy_banners": [
+      "【⚡ 捕捉到官方政策动态变动，已自动首发 0h 快讯】🇺🇸US (Statutory Amounts / Thresholds: $16,600, $24,925, $33,200 -> $16,100, $24,150, $32,200) → https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-us-us-watcher-hub-20261230.html"
+    ],
     "indexnow": {
-      "skipped": true
+      "ok": true,
+      "http": 200,
+      "submitted": 1
     }
   },
   "winner_takes_all": {
     "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
     "regime": "CIVIC_SERVICE_V4",
     "scores": {
-      "de": 346.1,
+      "de": 357.1,
       "us": 456.1,
       "au": 157.1,
       "jp": 96.1,
-      "uk": 173.1
+      "uk": 183.1
     },
     "top2": [
       "us",
@@ -965,26 +952,17 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "uk"
+    "explore": "au"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 8,
-    "slugs": [
-      "b2c-us-schedule-8812-form-2441-2026-2027",
-      "b2c-us-pell-grant-aotc-magi-cliff-guard-2026-2027",
-      "b2c-jp-furusato-oneshot-zoyo-tax-free-2026",
-      "b2c-jp-ikukyu-net-10-percent-ji-kyu-2026",
-      "b2c-au-medicare-safety-net-concessional-ftb-2026",
-      "b2c-uk-boiler-upgrade-scheme-off-gas-grid-2026-2027",
-      "b2c-uk-pension-credit-backdating-attendance-allowance-2026",
-      "b2c-de-estg-35a-35c-kinderzuschlag-wohngeld-2026"
-    ]
+    "added_count": 0,
+    "slugs": []
   },
   "agent6_l5_proposal": {
-    "title": "在计算结果页引入「合规截止日期倒计时及字段错误拦截提示条」，直击用户焦虑以拉动留资与结账转化。",
-    "pain_point_insight": "当前总体精算率达22.5%（JP 66.7%、AU 46.7%表现抢眼），但微漏斗后半程断层：访客120人、精算27人，而样张留资、结账点击及付费数仍为0，急需打通交互后转化路径。",
-    "breakthrough_play": "基于各国的最新真实搜索痛点与法规截止日期，动态部署6国多维长尾精算指南页，强化样张预览吸引力。",
+    "title": "在交互计算结果页嵌入「零PII合规本地实时PDF样张预览滑块」，让用户无须留资即可直视加密盲区。",
+    "pain_point_insight": "访问量122人、精算29次(整体转化率23.8%)，其中JP达66.7%、AU达46.7%、DE达20.6%，但留资与付费仍滞后为0。",
+    "breakthrough_play": "基于美德日英澳加真实搜索痛点，动态增补高意向长尾指南，优化精算到样张预览转化。",
     "conversion_lift_logic": "SQLite v2.1 进化脑 (gemini-3.5-flash-lite)",
     "countdowns": {
       "dec25": -5,
@@ -1002,7 +980,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-30T13:26:45Z",
+    "audited_at": "2026-12-30T19:27:09Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1055,8 +1033,8 @@
     "syndication_liveness": {
       "ok": true,
       "skipped": false,
-      "online": 23,
-      "total": 23,
+      "online": 25,
+      "total": 25,
       "down": [],
       "details": [
         {
@@ -1219,6 +1197,20 @@
           "url": "https://gist.github.com/yl124915300-dot/5c9ce3bff1004d9eb01b5bad7d8e96ad",
           "http": "200",
           "ok": true
+        },
+        {
+          "label": "Telegraph-JP-2027",
+          "platform": "telegraph",
+          "url": "https://telegra.ph/2027%E5%B9%B4%E7%89%88%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E7%89%B9%E4%BE%8B-110%E5%BF%85%E7%9D%80%E8%87%AA%E5%8B%95%E7%84%A1%E5%8A%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%97%E3%81%A8%E5%8C%BB%E7%99%82%E8%B2%BB%E6%8E%A7%E9%99%A4-vs-%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%A8%8E%E5%88%B6-12-30",
+          "http": "200",
+          "ok": true
+        },
+        {
+          "label": "Telegraph-DE-2027",
+          "platform": "telegraph",
+          "url": "https://telegra.ph/2027-KfW-458-Heizungsf%C3%B6rderung-bis-22400---Elterngeld-175000--zvE-4-teure-Formfehler-vermeiden-12-30",
+          "http": "200",
+          "ok": true
         }
       ]
     }
@@ -1252,16 +1244,16 @@
     "sample_added": [
       {
         "country": "US",
-        "org_name": "Grantlib Public Library",
-        "domain": "grantlib.org",
-        "email": "info@grantlib.org",
+        "org_name": "Leblibrary Public Library",
+        "domain": "leblibrary.com",
+        "email": "library@leblibrary.com",
         "category": "public_library",
-        "has_resource_page_signal": false,
+        "has_resource_page_signal": true,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/us?ref=community_resource_us",
         "mx_verified": true,
-        "captured_at": "2026-12-30T13:27:23Z"
+        "captured_at": "2026-12-30T19:27:48Z"
       }
     ]
   },
@@ -1269,7 +1261,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-30T13:26:08Z",
+    "checked_at": "2026-12-30T19:26:07Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1301,12 +1293,12 @@
         "id": 5,
         "name": "5. 生态门禁铁律 (F12零泄漏 & 16/16外部高权重资产200)",
         "ok": true,
-        "detail": "Gate A/B/C 6/6 · 外部大船 23/23 HTTP 200 · 0 F12泄漏"
+        "detail": "Gate A/B/C 6/6 · 外部大船 25/25 HTTP 200 · 0 F12泄漏"
       }
     ],
     "failed_summary": "",
     "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
   "ntfy_http": 200,
-  "ntfy_bytes": 890
+  "ntfy_bytes": 909
 }
