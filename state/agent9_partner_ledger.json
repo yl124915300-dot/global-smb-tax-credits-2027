@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T04:44:01.176412Z",
+  "updated_at": "2026-12-30T07:28:18.003854Z",
   "daily_cap": 60,
-  "sent_today": 8,
+  "sent_today": 16,
   "sent_this_run": 8,
-  "newly_queued": 1,
+  "newly_queued": 0,
   "source_hits": {
-    "wikidata": 1,
+    "wikidata": 0,
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 91,
-  "queue_size": 186,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 91 家（今日 8/60 · 待发池 47 家 · 本轮新掘 +1）",
+  "total_contacted": 99,
+  "queue_size": 178,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 99 家（今日 16/60 · 待发池 178 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -19,12 +19,13 @@
     "2026-12-27": 24,
     "2026-12-28": 32,
     "2026-12-29": 32,
-    "2026-12-30": 8
+    "2026-12-30": 16
   },
   "contacted_domains": [
     "3q-law.com",
     "aflcioefcu.org",
     "alerus.com",
+    "alfa-ev.de",
     "amg.com",
     "apexcleanenergy.com",
     "arcandledger.com",
@@ -33,11 +34,13 @@
     "bakerlaw.com",
     "bakertilly.com",
     "bankofamerica.com",
+    "belfry.bc.ca",
     "bodmanlaw.com",
     "camusocpa.com",
     "capserv.com",
     "carbonelawyers.com.au",
     "cfs.energy",
+    "changent.org",
     "cleanenergyfuels.com",
     "communityfirst.com.au",
     "cov.com",
@@ -51,6 +54,7 @@
     "ecopowersourceusa.com",
     "email.com",
     "embracehomeloans.com",
+    "energieverbraucher.de",
     "enrolledagent.com",
     "firstcitizens.com",
     "firstmarkcu.org",
@@ -76,6 +80,7 @@
     "mavencostseg.com",
     "maxfeld.legal",
     "mcdermottlaw.com",
+    "mermaidtheatre.ca",
     "midflorida.com",
     "moodys.com",
     "myvitruvio.com",
@@ -91,18 +96,21 @@
     "simongraeser.law",
     "smtg.jp",
     "solarservicescompany.com",
+    "sperr-notruf.de",
     "stockspot.com.au",
     "stratton.com.au",
     "strub.law",
     "talenenergy.com",
     "taxexperttoday.com",
     "tegfcu.com",
+    "theater-chemnitz.de",
     "theledgerlabs.com",
     "tmi.gr.jp",
     "touchstoneenergy.com",
     "uhcu.org",
     "umcu.org",
     "unofcu.org",
+    "urheberrechtsbuendnis.de",
     "usbank.com",
     "veritycu.com",
     "virtu.com",
@@ -115,134 +123,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "de",
-      "domain": "urheberrechtsbuendnis.de",
-      "email": "quittung@urheberrechtsbuendnis.de",
-      "source": "wikidata_p5:de",
-      "source_url": "http://www.urheberrechtsbuendnis.de",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "de",
-      "domain": "theater-chemnitz.de",
-      "email": "tickets@theater-chemnitz.de",
-      "source": "wikidata_p5:de",
-      "source_url": "https://www.theater-chemnitz.de/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "de",
-      "domain": "alfa-ev.de",
-      "email": "info@alfa-ev.de",
-      "source": "wikidata_p5:de",
-      "source_url": "https://www.alfa-ev.de/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "socialfinance.org.uk",
-      "email": "info@socialfinance.org.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.socialfinance.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "changent.org",
-      "email": "info@changent.org",
-      "source": "wikidata_p5:us",
-      "source_url": "http://www.nursefamilypartnership.org/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "bio-nano-consulting.com",
-      "email": "info@bio-nano-consulting.com",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.bio-nano-consulting.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "putneyartstheatre.org.uk",
-      "email": "info@putneyartstheatre.org.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.putneyartstheatre.org.uk",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "plantlife.org.uk",
-      "email": "membership@plantlife.org.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.plantlife.org.uk",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "energycomparison.co.uk",
-      "email": "info@energycomparison.co.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "https://robinhoodenergy.co.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "field.org.uk",
-      "email": "russel@field.org.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.field.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "socialfinance.org",
-      "email": "partnerships@socialfinance.org",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.socialfinance.org/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "de",
-      "domain": "energieverbraucher.de",
-      "email": "info@energieverbraucher.de",
-      "source": "wikidata_p3:de_q2",
-      "source_url": "https://www.energieverbraucher.de/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "de",
-      "domain": "sperr-notruf.de",
-      "email": "info@sperr-notruf.de",
-      "source": "wikidata_p3:de_q2",
-      "source_url": "https://www.sperr-notruf.de",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "mermaidtheatre.ca",
-      "email": "puppets@mermaidtheatre.ca",
-      "source": "wikidata_p3:ca_q2",
-      "source_url": "https://www.mermaidtheatre.ca/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "belfry.bc.ca",
-      "email": "hello@belfry.bc.ca",
-      "source": "wikidata_p3:ca_q2",
-      "source_url": "https://www.belfry.bc.ca/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "maginternational.org",
-      "email": "mag%3cinfo@maginternational.org",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "http://www.maginternational.org",
-      "discovered_at": "2026-12-30"
-    },
     {
       "cc": "ca",
       "domain": "atplive.com",
@@ -268,43 +148,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "uk",
-      "domain": "aat.org.uk",
-      "email": "customersupport@aat.org.uk",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "https://www.aat.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "ca",
       "domain": "gctc.ca",
       "email": "info@gctc.ca",
       "source": "wikidata_p3:ca_q2",
       "source_url": "https://www.gctc.ca/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "gwt.org.uk",
-      "email": "info@gwt.org.uk",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "https://www.gwt.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "thesmithfamily.com.au",
-      "email": "tsfmktg@thesmithfamily.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.thesmithfamily.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "familyhistoryfederation.com",
-      "email": "info@familyhistoryfederation.com",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "http://www.ffhs.org.uk/",
       "discovered_at": "2026-12-30"
     },
     {
@@ -348,14 +196,6 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "uk",
-      "domain": "nef.org.uk",
-      "email": "info@nef.org.uk",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "http://www.nef.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "us",
       "domain": "kff.org",
       "email": "kffmedia@kff.org",
@@ -364,75 +204,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "au",
-      "domain": "nationaltheatre.org.au",
-      "email": "boxoffice@nationaltheatre.org.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "http://www.nationaltheatre.org.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "nfcc.org",
-      "email": "info@nfcc.org",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "http://www.nfcc.org/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "taxinstitute.com.au",
-      "email": "tti@taxinstitute.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.taxinstitute.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "biicl.org",
-      "email": "info@biicl.org",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "http://www.biicl.org/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "fpnsw.org.au",
-      "email": "website@fpnsw.org.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.fpnsw.org.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "us",
       "domain": "delart.org",
       "email": "info@delart.org",
       "source": "wikidata_p3:us_q2",
       "source_url": "https://delart.org/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "cse.org.uk",
-      "email": "info@cse.org.uk",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "https://www.cse.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "ataxia.org.uk",
-      "email": "help@ataxia.org.uk",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "https://www.ataxia.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "the-bac.org",
-      "email": "info@the-bac.org",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "http://www.the-bac.org/",
       "discovered_at": "2026-12-30"
     },
     {
@@ -508,14 +284,6 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "uk",
-      "domain": "chartered.com.sg",
-      "email": "sales@chartered.com.sg",
-      "source": "bing_vertical",
-      "source_url": "http://www.chartered.com.cn/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "us",
       "domain": "ingstart.com",
       "email": "support@ingstart.com",
@@ -564,14 +332,6 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "uk",
-      "domain": "ddcreditunion.com",
-      "email": "office@ddcreditunion.com",
-      "source": "wikidata:uk_b1",
-      "source_url": "https://ddcreditunion.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "us",
       "domain": "servicecu.org",
       "email": "scu@servicecu.org",
@@ -585,14 +345,6 @@
       "email": "rbews@bdplaw.com",
       "source": "wikidata:ca_b1",
       "source_url": "https://www.bdplaw.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "palisadepartners.com.au",
-      "email": "enquiries@palisadepartners.com.au",
-      "source": "wikidata:au_b1",
-      "source_url": "https://palisadepartners.com.au/",
       "discovered_at": "2026-12-30"
     },
     {
@@ -612,14 +364,6 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "au",
-      "domain": "zeco.au",
-      "email": "hello@zeco.au",
-      "source": "wikidata:au_b1",
-      "source_url": "https://www.zecoenergy.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "de",
       "domain": "nikolgoetz.com",
       "email": "info@nikolgoetz.com",
@@ -636,14 +380,6 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "au",
-      "domain": "suncoastgreenenergyau.com",
-      "email": "info@suncoastgreenenergyau.com",
-      "source": "wikidata:au_b1",
-      "source_url": "https://suncoastgreenenergyau.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "de",
       "domain": "abcfinance.de",
       "email": "info@abcfinance.de",
@@ -657,22 +393,6 @@
       "email": "brown@danielbrownlaw.ca",
       "source": "wikidata:ca_b1",
       "source_url": "https://www.danielbrownlaw.ca/james-bray/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "bellemaisonmortgages.com",
-      "email": "hello@bellemaisonmortgages.com",
-      "source": "wikidata:uk_b1",
-      "source_url": "https://www.bellemaisonmortgages.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "greenwoodcapital.co.uk",
-      "email": "hello@greenwoodcapital.co.uk",
-      "source": "wikidata:uk_b1",
-      "source_url": "https://greenwoodcapital.co.uk",
       "discovered_at": "2026-12-30"
     },
     {
@@ -724,14 +444,6 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "au",
-      "domain": "solarbatterygroup.com.au",
-      "email": "hello@solarbatterygroup.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://solarbatterygroup.com.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "de",
       "domain": "sf.mpg.de",
       "email": "vollmar@sf.mpg.de",
@@ -780,35 +492,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "uk",
-      "domain": "thecpa.co.uk",
-      "email": "info@thecpa.co.uk",
-      "source": "wikidata:uk_b2",
-      "source_url": "https://www.thecpa.co.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "de",
       "domain": "dew21.de",
       "email": "kunden@dew21.de",
       "source": "wikidata:de_b2",
       "source_url": "https://www.dew21.de",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "frontierhe.com",
-      "email": "info@frontierhe.com",
-      "source": "wikidata:au_b2",
-      "source_url": "https://frontierhe.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "choiceenergy.com.au",
-      "email": "info@choiceenergy.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.choiceenergy.com.au",
       "discovered_at": "2026-12-30"
     },
     {
@@ -828,35 +516,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "uk",
-      "domain": "westmillenergy.coop",
-      "email": "info@westmillenergy.coop",
-      "source": "wikidata:uk_b2",
-      "source_url": "http://westmillsolar.coop/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "theatreship.co.uk",
-      "email": "info@theatreship.co.uk",
-      "source": "wikidata:uk_b2",
-      "source_url": "https://theatreship.co.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "us",
       "domain": "rwellslaw.com",
       "email": "rwells@rwellslaw.com",
       "source": "wikidata:us_b1",
       "source_url": "https://rwellslaw.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "academyoflaw.org.au",
-      "email": "aalsecretariat@academyoflaw.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.academyoflaw.org.au",
       "discovered_at": "2026-12-30"
     },
     {
@@ -873,14 +537,6 @@
       "email": "support@tateesq.com",
       "source": "wikidata:us_b1",
       "source_url": "https://www.tateesq.com",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "smartenergy.org.au",
-      "email": "info@smartenergy.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://smartenergy.org.au",
       "discovered_at": "2026-12-30"
     },
     {
@@ -1388,6 +1044,310 @@
       "discovered_at": "2026-12-27"
     },
     {
+      "cc": "ca",
+      "domain": "hjwucpa.com",
+      "email": "inquiry@hjwucpa.com",
+      "source": "wikidata",
+      "source_url": "https://www.hjwucpa.com/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "ca",
+      "domain": "accountor.ca",
+      "email": "info@accountor.ca",
+      "source": "wikidata",
+      "source_url": "https://accountor.ca",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "socialfinance.org.uk",
+      "email": "info@socialfinance.org.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.socialfinance.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "bio-nano-consulting.com",
+      "email": "info@bio-nano-consulting.com",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.bio-nano-consulting.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "putneyartstheatre.org.uk",
+      "email": "info@putneyartstheatre.org.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.putneyartstheatre.org.uk",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "plantlife.org.uk",
+      "email": "membership@plantlife.org.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.plantlife.org.uk",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "energycomparison.co.uk",
+      "email": "info@energycomparison.co.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "https://robinhoodenergy.co.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "field.org.uk",
+      "email": "russel@field.org.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.field.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "socialfinance.org",
+      "email": "partnerships@socialfinance.org",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.socialfinance.org/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "maginternational.org",
+      "email": "mag%3cinfo@maginternational.org",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "http://www.maginternational.org",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "aat.org.uk",
+      "email": "customersupport@aat.org.uk",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "https://www.aat.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "gwt.org.uk",
+      "email": "info@gwt.org.uk",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "https://www.gwt.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "thesmithfamily.com.au",
+      "email": "tsfmktg@thesmithfamily.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.thesmithfamily.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "familyhistoryfederation.com",
+      "email": "info@familyhistoryfederation.com",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "http://www.ffhs.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "nef.org.uk",
+      "email": "info@nef.org.uk",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "http://www.nef.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "nationaltheatre.org.au",
+      "email": "boxoffice@nationaltheatre.org.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "http://www.nationaltheatre.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "nfcc.org",
+      "email": "info@nfcc.org",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "http://www.nfcc.org/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "taxinstitute.com.au",
+      "email": "tti@taxinstitute.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.taxinstitute.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "biicl.org",
+      "email": "info@biicl.org",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "http://www.biicl.org/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "fpnsw.org.au",
+      "email": "website@fpnsw.org.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.fpnsw.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "cse.org.uk",
+      "email": "info@cse.org.uk",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "https://www.cse.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "ataxia.org.uk",
+      "email": "help@ataxia.org.uk",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "https://www.ataxia.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "the-bac.org",
+      "email": "info@the-bac.org",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "http://www.the-bac.org/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "chartered.com.sg",
+      "email": "sales@chartered.com.sg",
+      "source": "bing_vertical",
+      "source_url": "http://www.chartered.com.cn/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "ddcreditunion.com",
+      "email": "office@ddcreditunion.com",
+      "source": "wikidata:uk_b1",
+      "source_url": "https://ddcreditunion.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "palisadepartners.com.au",
+      "email": "enquiries@palisadepartners.com.au",
+      "source": "wikidata:au_b1",
+      "source_url": "https://palisadepartners.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "zeco.au",
+      "email": "hello@zeco.au",
+      "source": "wikidata:au_b1",
+      "source_url": "https://www.zecoenergy.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "suncoastgreenenergyau.com",
+      "email": "info@suncoastgreenenergyau.com",
+      "source": "wikidata:au_b1",
+      "source_url": "https://suncoastgreenenergyau.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "bellemaisonmortgages.com",
+      "email": "hello@bellemaisonmortgages.com",
+      "source": "wikidata:uk_b1",
+      "source_url": "https://www.bellemaisonmortgages.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "greenwoodcapital.co.uk",
+      "email": "hello@greenwoodcapital.co.uk",
+      "source": "wikidata:uk_b1",
+      "source_url": "https://greenwoodcapital.co.uk",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "solarbatterygroup.com.au",
+      "email": "hello@solarbatterygroup.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://solarbatterygroup.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "thecpa.co.uk",
+      "email": "info@thecpa.co.uk",
+      "source": "wikidata:uk_b2",
+      "source_url": "https://www.thecpa.co.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "frontierhe.com",
+      "email": "info@frontierhe.com",
+      "source": "wikidata:au_b2",
+      "source_url": "https://frontierhe.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "choiceenergy.com.au",
+      "email": "info@choiceenergy.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.choiceenergy.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "westmillenergy.coop",
+      "email": "info@westmillenergy.coop",
+      "source": "wikidata:uk_b2",
+      "source_url": "http://westmillsolar.coop/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "theatreship.co.uk",
+      "email": "info@theatreship.co.uk",
+      "source": "wikidata:uk_b2",
+      "source_url": "https://theatreship.co.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "academyoflaw.org.au",
+      "email": "aalsecretariat@academyoflaw.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.academyoflaw.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "smartenergy.org.au",
+      "email": "info@smartenergy.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://smartenergy.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
       "cc": "uk",
       "domain": "thompsons.law",
       "email": "enquiries@thompsons.law",
@@ -1577,22 +1537,6 @@
       "email": "info@auditconsultinggroup.co.uk",
       "source": "wikidata",
       "source_url": "https://auditconsultinggroup.co.uk/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "ca",
-      "domain": "hjwucpa.com",
-      "email": "inquiry@hjwucpa.com",
-      "source": "wikidata",
-      "source_url": "https://www.hjwucpa.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "ca",
-      "domain": "accountor.ca",
-      "email": "info@accountor.ca",
-      "source": "wikidata",
-      "source_url": "https://accountor.ca",
       "discovered_at": "2026-12-29"
     },
     {
