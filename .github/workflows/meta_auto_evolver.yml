@@ -2,13 +2,17 @@ name: Agent 8 Gemini 3.5 Commercial Evolution Brain
 
 on:
   # Native GitHub schedule disabled (prone to silent drops on free tier).
-  # Dispatched deterministically daily (47 1 * * * UTC) by Cloudflare Worker `civic-policy-a2a-rpc`.
+  # Dispatched deterministically every 12h (47 1,13 * * * UTC) by Cloudflare Worker `civic-policy-a2a-rpc`.
   workflow_dispatch:
 
 permissions:
   contents: write
   pull-requests: write
   models: read
+
+concurrency:
+  group: repo-main-sync
+  cancel-in-progress: false
 
 jobs:
   meta-auto-evolve:

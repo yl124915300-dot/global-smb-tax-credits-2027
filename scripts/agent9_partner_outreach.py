@@ -183,7 +183,7 @@ def is_candidate_url(url: str) -> bool:
     return not any(b in low for b in BAD_DOMAIN_TOKENS)
 
 
-def harvest_wikidata_firms(cc: str, limit: int = 90) -> list[str]:
+def harvest_wikidata_firms(cc: str, limit: int = 240) -> list[str]:
     qid = WIKIDATA_COUNTRY_QIDS.get(cc)
     if not qid:
         return []
@@ -193,15 +193,17 @@ def harvest_wikidata_firms(cc: str, limit: int = 90) -> list[str]:
         "{ ?org wdt:P31/wdt:P279* wd:Q192907 } UNION "
         "{ ?org wdt:P452 wd:Q4116214 } UNION "
         "{ ?org wdt:P31 wd:Q613142 } UNION "
+        "{ ?org wdt:P31 wd:Q745877 } UNION "
         "{ ?org wdt:P452 wd:Q837171 } UNION "
-        "{ ?org wdt:P452 wd:Q189118 } "
+        "{ ?org wdt:P452 wd:Q189118 } UNION "
+        "{ ?org wdt:P452 wd:Q12705 } "
         f"}} LIMIT {limit}"
     )
     url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(sparql)
     try:
         cp = subprocess.run(
-            ["/usr/bin/curl", "-4", "-sS", "--max-time", "16", "-A", "CivicPolicyDesk-PartnerFinder/4.2 (mailto:support@civicpolicydesk.xyz)", url],
-            capture_output=True, text=True, timeout=20,
+            ["/usr/bin/curl", "-4", "-sS", "--max-time", "22", "-A", "CivicPolicyDesk-PartnerFinder/7.0 (mailto:support@civicpolicydesk.xyz)", url],
+            capture_output=True, text=True, timeout=26,
         )
         if cp.returncode == 0 and cp.stdout.strip().startswith("{"):
             bindings = json.loads(cp.stdout).get("results", {}).get("bindings", [])

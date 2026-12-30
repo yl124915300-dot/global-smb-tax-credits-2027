@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: repo-main-sync
+  cancel-in-progress: false
+
 jobs:
   policy-swarm-and-sync:
     runs-on: ubuntu-latest
