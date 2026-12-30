@@ -57,7 +57,7 @@ BAD_PREFIXES = (
     "webmaster@", "legal@", "dmca@", "security@", "billing@", "invoices@", "sample@", "example@",
     "support@wix", "support@wordpress", "filler@", "name@", "user@", "test@", "admin@",
     "www_admin@", "press@", "media@", "pr@", "socialmedia@", "fraud", "hr.", "careers@",
-    "jobs@", "email@", "your@", "unsubscribe@", "uniarchiv@",
+    "jobs@", "email@", "your@", "unsubscribe@", "uniarchiv@", "tickets@", "boxoffice@", "puppets@", "quittung@", "u003e",
 )
 BAD_DOMAIN_TOKENS = (
     "duckduckgo", "bing.com", "microsoft.com", "youtube", "facebook", "linkedin", "reddit",
@@ -79,6 +79,11 @@ BAD_DOMAIN_TOKENS = (
     "reuters.", "bloomberg.", "siemens.", "entra1.com", "albergeiger", "einmahl-works", "dr-peters", "ikb.de",
     "bbam.com", "bcaresearch", "cartaworldwide", "evolveetfs", "ig.ca", "bdc.ca", "odega.de",
     "lindhorst-gruppe", "bippesbrandao",
+    # Arts, entertainment, theatre, music, religion, sports & unrelated culture orgs
+    "theater", "theatre", "puppets", "opera", "philharmonie", "ballet", "gallery", "orchestra",
+    "choir", "festival", "church", "parish", "sports-club", "sportverein", "symphony", "concert",
+    "cinema", "zoo", "aquarium", "botanic", "belfry", "kultur", "kirchen", "kunsthalle",
+    "schauspiel", "buehne", "musikschule", "chor", "urheberrecht",
 )
 PARTNER_INDUSTRY_WHITELIST_RE = re.compile(
     r"(?:tax|cpa|account|ledger|bookkeep|audit|payroll|fiscal|steuer|kanzlei|recht|law|legal|lawyer|"
@@ -169,9 +174,22 @@ def is_valid_business_email(email: str) -> bool:
     return True
 
 
+ARTS_RELIGION_SPORTS_TOKENS = (
+    "theater", "theatre", "puppets", "opera", "philharmonie", "ballet", "museum", "gallery",
+    "orchestra", "choir", "festival", "church", "parish", "sports-club", "sportverein",
+    "symphony", "concert", "cinema", "zoo", "aquarium", "botanic", "belfry", "kultur",
+    "kirchen", "kunsthalle", "schauspiel", "buehne", "musikschule", "urheberrecht",
+    "delart", "savingcranes", "savingplaces", "atplive", "gctc.ca", "ent-nts.ca", "usitt.org",
+    "norml.org", "afa.net", "aspt.net", "letpub.com", "plant-", "planck",
+)
+
+
 def is_relevant_partner_domain(domain: str, title_or_source: str = "") -> bool:
-    blob = f"{domain} {title_or_source}".lower()
-    if any(bad in domain.lower() for bad in BAD_DOMAIN_TOKENS):
+    dom_low = str(domain or "").lower()
+    blob = f"{dom_low} {title_or_source}".lower()
+    if any(bad in dom_low for bad in BAD_DOMAIN_TOKENS):
+        return False
+    if any(bad in blob for bad in ARTS_RELIGION_SPORTS_TOKENS):
         return False
     return bool(PARTNER_INDUSTRY_WHITELIST_RE.search(blob))
 
