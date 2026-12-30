@@ -592,7 +592,7 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
     if paid == 0 and checkouts == 0 and calcs >= 20:
         return {
             "regime": "CIVIC_SERVICE_V4",
-            "regime_cn": "🏛️ v4.0 实打实政务服务档",
+            "regime_cn": "🏛️ v7.0 跨年双端工作台 & 全流程导航档",
             "card_mode": "civic_service_v4",
             "target_country": top_cc,
             "slot_allocation": "70/30",
