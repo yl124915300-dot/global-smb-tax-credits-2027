@@ -1,16 +1,16 @@
 {
   "schema_version": "6.0.0",
   "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/1.0",
-  "updated_at": "2026-12-30T07:28:23Z",
+  "updated_at": "2026-12-30T13:27:53Z",
   "ttl_seconds": 21600,
   "compliance_notice": "Independent statutory preparation tool. Official government applications are always 100% FREE on official government portals.",
   "meta_queen": {
     "queen_id": "meta_queen_orchestrator",
-    "cycle_slot": 1457,
+    "cycle_slot": 1458,
     "focus_countries": [
       "us",
       "de",
-      "ca"
+      "au"
     ],
     "latest_brain_diagnosis": "当前总体精算率达22.5%（JP 66.7%、AU 46.7%表现抢眼），但微漏斗后半程断层：访客120人、精算27人，而样张留资、结账点击及付费数仍为0，急需打通交互后转化路径。",
     "recent_0h_gazette_alerts": [],

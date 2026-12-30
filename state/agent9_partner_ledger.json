@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T12:38:41.802217Z",
+  "updated_at": "2026-12-30T13:27:47.013639Z",
   "daily_cap": 60,
-  "sent_today": 16,
+  "sent_today": 24,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,9 +9,9 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 99,
-  "queue_size": 90,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 99 家（今日 16/60 · 待发池 178 家 · 本轮新掘 +0）",
+  "total_contacted": 107,
+  "queue_size": 82,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 107 家（今日 24/60 · 待发池 82 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -19,10 +19,11 @@
     "2026-12-27": 24,
     "2026-12-28": 32,
     "2026-12-29": 32,
-    "2026-12-30": 16
+    "2026-12-30": 24
   },
   "contacted_domains": [
     "3q-law.com",
+    "abcfinance.de",
     "aflcioefcu.org",
     "alerus.com",
     "alfa-ev.de",
@@ -47,6 +48,7 @@
     "cozen.com",
     "crash2.zhihu.com",
     "crowell.com",
+    "cummings.law",
     "cwan.com",
     "davispolk.com",
     "deweyleboeuf.com",
@@ -56,6 +58,7 @@
     "embracehomeloans.com",
     "energieverbraucher.de",
     "enrolledagent.com",
+    "financemadesimple.de",
     "firstcitizens.com",
     "firstmarkcu.org",
     "fitchsolutions.com",
@@ -74,6 +77,9 @@
     "indexworld.net",
     "ithinkfi.org",
     "janestreet.com",
+    "klimawirtschaft.org",
+    "lambdalegal.org",
+    "lefkofflaw.com",
     "lendup.com",
     "lfcu.org",
     "lw.com",
@@ -97,10 +103,12 @@
     "smtg.jp",
     "solarservicescompany.com",
     "sperr-notruf.de",
+    "steuerzahler.de",
     "stockspot.com.au",
     "stratton.com.au",
     "strub.law",
     "talenenergy.com",
+    "tax1099.com",
     "taxexperttoday.com",
     "tegfcu.com",
     "theater-chemnitz.de",
@@ -124,102 +132,6 @@
   ],
   "queue": [
     {
-      "cc": "de",
-      "domain": "steuerzahler.de",
-      "email": "info@steuerzahler.de",
-      "source": "wikidata_p3:de_q2",
-      "source_url": "https://www.steuerzahler.de/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "lambdalegal.org",
-      "email": "members@lambdalegal.org",
-      "source": "wikidata_p3:us_q2",
-      "source_url": "https://www.lambdalegal.org/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "tax1099.com",
-      "email": "support@tax1099.com",
-      "source": "bing_vertical",
-      "source_url": "https://www.tax1099.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "bdplaw.com",
-      "email": "rbews@bdplaw.com",
-      "source": "wikidata:ca_b1",
-      "source_url": "https://www.bdplaw.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "de",
-      "domain": "financemadesimple.de",
-      "email": "kontakt@financemadesimple.de",
-      "source": "wikidata:de_b1",
-      "source_url": "https://www.financemadesimple.de",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "de",
-      "domain": "abcfinance.de",
-      "email": "info@abcfinance.de",
-      "source": "wikidata:de_b1",
-      "source_url": "https://www.abcfinance.de/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "danielbrownlaw.ca",
-      "email": "brown@danielbrownlaw.ca",
-      "source": "wikidata:ca_b1",
-      "source_url": "https://www.danielbrownlaw.ca/james-bray/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "cummings.law",
-      "email": "chad@cummings.law",
-      "source": "wikidata:us_b1",
-      "source_url": "https://www.cummings.law",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "us",
-      "domain": "lefkofflaw.com",
-      "email": "info@lefkofflaw.com",
-      "source": "wikidata:us_b1",
-      "source_url": "https://lefkofflaw.com",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "vilkhovlaw.ca",
-      "email": "ivilkhov@vilkhovlaw.ca",
-      "source": "wikidata:ca_b1",
-      "source_url": "https://vilkhovlaw.ca/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "de",
-      "domain": "klimawirtschaft.org",
-      "email": "stiftung@klimawirtschaft.org",
-      "source": "wikidata:de_b2",
-      "source_url": "https://klimawirtschaft.org",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "bracketplanning.ca",
-      "email": "info@bracketplanning.ca",
-      "source": "wikidata:ca_b1",
-      "source_url": "https://bracketplanning.ca",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "us",
       "domain": "rwellslaw.com",
       "email": "rwells@rwellslaw.com",
@@ -228,35 +140,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "ca",
-      "domain": "rapidexfinancial.com",
-      "email": "info@rapidexfinancial.com",
-      "source": "wikidata:ca_b1",
-      "source_url": "https://rapidexfinancial.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "tcenergy.com",
-      "email": "build_strong@tcenergy.com",
-      "source": "wikidata:ca_b2",
-      "source_url": "https://www.tcenergy.com",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "us",
       "domain": "atadvisors.law",
       "email": "johnlee@atadvisors.law",
       "source": "wikidata:us_b1",
       "source_url": "https://www.aviationtransactionadvisors.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "ca",
-      "domain": "energyperformanceprogram.ca",
-      "email": "info@energyperformanceprogram.ca",
-      "source": "wikidata:ca_b2",
-      "source_url": "https://saveonenergy.ca/",
       "discovered_at": "2026-12-30"
     },
     {
@@ -476,6 +364,126 @@
       "discovered_at": "2026-12-29"
     },
     {
+      "cc": "au",
+      "domain": "thesmithfamily.com.au",
+      "email": "tsfmktg@thesmithfamily.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.thesmithfamily.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "taxinstitute.com.au",
+      "email": "tti@taxinstitute.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.taxinstitute.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "palisadepartners.com.au",
+      "email": "enquiries@palisadepartners.com.au",
+      "source": "wikidata:au_b1",
+      "source_url": "https://palisadepartners.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "suncoastgreenenergyau.com",
+      "email": "info@suncoastgreenenergyau.com",
+      "source": "wikidata:au_b1",
+      "source_url": "https://suncoastgreenenergyau.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "solarbatterygroup.com.au",
+      "email": "hello@solarbatterygroup.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://solarbatterygroup.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "choiceenergy.com.au",
+      "email": "info@choiceenergy.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.choiceenergy.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "academyoflaw.org.au",
+      "email": "aalsecretariat@academyoflaw.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.academyoflaw.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "smartenergy.org.au",
+      "email": "info@smartenergy.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://smartenergy.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "ca",
+      "domain": "bdplaw.com",
+      "email": "rbews@bdplaw.com",
+      "source": "wikidata:ca_b1",
+      "source_url": "https://www.bdplaw.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "ca",
+      "domain": "danielbrownlaw.ca",
+      "email": "brown@danielbrownlaw.ca",
+      "source": "wikidata:ca_b1",
+      "source_url": "https://www.danielbrownlaw.ca/james-bray/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "ca",
+      "domain": "vilkhovlaw.ca",
+      "email": "ivilkhov@vilkhovlaw.ca",
+      "source": "wikidata:ca_b1",
+      "source_url": "https://vilkhovlaw.ca/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "ca",
+      "domain": "bracketplanning.ca",
+      "email": "info@bracketplanning.ca",
+      "source": "wikidata:ca_b1",
+      "source_url": "https://bracketplanning.ca",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "ca",
+      "domain": "rapidexfinancial.com",
+      "email": "info@rapidexfinancial.com",
+      "source": "wikidata:ca_b1",
+      "source_url": "https://rapidexfinancial.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "ca",
+      "domain": "tcenergy.com",
+      "email": "build_strong@tcenergy.com",
+      "source": "wikidata:ca_b2",
+      "source_url": "https://www.tcenergy.com",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "ca",
+      "domain": "energyperformanceprogram.ca",
+      "email": "info@energyperformanceprogram.ca",
+      "source": "wikidata:ca_b2",
+      "source_url": "https://saveonenergy.ca/",
+      "discovered_at": "2026-12-30"
+    },
+    {
       "cc": "ca",
       "domain": "ledgerlogic.ca",
       "email": "info@ledgerlogic.ca",
@@ -604,27 +612,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "au",
-      "domain": "thesmithfamily.com.au",
-      "email": "tsfmktg@thesmithfamily.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.thesmithfamily.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "uk",
       "domain": "familyhistoryfederation.com",
       "email": "info@familyhistoryfederation.com",
       "source": "wikidata_p3:uk_q2",
       "source_url": "http://www.ffhs.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "taxinstitute.com.au",
-      "email": "tti@taxinstitute.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.taxinstitute.com.au/",
       "discovered_at": "2026-12-30"
     },
     {
@@ -644,35 +636,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "au",
-      "domain": "palisadepartners.com.au",
-      "email": "enquiries@palisadepartners.com.au",
-      "source": "wikidata:au_b1",
-      "source_url": "https://palisadepartners.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "suncoastgreenenergyau.com",
-      "email": "info@suncoastgreenenergyau.com",
-      "source": "wikidata:au_b1",
-      "source_url": "https://suncoastgreenenergyau.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "uk",
       "domain": "bellemaisonmortgages.com",
       "email": "hello@bellemaisonmortgages.com",
       "source": "wikidata:uk_b1",
       "source_url": "https://www.bellemaisonmortgages.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "solarbatterygroup.com.au",
-      "email": "hello@solarbatterygroup.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://solarbatterygroup.com.au",
       "discovered_at": "2026-12-30"
     },
     {
@@ -684,35 +652,11 @@
       "discovered_at": "2026-12-30"
     },
     {
-      "cc": "au",
-      "domain": "choiceenergy.com.au",
-      "email": "info@choiceenergy.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.choiceenergy.com.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
       "cc": "uk",
       "domain": "westmillenergy.coop",
       "email": "info@westmillenergy.coop",
       "source": "wikidata:uk_b2",
       "source_url": "http://westmillsolar.coop/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "academyoflaw.org.au",
-      "email": "aalsecretariat@academyoflaw.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.academyoflaw.org.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "smartenergy.org.au",
-      "email": "info@smartenergy.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://smartenergy.org.au",
       "discovered_at": "2026-12-30"
     },
     {
