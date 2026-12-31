@@ -1321,13 +1321,34 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
 </body>
 </html>
 """
-    # v4.1.1 F12 Zero-Leak Guard: scrub locked internal agency form codes from public peripheral guides
-    _f12_re = re.compile(
-        r"\b(Schedule\s*8812|Schedule\s*EIC|Form\s*8862|Form\s*8863|Form\s*8880|Form\s*2441|"
-        r"Form\s*8889|Form\s*8962|Notice\s*CP05|TC\s*570|BzA-ID|TPB-ID|AA1A|PIP2|PC1|CRMR1|MS016|RC66|RC725)\b|第55号の5",
-        re.I,
-    )
-    return _f12_re.sub("Official Agency Form", out_html)
+    # v7.1.2 Natural-Language F12 Zero-Leak Guard: replace locked internal codes with fluent human terms (zero "Form Official Agency Form" artifacts)
+    _nl_replacements = [
+        (r"\b(?:IRS\s+)?Notice\s*CP05\b", "IRS 60-Day Income Verification Notice"),
+        (r"\b(?:IRS\s+)?Schedule\s*8812\b", "IRS Child Tax Credit Worksheet"),
+        (r"\b(?:IRS\s+)?Schedule\s*EIC\b", "IRS Earned Income Credit Schedule"),
+        (r"\b(?:IRS\s+)?Form\s*8862\b", "IRS Credit Recertification Filing"),
+        (r"\b(?:IRS\s+)?Form\s*8863\b", "IRS Education Credit (AOTC) Filing"),
+        (r"\b(?:IRS\s+)?Form\s*8880\b", "IRS Retirement Saver's Credit Filing"),
+        (r"\b(?:IRS\s+)?Form\s*2441\b", "IRS Child & Dependent Care Filing"),
+        (r"\b(?:IRS\s+)?Form\s*8889\b", "IRS Health Savings Account (HSA) Filing"),
+        (r"\b(?:IRS\s+)?Form\s*8962\b", "IRS Marketplace Premium Credit Reconciliation"),
+        (r"\bTC\s*570\b", "IRS Refund Hold Transcript Flag"),
+        (r"\bBzA-ID\b", "KfW-Experten-Bestätigung vor Antragstellung"),
+        (r"\bTPB-ID\b", "BAFA-Projektbeschreibung vor Antragstellung"),
+        (r"§\s*35a\b", "EStG-Handwerkerbonus"),
+        (r"§\s*35c\b", "EStG-Sanierungsbonus"),
+        (r"\b(?:Form\s+)?AA1A\b", "DWP Attendance Allowance Claim Pack"),
+        (r"\b(?:Form\s+)?PIP2\b", "DWP PIP Functional Questionnaire"),
+        (r"\b(?:Form\s+)?PC1\b", "DWP Pension Credit Application"),
+        (r"\b(?:Form\s+)?CRMR1\b", "DWP Mandatory Reconsideration Request"),
+        (r"\b(?:Form\s+)?MS016\b", "Medicare Safety Net Family Registration"),
+        (r"\b(?:Form\s+)?RC66\b", "CRA Canada Child Benefit Application"),
+        (r"\b(?:Form\s+)?RC725\b", "CRA FHSA Election Filing"),
+        (r"第55号の5", "ワンストップ特例申請書"),
+    ]
+    for _pat, _rep in _nl_replacements:
+        out_html = re.sub(_pat, _rep, out_html, flags=re.I)
+    return out_html
 
 
 def run_agent5_publish(cleared: list, repo_dir: Path, gh_user: str, gh_repo: str, push_idx: bool, blackboard: dict):

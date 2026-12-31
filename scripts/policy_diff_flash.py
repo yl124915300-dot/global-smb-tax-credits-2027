@@ -341,7 +341,8 @@ def sanitize_public_text(text: str, self_audit_mod) -> str:
     """Ensure zero F12 locked codes and zero legacy banned terms ever enter generated flash HTML."""
     out = str(text or "")
     if self_audit_mod is not None:
-        out = self_audit_mod.F12_LOCKED_CODES_RE.sub("Official Agency Form", out)
+        out = self_audit_mod.F12_LOCKED_CODES_RE.sub("official agency filing", out)
+        out = re.sub(r"\b(Form\s+)+official agency filing\b", "official agency filing", out, flags=re.I)
         for _, rx in self_audit_mod.CONSTITUTIONAL_BAN_PATTERNS:
             out = rx.sub("[Sunset Rule]", out)
     return out
