@@ -375,6 +375,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         (r"\(Optional Full PDF Kit A\$15\)", "(Optional Full PDF Kit A$14.90)"),
         (r'"toolkit_price":\s*"\$12\b', '"toolkit_price": "$9.90'),
         (r'"toolkit_price":\s*"14\s*€', '"toolkit_price": "9,90 €'),
+        (r"\b14\s*€", "9,90 €"),
         (r'"toolkit_price":\s*"£9\.90', '"toolkit_price": "£7.90'),
         (r'"toolkit_price":\s*"A\$15\b', '"toolkit_price": "A$14.90'),
     ]
