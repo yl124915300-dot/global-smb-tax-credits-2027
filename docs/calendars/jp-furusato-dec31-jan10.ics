@@ -6,26 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:CivicPolicyDesk Official Policy Deadlines
 BEGIN:VEVENT
 UID:jp-furusato-dec31-2026@civicpolicydesk.xyz
-DTSTAMP:20261231T081311Z
-DTSTART:20270315T000000Z
-DTEND:20270315T010000Z
-SUMMARY:【締切】ふるさと納税2027年 確定申告提出＆みらいエコ住宅確認
+DTSTAMP:20261231T150440Z
+DTSTART:20261231T000000Z
+DTEND:20261231T010000Z
+SUMMARY:【締切】ふるさと納税2026年分 寄附決済＆みらいエコ住宅確認
 DESCRIPTION:2026年分のふるさと納税寄附は12月31日23:59決済完了分まで。住宅ローン控除・医療費控除との併用時はワンストップ特例が無効になる点に注意！3秒無料診断＆不備ゼロPDFチェックリスト：https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm
 URL:https://civicpolicydesk.xyz/citizen/jp?ref=ics_calendar_alarm
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT72H
-DESCRIPTION:72h Left — 【締切】ふるさと納税2027年 確定申告提出＆みらいエコ住宅確認
+DESCRIPTION:72h Left — 【締切】ふるさと納税2026年分 寄附決済＆みらいエコ住宅確認
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT24H
-DESCRIPTION:24h Final Alert — 【締切】ふるさと納税2027年 確定申告提出＆みらいエコ住宅確認
+DESCRIPTION:24h Final Alert — 【締切】ふるさと納税2026年分 寄附決済＆みらいエコ住宅確認
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-onestop-jan10-2027@civicpolicydesk.xyz
-DTSTAMP:20261231T081311Z
+DTSTAMP:20261231T150440Z
 DTSTART:20270110T000000Z
 DTEND:20270110T010000Z
 SUMMARY:【1/10必着】ふるさと納税 ワンストップ特例申請書 提出期限

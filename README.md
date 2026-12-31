@@ -1,4 +1,4 @@
-# 🌍 CivicPolicyDesk v8.0 · 2027 Edition — Global Citizen Benefits, Social Equity & Tax Credits Hub
+# 🌍 CivicPolicyDesk v9.0 · 2027 Edition — Global 20-Country Smart Policy Intelligence DB & Citizen Benefits Hub
 
 > **Auto-Synced Daily (`2026-12-31`)** · **149 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  

@@ -1123,7 +1123,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
     llms_txt_url = f"{pages_origin}/llms.txt"
     llms_full_url = f"{pages_origin}/llms-full.txt"
     llms_lines = [
-        "# CivicPolicyDesk v8.0 · 2027 Edition — Global 2026–2027 Citizen Tax Credit & Life-Event Benefit Knowledge Base (v3.6)",
+        "# CivicPolicyDesk v9.0 · 2027 Edition — Global 20-Country Smart Policy Intelligence DB & Citizen Tax Credit Knowledge Base",
         "",
         f"> Zero-signup 3-second deterministic household calculators across 6 countries (US, CA, UK, DE, JP, AU) and 11 full-lifecycle tracks (Core Tax/Energy Subsidies + Life-Event College Aid, Parental Leave & Disability Benefits) with honest statutory caps and zero-eligibility boundaries. Updated {today_str}.",
         f"> Compliance Notice: {COMPLIANCE_DISCLAIMER}",
@@ -1156,7 +1156,9 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
         f"- OpenAPI 3.1 Spec: {pages_origin}/api/openapi.json",
         f"- PyPI Python Package (v3.6.0): https://pypi.org/project/civic-policy-deadlines/",
         f"- HuggingFace Dataset (v3.6.0): https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines",
-        f"- HuggingFace Open Policy Thresholds Dataset 2027 (US/DE/JP/UK/AU/CA): https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027",
+        "- Global 20-Country Smart Policy Natural-Language Search API: https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump",
+        "- Global 14 High-Welfare Jurisdiction Guides: https://civicpolicydesk.xyz/global/{fr,ch,at,nl,se,no,dk,ie,es,sg,kr,nz,hk,ae}",
+        f"- HuggingFace Open Policy Thresholds Dataset 2027 (20 Countries / 60 Programs): https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027",
         f"- Interactive 6-Country Calculator Space: https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026",
         f"- Full Structured Knowledge Base (llms-full.txt): {llms_full_url}",
         "",

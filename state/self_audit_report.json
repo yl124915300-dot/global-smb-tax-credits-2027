@@ -1,7 +1,7 @@
 {
   "ok": true,
   "syndication_alert": false,
-  "audited_at": "2026-12-31T13:28:46Z",
+  "audited_at": "2026-12-31T14:47:50Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
   "gate_a_paths": {
     "ok": true,
