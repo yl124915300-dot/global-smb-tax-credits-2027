@@ -1,7 +1,39 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T13:47:52Z",
+  "updated_at": "2026-12-31T01:47:54Z",
   "topics": [
+    {
+      "cc": "us",
+      "track": "core",
+      "slug": "b2c-us-irs-notice-cp05-delay-resolution-guide",
+      "query": "irs notice cp05 past 60 days",
+      "title": "IRS Notice CP05 Past 60 Days Review & Income Verification Resolution Guide 2027",
+      "h1": "🇺🇸 IRS Notice CP05 Past 60 Days Review & Income Verification Resolution Guide 2027",
+      "form_code": "Notice CP05 / Form 1040",
+      "cap": "Full Refund Hold Release",
+      "deadline": "2027-04-15",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "针对美国IRS CP05长达60天以上审核与收入核对延迟的高频真实痛点，提供合规复核路径与证据清单指引。",
+      "created_at": "2026-12-31T01:47:54Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
+    {
+      "cc": "de",
+      "track": "life",
+      "slug": "b2c-de-elterngeld-steuerklasse-wechseln-frist-guide",
+      "query": "elterngeld steuerklasse wechseln frist",
+      "title": "Elterngeld Steuerklasse Wechseln Frist & 7-Monats-Regel Optimierung 2027",
+      "h1": "🇩🇪 Elterngeld Steuerklasse Wechseln Frist & 7-Monats-Regel Optimierung 2027",
+      "form_code": "BEEG Elterngeldantrag",
+      "cap": "Max. 1.800 € / Monat",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "精准契合德国父母关于Elterngeld税级变更期限与7个月规则的搜索热点，最大化育儿金基数。",
+      "created_at": "2026-12-31T01:47:54Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
     {
       "cc": "us",
       "track": "life",
@@ -442,48 +474,6 @@
         "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2026-12-29T19:26:18Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-tokyo-zero-emi-housing-subsidy-2026-2027",
-      "query": "tokyo zero emission housing subsidy 2400000 yen application 2026 2027",
-      "title": "Tokyo Zero-Emi Housing Subsidy Guide: Claiming Up to ¥2,400,000",
-      "h1": "🇯🇵 Tokyo Zero-Emi Housing Subsidy Guide: Claiming Up to ¥2,400,000",
-      "form_code": "Tokyo Zero-Emi Application Form",
-      "cap": "¥2,400,000",
-      "deadline": "2027-03-31",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-29T13:26:30Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "admin",
-      "slug": "b2c-jp-ikukyu-shien-giving-childcare-benefit-2026-2027",
-      "query": "post birth childcare support benefit Japan 100 percent net pay 2026",
-      "title": "Japan Post-Birth Childcare Support Benefit Guide: Securing 100% Net Wage Replacement",
-      "h1": "🇯🇵 Japan Post-Birth Childcare Support Benefit Guide: Securing 100% Net Wage Replacement",
-      "form_code": "Employment Insurance Childcare Form",
-      "cap": "¥471,000 monthly cap",
-      "deadline": "2027-06-30",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-29T13:26:30Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
     }
   ]

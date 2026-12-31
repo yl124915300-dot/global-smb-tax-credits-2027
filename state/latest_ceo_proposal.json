@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-30T13:47:52Z",
+  "generated_at": "2026-12-31T01:47:54Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
   "diagnosis_code": "LEAD_TO_PAID_GAP",
-  "diagnosis_zh": "访问量122人、精算29次(整体转化率23.8%)，其中JP达66.7%、AU达46.7%、DE达20.6%，但留资与付费仍滞后为0。",
-  "autonomous_action_zh": "基于美德日英澳加真实搜索痛点，动态增补高意向长尾指南，优化精算到样张预览转化。",
-  "main_site_ceo_proposal_zh": "在交互计算结果页嵌入「零PII合规本地实时PDF样张预览滑块」，让用户无须留资即可直视加密盲区。",
+  "diagnosis_zh": "全站访客124人，计算30次（整体转化率24.2%），其中US(46访客/7计算/15.2%)、DE(35访客/7计算/20.0%)、AU(15访客/7计算/46.7%)、JP(9访客/6计算/66.7%)表现良好，但留资与支付仍为0，漏斗断层在精算结果到样张预览之间的转化。",
+  "autonomous_action_zh": "正在基于各国高频真实搜索痛点（如IRS CP05与Elterngeld期限）深度对齐2027最新法规条文，扩充长尾精准指南页。",
+  "main_site_ceo_proposal_zh": "在计算结果页首屏直接开启‘零隐私A4样张一键解密预审’，允许用户无跳转直接预览前3项核心计算扣除额的官方排版。",
   "injected_topics": [
     {
       "cc": "us",
-      "slug": "b2c-us-fafsa-parent-asset-allowance-2027",
-      "title": "2027 FAFSA Parent Asset Protection Allowance & Net Worth Calculation Guide"
+      "slug": "b2c-us-irs-notice-cp05-delay-resolution-guide",
+      "title": "IRS Notice CP05 Past 60 Days Review & Income Verification Resolution Guide 2027"
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-medical-expense-vs-selfmed-2027",
-      "title": "2027年確定申告：医療費控除とセルフメディケーション税制の損益分岐点・最適自動判定ガイド"
+      "cc": "de",
+      "slug": "b2c-de-elterngeld-steuerklasse-wechseln-frist-guide",
+      "title": "Elterngeld Steuerklasse Wechseln Frist & 7-Monats-Regel Optimierung 2027"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "实验 exp-2026-12-30-de 仍在24h观察窗(12.0h)，暂不提前下结论"
+    "✅ 实验 exp-2026-12-30-de 验效胜出(Δ活人+4/Δ精算+3/Δ留资+0/Δ点击+0)，已归档进经验库"
   ],
-  "ntfy_one_liner": "访问量122人、精算29次(整体转化率23.8%)，其中JP达66.7%、AU达46.7%、DE达20.6%，但留资与付费仍滞后为0。｜已自主注入2个高痛点长尾词；主站建议：在交互计算结果页嵌入「零PII合规本地实时PDF样张预览滑块」，让用户无须留资即可直视加密盲区。"
+  "ntfy_one_liner": "全站访客124人，计算30次（整体转化率24.2%），其中US(46访客/7计算/15.2%)、DE(35访客/7计算/20.0%)、AU(15访客/7计算/46.7%)、JP(9访客/6计算/66.7%)表现良好，但留资与支付仍为0，漏斗断层在精算结果到样张预览之间的转化。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页首屏直接开启‘零隐私A4样张一键解密预审’，允许用户无跳转直接预览前3项核心计算扣除额的官方排版。"
 }
