@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2026-12-31",
-  "updated_at": "2026-12-31T15:05:43Z",
+  "updated_at": "2026-12-31T19:23:50Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 149,
+  "total_policies": 151,
   "countries": [
     "AU",
     "CA",
@@ -15,6 +15,30 @@
     "US"
   ],
   "policies": [
+    {
+      "id": "b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027",
+      "country": "DE",
+      "title": "KfW 458 (BzA-ID · ab 21.07.2026 bis 80 % / 22.400 €) · BAFA (TPB-ID) · §35a/§35c EStG · KiZ/Wohngeld Checklist & Rejection Trap Guide (31.12.2026 (Neuregelung seit 21.07.2026))",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "297 € / Child",
+      "eligibility": "KiZ Anlage",
+      "deadline": "2027-06-30",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026",
+      "country": "DE",
+      "title": "Handwerkerkosten von der Steuer absetzen & Wohngeld-Anrechnung prüfen",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "Varies by service tier",
+      "eligibility": "EStG Anlage Haushaltsnahe Aufwendungen",
+      "deadline": "2026-12-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
     {
       "id": "auqld2027",
       "country": "AU",

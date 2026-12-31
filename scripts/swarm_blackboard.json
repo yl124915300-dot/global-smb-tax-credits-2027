@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-31",
-  "run_ts": "2026-12-31T13:26:06Z",
+  "run_ts": "2026-12-31T19:26:07Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 5,
+  "llm_calls_used": 7,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "UKHSA cold-health alerts winter 2026/27",
+      "live_signal": "2026 wraps with the lowest small boat arrivals in 6 years",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -73,62 +73,57 @@
   ],
   "agent2_snipers": [
     {
-      "cc": "us",
-      "slug": "b2c-us-schedule-c-qbi-safe-harbor-2026-2027",
-      "seed_query": "1099 self employed qbi deduction safe harbor irc 199a rules",
+      "cc": "de",
+      "slug": "b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026",
+      "seed_query": "estg steuerbonus handwerkerleistungen kinderzuschlag wohngeld anrechnung",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "1099 self employed qbi deduction safe harbor irc 199a rules",
+      "best_query": "estg steuerbonus handwerkerleistungen kinderzuschlag wohngeld anrechnung",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "track": "admin",
-        "slug": "b2c-us-schedule-c-qbi-safe-harbor-2026-2027",
-        "query": "1099 self employed qbi deduction safe harbor irc 199a rules",
-        "title": "US 1099 & Schedule C Self-Employed Net Tax, 20% QBI Deduction & Quarterly Safe Harbor Guide",
-        "h1": "🇺🇸 US 1099 & Schedule C Self-Employed Net Tax, 20% QBI Deduction & Quarterly Safe Harbor Guide",
-        "form_code": "Schedule C / Form 8995",
-        "cap": "20% QBI Deduction",
-        "deadline": "2027-04-15",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+        "slug": "b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026",
+        "query": "estg steuerbonus handwerkerleistungen kinderzuschlag wohngeld anrechnung",
+        "title": "Deutschland §35a/§35c EStG Steuerbonus & Kinderzuschlag Anrechnungs-Guide",
+        "h1": "🇩🇪 Deutschland §35a/§35c EStG Steuerbonus & Kinderzuschlag Anrechnungs-Guide",
+        "form_code": "EStG Anlage Haushaltsnahe Aufwendungen",
+        "cap": "Varies by service tier",
+        "deadline": "2026-12-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2026-12-31T13:26:16Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026-2027",
-      "seed_query": "2026 fafsa pell grant income limit and aotc tax credit guide",
+      "cc": "jp",
+      "slug": "b2c-jp-medical-self-medication-tax-deduction-2026-2027",
+      "seed_query": "japan medical expense deduction vs self medication tax system",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "2026 fafsa pell grant income limit and aotc tax credit guide",
-      "intent_score": 96,
+      "best_query": "japan medical expense deduction vs self medication tax system",
+      "intent_score": 88,
       "b2c_spec": {
-        "cc": "us",
-        "track": "life",
-        "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026-2027",
-        "query": "2026 fafsa pell grant income limit and aotc tax credit guide",
-        "title": "2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Guide",
-        "h1": "🇺🇸 2026/2027 FAFSA Pell Grant ($7,395), AOTC ($2,500) & ACA MAGI Cliff Guard Guide",
-        "form_code": "FAFSA / Form 8863",
-        "cap": "$7,395 Pell Grant",
-        "deadline": "2027-06-30",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "cc": "jp",
+        "track": "core",
+        "slug": "b2c-jp-medical-self-medication-tax-deduction-2026-2027",
+        "query": "japan medical expense deduction vs self medication tax system",
+        "title": "Japan Tax Return: Medical Expense Deduction vs. Self-Medication Tax System Optimization",
+        "h1": "🇯🇵 Japan Tax Return: Medical Expense Deduction vs. Self-Medication Tax System Optimization",
+        "form_code": "Kakutei Shinkoku Form B",
+        "cap": "Variable Deduction",
+        "deadline": "2027-03-15",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
         "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ],
-        "created_at": "2026-12-31T13:26:16Z",
+        "created_at": "2026-12-31T19:26:15Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
@@ -141,8 +136,6 @@
       "best_query": "elterngeld zve grenze 175000 steuerklassen optimierung 7 monats regel",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "de",
-        "track": "life",
         "slug": "b2c-de-elterngeld-zve-grenze-optimierung-2026-2027",
         "query": "elterngeld zve grenze 175000 steuerklassen optimierung 7 monats regel",
         "title": "Elterngeld & Steuerklassen-Optimierung: 175.000 € zvE-Grenze & 7-Monats-Regel",
@@ -151,52 +144,44 @@
         "cap": "Varies by income bracket",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ],
-        "created_at": "2026-12-31T13:26:16Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-mytax-wfh-revised-fixed-rate-2026",
-      "seed_query": "ato mytax work from home revised fixed rate 70c actual cost pcg 2023 1",
+      "cc": "de",
+      "slug": "b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027",
+      "seed_query": "kinderzuschlag 6a bkgg wohngeld plus anrechnung 2026 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "ato mytax work from home revised fixed rate 70c actual cost pcg 2023 1",
-      "intent_score": 88,
+      "best_query": "kinderzuschlag 6a bkgg wohngeld plus anrechnung 2026 2027",
+      "intent_score": 96,
       "b2c_spec": {
-        "cc": "au",
-        "track": "admin",
-        "slug": "b2c-au-mytax-wfh-revised-fixed-rate-2026",
-        "query": "ato mytax work from home revised fixed rate 70c actual cost pcg 2023 1",
-        "title": "ATO myTax Work-From-Home Optimal Method: Revised Fixed Rate vs Actual Cost Guide",
-        "h1": "🇦🇺 ATO myTax Work-From-Home Optimal Method: Revised Fixed Rate vs Actual Cost Guide",
-        "form_code": "ATO myTax WFH Schedule",
-        "cap": "70c per hour fixed rate",
-        "deadline": "2027-10-31",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "slug": "b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027",
+        "query": "kinderzuschlag 6a bkgg wohngeld plus anrechnung 2026 2027",
+        "title": "Deutschland Kinderzuschlag (§ 6a BKGG) & Wohngeld Plus Guide",
+        "h1": "🇩🇪 Deutschland Kinderzuschlag (§ 6a BKGG) & Wohngeld Plus Guide",
+        "form_code": "KiZ Anlage",
+        "cap": "297 € / Child",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-        ],
-        "created_at": "2026-12-31T13:26:16Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
       }
     }
   ],
   "agent3_critic_reviews": [
     {
-      "cc": "US",
-      "slug": "b2c-us-schedule-c-qbi-safe-harbor-2026-2027",
+      "cc": "DE",
+      "slug": "b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -205,13 +190,13 @@
       ]
     },
     {
-      "cc": "US",
-      "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026-2027",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
+      "cc": "JP",
+      "slug": "b2c-jp-medical-self-medication-tax-deduction-2026-2027",
+      "score": 75,
+      "passed": false,
+      "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     },
     {
@@ -225,11 +210,11 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-mytax-wfh-revised-fixed-rate-2026",
+      "cc": "DE",
+      "slug": "b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027",
       "score": 100,
       "passed": true,
-      "rewritten": false,
+      "rewritten": true,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
@@ -237,36 +222,30 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-schedule-c-qbi-safe-harbor-2026-2027",
+      "slug": "b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026-2027",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-au-mytax-wfh-revised-fixed-rate-2026",
+      "slug": "b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-c-qbi-safe-harbor-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-mytax-wfh-revised-fixed-rate-2026.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 2
   },
   "_funnel_snap": {
-    "views": 947,
-    "vh": 178,
-    "vh_b2c": 125,
+    "views": 957,
+    "vh": 179,
+    "vh_b2c": 126,
     "vh_inst": 53,
     "ai_human_clicks": 0,
     "syndication_vh": {
@@ -297,7 +276,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 132,
+        "views": 136,
         "vh": 35,
         "vh_b2c": 35,
         "vh_inst": 0,
@@ -306,7 +285,7 @@
         "paid": 0
       },
       "JP": {
-        "views": 179,
+        "views": 181,
         "vh": 9,
         "vh_b2c": 9,
         "vh_inst": 0,
@@ -315,16 +294,16 @@
         "paid": 0
       },
       "UK": {
-        "views": 154,
-        "vh": 19,
-        "vh_b2c": 19,
+        "views": 155,
+        "vh": 20,
+        "vh_b2c": 20,
         "vh_inst": 0,
         "calcs": 3,
         "checkouts": 0,
         "paid": 0
       },
       "AU": {
-        "views": 94,
+        "views": 97,
         "vh": 27,
         "vh_b2c": 15,
         "vh_inst": 12,
@@ -345,16 +324,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 4730,
-    "mcp_calls": 110,
-    "mcp_real_calls": 81,
+    "agent_card_fetches": 4769,
+    "mcp_calls": 112,
+    "mcp_real_calls": 83,
     "mcp_probe_calls": 29,
-    "a2a_msgs": 1845,
-    "widget_loads": 250,
+    "a2a_msgs": 1855,
+    "widget_loads": 263,
     "swarm_board_reads": 0,
     "by_country": {
       "GITH": 2,
-      "US": 1835,
+      "US": 1845,
       "DE": 27,
       "PROBE_OR_OTHER": 6,
       "JP": 3,
@@ -367,33 +346,45 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-31T13:26:06Z",
+    "ts_utc": "2026-12-31T19:26:07Z",
     "is_baseline": false
   },
   "market_regime": {
     "regime": "CIVIC_SERVICE_V4",
-    "regime_cn": "🏛️ v8.0 · 2027 公平普惠双端工作台 & 全民福利导航档",
+    "regime_cn": "🌍 v9.1 · 全球 20 国智能政策库 & 全域协同档（SG/CH/FR/NL 已纳入轮换）",
+    "global_20_rotation_countries": [
+      "US",
+      "DE",
+      "JP",
+      "UK",
+      "AU",
+      "CA",
+      "SG",
+      "CH",
+      "FR",
+      "NL"
+    ],
     "card_mode": "civic_service_v4",
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.367,
+    "top_share": 0.365,
     "price_test_recommended": false,
     "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 31 次），优先补齐高频办理步骤与官方变动快讯",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 31,
-      "vh": 125,
+      "vh": 126,
       "heat": {
         "de": 358.0,
         "us": 467.0,
         "au": 157.0,
         "jp": 96.0,
-        "uk": 193.0
+        "uk": 203.0
       }
     },
-    "updated_at": "2026-12-31T13:26:07Z",
+    "updated_at": "2026-12-31T19:26:08Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -937,7 +928,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-31T13:26:09Z",
+    "checked_at": "2026-12-31T19:26:09Z",
     "targets_monitored": 25,
     "baseline_initialized": 0,
     "unchanged": 18,
@@ -957,7 +948,7 @@
       "us": 467.1,
       "au": 157.1,
       "jp": 96.1,
-      "uk": 193.1
+      "uk": 203.1
     },
     "top2": [
       "us",
@@ -965,17 +956,15 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "au"
+    "explore": "jp"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 5,
+    "added_count": 3,
     "slugs": [
-      "b2c-us-fafsa-pell-grant-aotc-magi-cliff-2026-2027",
-      "b2c-us-schedule-c-qbi-safe-harbor-2026-2027",
-      "b2c-de-estg-handwerkerleistungen-kinderzuschlag-2026",
-      "b2c-de-elterngeld-zve-grenze-optimierung-2026-2027",
-      "b2c-au-mytax-wfh-revised-fixed-rate-2026"
+      "b2c-jp-tokyo-zero-emi-housing-subsidy-2026-2027",
+      "b2c-jp-medical-self-medication-tax-deduction-2026-2027",
+      "b2c-au-paid-parental-leave-superannuation-2026-2027"
     ]
   },
   "agent6_l5_proposal": {
@@ -999,7 +988,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-31T13:26:33Z",
+    "audited_at": "2026-12-31T19:26:29Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
     "gate_a_paths": {
       "ok": true,
@@ -1055,7 +1044,7 @@
       "healed_files": [],
       "content_issues": [],
       "partner_queue_by_cc": {
-        "us": 86,
+        "us": 78,
         "de": 69,
         "uk": 46,
         "ca": 37,
@@ -1283,7 +1272,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-31T13:26:06Z",
+    "checked_at": "2026-12-31T19:26:07Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [

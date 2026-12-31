@@ -85,7 +85,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 132,
+        "views": 136,
         "vh_b2c": 35,
         "calcs": 8,
         "interaction_rate": 0.229
@@ -101,7 +101,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 132,
+        "views": 136,
         "vh_b2c": 35,
         "calcs": 8,
         "interaction_rate": 0.229
@@ -117,7 +117,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 132,
+        "views": 136,
         "vh_b2c": 35,
         "calcs": 8,
         "interaction_rate": 0.229
@@ -133,7 +133,7 @@
       "optional_pdf_audit_kit_price": "¥980",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 179,
+        "views": 181,
         "vh_b2c": 9,
         "calcs": 6,
         "interaction_rate": 0.667
@@ -149,7 +149,7 @@
       "optional_pdf_audit_kit_price": "¥980",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 179,
+        "views": 181,
         "vh_b2c": 9,
         "calcs": 6,
         "interaction_rate": 0.667
@@ -165,7 +165,7 @@
       "optional_pdf_audit_kit_price": "¥980",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/jp?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 179,
+        "views": 181,
         "vh_b2c": 9,
         "calcs": 6,
         "interaction_rate": 0.667
@@ -213,10 +213,10 @@
       "optional_pdf_audit_kit_price": "£7.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 154,
-        "vh_b2c": 19,
+        "views": 155,
+        "vh_b2c": 20,
         "calcs": 3,
-        "interaction_rate": 0.158
+        "interaction_rate": 0.15
       }
     },
     {
@@ -229,10 +229,10 @@
       "optional_pdf_audit_kit_price": "£7.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 154,
-        "vh_b2c": 19,
+        "views": 155,
+        "vh_b2c": 20,
         "calcs": 3,
-        "interaction_rate": 0.158
+        "interaction_rate": 0.15
       }
     },
     {
@@ -245,10 +245,10 @@
       "optional_pdf_audit_kit_price": "£7.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/uk?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 154,
-        "vh_b2c": 19,
+        "views": 155,
+        "vh_b2c": 20,
         "calcs": 3,
-        "interaction_rate": 0.158
+        "interaction_rate": 0.15
       }
     },
     {
@@ -261,7 +261,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 94,
+        "views": 97,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
@@ -277,7 +277,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 94,
+        "views": 97,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
@@ -293,7 +293,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 94,
+        "views": 97,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
