@@ -362,6 +362,7 @@ def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tup
             "Hinweis: Offizielle Behördenanträge sind immer 100 % kostenlos. Für eine Abmeldung genügt eine kurze Antwort mit 'Abmelden'."
         )
         return subj, body
+    route_prefix = "citizen" if cc in ("us", "de", "jp", "uk", "au", "ca") else "global"  # 14 new countries -> /global/{cc}
     subj = f"Free 1-Line 3-Second {cc_u} Tax & Benefit Estimator Widget + Optional 15% Partner Program"
     body = (
         f"Hello {domain} team,\n\n"
@@ -371,7 +372,7 @@ def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tup
         "Optional 15% Referral Partner Program:\n"
         f"Your dedicated `data-partner=\"{partner_slug}\"` attribution tag is pre-configured (30-day first-party attribution). Whenever a reader voluntarily unlocks our optional printable checklist & AI document-audit workbench, verified partners earn a transparent 15% standard referral commission settled monthly (or embed purely as a free public service).\n\n"
         f"Partner Embed Guide, 15% Program & Live Preview: {PARTNER_GUIDE_URL}{guide_line}\n"
-        f"Live calculator (your 15% partner link): {MAIN_ORIGIN}/citizen/{cc}?partner={partner_slug}&ref=partner_outreach{track_qs}\n"
+        f"Live calculator (your 15% partner link): {MAIN_ORIGIN}/{route_prefix}/{cc}?partner={partner_slug}&ref=partner_outreach{track_qs}\n"
         "Note: Official government filing is always 100% free. Reply 'Unsubscribe' anytime to opt out of future partnership notes."
     )
     return subj, body

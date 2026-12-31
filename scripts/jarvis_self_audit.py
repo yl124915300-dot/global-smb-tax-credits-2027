@@ -488,6 +488,11 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
                 live_coupling_issues.append(f"b2b:{b2b_path}:fetch_err")
 
         # 3d. 6-country /api/calendar/{cc}.ics future-date rollover assertion (v8.0.1)
+        a9_path = repo_dir / "scripts" / "agent9_partner_outreach.py"
+        if a9_path.exists():
+            a9_src = a9_path.read_text(encoding="utf-8", errors="ignore")
+            if "/global/" not in a9_src or "route_prefix" not in a9_src:
+                content_issues.append("agent9_missing_global14_route_branch")
         today_ymd = datetime.datetime.utcnow().strftime("%Y%m%d")
         for cc in ("us", "de", "jp", "uk", "au", "ca"):
             try:
