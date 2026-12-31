@@ -1,4 +1,4 @@
-# 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix
+# 🌍 CivicPolicyDesk v8.0 · 2027 Edition — Global Citizen Benefits, Social Equity & Tax Credits Hub
 
 > **Auto-Synced Daily (`2026-12-31`)** · **149 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  

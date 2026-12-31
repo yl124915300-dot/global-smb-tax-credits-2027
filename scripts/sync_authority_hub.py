@@ -325,7 +325,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         by_cc.setdefault(p["country"].lower(), []).append(p)
 
     md_lines = [
-        "# 🌍 2026–2027 Global SMB Tax Credits, Business Grants & Household Relief Deadlines Matrix",
+        "# 🌍 CivicPolicyDesk v8.0 · 2027 Edition — Global Citizen Benefits, Social Equity & Tax Credits Hub",
         "",
         f"> **Auto-Synced Daily (`{today_str}`)** · **{len(policies)} Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  ",
         f"> ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [{MAIN_ORIGIN}]({MAIN_ORIGIN}/?ref=gh_authority)  ",
@@ -540,7 +540,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     index_body = f"""
   <div class="hero">
     <span style="color:#34d399;font-weight:800;font-size:12px">OPEN POLICY DEADLINES MATRIX · UPDATED {today_str}</span>
-    <h1>2026–2027 Global SMB Tax Credits, Business Grants &amp; Household Relief</h1>
+    <h1>CivicPolicyDesk v8.0 · 2027 Edition — Global Citizen Benefits &amp; Social Equity Hub</h1>
     <p style="color:#cbd5e1">Tracking <strong>{len(policies)}</strong> statutory deadlines across US, UK, SG, CA, AU, JP &amp; DE. Use our zero-login 3-second calculators to estimate caps and download printable self-filing checklists.</p>
     {nav_html}
     <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
