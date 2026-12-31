@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-31",
-  "run_ts": "2026-12-31T01:26:06Z",
+  "run_ts": "2026-12-31T07:25:57Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 8,
+  "llm_calls_used": 7,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -73,120 +73,135 @@
   ],
   "agent2_snipers": [
     {
-      "cc": "de",
-      "slug": "b2c-de-estg-35a-35c-kinderzuschlag-wohngeld-2026",
-      "seed_query": "estg 35a 35c tax bonus and kinderzuschlag wohngeld plus offset 2026",
+      "cc": "us",
+      "slug": "b2c-us-irs-notice-cp05-delay-resolution-guide",
+      "seed_query": "irs notice cp05 past 60 days",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "estg 35a 35c tax bonus and kinderzuschlag wohngeld plus offset 2026",
+      "best_query": "irs notice cp05 past 60 days",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-estg-35a-35c-kinderzuschlag-wohngeld-2026",
-        "query": "estg 35a 35c tax bonus and kinderzuschlag wohngeld plus offset 2026",
-        "title": "Combining §§ 35a/35c EStG Tax Bonuses with Kinderzuschlag and Wohngeld Plus Allocations",
-        "h1": "🇩🇪 Combining §§ 35a/35c EStG Tax Bonuses with Kinderzuschlag and Wohngeld Plus Allocations",
-        "form_code": "Anlage Haushaltsnahe Aufwendungen",
-        "cap": "Maximum Tax Credit Limits",
-        "deadline": "2026-12-31",
-        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "slug": "b2c-us-irs-notice-cp05-delay-resolution-guide",
+        "query": "irs notice cp05 past 60 days",
+        "title": "IRS Notice CP05 Past 60 Days Review & Income Verification Resolution Guide 2027",
+        "h1": "🇺🇸 IRS Notice CP05 Past 60 Days Review & Income Verification Resolution Guide 2027",
+        "form_code": "Notice CP05 / Form 1040",
+        "cap": "Full Refund Hold Release",
+        "deadline": "2027-04-15",
+        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
-          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
-      }
-    },
-    {
-      "cc": "jp",
-      "slug": "b2c-jp-medical-expense-vs-selfmed-2027",
-      "seed_query": "医療費控除 セルフメディケーション どっち",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "医療費控除 セルフメディケーション どっち",
-      "intent_score": 88,
-      "b2c_spec": {
-        "slug": "b2c-jp-medical-expense-vs-selfmed-2027",
-        "query": "医療費控除 セルフメディケーション どっち",
-        "title": "2027年確定申告：医療費控除とセルフメディケーション税制の損益分岐点・最適自動判定ガイド",
-        "h1": "🇯🇵 2027年確定申告：医療費控除とセルフメディケーション税制の損益分岐点・最適自動判定ガイド",
-        "form_code": "確定申告書第一表・第二表",
-        "cap": "所得税還付最大200万円",
-        "deadline": "2027-03-15",
-        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-        "supporting_docs": [
-          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ]
       }
     },
     {
       "cc": "de",
-      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026",
-      "seed_query": "paragraf 35a estg steuerbonus kinderzuschlag wohngeld plus",
+      "slug": "b2c-de-stmg-35a-35c-estg-steuerbonus-2026-2027",
+      "seed_query": "35a 35c estg steuerbonus handwerkerleistungen haushaltsnahe dienstleistungen",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "paragraf 35a estg steuerbonus kinderzuschlag wohngeld plus",
+      "best_query": "35a 35c estg steuerbonus handwerkerleistungen haushaltsnahe dienstleistungen",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026",
-        "query": "paragraf 35a estg steuerbonus kinderzuschlag wohngeld plus",
-        "title": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
-        "h1": "🇩🇪 §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
-        "form_code": "Anlage Haushaltsnahe Aufwendungen",
-        "cap": "Variable tax bonus",
+        "cc": "de",
+        "track": "core",
+        "slug": "b2c-de-stmg-35a-35c-estg-steuerbonus-2026-2027",
+        "query": "35a 35c estg steuerbonus handwerkerleistungen haushaltsnahe dienstleistungen",
+        "title": "§35a / §35c EStG Steuerbonus für Handwerker & Dienstleistungen Guide",
+        "h1": "🇩🇪 §35a / §35c EStG Steuerbonus für Handwerker & Dienstleistungen Guide",
+        "form_code": "Einkommensteuererklärung",
+        "cap": "Max. Tax Credit",
         "deadline": "2026-12-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ]
+        ],
+        "created_at": "2026-12-31T07:26:04Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
       "cc": "uk",
-      "slug": "b2c-uk-boiler-upgrade-scheme-off-gas-grid-2026-2027",
-      "seed_query": "uk boiler upgrade scheme 9000 off gas grid grant march 2027 deadline",
+      "slug": "b2c-uk-boiler-upgrade-grant-7500-2026-2027",
+      "seed_query": "uk boiler upgrade scheme 7500 grant application 2026 2027",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "uk boiler upgrade scheme 9000 off gas grid grant march 2027 deadline",
+      "best_query": "uk boiler upgrade scheme 7500 grant application 2026 2027",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-uk-boiler-upgrade-scheme-off-gas-grid-2026-2027",
-        "query": "uk boiler upgrade scheme 9000 off gas grid grant march 2027 deadline",
-        "title": "Securing the UK Boiler Upgrade Scheme £9,000 Off-Gas-Grid Boost Before March 31, 2027",
-        "h1": "🇬🇧 Securing the UK Boiler Upgrade Scheme £9,000 Off-Gas-Grid Boost Before March 31, 2027",
-        "form_code": "BUS Voucher Portal",
-        "cap": "£9,000 Grant",
+        "cc": "uk",
+        "track": "core",
+        "slug": "b2c-uk-boiler-upgrade-grant-7500-2026-2027",
+        "query": "uk boiler upgrade scheme 7500 grant application 2026 2027",
+        "title": "UK Boiler Upgrade Scheme (£7,500 Standard / £9,000 Boost) Guide",
+        "h1": "🇬🇧 UK Boiler Upgrade Scheme (£7,500 Standard / £9,000 Boost) Guide",
+        "form_code": "BUS Application",
+        "cap": "£9,000",
         "deadline": "2027-03-31",
         "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
         "supporting_docs": [
           "7-day care & supervision frequency log documenting both daytime and night-time assistance",
           "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
           "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-        ]
+        ],
+        "created_at": "2026-12-31T07:26:04Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung-2026-2027",
+      "seed_query": "elterngeld beeg 175000 zve grenze 7 monats regel 2026 2027",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "elterngeld beeg 175000 zve grenze 7 monats regel 2026 2027",
+      "intent_score": 96,
+      "b2c_spec": {
+        "cc": "de",
+        "track": "life",
+        "slug": "b2c-de-elterngeld-steuerklassen-optimierung-2026-2027",
+        "query": "elterngeld beeg 175000 zve grenze 7 monats regel 2026 2027",
+        "title": "Elterngeld & Steuerklassen-Optimierung (BEEG) Guide",
+        "h1": "🇩🇪 Elterngeld & Steuerklassen-Optimierung (BEEG) Guide",
+        "form_code": "Elterngeldantrag",
+        "cap": "175.000 € zvE",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ],
+        "created_at": "2026-12-31T07:26:04Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
   ],
   "agent3_critic_reviews": [
     {
-      "cc": "DE",
-      "slug": "b2c-de-estg-35a-35c-kinderzuschlag-wohngeld-2026",
+      "cc": "US",
+      "slug": "b2c-us-irs-notice-cp05-delay-resolution-guide",
       "score": 100,
       "passed": true,
-      "rewritten": true,
+      "rewritten": false,
       "notes": [
         "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-medical-expense-vs-selfmed-2027",
+      "cc": "DE",
+      "slug": "b2c-de-stmg-35a-35c-estg-steuerbonus-2026-2027",
       "score": 75,
       "passed": false,
       "rewritten": true,
@@ -195,8 +210,8 @@
       ]
     },
     {
-      "cc": "DE",
-      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026",
+      "cc": "UK",
+      "slug": "b2c-uk-boiler-upgrade-grant-7500-2026-2027",
       "score": 100,
       "passed": true,
       "rewritten": true,
@@ -205,48 +220,42 @@
       ]
     },
     {
-      "cc": "UK",
-      "slug": "b2c-uk-boiler-upgrade-scheme-off-gas-grid-2026-2027",
-      "score": 100,
-      "passed": true,
+      "cc": "DE",
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung-2026-2027",
+      "score": 75,
+      "passed": false,
       "rewritten": true,
       "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+        "MISSING(+25): Exact official form code in headline/title"
       ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-de-estg-35a-35c-kinderzuschlag-wohngeld-2026",
+      "slug": "b2c-us-irs-notice-cp05-delay-resolution-guide",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026",
-      "vetoed": false,
-      "reason": "COMPLIANT_PASS"
-    },
-    {
-      "slug": "b2c-uk-boiler-upgrade-scheme-off-gas-grid-2026-2027",
+      "slug": "b2c-uk-boiler-upgrade-grant-7500-2026-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-35a-35c-kinderzuschlag-wohngeld-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-2026.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-boiler-upgrade-scheme-off-gas-grid-2026-2027.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-notice-cp05-delay-resolution-guide.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-boiler-upgrade-grant-7500-2026-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
     "endpoint": "https://www.bing.com/indexnow",
     "http": 200,
-    "submitted": 3
+    "submitted": 2
   },
   "_funnel_snap": {
-    "views": 928,
-    "vh": 176,
-    "vh_b2c": 123,
+    "views": 942,
+    "vh": 177,
+    "vh_b2c": 124,
     "vh_inst": 53,
     "ai_human_clicks": 0,
     "syndication_vh": {
@@ -268,25 +277,16 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 378,
-        "vh": 86,
-        "vh_b2c": 45,
+        "views": 380,
+        "vh": 87,
+        "vh_b2c": 46,
         "vh_inst": 41,
         "calcs": 7,
         "checkouts": 0,
         "paid": 0
       },
-      "JP": {
-        "views": 175,
-        "vh": 9,
-        "vh_b2c": 9,
-        "vh_inst": 0,
-        "calcs": 6,
-        "checkouts": 0,
-        "paid": 0
-      },
       "DE": {
-        "views": 126,
+        "views": 131,
         "vh": 35,
         "vh_b2c": 35,
         "vh_inst": 0,
@@ -294,8 +294,17 @@
         "checkouts": 0,
         "paid": 0
       },
+      "JP": {
+        "views": 178,
+        "vh": 9,
+        "vh_b2c": 9,
+        "vh_inst": 0,
+        "calcs": 6,
+        "checkouts": 0,
+        "paid": 0
+      },
       "UK": {
-        "views": 151,
+        "views": 152,
         "vh": 18,
         "vh_b2c": 18,
         "vh_inst": 0,
@@ -304,7 +313,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 91,
+        "views": 94,
         "vh": 27,
         "vh_b2c": 15,
         "vh_inst": 12,
@@ -325,16 +334,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 4605,
-    "mcp_calls": 108,
-    "mcp_real_calls": 80,
+    "agent_card_fetches": 4681,
+    "mcp_calls": 109,
+    "mcp_real_calls": 81,
     "mcp_probe_calls": 28,
-    "a2a_msgs": 1830,
-    "widget_loads": 236,
+    "a2a_msgs": 1844,
+    "widget_loads": 240,
     "swarm_board_reads": 0,
     "by_country": {
       "GITH": 2,
-      "US": 1820,
+      "US": 1834,
       "DE": 27,
       "PROBE_OR_OTHER": 6,
       "JP": 3,
@@ -347,7 +356,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2026-12-31T01:26:06Z",
+    "ts_utc": "2026-12-31T07:25:57Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -357,23 +366,23 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.366,
+    "top_share": 0.371,
     "price_test_recommended": false,
     "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 30 次），优先补齐高频办理步骤与官方变动快讯",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
       "calcs": 30,
-      "vh": 123,
+      "vh": 124,
       "heat": {
         "de": 357.0,
-        "us": 457.0,
+        "us": 467.0,
         "au": 157.0,
         "jp": 96.0,
         "uk": 183.0
       }
     },
-    "updated_at": "2026-12-31T01:26:07Z",
+    "updated_at": "2026-12-31T07:25:57Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -917,7 +926,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2026-12-31T01:26:08Z",
+    "checked_at": "2026-12-31T07:25:59Z",
     "targets_monitored": 25,
     "baseline_initialized": 0,
     "unchanged": 18,
@@ -934,7 +943,7 @@
     "regime": "CIVIC_SERVICE_V4",
     "scores": {
       "de": 357.1,
-      "us": 457.1,
+      "us": 467.1,
       "au": 157.1,
       "jp": 96.1,
       "uk": 183.1
@@ -945,17 +954,22 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "jp"
+    "explore": "uk"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 0,
-    "slugs": []
+    "added_count": 4,
+    "slugs": [
+      "b2c-uk-boiler-upgrade-grant-7500-2026-2027",
+      "b2c-de-estg-kinderzuschlag-wohngeld-plus-2026-2027",
+      "b2c-de-elterngeld-steuerklassen-optimierung-2026-2027",
+      "b2c-de-stmg-35a-35c-estg-steuerbonus-2026-2027"
+    ]
   },
   "agent6_l5_proposal": {
-    "title": "在交互计算结果页嵌入「零PII合规本地实时PDF样张预览滑块」，让用户无须留资即可直视加密盲区。",
-    "pain_point_insight": "访问量122人、精算29次(整体转化率23.8%)，其中JP达66.7%、AU达46.7%、DE达20.6%，但留资与付费仍滞后为0。",
-    "breakthrough_play": "基于美德日英澳加真实搜索痛点，动态增补高意向长尾指南，优化精算到样张预览转化。",
+    "title": "在计算结果页首屏直接开启‘零隐私A4样张一键解密预审’，允许用户无跳转直接预览前3项核心计算扣除额的官方排版。",
+    "pain_point_insight": "全站访客124人，计算30次（整体转化率24.2%），其中US(46访客/7计算/15.2%)、DE(35访客/7计算/20.0%)、AU(15访客/7计算/46.7%)、JP(9访客/6计算/66.7%)表现良好，但留资与支付仍为0，漏斗断层在精算结果到样张预览之间的转化。",
+    "breakthrough_play": "正在基于各国高频真实搜索痛点（如IRS CP05与Elterngeld期限）深度对齐2027最新法规条文，扩充长尾精准指南页。",
     "conversion_lift_logic": "SQLite v2.1 进化脑 (gemini-3.5-flash-lite)",
     "countdowns": {
       "dec25": -6,
@@ -973,7 +987,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2026-12-31T01:27:03Z",
+    "audited_at": "2026-12-31T07:26:29Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
     "gate_a_paths": {
       "ok": true,
@@ -1240,7 +1254,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2026-12-31T01:26:06Z",
+    "checked_at": "2026-12-31T07:25:57Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1279,5 +1293,5 @@
     "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
   "ntfy_http": 200,
-  "ntfy_bytes": 796
+  "ntfy_bytes": 909
 }
