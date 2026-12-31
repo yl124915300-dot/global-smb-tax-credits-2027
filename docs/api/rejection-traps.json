@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31T08:09:23Z",
+  "updated_at": "2026-12-31T08:13:11Z",
   "source_hub": "https://civicpolicydesk.xyz/?ref=agent_mcp",
   "total_tracked_policies": 149,
   "swarm_verified_guides_count": 0,
@@ -43,7 +43,7 @@
       "deadline_label": "3-Month Rolling Backdating Window (Pension Credit) / Feb 21, 2027 (Shop Small)",
       "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/p/uk-shop-small-grant-2027/ukshop2027?ref=agent_mcp",
-      "toolkit_price": "£9.90 (Citizen Claim Pack PDF) / £29 (UK SME Grant Kit)",
+      "toolkit_price": "£7.90 (Citizen Claim Pack PDF) / £29 (UK SME Grant Kit)",
       "top_rejection_trap": "Over 40% of UK Attendance Allowance (Form AA1A) claims are delayed or refused because applicants list medical diagnoses instead of concrete day/night care frequency (e.g., 'requires verbal prompting 3x/day for safe medication and washing, plus 2 night-time interventions').",
       "toolkit_deliverables": [
         "DWP Form AA1A & Form PC1 daily-care wording templates (copy-paste safe phrasing)",
@@ -66,7 +66,7 @@
       "deadline_label": "31.12.2026 (Rückwirkend ab 01.01.2026) / BAFA ab 01.01.2027",
       "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/p/de-bafa-kmu-ki-2027/debafa2027?ref=agent_mcp",
-      "toolkit_price": "14 € (Bürger-Leitfaden PDF) / 39 € (BAFA KMU Konzept-Kit)",
+      "toolkit_price": "9,90 € (Bürger-Leitfaden PDF) / 39 € (BAFA KMU Konzept-Kit)",
       "top_rejection_trap": "Wer bei KfW 458 den Handwerkervertrag ohne aufschiebende/auflösende Bedingung oder vor Erstellung der BzA-ID durch einen zertifizierten Energie-Effizienz-Experten (EEE) unterschreibt, verliert den kompletten Förderanspruch von bis zu 22.400 € unwiderruflich.",
       "toolkit_deliverables": [
         "KfW 458 Pflicht-Klausel (aufschiebende Bedingung) für den Handwerkervertrag",
@@ -112,7 +112,7 @@
       "deadline_label": "2026-2027 Financial Year Assessment Window / May 6, 2027 (QLD Grant)",
       "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/au?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/p/au-qld-construction-grant-2027/auqld2027?ref=agent_mcp",
-      "toolkit_price": "A$15 AUD (Citizen Recovery Checklist PDF) / A$49 AUD (QLD Grant Kit)",
+      "toolkit_price": "A$14.90 AUD (Citizen Recovery Checklist PDF) / A$49 AUD (QLD Grant Kit)",
       "top_rejection_trap": "Australian families routinely lose A$1,200-A$3,800/year in Child Care Subsidy by under-reporting eligible 'recognised activity hours' — commute transit, accredited study, and unpaid family business work all count toward the 36-hour/fortnight threshold for 100 subsidised hours.",
       "toolkit_deliverables": [
         "CCS Recognised Activity Hours maximisation worksheet (printable PDF)",
