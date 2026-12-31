@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "syndication_alert": true,
-  "audited_at": "2026-12-31T08:41:00Z",
+  "syndication_alert": false,
+  "audited_at": "2026-12-31T13:27:50Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
   "gate_a_paths": {
     "ok": true,
@@ -57,7 +57,7 @@
     "healed_files": [],
     "content_issues": [],
     "partner_queue_by_cc": {
-      "us": 86,
+      "us": 78,
       "de": 69,
       "uk": 46,
       "ca": 37,
@@ -69,30 +69,11 @@
     "live_coupling_issues": []
   },
   "syndication_liveness": {
-    "ok": false,
+    "ok": true,
     "skipped": false,
-    "online": 22,
+    "online": 25,
     "total": 25,
-    "down": [
-      {
-        "label": "DevTo-US-UK-Life",
-        "platform": "devto",
-        "url": "https://dev.to/yl124915300dot/20262027-us-fafsa-pellaotc-uk-dwp-pip-points-deterministic-eligibility-logic-33p2",
-        "http": "000"
-      },
-      {
-        "label": "HF-Dataset",
-        "platform": "huggingface",
-        "url": "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines",
-        "http": "000"
-      },
-      {
-        "label": "Gist-DE-Elterngeld-2027",
-        "platform": "gist",
-        "url": "https://gist.github.com/yl124915300-dot/6ebc2c602ef655d9070dfcc12f21a51e",
-        "http": "000"
-      }
-    ],
+    "down": [],
     "details": [
       {
         "label": "Gist-US",
@@ -182,8 +163,8 @@
         "label": "DevTo-US-UK-Life",
         "platform": "devto",
         "url": "https://dev.to/yl124915300dot/20262027-us-fafsa-pellaotc-uk-dwp-pip-points-deterministic-eligibility-logic-33p2",
-        "http": "000",
-        "ok": false
+        "http": "200",
+        "ok": true
       },
       {
         "label": "PyPI-Pkg",
@@ -196,8 +177,8 @@
         "label": "HF-Dataset",
         "platform": "huggingface",
         "url": "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines",
-        "http": "000",
-        "ok": false
+        "http": "200",
+        "ok": true
       },
       {
         "label": "HF-Space-App",
@@ -238,8 +219,8 @@
         "label": "Gist-DE-Elterngeld-2027",
         "platform": "gist",
         "url": "https://gist.github.com/yl124915300-dot/6ebc2c602ef655d9070dfcc12f21a51e",
-        "http": "000",
-        "ok": false
+        "http": "200",
+        "ok": true
       },
       {
         "label": "Gist-EN-US-UK-2027",

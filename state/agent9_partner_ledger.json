@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T07:41:05.406427Z",
+  "updated_at": "2026-12-31T13:27:28.665409Z",
   "daily_cap": 60,
-  "sent_today": 16,
+  "sent_today": 24,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,9 +9,9 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 131,
-  "queue_size": 257,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 131 家（今日 16/60 · 待发池 58 家 · 本轮新掘 +0）",
+  "total_contacted": 139,
+  "queue_size": 249,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 139 家（今日 24/60 · 待发池 249 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -20,7 +20,7 @@
     "2026-12-28": 32,
     "2026-12-29": 32,
     "2026-12-30": 32,
-    "2026-12-31": 16
+    "2026-12-31": 24
   },
   "contacted_domains": [
     "3q-law.com",
@@ -65,10 +65,12 @@
     "deweyleboeuf.com",
     "dgo.legal",
     "digit.business",
+    "diodav.org",
     "ecopowersourceusa.com",
     "email.com",
     "embracehomeloans.com",
     "energieverbraucher.de",
+    "energycorridor.org",
     "energymedicineprofessionalassociation.com",
     "enrolledagent.com",
     "financemadesimple.de",
@@ -89,13 +91,18 @@
     "haug.law",
     "hinshawlaw.com",
     "hokugin.co.jp",
+    "holyfamilyacademy.org",
+    "homeadvisor.com",
     "ilfc.com",
     "illion.tax",
     "indexworld.net",
+    "inkwellawards.com",
     "ithinkfi.org",
     "janestreet.com",
+    "keyenergy.com",
     "klimawirtschaft.org",
     "lambdalegal.org",
+    "lawrenceacademy.org",
     "lefkofflaw.com",
     "lendup.com",
     "lfcu.org",
@@ -140,6 +147,7 @@
     "theledgerlabs.com",
     "tmi.gr.jp",
     "touchstoneenergy.com",
+    "townsquaremedia.com",
     "uhcu.org",
     "umcu.org",
     "unofcu.org",
@@ -156,70 +164,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "us",
-      "domain": "holyfamilyacademy.org",
-      "email": "office@holyfamilyacademy.org",
-      "source": "wd_p3:us_o800",
-      "source_url": "https://www.holyfamilyacademy.org/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "townsquaremedia.com",
-      "email": "lawton.dme@townsquaremedia.com",
-      "source": "wd_p3:us_o800",
-      "source_url": "https://klaw.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "energycorridor.org",
-      "email": "info@energycorridor.org",
-      "source": "wd_p3:us_o800",
-      "source_url": "http://www.energycorridor.org",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "diodav.org",
-      "email": "fortmadholyfamily@diodav.org",
-      "source": "wd_p3:us_o800",
-      "source_url": "https://www.holyfamilyfm.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "homeadvisor.com",
-      "email": "partnerships@homeadvisor.com",
-      "source": "wd_p3:us_o800",
-      "source_url": "https://www.homeadvisor.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "keyenergy.com",
-      "email": "questions@keyenergy.com",
-      "source": "wd_p3:us_o800",
-      "source_url": "https://www.keyenergy.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "inkwellawards.com",
-      "email": "committee@inkwellawards.com",
-      "source": "wd_p3:us_o800",
-      "source_url": "http://www.inkwellawards.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "lawrenceacademy.org",
-      "email": "admissions@lawrenceacademy.org",
-      "source": "wd_p3:us_o800",
-      "source_url": "http://www.lawrenceacademy.org/",
-      "discovered_at": "2026-12-31"
-    },
     {
       "cc": "us",
       "domain": "lawa.org",
@@ -837,67 +781,11 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "uk",
-      "domain": "iflaworld.org",
-      "email": "congress@iflaworld.org",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.iflaworld.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "toronto.ca",
-      "email": "stlawrencemarket@toronto.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://www.stlawrencemarket.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "whistlerolympicpark.com",
-      "email": "info@whistlerolympicpark.com",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://www.whistlerolympicpark.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "bcpartners.com",
-      "email": "investor.relations@bcpartners.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.bcpartners.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "taxjustice.net",
-      "email": "info@taxjustice.net",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://taxjustice.net",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "au",
       "domain": "family.org.au",
       "email": "info@family.org.au",
       "source": "wd_rx:au_o0",
       "source_url": "http://www.family.org.au",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "binfieldheath.org.uk",
-      "email": "clerk@binfieldheath.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.binfieldheath.org.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "lawrenceville.ca",
-      "email": "info@lawrenceville.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://lawrenceville.ca/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -917,27 +805,11 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "ca",
-      "domain": "pcparty.ns.ca",
-      "email": "info@pcparty.ns.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "https://pcpartyns.ca/",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "au",
       "domain": "cpaaustralia.com.au",
       "email": "no_reply@cpaaustralia.com.au",
       "source": "wd_rx:au_o0",
       "source_url": "https://www.cpaaustralia.com.au/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "rcpath.org",
-      "email": "business.administration@rcpath.org",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.rcpath.org/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -957,14 +829,6 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "ca",
-      "domain": "citedelenergie.com",
-      "email": "infocite@citedelenergie.com",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://www.citedelenergie.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "us",
       "domain": "visitlawrenceohio.com",
       "email": "marty@visitlawrenceohio.com",
@@ -981,43 +845,11 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "ca",
-      "domain": "cpahq.org",
-      "email": "hq.sec@cpahq.org",
-      "source": "wd_rx:ca_o0",
-      "source_url": "https://www.cpahq.org/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "commonwealthgames.ca",
-      "email": "info@commonwealthgames.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://commonwealthgames.ca/",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "us",
       "domain": "creditonestadium.com",
       "email": "info@creditonestadium.com",
       "source": "wd_rx:us_o0",
       "source_url": "https://www.creditonecharlestonopen.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "cpcdit.ca",
-      "email": "cooltaxi@cpcdit.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "https://cool-taxi.org/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "legalaid.bc.ca",
-      "email": "info@legalaid.bc.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "https://legalaid.bc.ca/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -1029,27 +861,11 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "uk",
-      "domain": "firmusenergy.co.uk",
-      "email": "furtherinfo@firmusenergy.co.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.firmusenergy.co.uk/",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "us",
       "domain": "forestlawn.com",
       "email": "hhamernik@forestlawn.com",
       "source": "wd_rx:us_o0",
       "source_url": "http://forestlawn.com/hollywood-hills/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heathcote.waltham.sch.uk",
-      "email": "heathcote.school@heathcote.waltham.sch.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.heathcoteschool.com/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -1061,75 +877,11 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "uk",
-      "domain": "genelenergy.com",
-      "email": "info@genelenergy.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.genelenergy.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heathside.surrey.sch.uk",
-      "email": "info@heathside.surrey.sch.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.heathside.surrey.sch.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "us",
       "domain": "energizer.com",
       "email": "investor.relations@energizer.com",
       "source": "wd_rx:us_o0",
       "source_url": "https://energizerholdings.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "umanitoba.ca",
-      "email": "lawcommunications@umanitoba.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://law.robsonhall.ca",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "dal.ca",
-      "email": "lawinfo@dal.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://law.dal.ca",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heatherslawlightrailway.co.uk",
-      "email": "info@heatherslawlightrailway.co.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.heatherslawlightrailway.co.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "portcredit.com",
-      "email": "info@portcredit.com",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://www.portcredit.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heatmag.com",
-      "email": "heat@heatmag.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.heatworld.com/TV/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "holyfamilyhighschool.co.uk",
-      "email": "send@holyfamilyhighschool.co.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.holyfamilyhighschool.co.uk/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -1141,51 +893,11 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "ca",
-      "domain": "utoronto.ca",
-      "email": "admissions.law@utoronto.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "https://jackmanlaw.utoronto.ca/",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "au",
       "domain": "bossenergy.com",
       "email": "boss@bossenergy.com",
       "source": "wd_rx:au_o0",
       "source_url": "https://bossenergy.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "wheatgrowers.ca",
-      "email": "info@wheatgrowers.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "https://wheatgrowers.ca/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "sjenergy.ca",
-      "email": "customer.service@sjenergy.ca",
-      "source": "wd_rx:ca_o0",
-      "source_url": "https://www.sjenergy.ca/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "greenergy.com",
-      "email": "mail@greenergy.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.greenergy.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "alerts.freethought.uk",
-      "email": "cpanel@alerts.freethought.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.leedscitycreditunion.co.uk/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -1221,46 +933,6 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "uk",
-      "domain": "littleheath.org.uk",
-      "email": "office@littleheath.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.littleheath.org.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "lordlawson.academy",
-      "email": "info@lordlawson.academy",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://lordlawson.academy/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "legalombudsman.org.uk",
-      "email": "enquiries@legalombudsman.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.legalombudsman.org.uk/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "morgansolar.com",
-      "email": "mail@morgansolar.com",
-      "source": "wd_rx:ca_o0",
-      "source_url": "http://morgansolar.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "theathenaeum.org.uk",
-      "email": "reception@theathenaeum.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://theathenaeum.org.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "au",
       "domain": "mortgagebrokermelbourne.net.au",
       "email": "info@mortgagebrokermelbourne.net.au",
@@ -1269,27 +941,11 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "uk",
-      "domain": "lheath.net",
-      "email": "school@lheath.net",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.lheath.net",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "us",
       "domain": "cicpa.org.cn",
       "email": "cpaks@cicpa.org.cn",
       "source": "bing_p0",
       "source_url": "https://cpaexam.cicpa.org.cn/login",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "jgoldberglaw.ca",
-      "email": "info@jgoldberglaw.ca",
-      "source": "wd_p0:ca_o0_q0",
-      "source_url": "https://jgoldberglaw.ca/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -1317,14 +973,6 @@
       "discovered_at": "2026-12-31"
     },
     {
-      "cc": "ca",
-      "domain": "maanalaw.com",
-      "email": "info@maanalaw.com",
-      "source": "wd_p0:ca_o0_q0",
-      "source_url": "https://maanalaw.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
       "cc": "de",
       "domain": "kommenergie.de",
       "email": "info@kommenergie.de",
@@ -1346,14 +994,6 @@
       "email": "info@get-energy.de",
       "source": "wd_p0:de_o0_q1",
       "source_url": "https://www.get-energy.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "ca",
-      "domain": "mosesadvisorygroup.ca",
-      "email": "info@mosesadvisorygroup.ca",
-      "source": "wd_p0:ca_o0_q0",
-      "source_url": "https://www.mosesadvisorygroup.ca/",
       "discovered_at": "2026-12-31"
     },
     {
@@ -1789,6 +1429,374 @@
       "discovered_at": "2026-12-29"
     },
     {
+      "cc": "au",
+      "domain": "thesmithfamily.com.au",
+      "email": "tsfmktg@thesmithfamily.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.thesmithfamily.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "taxinstitute.com.au",
+      "email": "tti@taxinstitute.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.taxinstitute.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "palisadepartners.com.au",
+      "email": "enquiries@palisadepartners.com.au",
+      "source": "wikidata:au_b1",
+      "source_url": "https://palisadepartners.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "suncoastgreenenergyau.com",
+      "email": "info@suncoastgreenenergyau.com",
+      "source": "wikidata:au_b1",
+      "source_url": "https://suncoastgreenenergyau.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "solarbatterygroup.com.au",
+      "email": "hello@solarbatterygroup.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://solarbatterygroup.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "choiceenergy.com.au",
+      "email": "info@choiceenergy.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.choiceenergy.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "academyoflaw.org.au",
+      "email": "aalsecretariat@academyoflaw.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.academyoflaw.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "smartenergy.org.au",
+      "email": "info@smartenergy.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://smartenergy.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "iflaworld.org",
+      "email": "congress@iflaworld.org",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.iflaworld.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "toronto.ca",
+      "email": "stlawrencemarket@toronto.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://www.stlawrencemarket.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "whistlerolympicpark.com",
+      "email": "info@whistlerolympicpark.com",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://www.whistlerolympicpark.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "bcpartners.com",
+      "email": "investor.relations@bcpartners.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.bcpartners.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "taxjustice.net",
+      "email": "info@taxjustice.net",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://taxjustice.net",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "binfieldheath.org.uk",
+      "email": "clerk@binfieldheath.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.binfieldheath.org.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "lawrenceville.ca",
+      "email": "info@lawrenceville.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://lawrenceville.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "pcparty.ns.ca",
+      "email": "info@pcparty.ns.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "https://pcpartyns.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "rcpath.org",
+      "email": "business.administration@rcpath.org",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.rcpath.org/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "citedelenergie.com",
+      "email": "infocite@citedelenergie.com",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://www.citedelenergie.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "cpahq.org",
+      "email": "hq.sec@cpahq.org",
+      "source": "wd_rx:ca_o0",
+      "source_url": "https://www.cpahq.org/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "commonwealthgames.ca",
+      "email": "info@commonwealthgames.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://commonwealthgames.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "cpcdit.ca",
+      "email": "cooltaxi@cpcdit.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "https://cool-taxi.org/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "legalaid.bc.ca",
+      "email": "info@legalaid.bc.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "https://legalaid.bc.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "firmusenergy.co.uk",
+      "email": "furtherinfo@firmusenergy.co.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.firmusenergy.co.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heathcote.waltham.sch.uk",
+      "email": "heathcote.school@heathcote.waltham.sch.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.heathcoteschool.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "genelenergy.com",
+      "email": "info@genelenergy.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.genelenergy.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heathside.surrey.sch.uk",
+      "email": "info@heathside.surrey.sch.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.heathside.surrey.sch.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "umanitoba.ca",
+      "email": "lawcommunications@umanitoba.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://law.robsonhall.ca",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "dal.ca",
+      "email": "lawinfo@dal.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://law.dal.ca",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heatherslawlightrailway.co.uk",
+      "email": "info@heatherslawlightrailway.co.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.heatherslawlightrailway.co.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "portcredit.com",
+      "email": "info@portcredit.com",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://www.portcredit.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heatmag.com",
+      "email": "heat@heatmag.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.heatworld.com/TV/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "holyfamilyhighschool.co.uk",
+      "email": "send@holyfamilyhighschool.co.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.holyfamilyhighschool.co.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "utoronto.ca",
+      "email": "admissions.law@utoronto.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "https://jackmanlaw.utoronto.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "wheatgrowers.ca",
+      "email": "info@wheatgrowers.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "https://wheatgrowers.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "sjenergy.ca",
+      "email": "customer.service@sjenergy.ca",
+      "source": "wd_rx:ca_o0",
+      "source_url": "https://www.sjenergy.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "greenergy.com",
+      "email": "mail@greenergy.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.greenergy.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "alerts.freethought.uk",
+      "email": "cpanel@alerts.freethought.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.leedscitycreditunion.co.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "littleheath.org.uk",
+      "email": "office@littleheath.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.littleheath.org.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "lordlawson.academy",
+      "email": "info@lordlawson.academy",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://lordlawson.academy/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "legalombudsman.org.uk",
+      "email": "enquiries@legalombudsman.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.legalombudsman.org.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "morgansolar.com",
+      "email": "mail@morgansolar.com",
+      "source": "wd_rx:ca_o0",
+      "source_url": "http://morgansolar.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "theathenaeum.org.uk",
+      "email": "reception@theathenaeum.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://theathenaeum.org.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "lheath.net",
+      "email": "school@lheath.net",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.lheath.net",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "jgoldberglaw.ca",
+      "email": "info@jgoldberglaw.ca",
+      "source": "wd_p0:ca_o0_q0",
+      "source_url": "https://jgoldberglaw.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "maanalaw.com",
+      "email": "info@maanalaw.com",
+      "source": "wd_p0:ca_o0_q0",
+      "source_url": "https://maanalaw.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "ca",
+      "domain": "mosesadvisorygroup.ca",
+      "email": "info@mosesadvisorygroup.ca",
+      "source": "wd_p0:ca_o0_q0",
+      "source_url": "https://www.mosesadvisorygroup.ca/",
+      "discovered_at": "2026-12-31"
+    },
+    {
       "cc": "uk",
       "domain": "socialfinance.org.uk",
       "email": "info@socialfinance.org.uk",
@@ -2002,70 +2010,6 @@
       "email": "office@globaladvisoryexperts.com",
       "source": "wikidata",
       "source_url": "https://globaladvisoryexperts.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "thesmithfamily.com.au",
-      "email": "tsfmktg@thesmithfamily.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.thesmithfamily.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "taxinstitute.com.au",
-      "email": "tti@taxinstitute.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.taxinstitute.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "palisadepartners.com.au",
-      "email": "enquiries@palisadepartners.com.au",
-      "source": "wikidata:au_b1",
-      "source_url": "https://palisadepartners.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "suncoastgreenenergyau.com",
-      "email": "info@suncoastgreenenergyau.com",
-      "source": "wikidata:au_b1",
-      "source_url": "https://suncoastgreenenergyau.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "solarbatterygroup.com.au",
-      "email": "hello@solarbatterygroup.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://solarbatterygroup.com.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "choiceenergy.com.au",
-      "email": "info@choiceenergy.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.choiceenergy.com.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "academyoflaw.org.au",
-      "email": "aalsecretariat@academyoflaw.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.academyoflaw.org.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "smartenergy.org.au",
-      "email": "info@smartenergy.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://smartenergy.org.au",
       "discovered_at": "2026-12-30"
     },
     {
