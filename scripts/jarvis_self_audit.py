@@ -487,6 +487,22 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
             except Exception:
                 live_coupling_issues.append(f"b2b:{b2b_path}:fetch_err")
 
+        # 3d. 6-country /api/calendar/{cc}.ics future-date rollover assertion (v8.0.1)
+        today_ymd = datetime.datetime.utcnow().strftime("%Y%m%d")
+        for cc in ("us", "de", "jp", "uk", "au", "ca"):
+            try:
+                cp = subprocess.run(
+                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/api/calendar/{cc}.ics"],
+                    capture_output=True, text=True, timeout=15,
+                )
+                body, code_s = cp.stdout.rsplit("\n__HTTP:", 1)
+                m_dt = re.search(r"DTSTART[^:\r\n]*:(\d{8})", body)
+                dt_val = m_dt.group(1) if m_dt else ""
+                if code_s.strip() != "200" or not dt_val or dt_val <= today_ymd:
+                    live_coupling_issues.append(f"ics:{cc}:http={code_s.strip()}_dt={dt_val}")
+            except Exception:
+                live_coupling_issues.append(f"ics:{cc}:fetch_err")
+
     ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
     return {
         "ok": ok,

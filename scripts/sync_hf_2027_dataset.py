@@ -74,7 +74,7 @@ tags:
 pretty_name: Global Citizen Policy & Tax Credit Thresholds 2027 (US/DE/JP/UK/AU/CA)
 ---
 
-# Global Citizen Policy & Tax Credit Thresholds 2027 (US / DE / JP / UK / AU / CA)
+# Global Citizen Policy & Tax Credit Thresholds 2027 (US / DE / JP / UK / AU / CA) — CivicPolicyDesk v8.0 · 2027 Edition
 
 Machine-readable statutory benefit caps, income phase-out cliffs, filing deadlines, and common refusal redlines across **6 major jurisdictions** (United States, Germany, Japan, United Kingdom, Australia, Canada) and **18 high-intent citizen tracks** for 2026–2027.
 
@@ -97,7 +97,7 @@ Each JSONL row provides deterministic statutory reference fields:
 @dataset{{civicpolicydesk_thresholds_2027,
   title = {{Global Citizen Policy & Tax Credit Thresholds 2027 (US/DE/JP/UK/AU/CA)}},
   author = {{CivicPolicyDesk Research}},
-  year = {{2026}},
+  year = {{2027}},
   url = {{https://civicpolicydesk.xyz/}},
   license = {{CC-BY-4.0}}
 }}

@@ -1123,7 +1123,7 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
     llms_txt_url = f"{pages_origin}/llms.txt"
     llms_full_url = f"{pages_origin}/llms-full.txt"
     llms_lines = [
-        "# CivicPolicyDesk — Global 2026–2027 Citizen Tax Credit & Life-Event Benefit Knowledge Base (v3.6)",
+        "# CivicPolicyDesk v8.0 · 2027 Edition — Global 2026–2027 Citizen Tax Credit & Life-Event Benefit Knowledge Base (v3.6)",
         "",
         f"> Zero-signup 3-second deterministic household calculators across 6 countries (US, CA, UK, DE, JP, AU) and 11 full-lifecycle tracks (Core Tax/Energy Subsidies + Life-Event College Aid, Parental Leave & Disability Benefits) with honest statutory caps and zero-eligibility boundaries. Updated {today_str}.",
         f"> Compliance Notice: {COMPLIANCE_DISCLAIMER}",

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:cpd-ca-fhsa-rrsp-20261231@civicpolicydesk.xyz
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
 SUMMARY:Canada CRA FHSA Account Opening Cutoff (CA$8,000 Room) & RRSP (Mar 1) Prep
 DESCRIPTION:Open a qualifying FHSA before Dec 31 to permanently lock CA$8,000 annual room; contribute RRSP by March 1, 2027 to lower 2026 AFNI for both tax refund and higher tax-free CCB. Official CRA filing via NETFILE / My Account is always 100% free. Calculator: https://civicpolicydesk.xyz/citizen/ca
 BEGIN:VALARM

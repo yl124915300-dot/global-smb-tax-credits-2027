@@ -57,15 +57,20 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
     ]
 
     # 1. Policy-Alert Queen (6-country urgent cutoffs & hard cliffs)
+    is_rollover_2027 = today >= datetime.date(2026, 12, 31)
+    us_cutoff = "2027-04-15" if is_rollover_2027 else "2026-12-31"
+    de_cutoff = "2027-03-31" if is_rollover_2027 else "2026-12-31"
+    ca_cutoff = "2027-03-01" if is_rollover_2027 else "2026-12-31"
+    au_cutoff = "2027-06-30" if is_rollover_2027 else "2026-12-31"
     policy_alerts = [
         {
             "signal_id": "alert-us-dec31-ctc-hsa-570",
             "country": "US",
             "track": "core",
             "urgency": "HIGH",
-            "cutoff_date": "2026-12-31",
-            "days_remaining": _days_until("2026-12-31", today),
-            "statutory_headline": "US 2026 Child Tax Credit ($2,200/child), HSA & IRS Code 570/CP05 Freeze Cutoff",
+            "cutoff_date": us_cutoff,
+            "days_remaining": _days_until(us_cutoff, today),
+            "statutory_headline": "US 2027 Tax Filing Season: Child Tax Credit ($2,200/child), HSA & IRS Code 570/CP05 Freeze",
             "hard_cap": "$2,200/child CTC · $8,046 max EITC · $4,300/$8,550 HSA",
             "at_risk_trigger": "W-2/1099 mismatch or missing recertification schedule triggers 6–16 week IRS refund freeze.",
             "action_url": f"{MAIN_ORIGIN}/citizen/us?intent=irs_code_570&ref=swarm_blackboard",
@@ -75,9 +80,9 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "country": "DE",
             "track": "core",
             "urgency": "HIGH",
-            "cutoff_date": "2026-12-31",
-            "days_remaining": _days_until("2026-12-31", today),
-            "statutory_headline": "DE KfW 458 (80% · max. 22.400 €) Vertragsklausel + Elterngeld 175.000 € zvE-Grenze",
+            "cutoff_date": de_cutoff,
+            "days_remaining": _days_until(de_cutoff, today),
+            "statutory_headline": "DE 2027 KfW 458 (80% · max. 22.400 €) Vertragsklausel + Elterngeld 175.000 € zvE-Grenze",
             "hard_cap": "22.400 € KfW 458 (80% auf 28.000 € Basis) · Elterngeld strikt 0 € > 175.000 € zvE",
             "at_risk_trigger": "Signing a contractor quote without the suspensive condition clause permanently voids 22.400 €.",
             "action_url": f"{MAIN_ORIGIN}/citizen/de?intent=kfw_458_vertrag&ref=swarm_blackboard",
@@ -99,9 +104,9 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "country": "CA",
             "track": "core",
             "urgency": "HIGH",
-            "cutoff_date": "2026-12-31",
-            "days_remaining": _days_until("2026-12-31", today),
-            "statutory_headline": "CA FHSA Dec 31 Opening (CA$8,000 Room) & March 1 RRSP × CCB Double-Leverage",
+            "cutoff_date": ca_cutoff,
+            "days_remaining": _days_until(ca_cutoff, today),
+            "statutory_headline": "CA 2027 RRSP March 1 Double-Leverage × CCB & FHSA (CA$8,000 Room)",
             "hard_cap": "CA$8,000 FHSA annual room · CA$7,997/child max tax-free CCB",
             "at_risk_trigger": "Failing to open an FHSA by Dec 31 permanently forfeits CA$8,000 of 2026 contribution room.",
             "action_url": f"{MAIN_ORIGIN}/citizen/ca?intent=ccb_rrsp_fhsa&ref=swarm_blackboard",
@@ -123,9 +128,9 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "country": "AU",
             "track": "core",
             "urgency": "HIGH",
-            "cutoff_date": "2026-12-31",
-            "days_remaining": _days_until("2026-12-31", today),
-            "statutory_headline": "AU Medicare Safety Net Dec 31 Reset ($861.20→$894.70) & 26-Week PPL (+12% Super)",
+            "cutoff_date": au_cutoff,
+            "days_remaining": _days_until(au_cutoff, today),
+            "statutory_headline": "AU 2027 Medicare Safety Net ($894.70/$2,804.30) & 26-Week PPL (+12% Super)",
             "hard_cap": "80% Safety Net rebate · 26-Week PPL strictly A$0 over A$373,094 ATI cap",
             "at_risk_trigger": "Unregistered myGov families fail to pool out-of-pocket medical gap fees before the Dec 31 reset.",
             "action_url": f"{MAIN_ORIGIN}/citizen/au?intent=medicare_safety_net&ref=swarm_blackboard",
