@@ -35,7 +35,7 @@ COUNTRY_REJECTION_TRAPS = {
         "deadline_label": "December 31, 2026 (Placed-in-Service & Tax Year Cutoff)",
         "citizen_calculator_url": f"{MAIN_ORIGIN}/citizen/us?ref=agent_mcp",
         "smb_workbench_url": f"{MAIN_ORIGIN}/p/us-irs-sec179-2026/us179dec2026?ref=agent_mcp",
-        "toolkit_price": "$12 (Citizen Checklist PDF) / $39 (SMB Section 179 Kit)",
+        "toolkit_price": "$9.90 (or local equivalent: 9,90 € / £7.90 / ¥980 / A$14.90) / $39 (SMB Section 179 Kit)",
         "top_rejection_trap": (
             "Omitting the 4-character IRS Qualified Manufacturer (QM) PIN code or 'Placed in Service' installation date "
             "on IRS Form 8862 / Schedule EIC, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers "
@@ -149,7 +149,7 @@ COUNTRY_REJECTION_TRAPS = {
         "deadline_label": "December 31, 2026 (Tax Year Cutoff) / April 30, 2027 Filing",
         "citizen_calculator_url": f"{MAIN_ORIGIN}/?ref=agent_mcp",
         "smb_workbench_url": f"{MAIN_ORIGIN}/?ref=agent_mcp",
-        "toolkit_price": "$12 USD (Cross-Border / Household Checklist PDF)",
+        "toolkit_price": "$9.90 (or local equivalent: 9,90 € / £7.90 / ¥980 / A$14.90)",
         "top_rejection_trap": (
             "Failing to file a T1 return for both spouses/common-law partners—even with zero income—automatically "
             "suspends monthly Canada Child Benefit (CCB) and GST/HST credit payments in July."
@@ -170,7 +170,7 @@ COUNTRY_REJECTION_TRAPS = {
         "deadline_label": "2026-12-31 / Ongoing 2027 Assessment Year",
         "citizen_calculator_url": f"{MAIN_ORIGIN}/?ref=agent_mcp",
         "smb_workbench_url": f"{MAIN_ORIGIN}/?ref=agent_mcp",
-        "toolkit_price": "$12-$39 USD (SMB Grant & Tax Credit Prep Checklist)",
+        "toolkit_price": "$9.90-$39 USD (Citizen Checklist / SMB Grant Prep Kit)",
         "top_rejection_trap": (
             "Signing a vendor quotation, issuing a purchase order, or paying a deposit before receiving formal "
             "Business Grants Portal (BGP) submission acknowledgement automatically disqualifies EnterpriseSG PSG/EDG/MRA claims."

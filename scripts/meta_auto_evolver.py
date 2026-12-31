@@ -66,14 +66,14 @@ SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{4,78}[a-z0-9]$")
 COUNTRY_META = {
     "us": {
         "flag": "🇺🇸",
-        "price": "$12",
+        "price": "$9.90",
         "default_cap": "$2,200–$8,046",
         "default_deadline": "Dec 31, 2026 Cutoff / Jan–Apr 2027 Filing",
         "default_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
     },
     "de": {
         "flag": "🇩🇪",
-        "price": "14 €",
+        "price": "9,90 €",
         "default_cap": "bis 80 % / max. 22.400 €",
         "default_deadline": "31.12.2026 / laufend 2027",
         "default_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
@@ -87,21 +87,21 @@ COUNTRY_META = {
     },
     "uk": {
         "flag": "🇬🇧",
-        "price": "£9.90",
+        "price": "£7.90",
         "default_cap": "£7,500–£9,000 / £5,644 yr",
         "default_deadline": "3-Month Backdating & 2026/27 Window",
         "default_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
     },
     "au": {
         "flag": "🇦🇺",
-        "price": "A$15",
+        "price": "A$14.90",
         "default_cap": "80% Rebate / A$3,800+ CCS / 26-Wk PPL",
         "default_deadline": "Dec 31, 2026 Calendar Reset ($861.20→$894.70) & July 2026 26-Wk PPL",
         "default_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
     },
     "ca": {
         "flag": "🇨🇦",
-        "price": "CA$16 ($12 USD)",
+        "price": "CA$13.90 ($9.90 USD)",
         "default_cap": "CA$7,997 CCB + RRSP Double-Leverage + CA$8,000 FHSA",
         "default_deadline": "Dec 31, 2026 (FHSA Open) / Mar 1, 2027 (RRSP)",
         "default_trap": "Failing to open an FHSA before Dec 31 permanently forfeits CA$8,000 in 2026 room; missing either spouse's tax return halts July CCB payments.",

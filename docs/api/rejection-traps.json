@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31T07:27:28Z",
+  "updated_at": "2026-12-31T08:09:23Z",
   "source_hub": "https://civicpolicydesk.xyz/?ref=agent_mcp",
-  "total_tracked_policies": 151,
+  "total_tracked_policies": 149,
   "swarm_verified_guides_count": 0,
   "compliance_disclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
   "countries": {
@@ -21,7 +21,7 @@
       "deadline_label": "December 31, 2026 (Placed-in-Service & Tax Year Cutoff)",
       "citizen_calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/p/us-irs-sec179-2026/us179dec2026?ref=agent_mcp",
-      "toolkit_price": "$12 (Citizen Checklist PDF) / $39 (SMB Section 179 Kit)",
+      "toolkit_price": "$9.90 (or local equivalent: 9,90 € / £7.90 / ¥980 / A$14.90) / $39 (SMB Section 179 Kit)",
       "top_rejection_trap": "Omitting the 4-character IRS Qualified Manufacturer (QM) PIN code or 'Placed in Service' installation date on IRS Form 8862 / Schedule EIC, or miscalculating Schedule 8812 MAGI phase-out ($200k single / $400k MFJ), triggers automated IRS CP05 refund freezes lasting 60-120 days.",
       "toolkit_deliverables": [
         "Line-by-line IRS Schedule 8812 & Schedule EIC / Form 8889 audit-proof verification checklist (printable PDF)",
@@ -134,7 +134,7 @@
       "deadline_label": "December 31, 2026 (Tax Year Cutoff) / April 30, 2027 Filing",
       "citizen_calculator_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
-      "toolkit_price": "$12 USD (Cross-Border / Household Checklist PDF)",
+      "toolkit_price": "$9.90 (or local equivalent: 9,90 € / £7.90 / ¥980 / A$14.90)",
       "top_rejection_trap": "Failing to file a T1 return for both spouses/common-law partners—even with zero income—automatically suspends monthly Canada Child Benefit (CCB) and GST/HST credit payments in July.",
       "toolkit_deliverables": [
         "CRA CCB & Family Benefit continuity checklist (both-spouse filing verification)",
@@ -155,7 +155,7 @@
       "deadline_label": "2026-12-31 / Ongoing 2027 Assessment Year",
       "citizen_calculator_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
       "smb_workbench_url": "https://civicpolicydesk.xyz/?ref=agent_mcp",
-      "toolkit_price": "$12-$39 USD (SMB Grant & Tax Credit Prep Checklist)",
+      "toolkit_price": "$9.90-$39 USD (Citizen Checklist / SMB Grant Prep Kit)",
       "top_rejection_trap": "Signing a vendor quotation, issuing a purchase order, or paying a deposit before receiving formal Business Grants Portal (BGP) submission acknowledgement automatically disqualifies EnterpriseSG PSG/EDG/MRA claims.",
       "toolkit_deliverables": [
         "EnterpriseSG pre-commencement disqualification prevention checklist",
