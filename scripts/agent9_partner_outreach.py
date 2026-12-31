@@ -201,7 +201,7 @@ def is_candidate_url(url: str) -> bool:
     return not any(b in low for b in BAD_DOMAIN_TOKENS)
 
 
-def harvest_wikidata_firms(cc: str, limit: int = 240) -> list[str]:
+def harvest_wikidata_firms(cc: str, limit: int = 240, offset: int = 0) -> list[str]:
     qid = WIKIDATA_COUNTRY_QIDS.get(cc)
     if not qid:
         return []
@@ -215,7 +215,7 @@ def harvest_wikidata_firms(cc: str, limit: int = 240) -> list[str]:
         "{ ?org wdt:P452 wd:Q837171 } UNION "
         "{ ?org wdt:P452 wd:Q189118 } UNION "
         "{ ?org wdt:P452 wd:Q12705 } "
-        f"}} LIMIT {limit}"
+        f"}} LIMIT {limit} OFFSET {max(0, int(offset))}"
     )
     url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(sparql)
     try:
@@ -396,16 +396,19 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
     all_ccs_ordered = list(dict.fromkeys(focus_ccs + ["us", "de", "jp", "uk", "ca", "au"]))
     newly_queued = 0
     source_hits = {"wikidata": 0, "bing": 0, "ddg": 0}
-    if len(queue) < 60:
+    if len(queue) < 120:
         raw_cands = []
         cand_seen_doms = set(seen_doms)
-        # 1a. Wikidata SPARQL scan across all 6 countries (high-reliability anti-bot-proof source)
+        wd_offset = int(ledger.get("wd_offset") or 0)
+        # 1a. Wikidata SPARQL rotating-OFFSET scan across all 6 countries (anti-bot-proof auto-replenish)
         for cc in all_ccs_ordered:
-            for url in harvest_wikidata_firms(cc, limit=90):
-                dom = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
-                if dom and dom not in cand_seen_doms:
-                    cand_seen_doms.add(dom)
-                    raw_cands.append((cc, "wikidata", url))
+            for page_off in (wd_offset, wd_offset + 240):
+                for url in harvest_wikidata_firms(cc, limit=240, offset=page_off):
+                    dom = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
+                    if dom and dom not in cand_seen_doms:
+                        cand_seen_doms.add(dom)
+                        raw_cands.append((cc, f"wikidata:off{page_off}", url))
+        ledger["wd_offset"] = (wd_offset + 240) % 2400
         # 1b. Bing + DuckDuckGo live web search across 6-country practitioner queries
         for cc, q, tag in ordered_queries:
             for u in harvest_bing_urls(q, max_urls=5):

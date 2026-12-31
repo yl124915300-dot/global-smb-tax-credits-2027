@@ -44,33 +44,33 @@ COMPLIANCE_DISCLAIMER = (
 # Public-only safe labels & benchmark estimates (zero F12 locked form/notice codes, zero legacy terms)
 PUBLIC_COUNTRY_META = {
     "us": {
-        "public_program": "US 2026 Household Tax Credits (Child Tax Credit, EITC, Saver's Credit, Child Care & HSA)",
-        "price": "$12",
+        "public_program": "US 2026/2027 Household Tax Credits (Child Tax Credit, EITC, Saver's Credit, Child Care & HSA)",
+        "price": "$9.90",
         "est": "2200",
     },
     "de": {
         "public_program": "Deutschland KfW 458 Heizungsförderung (bis 80 % / max. 22.400 €), BAFA & Kinderzuschlag",
-        "price": "14 €",
+        "price": "9,90 €",
         "est": "22400",
     },
     "jp": {
-        "public_program": "日本 みらいエコ住宅2026（GX 125万円）・東京ゼロエミ住宅（最大240万円）・ふるさと納税",
+        "public_program": "日本 みらいエコ住宅2026/2027（GX 125万円）・東京ゼロエミ住宅（最大240万円）・ふるさと納税",
         "price": "¥980",
         "est": "2400000",
     },
     "uk": {
         "public_program": "UK Boiler Upgrade Scheme (£7,500 / £9,000 Off-Gas Boost), Attendance Allowance & Pension Credit",
-        "price": "£9.90",
+        "price": "£7.90",
         "est": "3800",
     },
     "ca": {
         "public_program": "Canada CRA CCB, RRSP Double-Leverage (Mar 1), FHSA (CA$8,000) & T1 Medical 3% Lower-Spouse Split",
-        "price": "CA$16 ($12 USD)",
+        "price": "CA$13.90 ($9.90 USD)",
         "est": "6800",
     },
     "au": {
         "public_program": "Australia Medicare Safety Net (Dec 31 Reset), 3-Day CCS, 26-Wk PPL & ATO myTax WFH (70c/hr vs Actual)",
-        "price": "A$15",
+        "price": "A$14.90",
         "est": "3800",
     },
 }
