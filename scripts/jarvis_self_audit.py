@@ -364,12 +364,150 @@ def run_gate_c_live(skip_live: bool = False) -> dict:
     return {"ok": len(issues) == 0, "skipped": False, "passed": passed, "total": total_cc, "issues": issues, "details": details}
 
 
+def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_live: bool = False) -> dict:
+    """Gate D: Business Kernel, Content Quality, Partner Stock & Ecosystem Coupling Sentinel + Safe Auto-Heal."""
+    healed = []
+    content_issues = []
+
+    # 1. Auto-heal garbled 'Official Agency Form' & stale price strings in docs/guides, docs/api, docs/alerts
+    stale_price_pairs = [
+        (r"\(Optional Full PDF Kit \$12\)", "(Optional Full PDF Kit $9.90)"),
+        (r"\(Optional Full PDF Kit A\$15\)", "(Optional Full PDF Kit A$14.90)"),
+        (r'"toolkit_price":\s*"\$12\b', '"toolkit_price": "$9.90'),
+        (r'"toolkit_price":\s*"14\s*€', '"toolkit_price": "9,90 €'),
+        (r'"toolkit_price":\s*"£9\.90', '"toolkit_price": "£7.90'),
+        (r'"toolkit_price":\s*"A\$15\b', '"toolkit_price": "A$14.90'),
+    ]
+    scan_dirs = [repo_dir / "docs" / "guides", repo_dir / "docs" / "api", repo_dir / "docs" / "alerts"]
+    for sdir in scan_dirs:
+        if not sdir.exists():
+            continue
+        for f in sorted(sdir.iterdir()):
+            if not f.is_file() or f.suffix not in (".html", ".json"):
+                continue
+            raw = f.read_text(encoding="utf-8", errors="ignore")
+            fixed = raw
+            has_garbled = "Official Agency Form" in fixed
+            has_stale = any(re.search(pat, fixed) for pat, _ in stale_price_pairs)
+            if not has_garbled and not has_stale:
+                continue
+            if auto_heal:
+                fixed = re.sub(r"DWP Form Official Agency Form\s*&(?:amp;)?\s*Form Official Agency Form", "DWP Attendance Allowance &amp; Pension Credit", fixed)
+                fixed = re.sub(r"\bForm\s+Official Agency Form\b", "official statutory filing", fixed)
+                fixed = fixed.replace("Official Agency Form", "official statutory filing")
+                for pat, rep in stale_price_pairs:
+                    fixed = re.sub(pat, rep, fixed)
+                if fixed != raw:
+                    f.write_text(fixed, encoding="utf-8")
+                    healed.append(str(f.relative_to(repo_dir)))
+            else:
+                rel = str(f.relative_to(repo_dir))
+                if has_garbled:
+                    content_issues.append(f"{rel}:garbled_Official_Agency_Form")
+                if has_stale:
+                    content_issues.append(f"{rel}:stale_price")
+
+    # 2. Per-country partner queue low-stock sentinel (< 15 triggers warning)
+    low_stock = {}
+    queue_by_cc = {}
+    ledger_p = repo_dir / "state" / "agent9_partner_ledger.json"
+    if ledger_p.exists():
+        try:
+            ld = json.loads(ledger_p.read_text(encoding="utf-8"))
+            q = ld.get("queue") or []
+            for cc_k in ("us", "de", "uk", "ca", "au"):
+                cnt = sum(1 for x in q if isinstance(x, dict) and str(x.get("cc", "")).lower() == cc_k)
+                queue_by_cc[cc_k] = cnt
+                if cnt < 15:
+                    low_stock[cc_k] = cnt
+        except Exception:
+            pass
+
+    # 3. Live MCP two-part Markdown card check & Main Site business coupling assertions (Googlebot/2.1 UA)
+    mcp_ok = True
+    mcp_err = ""
+    live_coupling_issues = []
+    if not skip_live:
+        # 3a. MCP two-part Markdown card check
+        try:
+            pl = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "check_citizen_benefit_eligibility", "arguments": {"country": "DE", "income": 38000, "household_size": 3}}})
+            cp_m = subprocess.run(
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", "-H", "Content-Type: application/json", "-A", "CivicPolicyDesk-DeployVerify/7.1", "-d", pl, "https://a2a.civicpolicydesk.xyz/mcp"],
+                capture_output=True, text=True, timeout=15,
+            )
+            mc = (json.loads(cp_m.stdout).get("result") or {}).get("content") or []
+            if len(mc) < 2 or "utm_source=mcp_agent" not in (mc[0].get("text") or "") or "..." in (mc[0].get("text") or "") or len(mc[1].get("text") or "") > 2200:
+                mcp_ok = False
+                mcp_err = f"mcp_card_invalid(parts={len(mc)})"
+                live_coupling_issues.append(mcp_err)
+        except Exception as e:
+            mcp_ok = False
+            mcp_err = f"mcp_err:{str(e)[:40]}"
+            live_coupling_issues.append(mcp_err)
+
+        # 3b. 6-country citizen <title> rollover + applyV42Scenario DOM ID existence check
+        for cc in ("us", "de", "jp", "uk", "au", "ca"):
+            try:
+                cp = subprocess.run(
+                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/citizen/{cc}"],
+                    capture_output=True, text=True, timeout=15,
+                )
+                html = cp.stdout
+                mt = re.search(r"<title>(.*?)</title>", html, re.S)
+                if mt and "2026" in mt.group(1) and "2027" not in mt.group(1):
+                    live_coupling_issues.append(f"citizen/{cc}:stale_2026_title")
+                m_fn = re.search(r"function applyV42Scenario\(idx\)\{.*?runFreeCalc\(.interact.\);\s*\}", html, re.S)
+                if m_fn:
+                    # Only validate DOM IDs inside the branch for this country
+                    m_br = re.search(r"cc === '" + cc + r"'\)\s*\{([^}]*)\}", m_fn.group(0))
+                    if m_br:
+                        refs = set(re.findall(r"(?:setS|setSel|setChk)\('([^']+)'", m_br.group(1)))
+                        miss = [r for r in refs if f'id="{r}"' not in html]
+                        if miss:
+                            live_coupling_issues.append(f"citizen/{cc}:missing_dom_id({','.join(miss)})")
+            except Exception:
+                live_coupling_issues.append(f"citizen/{cc}:fetch_err")
+
+        # 3c. 5-country B2B pages HTTP 200 + /citizen/ switch-back link
+        for b2b_path in (
+            "/p/us-irs-sec179-2026/us179dec2026",
+            "/p/de-bafa-kmu-ki-2027/debafa2027",
+            "/p/jp-jigyo-shokei-seicho-2026/eed969d0915e",
+            "/p/uk-shop-small-grant-2027/ukshop2027",
+            "/p/au-qld-construction-grant-2027/auqld2027",
+        ):
+            try:
+                cp = subprocess.run(
+                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{b2b_path}"],
+                    capture_output=True, text=True, timeout=15,
+                )
+                body, code_s = cp.stdout.rsplit("\n__HTTP:", 1)
+                if code_s.strip() != "200" or "/citizen/" not in body:
+                    live_coupling_issues.append(f"b2b:{b2b_path}:http={code_s.strip()}_switch={'/citizen/' in body}")
+            except Exception:
+                live_coupling_issues.append(f"b2b:{b2b_path}:fetch_err")
+
+    ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
+    return {
+        "ok": ok,
+        "skipped_live": skip_live,
+        "healed_files": healed,
+        "content_issues": content_issues[:10],
+        "partner_queue_by_cc": queue_by_cc,
+        "low_stock_countries": low_stock,
+        "mcp_card_ok": mcp_ok,
+        "mcp_err": mcp_err,
+        "live_coupling_issues": live_coupling_issues[:10],
+    }
+
+
 def run_full_self_audit(repo_dir: Path, auto_heal: bool = False, skip_live: bool = False) -> dict:
     ga = run_gate_a_paths(repo_dir, auto_heal=auto_heal)
     gb = run_gate_b_truth(repo_dir, auto_heal=auto_heal)
     gc = run_gate_c_live(skip_live=skip_live)
+    gd = run_gate_d_business_sentinel(repo_dir, auto_heal=auto_heal, skip_live=skip_live)
     syn = run_syndication_liveness_check(repo_dir, skip_live=skip_live)
-    all_ok = ga["ok"] and gb["ok"] and gc["ok"]
+    all_ok = ga["ok"] and gb["ok"] and gc["ok"] and gd["ok"]
     syn_alert = not syn["ok"]
 
     fail_parts = []
@@ -379,14 +517,22 @@ def run_full_self_audit(repo_dir: Path, auto_heal: bool = False, skip_live: bool
         fail_parts.append(f"门禁B违禁词(HTML:{len(gb['html_violations'])}/PDF:{len(gb['pdf_violations'])})")
     if not gc["ok"]:
         fail_parts.append(f"门禁C线上异常({';'.join(gc['issues'][:2])})")
+    if not gd["ok"]:
+        d_errs = gd["content_issues"][:2] + gd["live_coupling_issues"][:2]
+        fail_parts.append(f"门禁D业务咬合异常({';'.join(d_errs)})")
+
+    low_stock_note = ""
+    if gd.get("low_stock_countries"):
+        ls_str = ",".join(f"{k.upper()}:{v}" for k, v in gd["low_stock_countries"].items())
+        low_stock_note = f" · ⚠️补仓预警({ls_str})"
 
     if all_ok:
         ntfy_line = (
-            f"🛡 贾维斯自检门禁：✅ 全链路契约通过"
-            f"（路径/真值/{gb['pdf_count']}份PDF/六国收银防扒 {gc['passed']}/{gc['total']} 100% 绿灯）"
+            f"🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿"
+            f"（路径/真值/{gb['pdf_count']}份PDF/六国防扒 {gc['passed']}/{gc['total']} · 业务咬合 & MCP 100% 正常{low_stock_note}）"
         )
     else:
-        ntfy_line = f"🛡 贾维斯自检门禁：🚨 发现异常 [{' | '.join(fail_parts)}]"
+        ntfy_line = f"⚠️ 需人工介入 | 🛡 贾维斯自检门禁：🚨 [{' | '.join(fail_parts)}]"
 
     report = {
         "ok": all_ok,
@@ -396,6 +542,7 @@ def run_full_self_audit(repo_dir: Path, auto_heal: bool = False, skip_live: bool
         "gate_a_paths": ga,
         "gate_b_truth": gb,
         "gate_c_live": gc,
+        "gate_d_business_sentinel": gd,
         "syndication_liveness": syn,
     }
     state_dir = repo_dir / "state"

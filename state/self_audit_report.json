@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "syndication_alert": false,
-  "audited_at": "2026-12-31T07:27:39Z",
-  "ntfy_line": "🛡 贾维斯自检门禁：✅ 全链路契约通过（路径/真值/12份PDF/六国收银防扒 6/6 100% 绿灯）",
+  "syndication_alert": true,
+  "audited_at": "2026-12-31T08:41:00Z",
+  "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
   "gate_a_paths": {
     "ok": true,
     "illegal_paths": [],
@@ -51,12 +51,48 @@
       }
     }
   },
-  "syndication_liveness": {
+  "gate_d_business_sentinel": {
     "ok": true,
+    "skipped_live": false,
+    "healed_files": [],
+    "content_issues": [],
+    "partner_queue_by_cc": {
+      "us": 86,
+      "de": 69,
+      "uk": 46,
+      "ca": 37,
+      "au": 19
+    },
+    "low_stock_countries": {},
+    "mcp_card_ok": true,
+    "mcp_err": "",
+    "live_coupling_issues": []
+  },
+  "syndication_liveness": {
+    "ok": false,
     "skipped": false,
-    "online": 25,
+    "online": 22,
     "total": 25,
-    "down": [],
+    "down": [
+      {
+        "label": "DevTo-US-UK-Life",
+        "platform": "devto",
+        "url": "https://dev.to/yl124915300dot/20262027-us-fafsa-pellaotc-uk-dwp-pip-points-deterministic-eligibility-logic-33p2",
+        "http": "000"
+      },
+      {
+        "label": "HF-Dataset",
+        "platform": "huggingface",
+        "url": "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines",
+        "http": "000"
+      },
+      {
+        "label": "Gist-DE-Elterngeld-2027",
+        "platform": "gist",
+        "url": "https://gist.github.com/yl124915300-dot/6ebc2c602ef655d9070dfcc12f21a51e",
+        "http": "000"
+      }
+    ],
     "details": [
       {
         "label": "Gist-US",
@@ -146,8 +182,8 @@
         "label": "DevTo-US-UK-Life",
         "platform": "devto",
         "url": "https://dev.to/yl124915300dot/20262027-us-fafsa-pellaotc-uk-dwp-pip-points-deterministic-eligibility-logic-33p2",
-        "http": "200",
-        "ok": true
+        "http": "000",
+        "ok": false
       },
       {
         "label": "PyPI-Pkg",
@@ -160,8 +196,8 @@
         "label": "HF-Dataset",
         "platform": "huggingface",
         "url": "https://huggingface.co/api/datasets/civicpolicydesk/civic-policy-deadlines",
-        "http": "200",
-        "ok": true
+        "http": "000",
+        "ok": false
       },
       {
         "label": "HF-Space-App",
@@ -202,8 +238,8 @@
         "label": "Gist-DE-Elterngeld-2027",
         "platform": "gist",
         "url": "https://gist.github.com/yl124915300-dot/6ebc2c602ef655d9070dfcc12f21a51e",
-        "http": "200",
-        "ok": true
+        "http": "000",
+        "ok": false
       },
       {
         "label": "Gist-EN-US-UK-2027",
