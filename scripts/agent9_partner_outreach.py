@@ -130,6 +130,11 @@ PARTNER_QUERIES = [
     ("au", '"registered tax agent" "work from home" Australia contact', "au_tax"),
     ("au", '"mortgage broker" OR "financial adviser" Australia family contact', "au_finance"),
     ("au", '"solar" OR "heat pump" installer rebate Australia contact', "au_solar"),
+    # 7. v9.1 Global High-Welfare Expansion (SG / CH / NL / IE English & German Tax/Relocation Advisors)
+    ("sg", '"tax advisor" OR "relocation" Singapore IRAS CPF family contact', "sg_tax"),
+    ("ch", '"Steuerberater" OR "Treuhand" Schweiz Säule 3a IPV Kontakt', "ch_tax"),
+    ("nl", '"expat tax advisor" OR "belastingadviseur" Netherlands toeslagen contact', "nl_tax"),
+    ("ie", '"tax advisor" OR "SEAI" grant Ireland rent credit contact', "ie_tax"),
 ]
 
 # Wikidata country QIDs for independent accounting/tax/advisory firms with official websites
@@ -140,6 +145,10 @@ WIKIDATA_COUNTRY_QIDS = {
     "uk": "Q145",
     "ca": "Q16",
     "au": "Q408",
+    "sg": "Q334",
+    "ch": "Q39",
+    "nl": "Q55",
+    "ie": "Q27",
 }
 
 

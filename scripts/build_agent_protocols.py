@@ -475,15 +475,34 @@ def build_agent_protocols(repo_dir: Path, gh_user: str, gh_repo: str, do_indexno
 
     swarm_guides = [p for p in policies if str(p.get("id", "")).startswith("swarm-")]
 
-    # 2. Build docs/api/rejection-traps.json
+    # 2. Build docs/api/rejection-traps.json (v9.1: 6 flagship + 14 global high-welfare = 20 countries)
+    global_14_traps = {
+        "FR": {"top_trap": "Signing a non-RGE quote before ANAH MaPrimeRenov approval voids 100% of grant; missing CAF quarterly declaration halts APL.", "url": f"{MAIN_ORIGIN}/global/fr"},
+        "CH": {"top_trap": "Missing cantonal IPV health insurance subsidy deadline forfeits the full year without backdating.", "url": f"{MAIN_ORIGIN}/global/ch"},
+        "AT": {"top_trap": "Suboptimal 50/50 vs 100/0 Familienbonus Plus split wastes tax credit; missing energy audit cancels heating grant.", "url": f"{MAIN_ORIGIN}/global/at"},
+        "NL": {"top_trap": "Applying >3 months after daycare starts forfeits prior Kinderopvangtoeslag; exceeding Jan 1 Box 3 asset cap by €100 voids full-year Toeslagen.", "url": f"{MAIN_ORIGIN}/global/nl"},
+        "SE": {"top_trap": "Underestimating annual income triggers Bostadsbidrag clawback; not taking 5 days/wk after child's 1st birthday wipes SGI.", "url": f"{MAIN_ORIGIN}/global/se"},
+        "NO": {"top_trap": "Missing NAV fedrekvote deferral form forfeits partner quota weeks permanently.", "url": f"{MAIN_ORIGIN}/global/no"},
+        "DK": {"top_trap": "Ordering heat pump before Energistyrelsen Varmepumpepuljen approval voids 17k-27k DKK grant.", "url": f"{MAIN_ORIGIN}/global/dk"},
+        "IE": {"top_trap": "Starting heat pump installation before SEAI offer letter voids €6,500 grant; missing RTB number blocks Rent Tax Credit.", "url": f"{MAIN_ORIGIN}/global/ie"},
+        "ES": {"top_trap": "Missing pre-work CEE energy certificate disqualifies 40%-60% IRPF deduction; cash rent voids Bono Alquiler.", "url": f"{MAIN_ORIGIN}/global/es"},
+        "SG": {"top_trap": "Exceeding S$80,000 IRAS overall personal tax relief cap wastes voluntary CPF/SRS top-up tax savings.", "url": f"{MAIN_ORIGIN}/global/sg"},
+        "KR": {"top_trap": "Applying >60 days after birth forfeits retroactive Parents Benefit; lease address mismatch voids 17% rent credit.", "url": f"{MAIN_ORIGIN}/global/kr"},
+        "NZ": {"top_trap": "Working >64 Keeping-in-Touch hours prematurely terminates Paid Parental Leave; non-EECA installer voids 80% heat pump grant.", "url": f"{MAIN_ORIGIN}/global/nz"},
+        "HK": {"top_trap": "Unstamped tenancy agreement disqualifies HK$100,000 IRD rent deduction; post-March 31 VHIS payment shifts to next year.", "url": f"{MAIN_ORIGIN}/global/hk"},
+        "AE": {"top_trap": "Missing UAE FTA Corporate Tax registration on EmaraTax triggers automatic AED 10,000 fine even at 0% Small Business Relief.", "url": f"{MAIN_ORIGIN}/global/ae"},
+    }
     traps_payload = {
-        "schema_version": "1.0.0",
+        "schema_version": "2.0.0",
         "updated_at": now_iso,
         "source_hub": f"{MAIN_ORIGIN}/?ref=agent_mcp",
+        "smart_search_api": f"{MAIN_ORIGIN}/api/smart-policy-search",
+        "countries_covered": 20,
         "total_tracked_policies": len(policies),
         "swarm_verified_guides_count": len(swarm_guides),
         "compliance_disclaimer": COMPLIANCE_DISCLAIMER,
         "countries": COUNTRY_REJECTION_TRAPS,
+        "global_14_high_welfare_traps": global_14_traps,
         "swarm_verified_guides": [
             {
                 "id": g.get("id"),
