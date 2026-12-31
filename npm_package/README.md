@@ -32,11 +32,11 @@ console.log(policy.getCalculatorLink("US", "core"));
 ## Coverage Matrix (6 Countries × 18 Tracks)
 | Country | `core` | `life` | `admin` |
 | :--- | :--- | :--- | :--- |
-| 🇺🇸 **US** | CTC ($2,200) · EITC · HSA | FAFSA Pell · AOTC ($2,500) · ACA | 1099 Self-Employed QBI (20%) · Safe Harbor |
-| 🇩🇪 **DE** | KfW 458 (bis 22.400 €) | Elterngeld (175.000 € zvE) | Wohngeld Plus · Kinderzuschlag (297 €) |
-| 🇯🇵 **JP** | ふるさと納税 (1/10) · 住宅省エネ | 育休「手取り実質10割」(47.1万上限) | 医療費控除 vs セルフメディケーション |
-| 🇬🇧 **UK** | Pension Credit · Attendance Allowance | DWP PIP Points (8/12) · MR | £100k Childcare Cliff · UC 55% Taper |
-| 🇦🇺 **AU** | Medicare Safety Net · 3-Day CCS | 26-Week PPL (+12% Super) | ATO myTax WFH (70c/hr vs Actual) |
-| 🇨🇦 **CA** | CRA CCB × RRSP · FHSA | RRSP Mar 1 (18% Cap) · AFNI | CRA T1 Medical 3% Spouse Split |
+| 🇺🇸 **US** | [CTC ($2,200) · EITC · HSA](https://civicpolicydesk.xyz/citizen/us?utm_source=npm_pkg) | [FAFSA Pell · AOTC ($2,500) · ACA](https://civicpolicydesk.xyz/citizen/us?track=life&utm_source=npm_pkg) | [1099 Self-Employed QBI (20%) · Safe Harbor](https://civicpolicydesk.xyz/citizen/us?track=admin&utm_source=npm_pkg) |
+| 🇩🇪 **DE** | [KfW 458 (bis 22.400 €)](https://civicpolicydesk.xyz/citizen/de?utm_source=npm_pkg) | [Elterngeld (175.000 € zvE)](https://civicpolicydesk.xyz/citizen/de?track=life&utm_source=npm_pkg) | [Wohngeld Plus · Kinderzuschlag (297 €)](https://civicpolicydesk.xyz/citizen/de?track=admin&utm_source=npm_pkg) |
+| 🇯🇵 **JP** | [ふるさと納税 (1/10) · 住宅省エネ](https://civicpolicydesk.xyz/citizen/jp?utm_source=npm_pkg) | [育休「手取り実質10割」(47.1万上限)](https://civicpolicydesk.xyz/citizen/jp?track=life&utm_source=npm_pkg) | [医療費控除 vs セルフメディケーション](https://civicpolicydesk.xyz/citizen/jp?track=admin&utm_source=npm_pkg) |
+| 🇬🇧 **UK** | [Pension Credit · Attendance Allowance](https://civicpolicydesk.xyz/citizen/uk?utm_source=npm_pkg) | [DWP PIP Points (8/12) · MR](https://civicpolicydesk.xyz/citizen/uk?track=life&utm_source=npm_pkg) | [£100k Childcare Cliff · UC 55% Taper](https://civicpolicydesk.xyz/citizen/uk?track=admin&utm_source=npm_pkg) |
+| 🇦🇺 **AU** | [Medicare Safety Net · 3-Day CCS](https://civicpolicydesk.xyz/citizen/au?utm_source=npm_pkg) | [26-Week PPL (+12% Super)](https://civicpolicydesk.xyz/citizen/au?track=life&utm_source=npm_pkg) | [ATO myTax WFH (70c/hr vs Actual)](https://civicpolicydesk.xyz/citizen/au?track=admin&utm_source=npm_pkg) |
+| 🇨🇦 **CA** | [CRA CCB × RRSP · FHSA](https://civicpolicydesk.xyz/citizen/ca?utm_source=npm_pkg) | [RRSP Mar 1 (18% Cap) · AFNI](https://civicpolicydesk.xyz/citizen/ca?utm_source=npm_pkg) | [CRA T1 Medical 3% Spouse Split](https://civicpolicydesk.xyz/citizen/ca?track=admin&utm_source=npm_pkg) |
 
 *Disclaimer: Independent third-party statutory reference package for pre-filing verification and educational use. Official government applications are always 100% free via official agency portals.*

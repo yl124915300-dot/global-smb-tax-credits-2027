@@ -226,6 +226,14 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 - 🇨🇦 **CA**: [CRA CCB × RRSP & FHSA](https://civicpolicydesk.xyz/guides/ca-2027-ccb-rrsp-double-leverage-fhsa-qa) · [RRSP Mar 1 (18% Cap)](https://civicpolicydesk.xyz/guides/ca-2027-rrsp-march-1-deadline-afni-clawback-qa) · [T1 Medical 3% Floor](https://civicpolicydesk.xyz/guides/ca-2027-cra-t1-medical-expense-3-percent-qa)
 - 📰 **Native Long-Form Deep Dives (Telegra.ph)**: [🇯🇵 2027 ふるさと納税 1/10必着 & 医療費控除 vs セルフメディケーション](https://telegra.ph/2027%E5%B9%B4%E7%89%88%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E7%89%B9%E4%BE%8B-110%E5%BF%85%E7%9D%80%E8%87%AA%E5%8B%95%E7%84%A1%E5%8A%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%97%E3%81%A8%E5%8C%BB%E7%99%82%E8%B2%BB%E6%8E%A7%E9%99%A4-vs-%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%A8%8E%E5%88%B6-12-30) · [🇩🇪 2027 KfW 458 (bis 22.400 €) & Elterngeld (175.000 € zvE) Praxis-Ratgeber](https://telegra.ph/2027-KfW-458-Heizungsf%C3%B6rderung-bis-22400---Elterngeld-175000--zvE-4-teure-Formfehler-vermeiden-12-30)
 
+### 🎯 Direct 3-Track Calculator Deep Links (`core` · `life` · `admin`)
+- 🇺🇸 **US**: [Core CTC/EITC/HSA](https://civicpolicydesk.xyz/citizen/us?ref=gh_readme) · [Life FAFSA/AOTC/ACA](https://civicpolicydesk.xyz/citizen/us?track=life&ref=gh_readme) · [Admin 1099 QBI/Safe Harbor](https://civicpolicydesk.xyz/citizen/us?track=admin&ref=gh_readme)
+- 🇩🇪 **DE**: [Core KfW 458/BAFA](https://civicpolicydesk.xyz/citizen/de?ref=gh_readme) · [Life Elterngeld](https://civicpolicydesk.xyz/citizen/de?track=life&ref=gh_readme) · [Admin Wohngeld Plus & KiZ](https://civicpolicydesk.xyz/citizen/de?track=admin&ref=gh_readme)
+- 🇯🇵 **JP**: [Core ふるさと納税・住宅](https://civicpolicydesk.xyz/citizen/jp?ref=gh_readme) · [Life 育休実質10割](https://civicpolicydesk.xyz/citizen/jp?track=life&ref=gh_readme) · [Admin 医療費控除 vs セルフメディケーション](https://civicpolicydesk.xyz/citizen/jp?track=admin&ref=gh_readme)
+- 🇬🇧 **UK**: [Core Pension Credit/BUS](https://civicpolicydesk.xyz/citizen/uk?ref=gh_readme) · [Life DWP PIP](https://civicpolicydesk.xyz/citizen/uk?track=life&ref=gh_readme) · [Admin UC 55% Taper & Childcare](https://civicpolicydesk.xyz/citizen/uk?track=admin&ref=gh_readme)
+- 🇦🇺 **AU**: [Core Medicare/CCS](https://civicpolicydesk.xyz/citizen/au?ref=gh_readme) · [Life 26-Wk PPL (+12% Super)](https://civicpolicydesk.xyz/citizen/au?track=life&ref=gh_readme) · [Admin ATO myTax WFH](https://civicpolicydesk.xyz/citizen/au?track=admin&ref=gh_readme)
+- 🇨🇦 **CA**: [Core CCB × RRSP & FHSA](https://civicpolicydesk.xyz/citizen/ca?ref=gh_readme) · [Admin CRA T1 Medical 3% Split](https://civicpolicydesk.xyz/citizen/ca?track=admin&ref=gh_readme)
+
 ## 🧩 Embed Free 3-Second Tax Credit Calculator on Your Accounting / Advisory Blog
 
 Bookkeepers, tax advisors, and SMB blogs can embed our zero-login 3-second estimator with 1 line of HTML:
