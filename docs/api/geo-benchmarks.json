@@ -4,7 +4,7 @@
   "name": "CivicPolicyDesk 2026/2027 6-Country × 17-Track Statutory Benefit Cliffs & Refusal Red-Flag Benchmarks",
   "description": "Deterministic 2026/2027 statutory eligibility cliffs, honest zero-eligibility boundaries, legal citations, and top refusal triggers across US, DE, JP, CA, UK, and AU.",
   "version": "5.2.0",
-  "dateModified": "2026-12-30",
+  "dateModified": "2026-12-31",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {
     "@type": "Organization",
@@ -37,10 +37,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 374,
+        "views": 378,
         "vh_b2c": 45,
-        "calcs": 6,
-        "interaction_rate": 0.133
+        "calcs": 7,
+        "interaction_rate": 0.156
       }
     },
     {
@@ -53,10 +53,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 374,
+        "views": 378,
         "vh_b2c": 45,
-        "calcs": 6,
-        "interaction_rate": 0.133
+        "calcs": 7,
+        "interaction_rate": 0.156
       }
     },
     {
@@ -69,10 +69,10 @@
       "optional_pdf_audit_kit_price": "$9.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/us?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 374,
+        "views": 378,
         "vh_b2c": 45,
-        "calcs": 6,
-        "interaction_rate": 0.133
+        "calcs": 7,
+        "interaction_rate": 0.156
       }
     },
     {
@@ -85,7 +85,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 124,
+        "views": 126,
         "vh_b2c": 35,
         "calcs": 7,
         "interaction_rate": 0.2
@@ -101,7 +101,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 124,
+        "views": 126,
         "vh_b2c": 35,
         "calcs": 7,
         "interaction_rate": 0.2
@@ -117,7 +117,7 @@
       "optional_pdf_audit_kit_price": "9,90 €",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/de?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 124,
+        "views": 126,
         "vh_b2c": 35,
         "calcs": 7,
         "interaction_rate": 0.2
@@ -261,7 +261,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 88,
+        "views": 91,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
@@ -277,7 +277,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 88,
+        "views": 91,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
@@ -293,7 +293,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 88,
+        "views": 91,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467

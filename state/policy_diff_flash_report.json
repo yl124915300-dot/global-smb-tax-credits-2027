@@ -1,27 +1,14 @@
 {
   "ok": true,
-  "checked_at": "2026-12-30T19:26:09Z",
+  "checked_at": "2026-12-31T01:26:08Z",
   "targets_monitored": 25,
   "baseline_initialized": 0,
-  "unchanged": 17,
+  "unchanged": 18,
   "unreachable_skipped": 7,
-  "flashes_published": 1,
-  "flashes": [
-    {
-      "target_id": "us-watcher-hub",
-      "cc": "US",
-      "flag": "🇺🇸",
-      "file": "alerts/flash-us-us-watcher-hub-20261230.html",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-us-us-watcher-hub-20261230.html",
-      "diff_summary": "Statutory Amounts / Thresholds: $16,600, $24,925, $33,200 -> $16,100, $24,150, $32,200"
-    }
-  ],
-  "ntfy_banners": [
-    "【⚡ 捕捉到官方政策动态变动，已自动首发 0h 快讯】🇺🇸US (Statutory Amounts / Thresholds: $16,600, $24,925, $33,200 -> $16,100, $24,150, $32,200) → https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-us-us-watcher-hub-20261230.html"
-  ],
+  "flashes_published": 0,
+  "flashes": [],
+  "ntfy_banners": [],
   "indexnow": {
-    "ok": true,
-    "http": 200,
-    "submitted": 1
+    "skipped": true
   }
 }
