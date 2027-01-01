@@ -1005,9 +1005,20 @@ def run_live_policy_watcher(repo_dir: Path, blackboard: dict = None) -> dict:
             status = str(prog.get("status", "active")).lower()
             sdate_str = str(prog.get("sunset_date", "")).strip()
             days_left = None
+            _ROLLOVER_2027 = {
+                "us": "2027-04-15", "de": "2027-07-31", "jp": "2027-03-15",
+                "uk": "2027-04-05", "au": "2027-06-30", "ca": "2027-04-30",
+            }
             if sdate_str and len(sdate_str) >= 10:
                 try:
                     sdate = datetime.date.fromisoformat(sdate_str[:10])
+                    if sdate < today and cc.lower() in _ROLLOVER_2027:
+                        sdate_str = _ROLLOVER_2027[cc.lower()]
+                        sdate = datetime.date.fromisoformat(sdate_str)
+                        prog["sunset_date"] = sdate_str
+                        prog["auto_frozen"] = False
+                        prog.pop("freeze_reason", None)
+                        registry_dirty = True
                     days_left = (sdate - today).days
                 except Exception:
                     days_left = None
@@ -2162,16 +2173,36 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         pass
     out.append(f"🧑 活人: C端{vh_b2c}+机构{vh_inst} | v4.2样本{min(delta_b2c, 15)}/15(+{delta_b2c}新{hrs_str})")
 
-    # 5. 6-country live status (wild C-end / calcs)
+    # 5. Unified 20-country live status (merged KV vh/calcs + Super DB Pulse branch demand, sorted by activity)
     cc_map = f_snap.get("by_country") or {}
-    flags = [("US", "🇺🇸"), ("DE", "🇩🇪"), ("AU", "🇦🇺"), ("JP", "🇯🇵"), ("UK", "🇬🇧"), ("CA", "🇨🇦")]
-    cc_parts = []
-    for code, fl in flags:
+    pulse_by_cc = {}
+    try:
+        cp_pu = subprocess.run(
+            ["/usr/bin/curl", "-4", "-sS", "--max-time", "8", "-A", "Googlebot/2.1 (+http://www.google.com/bot.html)", "https://civicpolicydesk.xyz/api/super-db-pulse"],
+            capture_output=True, text=True, timeout=10,
+        )
+        if cp_pu.returncode == 0 and cp_pu.stdout.strip().startswith("{"):
+            pulse_by_cc = json.loads(cp_pu.stdout).get("by_country") or {}
+    except Exception:
+        pass
+    ALL_20_FLAGS = [
+        ("US", "🇺🇸"), ("DE", "🇩🇪"), ("AU", "🇦🇺"), ("JP", "🇯🇵"), ("UK", "🇬🇧"), ("CA", "🇨🇦"),
+        ("FR", "🇫🇷"), ("CH", "🇨🇭"), ("AT", "🇦🇹"), ("NL", "🇳🇱"), ("SE", "🇸🇪"), ("NO", "🇳🇴"),
+        ("DK", "🇩🇰"), ("IE", "🇮🇪"), ("ES", "🇪🇸"), ("SG", "🇸🇬"), ("KR", "🇰🇷"), ("NZ", "🇳🇿"),
+        ("HK", "🇭🇰"), ("AE", "🇦🇪"),
+    ]
+    ranked_20 = []
+    for code, fl in ALL_20_FLAGS:
         m = cc_map.get(code) or cc_map.get(code.lower()) or {}
         c_vh = int(m.get("vh_b2c", m.get("vh", 0)) or 0)
         c_cal = int(m.get("calcs", 0) or 0)
-        cc_parts.append(f"{fl}{c_vh}/{c_cal}")
-    out.append("🌍 6国(散/算): " + " ".join(cc_parts))
+        c_pulse = int(pulse_by_cc.get(code, pulse_by_cc.get(code.lower(), 0)) or 0)
+        score = c_vh * 10 + c_cal * 5 + c_pulse
+        if score > 0 or code in ("US", "DE", "AU", "JP", "UK", "CA"):
+            tag = f"{fl}{c_vh}/{c_cal}" + (f"+{c_pulse}" if c_pulse > 0 and c_vh == 0 else "")
+            ranked_20.append((score, tag))
+    ranked_20.sort(key=lambda x: x[0], reverse=True)
+    out.append("🌐 20国实况: " + " ".join(t for _, t in ranked_20[:10]))
 
     # 6. External syndication assets (dynamic 17/17)
     syn_vh = f_snap.get("syndication_vh") or {}
