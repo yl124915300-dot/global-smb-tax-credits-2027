@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "syndication_alert": false,
-  "audited_at": "2027-01-01T13:28:19Z",
+  "syndication_alert": true,
+  "audited_at": "2027-01-01T15:10:48Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
   "gate_a_paths": {
     "ok": true,
@@ -69,11 +69,18 @@
     "live_coupling_issues": []
   },
   "syndication_liveness": {
-    "ok": true,
+    "ok": false,
     "skipped": false,
-    "online": 25,
+    "online": 24,
     "total": 25,
-    "down": [],
+    "down": [
+      {
+        "label": "CF-Pages-Mirror",
+        "platform": "cloudflare_pages",
+        "url": "https://civic-policy-guides.pages.dev/",
+        "http": "000"
+      }
+    ],
     "details": [
       {
         "label": "Gist-US",
@@ -191,8 +198,8 @@
         "label": "CF-Pages-Mirror",
         "platform": "cloudflare_pages",
         "url": "https://civic-policy-guides.pages.dev/",
-        "http": "200",
-        "ok": true
+        "http": "000",
+        "ok": false
       },
       {
         "label": "Gist-JP-Furusato-2027",

@@ -31,8 +31,12 @@
 - OpenAPI 3.1 Spec: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json
 - PyPI Python Package (v3.6.0): https://pypi.org/project/civic-policy-deadlines/
 - HuggingFace Dataset (v3.6.0): https://huggingface.co/datasets/civicpolicydesk/civic-policy-deadlines
-- Global 20-Country Smart Policy Natural-Language Search API: https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump
-- Global 14 High-Welfare Jurisdiction Guides: https://civicpolicydesk.xyz/global/{fr,ch,at,nl,se,no,dk,ie,es,sg,kr,nz,hk,ae}
+- Global 20-Country × 60-Branch Full RAG Corpus (/llms-full.txt): https://civicpolicydesk.xyz/llms-full.txt
+- Global 20-Country × 60-Branch Structured AI Citations JSON: https://civicpolicydesk.xyz/api/ai-citations.json
+- Global 20-Country Smart Policy Natural-Language Search API: https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump&income=45000&children=2
+- Global 20-Country Real-Time 60-Branch Demand & AI-Bot Pulse API: https://civicpolicydesk.xyz/api/super-db-pulse
+- AI Plugin Manifest (OpenAPI 3.1): https://civicpolicydesk.xyz/.well-known/ai-plugin.json
+- Global 20-Country × 60-Branch Citizen Welfare Matrix: https://civicpolicydesk.xyz/
 - HuggingFace Open Policy Thresholds Dataset 2027 (20 Countries / 60 Programs): https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027
 - Interactive 6-Country Calculator Space: https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026
 - Full Structured Knowledge Base (llms-full.txt): https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-full.txt
@@ -44,12 +48,3 @@
 - UK: https://civicpolicydesk.xyz/guides/uk-2027-pension-credit-attendance-allowance-qa | https://civicpolicydesk.xyz/guides/uk-2027-dwp-pip-points-mandatory-reconsideration-qa | https://civicpolicydesk.xyz/guides/uk-2027-tax-free-childcare-100k-cliff-uc-taper-qa
 - AU: https://civicpolicydesk.xyz/guides/au-2027-medicare-safety-net-childcare-ccs-qa | https://civicpolicydesk.xyz/guides/au-2027-26-week-ppl-super-income-cap-qa | https://civicpolicydesk.xyz/guides/au-2027-ato-mytax-wfh-70c-fixed-rate-qa
 - CA: https://civicpolicydesk.xyz/guides/ca-2027-ccb-rrsp-double-leverage-fhsa-qa | https://civicpolicydesk.xyz/guides/ca-2027-rrsp-march-1-deadline-afni-clawback-qa | https://civicpolicydesk.xyz/guides/ca-2027-cra-t1-medical-expense-3-percent-qa
-
-## 🗺️ Country-Sliced Fact Sheets (v5.9 · Anti-Truncation)
-- 🐝 Federated Queen Swarm Signal Blackboard (Live JSON + 15% Partner Handshake): https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json | https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/swarm-signal-board.json
-- US: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-us.txt | https://civic-policy-guides.pages.dev/llms-us.txt
-- DE: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-de.txt | https://civic-policy-guides.pages.dev/llms-de.txt
-- JP: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-jp.txt | https://civic-policy-guides.pages.dev/llms-jp.txt
-- UK: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-uk.txt | https://civic-policy-guides.pages.dev/llms-uk.txt
-- CA: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-ca.txt | https://civic-policy-guides.pages.dev/llms-ca.txt
-- AU: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-au.txt | https://civic-policy-guides.pages.dev/llms-au.txt

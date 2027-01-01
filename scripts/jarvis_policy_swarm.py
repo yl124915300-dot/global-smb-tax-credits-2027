@@ -2173,16 +2173,19 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         pass
     out.append(f"🧑 活人: C端{vh_b2c}+机构{vh_inst} | v4.2样本{min(delta_b2c, 15)}/15(+{delta_b2c}新{hrs_str})")
 
-    # 5. Unified 20-country live status (merged KV vh/calcs + Super DB Pulse branch demand, sorted by activity)
+    # 5. Unified 20-country live status (merged KV vh/calcs + Super DB Pulse branch demand + AI bots)
     cc_map = f_snap.get("by_country") or {}
     pulse_by_cc = {}
+    pulse_ai_bots = {}
     try:
         cp_pu = subprocess.run(
             ["/usr/bin/curl", "-4", "-sS", "--max-time", "8", "-A", "Googlebot/2.1 (+http://www.google.com/bot.html)", "https://civicpolicydesk.xyz/api/super-db-pulse"],
             capture_output=True, text=True, timeout=10,
         )
         if cp_pu.returncode == 0 and cp_pu.stdout.strip().startswith("{"):
-            pulse_by_cc = json.loads(cp_pu.stdout).get("by_country") or {}
+            pu_obj = json.loads(cp_pu.stdout)
+            pulse_by_cc = pu_obj.get("by_country") or {}
+            pulse_ai_bots = pu_obj.get("ai_bots") or {}
     except Exception:
         pass
     ALL_20_FLAGS = [
@@ -2217,9 +2220,10 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     a2a_m = int(ai_snap.get("a2a_msgs", 0) or 0)
     w_l = int(ai_snap.get("widget_loads", 0) or 0)
     sb_r = int(ai_snap.get("swarm_board_reads", 0) or 0)
+    ai_bots_tot = sum(int(v or 0) for v in (pulse_ai_bots or {}).values())
     urls = blackboard.get("agent5_published_pages") or []
     idx_http = (blackboard.get("indexnow_result") or {}).get("http", "-")
-    out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/对话{a2a_m}/挂件{w_l}/黑板{sb_r} | 新发{len(urls)}篇·Idx{idx_http}")
+    out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/对话{a2a_m}/挂件{w_l}/AI蛛{ai_bots_tot} | 新发{len(urls)}篇·Idx{idx_http}")
 
     # 8. Agent-7 (libraries) + Agent-9 (B2B2C partners, read fresh post-Corps-D ledger)
     a7 = blackboard.get("agent7_lead_replenisher") or {}
