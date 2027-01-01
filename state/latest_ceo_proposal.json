@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2027-01-01T01:47:45Z",
+  "generated_at": "2027-01-01T13:48:04Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
   "diagnosis_code": "LEAD_TO_PAID_GAP",
-  "diagnosis_zh": "全站访客126人/精算32次(率25.4%)。JP(66.7%)、AU(46.7%)精算率领先，但留资与付费仍为0，漏斗底端断裂。",
-  "autonomous_action_zh": "正在基于US与UK真实搜索痛点生成高精细长尾解析页，增强政策解释深度。",
-  "main_site_ceo_proposal_zh": "在计算结果页首屏直出免登录的“官方申报表核心字段遮罩样张”，消除信任摩擦并推高付费转化率。",
+  "diagnosis_zh": "全站累计访问126人，交互计算33次（均算率26.2%，JP 66.7%、AU 46.7%、DE 25.7%、US 17.4%、UK 15.0%），但留资与付费仍为零，爆发漏斗在精算结果到付费交付之间。",
+  "autonomous_action_zh": "正在根据美、德、日、英、澳、加6国真实搜索痛点清洗高频关键词，部署具备官方合规水印的深度指南。",
+  "main_site_ceo_proposal_zh": "在计算结果页首屏直接无感生成带有动态合规水印的‘申报表盲区诊断卡’，以绝对免登录的直观对照消除用户转化顾虑。",
   "injected_topics": [
     {
       "cc": "us",
-      "slug": "b2c-us-irs-notice-cp05-delay-resolution",
-      "title": "IRS Notice CP05 Refund Delay: 60-Day Review Resolution & Income Verification Guide"
+      "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
+      "title": "IRS Notice CP05 Past 60 Days: Resolution Steps & Form 4442 Expedited Inquiry Guide 2027"
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-pip-mandatory-reconsideration-guide",
-      "title": "DWP PIP Mandatory Reconsideration & 12-Descriptor Scoring Appeal Guide"
+      "cc": "jp",
+      "slug": "b2c-jp-b2c-cc-furusato-onestop-mistake",
+      "title": "【2027年最新】ふるさと納税ワンストップ特例の出し忘れ・期限切れ対策：確定申告への切り替えと寄付金控除の完全ガイド"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "❌ 实验 exp-2026-12-31-us 24h无显著提升(Δ活人+2/Δ精算+2)，已打入避坑清单"
+    "实验 exp-2027-01-01-us 仍在24h观察窗(12.0h)，暂不提前下结论"
   ],
-  "ntfy_one_liner": "全站访客126人/精算32次(率25.4%)。JP(66.7%)、AU(46.7%)精算率领先，但留资与付费仍为0，漏斗底端断裂。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页首屏直出免登录的“官方申报表核心字段遮罩样张”，消除信任摩擦并推高付费转化率。"
+  "ntfy_one_liner": "全站累计访问126人，交互计算33次（均算率26.2%，JP 66.7%、AU 46.7%、DE 25.7%、US 17.4%、UK 15.0%），但留资与付费仍为零，爆发漏斗在精算结果到付费交付之间。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页首屏直接无感生成带有动态合规水印的‘申报表盲区诊断卡’，以绝对免登录的直观对照消除用户转化顾虑。"
 }
