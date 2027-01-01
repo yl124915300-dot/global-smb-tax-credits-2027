@@ -447,37 +447,45 @@ def call_gemini_35_json(system_prompt: str, user_prompt: str) -> tuple:
 
     for model in GEMINI_MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        try:
-            cp = subprocess.run(
-                [
-                    "/usr/bin/curl", "-4", "-sS", "--max-time", "35", "-X", "POST", url,
-                    "-H", "Content-Type: application/json",
-                    "--data-binary", payload,
-                ],
-                capture_output=True, text=True, timeout=38,
-            )
-            if cp.returncode != 0 or not cp.stdout.strip().startswith("{"):
-                continue
-            obj = json.loads(cp.stdout)
-            if obj.get("error"):
-                continue
-            txt = (
-                (((obj.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [{}])[0]
-                .get("text", "")
-                .strip()
-            )
-            if not txt:
-                continue
-            # Strip optional markdown fence if present
-            txt = re.sub(r"^```(?:json)?\s*", "", txt)
-            txt = re.sub(r"\s*```$", "", txt)
-            m = re.search(r"\{[\s\S]*\}", txt)
-            if m:
-                parsed = json.loads(m.group(0))
-                if isinstance(parsed, dict):
-                    return model, parsed
-        except Exception:
-            continue
+        for attempt in range(2):
+            try:
+                cp = subprocess.run(
+                    [
+                        "/usr/bin/curl", "-4", "-sS", "--connect-timeout", "10", "--max-time", "40", "-X", "POST", url,
+                        "-H", "Content-Type: application/json",
+                        "--data-binary", payload,
+                    ],
+                    capture_output=True, text=True, timeout=45,
+                )
+                if cp.returncode != 0 or not cp.stdout.strip().startswith("{"):
+                    if attempt == 0:
+                        time.sleep(1.5)
+                        continue
+                    break
+                obj = json.loads(cp.stdout)
+                if obj.get("error"):
+                    break
+                txt = (
+                    (((obj.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [{}])[0]
+                    .get("text", "")
+                    .strip()
+                )
+                if not txt:
+                    break
+                # Strip optional markdown fence if present
+                txt = re.sub(r"^```(?:json)?\s*", "", txt)
+                txt = re.sub(r"\s*```$", "", txt)
+                m = re.search(r"\{[\s\S]*\}", txt)
+                if m:
+                    parsed = json.loads(m.group(0))
+                    if isinstance(parsed, dict):
+                        return model, parsed
+                break
+            except Exception:
+                if attempt == 0:
+                    time.sleep(1.5)
+                    continue
+                break
 
     return "gemini_unavailable", None
 
@@ -925,25 +933,19 @@ def main():
     ac_pain_data = fetch_google_autocomplete_pain_queries(timeout_per_req=4, max_per_seed=4)
 
     sys_prompt = (
-        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v7.0) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "MISSION & IDENTITY (v7.0 AUTONOMOUS FUNNEL DIAGNOSTICIAN):\n"
-        "You serve ordinary citizens across 6 countries (US, DE, JP, UK, AU, CA — 17 statutory B2C tracks + 5 B2B tracks = 22 bespoke workflows) with 100% statutorily accurate, calm, high-completion administrative filing guides.\n"
-        "Tracks: core (main tax/energy credits), life (US FAFSA/AOTC/ACA, DE Elterngeld, UK DWP PIP, JP 育休実質10割, AU 26-wk PPL), "
-        "admin (US 1099/QBI/Safe Harbor, DE Wohngeld Plus & Kinderzuschlag, UK Universal Credit 55% Taper & Tax-Free Childcare £100k cliff, JP 医療費控除 vs セルフメディケーション・年末調整漏れ, CA CRA T1 Medical 3% Lower-Spouse Split, AU ATO myTax WFH 70c/hr vs Actual Cost).\n"
+        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v10.0) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
+        "MISSION & IDENTITY (v10.0 GLOBAL 20-COUNTRY × 60-BRANCH WELFARE COPILOT ORCHESTRATOR):\n"
+        "You serve ordinary citizens across 20 jurisdictions & 60 dedicated policy branch windows: 6 flagship countries (US, DE, JP, UK, AU, CA — 18 deep interactive tracks + 5 B2B tracks) + 14 global high-welfare economies (FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE — 42 standalone /global/{cc}/{branch} windows covering housing, energy/heat-pump, childcare/family, health safety nets, pensions, compliance & tax relief).\n"
         "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, refund guarantees, or hard-sell popups!\n"
-        "ALREADY LIVE ON PRODUCTION v7.0 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
-        "- v5.8/v6.5.1 Dual-Viewport Minimalist Workbench (1060px 2-column sticky desktop cockpit + 375px zero-overflow mobile, live 3-step wizard, channel attribution bar, native DE dot-formatting & DE/JP watermark labels)\n"
-        "- v6.1 Instant Clear Result (cold visitors immediately see clear statutory calculation & rejection alert — NO lock/placeholder hiding amounts)\n"
-        "- v6.2 Post-Calculation Watermarked Official Filing Sample Card (#v62WatermarkSample — native preview of agency header, calculated amount & masked fields)\n"
-        "- v6.3/v6.3.2 18 Native 2027 GEO Long-Tail Q&A Guides (/guides/*-qa with FAQPage JSON-LD), HuggingFace 2027 Open Dataset, 23 Multilingual Gist Motherships, AI-open robots.txt & full-sitemap IndexNow\n"
-        "- v6.4/v6.4.1 22 Bespoke Product Filing Strategies (free 3-step #v64FilingRoadmap + post-pay 12-step interactive delivery navigator with localStorage progress & pre-pay->post-pay parameter carry-over)\n"
-        "- v5.0/v5.1 Free 1-second local browser PDF/photo pre-scan + post-sale 10s Gemini Multimodal PDF/Photo Audit Workbench\n"
-        "- v5.5/v6.1.1 Zero-PII Trust Strip + One-Time Zero-Subscription Instant Delivery micro-trust + dynamic Rejection Risk Alert + v5.7 Over-Cap Legal Pre-Tax Rescue Card\n"
-        "- v5.9/v7.0 Dynamic Intent Landing across 1,249 guides + 2026/2027 rollover-safe SEO titles + Native Creem live pricing ($9.90 USD / native 9,90 € EUR / ¥980 / £7.90 / CA$13.90 / A$14.90) + 15% Partner Affiliate Resend outreach + Federated Queen Bee Swarm Blackboard\n"
+        "ALREADY LIVE ON PRODUCTION v10.0 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
+        "- v5.8–v7.1 Dual-Viewport Minimalist Workbench, Instant Clear Result, Post-Calc Watermarked Official Sample Card (#v62WatermarkSample), Step 1/12 Preview, 18 GEO Q&A Guides, HuggingFace 60-Row 20-Country Open Dataset, 25 External Motherships, 10s Gemini Multimodal PDF/Photo Audit\n"
+        "- v8.0–v8.0.2 2027 EDITION, Social Equity & Inclusion Welfare Radar (#v80EquityRadar), Free Summary Memo Card (#v80CopyMemoBtn), Official Hotline Scripts, Dynamic 2027 .ics Rollover\n"
+        "- v9.0–v9.2 Global 20-Country Smart Policy Intelligence DB (/api/smart-policy-search with CJK + country boost + persona filter), 4 Regional Life-Event & Welfare Framings (61.7% non-tax direct welfare)\n"
+        "- v10.0 60 Dedicated Policy Branch Windows (42 standalone /global/{cc}/{branch} + 18 deep tracks), branch-focused delivery (/citizen-delivery/global?global_cc=&branch=), MCP v10.0 branch_url direct cards, Queen Swarm v10.0 Blackboard, Agent-9 industry-matched branch outreach\n"
         "INDEPENDENT THINKING FRAMEWORK:\n"
-        "1. Compare `per_country_calc_rates` across all 6 countries using ONLY the live numbers provided in this payload (never cite old counts from memory).\n"
+        "1. Compare `per_country_calc_rates` across countries using ONLY the live numbers provided in this payload (never cite old counts from memory).\n"
         "2. Diagnose the exact bottleneck across the 5-stage micro-funnel: Visit -> Interactive Calc -> PDF Pre-Scan -> Checkout Click -> Paid.\n"
-        "3. Propose ONE brand-new, highest-ROI, concrete UX/product/distribution improvement NOT in the v7.0 already-live list above!\n"
+        "3. Propose ONE brand-new, highest-ROI, concrete UX/product/distribution improvement NOT in the v10.0 already-live list above!\n"
         "4. Prioritize real human queries from `google_autocomplete_pain_queries` and tag evolved_topics with exact `cc` and `track` ('core'|'life'|'admin').\n"
         "NEVER use sunset/banned programs (US Form 5695 25C/25D, US EV 25E/30D Form 8936, DE E-Auto, DE KfW 70%/21.000€, JP 365万円 blind stack, Smithery.ai, B2B cold spam, DE/EU email, PayPal).\n"
         "Return ONLY valid JSON with exact keys:\n"
@@ -951,8 +953,8 @@ def main():
         "  \"diagnosis_code\": \"HIGH_CALC_ZERO_CLICK_ZERO_LEAD | TRAFFIC_NO_CALC | OSS_CHANNEL_BREAKOUT | LEAD_TO_PAID_GAP | SCALING_WINNER\",\n"
         "  \"diagnosis_zh\": \"Concise plain-Chinese 5-stage funnel & per-country calc-rate gap diagnosis citing exact numbers (<=110 chars)\",\n"
         "  \"autonomous_action_zh\": \"What peripheral civic-guide action you are taking right now (<=100 chars)\",\n"
-        "  \"main_site_ceo_proposal_zh\": \"Single BRAND-NEW highest-ROI UX/commercial improvement NOT already live in v7.0 (<=120 chars)\",\n"
-        "  \"new_experiment\": {\"hypothesis\": \"...\", \"target_country\": \"DE|US|JP|UK|AU|CA\", \"target_channel\": \"...\", \"expected_metric\": \"...\"},\n"
+        "  \"main_site_ceo_proposal_zh\": \"Single BRAND-NEW highest-ROI UX/commercial improvement NOT already live in v10.0 (<=120 chars)\",\n"
+        "  \"new_experiment\": {\"hypothesis\": \"...\", \"target_country\": \"DE|US|JP|UK|AU|CA|FR|SG|CH|NL\", \"target_channel\": \"...\", \"expected_metric\": \"...\"},\n"
         "  \"evolved_topics\": [\n"
         "    {\"cc\": \"de|us|jp|uk|au|ca\", \"track\": \"core|life|admin\", \"slug\": \"b2c-cc-...\", \"query\": \"...\", \"title\": \"...\", \"form_code\": \"...\", \"cap\": \"...\", \"deadline\": \"...\", \"rationale\": \"...\"}\n"
         "  ]\n"

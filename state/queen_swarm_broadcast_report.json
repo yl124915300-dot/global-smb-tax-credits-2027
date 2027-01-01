@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01T01:27:34Z",
-  "policy_alerts": 6,
+  "updated_at": "2027-01-01T04:40:46Z",
+  "policy_alerts": 10,
   "bounty_commission_pct": 15,
   "mcp_tools_advertised": 8,
-  "json_bytes": 8502,
-  "html_bytes": 9183
+  "json_bytes": 11612,
+  "html_bytes": 11453
 }

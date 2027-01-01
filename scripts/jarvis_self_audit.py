@@ -509,6 +509,28 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
             except Exception:
                 live_coupling_issues.append(f"ics:{cc}:fetch_err")
 
+        # 3e. v10.0 Global 60-Branch Live Sentinel (spot-check /global/{cc}/{branch} HTTP 200 + sitemap 42 branches)
+        for br_path in ("/global/fr/housing", "/global/sg/family", "/global/ch/health", "/global/nl/family"):
+            try:
+                cp_b = subprocess.run(
+                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-o", "/dev/null", "-w", "%{http_code}", f"{MAIN_ORIGIN}{br_path}"],
+                    capture_output=True, text=True, timeout=15,
+                )
+                if cp_b.stdout.strip() != "200":
+                    live_coupling_issues.append(f"global_branch:{br_path}:http={cp_b.stdout.strip()}")
+            except Exception:
+                live_coupling_issues.append(f"global_branch:{br_path}:fetch_err")
+        try:
+            cp_sm = subprocess.run(
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "15", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/sitemap.xml"],
+                capture_output=True, text=True, timeout=18,
+            )
+            br_urls = re.findall(r"<loc>https://civicpolicydesk\.xyz/global/[a-z]{2}/[a-z0-9_-]+</loc>", cp_sm.stdout)
+            if len(set(br_urls)) < 42:
+                live_coupling_issues.append(f"sitemap_global_branches_low:{len(set(br_urls))}/42")
+        except Exception:
+            live_coupling_issues.append("sitemap_global_branches:fetch_err")
+
     ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
     return {
         "ok": ok,

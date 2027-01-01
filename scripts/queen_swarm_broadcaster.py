@@ -73,6 +73,7 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "statutory_headline": "US 2027 Tax Filing Season: Child Tax Credit ($2,200/child), HSA & IRS Code 570/CP05 Freeze",
             "hard_cap": "$2,200/child CTC · $8,046 max EITC · $4,300/$8,550 HSA",
             "at_risk_trigger": "W-2/1099 mismatch or missing recertification schedule triggers 6–16 week IRS refund freeze.",
+            "branch_url": f"{MAIN_ORIGIN}/citizen/us?track=core",
             "action_url": f"{MAIN_ORIGIN}/citizen/us?intent=irs_code_570&ref=swarm_blackboard",
         },
         {
@@ -85,6 +86,7 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "statutory_headline": "DE 2027 KfW 458 (80% · max. 22.400 €) Vertragsklausel + Elterngeld 175.000 € zvE-Grenze",
             "hard_cap": "22.400 € KfW 458 (80% auf 28.000 € Basis) · Elterngeld strikt 0 € > 175.000 € zvE",
             "at_risk_trigger": "Signing a contractor quote without the suspensive condition clause permanently voids 22.400 €.",
+            "branch_url": f"{MAIN_ORIGIN}/citizen/de?track=core",
             "action_url": f"{MAIN_ORIGIN}/citizen/de?intent=kfw_458_vertrag&ref=swarm_blackboard",
         },
         {
@@ -97,6 +99,7 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "statutory_headline": "JP ふるさと納税 12/31決済・1/10必着 & 育休「手取り実質10割」(上限47.1万円)",
             "hard_cap": "ワンストップ1/10必着 · 育休67%+13%=80%（月給47.1万円上限封頂）",
             "at_risk_trigger": "Filing medical deduction voids all One-Stop certificates unless donations are re-filed on Kakutei Shinkoku.",
+            "branch_url": f"{MAIN_ORIGIN}/citizen/jp?track=core",
             "action_url": f"{MAIN_ORIGIN}/citizen/jp?intent=furusato_jan10&ref=swarm_blackboard",
         },
         {
@@ -109,6 +112,7 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "statutory_headline": "CA 2027 RRSP March 1 Double-Leverage × CCB & FHSA (CA$8,000 Room)",
             "hard_cap": "CA$8,000 FHSA annual room · CA$7,997/child max tax-free CCB",
             "at_risk_trigger": "Failing to open an FHSA by Dec 31 permanently forfeits CA$8,000 of 2026 contribution room.",
+            "branch_url": f"{MAIN_ORIGIN}/citizen/ca?track=core",
             "action_url": f"{MAIN_ORIGIN}/citizen/ca?intent=ccb_rrsp_fhsa&ref=swarm_blackboard",
         },
         {
@@ -121,6 +125,7 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "statutory_headline": "UK DWP PIP 12-Descriptor Evidence (<8 pts = £0) + £9,000 Off-Gas Boiler Upgrade",
             "hard_cap": "£9,747/yr Enhanced PIP · £9,000 Off-Gas BUS · £100k Childcare Hard Cliff",
             "at_risk_trigger": "Over 45% of initial PIP claims fail by describing good days instead of the >50%-of-days reliability test.",
+            "branch_url": f"{MAIN_ORIGIN}/citizen/uk?track=life",
             "action_url": f"{MAIN_ORIGIN}/citizen/uk?track=life&intent=uk_pip_reconsideration&ref=swarm_blackboard",
         },
         {
@@ -133,7 +138,60 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "statutory_headline": "AU 2027 Medicare Safety Net ($894.70/$2,804.30) & 26-Week PPL (+12% Super)",
             "hard_cap": "80% Safety Net rebate · 26-Week PPL strictly A$0 over A$373,094 ATI cap",
             "at_risk_trigger": "Unregistered myGov families fail to pool out-of-pocket medical gap fees before the Dec 31 reset.",
+            "branch_url": f"{MAIN_ORIGIN}/citizen/au?track=core",
             "action_url": f"{MAIN_ORIGIN}/citizen/au?intent=medicare_safety_net&ref=swarm_blackboard",
+        },
+        {
+            "signal_id": "alert-fr-housing-caf-apl-2027",
+            "country": "FR",
+            "track": "housing",
+            "urgency": "HIGH",
+            "cutoff_date": "2027-05-31",
+            "days_remaining": _days_until("2027-05-31", today),
+            "statutory_headline": "FR 2027 CAF APL Housing Allowance & MaPrimeRénov' Heat Pump Branch",
+            "hard_cap": "Up to 450 €/mo APL + 11,000 € Heat Pump",
+            "at_risk_trigger": "Missing CAF quarterly income declaration automatically suspends APL without backdating.",
+            "branch_url": f"{MAIN_ORIGIN}/global/fr/housing",
+            "action_url": f"{MAIN_ORIGIN}/global/fr/housing?ref=swarm_blackboard",
+        },
+        {
+            "signal_id": "alert-sg-family-baby-ecda-2027",
+            "country": "SG",
+            "track": "family",
+            "urgency": "HIGH",
+            "cutoff_date": "2027-04-18",
+            "days_remaining": _days_until("2027-04-18", today),
+            "statutory_headline": "SG 2027 Baby Bonus (S$11k–S$13k) & ECDA Preschool Subsidy Branch",
+            "hard_cap": "S$13,000 Cash Gift + CDA First Step + ECDA subsidies",
+            "at_risk_trigger": "Missing working-mother employment hours proof downgrades childcare subsidy tier.",
+            "branch_url": f"{MAIN_ORIGIN}/global/sg/family",
+            "action_url": f"{MAIN_ORIGIN}/global/sg/family?ref=swarm_blackboard",
+        },
+        {
+            "signal_id": "alert-ch-health-ipv-2027",
+            "country": "CH",
+            "track": "health",
+            "urgency": "HIGH",
+            "cutoff_date": "2027-03-31",
+            "days_remaining": _days_until("2027-03-31", today),
+            "statutory_headline": "CH 2027 Cantonal IPV Health Insurance Premium Reduction Branch",
+            "hard_cap": "CHF 2,400–6,000+/yr Cantonal Health Relief",
+            "at_risk_trigger": "Missing the cantonal filing deadline forfeits the full year's IPV subsidy with no backpay.",
+            "branch_url": f"{MAIN_ORIGIN}/global/ch/health",
+            "action_url": f"{MAIN_ORIGIN}/global/ch/health?ref=swarm_blackboard",
+        },
+        {
+            "signal_id": "alert-nl-family-kinderopvang-2027",
+            "country": "NL",
+            "track": "family",
+            "urgency": "HIGH",
+            "cutoff_date": "2027-09-01",
+            "days_remaining": _days_until("2027-09-01", today),
+            "statutory_headline": "NL 2027 Kinderopvangtoeslag (3-Month Hard Cutoff) Childcare Branch",
+            "hard_cap": "Up to 96% of statutory hourly childcare cap",
+            "at_risk_trigger": "Applying >3 months after daycare start permanently forfeits prior months.",
+            "branch_url": f"{MAIN_ORIGIN}/global/nl/family",
+            "action_url": f"{MAIN_ORIGIN}/global/nl/family?ref=swarm_blackboard",
         },
     ]
 
@@ -185,8 +243,10 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
     }
 
     return {
-        "schema_version": "6.0.0",
-        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/1.0",
+        "schema_version": "10.0.0",
+        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/10.0",
+        "total_countries": 20,
+        "total_branches": 60,
         "updated_at": iso_now,
         "ttl_seconds": 21600,
         "compliance_notice": "Independent statutory preparation tool. Official government applications are always 100% FREE on official government portals.",
@@ -238,7 +298,7 @@ def render_board_html(board: dict) -> str:
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>CivicPolicyDesk v6.0 Federated Swarm Signal Blackboard (MCP / A2A / 15% Partner API)</title>
+<title>CivicPolicyDesk v10.0 Federated Swarm Signal Blackboard (20 Countries × 60 Branches · MCP / A2A / 15% Partner API)</title>
 <meta name="description" content="Live machine-readable federated signal blackboard from CivicPolicyDesk Queen Bee Swarm: 6-country 2026/2027 statutory alerts, 15% autonomous agentic affiliate handshake, and MCP/OpenAPI PDF audit subcontracting."/>
 <link rel="canonical" href="{PAGES_ORIGIN}/swarm-signal-board.html"/>
 <style>
@@ -265,7 +325,7 @@ a{{color:#38bdf8}}
 </head>
 <body>
 <div class="wrap">
-  <span class="badge">🐝 QUEEN BEE SWARM v6.0 · LIVE FEDERATED BLACKBOARD · {html.escape(updated)}</span>
+  <span class="badge">🐝 QUEEN BEE SWARM v10.0 · 20 COUNTRIES × 60 BRANCHES · {html.escape(updated)}</span>
   <h1>Federated Public Signal Blackboard (MCP · OpenAPI · A2A)</h1>
   <p class="sub">Machine-readable broadcast endpoint for autonomous AI agents, tax assistants, and partner apps. Live JSON: <a href="{A2A_ORIGIN}/.well-known/swarm-signal-board.json">{A2A_ORIGIN}/.well-known/swarm-signal-board.json</a></p>
 

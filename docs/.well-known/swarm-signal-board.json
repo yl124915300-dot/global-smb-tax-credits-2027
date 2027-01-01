@@ -1,7 +1,9 @@
 {
-  "schema_version": "6.0.0",
-  "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/1.0",
-  "updated_at": "2027-01-01T01:27:34Z",
+  "schema_version": "10.0.0",
+  "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/10.0",
+  "total_countries": 20,
+  "total_branches": 60,
+  "updated_at": "2027-01-01T04:40:46Z",
   "ttl_seconds": 21600,
   "compliance_notice": "Independent statutory preparation tool. Official government applications are always 100% FREE on official government portals.",
   "meta_queen": {
@@ -12,7 +14,7 @@
       "de",
       "uk"
     ],
-    "latest_brain_diagnosis": "全站访客124人，计算30次（整体转化率24.2%），其中US(46访客/7计算/15.2%)、DE(35访客/7计算/20.0%)、AU(15访客/7计算/46.7%)、JP(9访客/6计算/66.7%)表现良好，但留资与支付仍为0，漏斗断层在精算结果到样张预览之间的转化。",
+    "latest_brain_diagnosis": "全站访客126人/精算32次(率25.4%)。JP(66.7%)、AU(46.7%)精算率领先，但留资与付费仍为0，漏斗底端断裂。",
     "recent_0h_gazette_alerts": [],
     "live_gateway_board_url": "https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json",
     "static_mirror_urls": [
@@ -23,7 +25,7 @@
   "sub_queens": {
     "policy_alert_queen": {
       "queen_id": "policy_alert_queen",
-      "active_signals_count": 6,
+      "active_signals_count": 10,
       "signals": [
         {
           "signal_id": "alert-us-dec31-ctc-hsa-570",
@@ -35,6 +37,7 @@
           "statutory_headline": "US 2027 Tax Filing Season: Child Tax Credit ($2,200/child), HSA & IRS Code 570/CP05 Freeze",
           "hard_cap": "$2,200/child CTC · $8,046 max EITC · $4,300/$8,550 HSA",
           "at_risk_trigger": "W-2/1099 mismatch or missing recertification schedule triggers 6–16 week IRS refund freeze.",
+          "branch_url": "https://civicpolicydesk.xyz/citizen/us?track=core",
           "action_url": "https://civicpolicydesk.xyz/citizen/us?intent=irs_code_570&ref=swarm_blackboard"
         },
         {
@@ -47,6 +50,7 @@
           "statutory_headline": "DE 2027 KfW 458 (80% · max. 22.400 €) Vertragsklausel + Elterngeld 175.000 € zvE-Grenze",
           "hard_cap": "22.400 € KfW 458 (80% auf 28.000 € Basis) · Elterngeld strikt 0 € > 175.000 € zvE",
           "at_risk_trigger": "Signing a contractor quote without the suspensive condition clause permanently voids 22.400 €.",
+          "branch_url": "https://civicpolicydesk.xyz/citizen/de?track=core",
           "action_url": "https://civicpolicydesk.xyz/citizen/de?intent=kfw_458_vertrag&ref=swarm_blackboard"
         },
         {
@@ -59,6 +63,7 @@
           "statutory_headline": "JP ふるさと納税 12/31決済・1/10必着 & 育休「手取り実質10割」(上限47.1万円)",
           "hard_cap": "ワンストップ1/10必着 · 育休67%+13%=80%（月給47.1万円上限封頂）",
           "at_risk_trigger": "Filing medical deduction voids all One-Stop certificates unless donations are re-filed on Kakutei Shinkoku.",
+          "branch_url": "https://civicpolicydesk.xyz/citizen/jp?track=core",
           "action_url": "https://civicpolicydesk.xyz/citizen/jp?intent=furusato_jan10&ref=swarm_blackboard"
         },
         {
@@ -71,6 +76,7 @@
           "statutory_headline": "CA 2027 RRSP March 1 Double-Leverage × CCB & FHSA (CA$8,000 Room)",
           "hard_cap": "CA$8,000 FHSA annual room · CA$7,997/child max tax-free CCB",
           "at_risk_trigger": "Failing to open an FHSA by Dec 31 permanently forfeits CA$8,000 of 2026 contribution room.",
+          "branch_url": "https://civicpolicydesk.xyz/citizen/ca?track=core",
           "action_url": "https://civicpolicydesk.xyz/citizen/ca?intent=ccb_rrsp_fhsa&ref=swarm_blackboard"
         },
         {
@@ -83,6 +89,7 @@
           "statutory_headline": "UK DWP PIP 12-Descriptor Evidence (<8 pts = £0) + £9,000 Off-Gas Boiler Upgrade",
           "hard_cap": "£9,747/yr Enhanced PIP · £9,000 Off-Gas BUS · £100k Childcare Hard Cliff",
           "at_risk_trigger": "Over 45% of initial PIP claims fail by describing good days instead of the >50%-of-days reliability test.",
+          "branch_url": "https://civicpolicydesk.xyz/citizen/uk?track=life",
           "action_url": "https://civicpolicydesk.xyz/citizen/uk?track=life&intent=uk_pip_reconsideration&ref=swarm_blackboard"
         },
         {
@@ -95,7 +102,60 @@
           "statutory_headline": "AU 2027 Medicare Safety Net ($894.70/$2,804.30) & 26-Week PPL (+12% Super)",
           "hard_cap": "80% Safety Net rebate · 26-Week PPL strictly A$0 over A$373,094 ATI cap",
           "at_risk_trigger": "Unregistered myGov families fail to pool out-of-pocket medical gap fees before the Dec 31 reset.",
+          "branch_url": "https://civicpolicydesk.xyz/citizen/au?track=core",
           "action_url": "https://civicpolicydesk.xyz/citizen/au?intent=medicare_safety_net&ref=swarm_blackboard"
+        },
+        {
+          "signal_id": "alert-fr-housing-caf-apl-2027",
+          "country": "FR",
+          "track": "housing",
+          "urgency": "HIGH",
+          "cutoff_date": "2027-05-31",
+          "days_remaining": 150,
+          "statutory_headline": "FR 2027 CAF APL Housing Allowance & MaPrimeRénov' Heat Pump Branch",
+          "hard_cap": "Up to 450 €/mo APL + 11,000 € Heat Pump",
+          "at_risk_trigger": "Missing CAF quarterly income declaration automatically suspends APL without backdating.",
+          "branch_url": "https://civicpolicydesk.xyz/global/fr/housing",
+          "action_url": "https://civicpolicydesk.xyz/global/fr/housing?ref=swarm_blackboard"
+        },
+        {
+          "signal_id": "alert-sg-family-baby-ecda-2027",
+          "country": "SG",
+          "track": "family",
+          "urgency": "HIGH",
+          "cutoff_date": "2027-04-18",
+          "days_remaining": 107,
+          "statutory_headline": "SG 2027 Baby Bonus (S$11k–S$13k) & ECDA Preschool Subsidy Branch",
+          "hard_cap": "S$13,000 Cash Gift + CDA First Step + ECDA subsidies",
+          "at_risk_trigger": "Missing working-mother employment hours proof downgrades childcare subsidy tier.",
+          "branch_url": "https://civicpolicydesk.xyz/global/sg/family",
+          "action_url": "https://civicpolicydesk.xyz/global/sg/family?ref=swarm_blackboard"
+        },
+        {
+          "signal_id": "alert-ch-health-ipv-2027",
+          "country": "CH",
+          "track": "health",
+          "urgency": "HIGH",
+          "cutoff_date": "2027-03-31",
+          "days_remaining": 89,
+          "statutory_headline": "CH 2027 Cantonal IPV Health Insurance Premium Reduction Branch",
+          "hard_cap": "CHF 2,400–6,000+/yr Cantonal Health Relief",
+          "at_risk_trigger": "Missing the cantonal filing deadline forfeits the full year's IPV subsidy with no backpay.",
+          "branch_url": "https://civicpolicydesk.xyz/global/ch/health",
+          "action_url": "https://civicpolicydesk.xyz/global/ch/health?ref=swarm_blackboard"
+        },
+        {
+          "signal_id": "alert-nl-family-kinderopvang-2027",
+          "country": "NL",
+          "track": "family",
+          "urgency": "HIGH",
+          "cutoff_date": "2027-09-01",
+          "days_remaining": 243,
+          "statutory_headline": "NL 2027 Kinderopvangtoeslag (3-Month Hard Cutoff) Childcare Branch",
+          "hard_cap": "Up to 96% of statutory hourly childcare cap",
+          "at_risk_trigger": "Applying >3 months after daycare start permanently forfeits prior months.",
+          "branch_url": "https://civicpolicydesk.xyz/global/nl/family",
+          "action_url": "https://civicpolicydesk.xyz/global/nl/family?ref=swarm_blackboard"
         }
       ]
     },

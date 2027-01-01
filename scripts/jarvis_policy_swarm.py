@@ -592,8 +592,16 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
     if paid == 0 and checkouts == 0 and calcs >= 20:
         return {
             "regime": "CIVIC_SERVICE_V4",
-            "regime_cn": "🌍 v9.2 · 全球 20 国全生命周期民生福利 Copilot 档（去单一税务化 · SG/CH/FR/NL 轮换）",
-            "global_20_rotation_countries": ["US", "DE", "JP", "UK", "AU", "CA", "SG", "CH", "FR", "NL"],
+            "regime_cn": "🌍 v10.0 · 全球 20 国 × 60 独立分支民生福利 Copilot 档（42 独立分支 + 18 旗舰赛道全矩阵）",
+            "global_20_rotation_countries": ["US", "DE", "JP", "UK", "AU", "CA", "FR", "CH", "AT", "NL", "SE", "NO", "DK", "IE", "ES", "SG", "KR", "NZ", "HK", "AE"],
+            "global_60_featured_branches": [
+                "https://civicpolicydesk.xyz/global/fr/housing",
+                "https://civicpolicydesk.xyz/global/fr/energy",
+                "https://civicpolicydesk.xyz/global/sg/family",
+                "https://civicpolicydesk.xyz/global/ch/health",
+                "https://civicpolicydesk.xyz/global/nl/family",
+                "https://civicpolicydesk.xyz/global/at/family",
+            ],
             "card_mode": "civic_service_v4",
             "target_country": top_cc,
             "slot_allocation": "70/30",
@@ -844,6 +852,12 @@ def build_citizen_draft(cc: str, sniper: dict, blackboard: dict, rewrite_feedbac
         "sample_wording": sample_wording,
         "supporting_docs": supporting_docs,
         "cta_label": f"🔓 Run Free 3-Second {cc.upper()} Citizen Calculator & Unlock Printable PDF Checklist →",
+        "global_branch_crosslinks": [
+            {"label": "🇫🇷 FR Housing (CAF APL)", "url": "https://civicpolicydesk.xyz/global/fr/housing"},
+            {"label": "🇸🇬 SG Family (Baby Bonus/ECDA)", "url": "https://civicpolicydesk.xyz/global/sg/family"},
+            {"label": "🇨🇭 CH Health (Cantonal IPV)", "url": "https://civicpolicydesk.xyz/global/ch/health"},
+            {"label": "🇳🇱 NL Family (Kinderopvangtoeslag)", "url": "https://civicpolicydesk.xyz/global/nl/family"},
+        ],
         "disclaimer": f"Official filing with {spec['agency']} is always 100% free. CivicPolicyDesk is an independent third-party error-prevention checklist and form-wording toolkit — not a government agency, law firm, or CPA.",
     }
 

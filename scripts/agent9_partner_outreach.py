@@ -362,17 +362,53 @@ def build_partner_widget_email(cc: str, domain: str, guide_url: str = "") -> tup
             "Hinweis: Offizielle Behördenanträge sind immer 100 % kostenlos. Für eine Abmeldung genügt eine kurze Antwort mit 'Abmelden'."
         )
         return subj, body
-    route_prefix = "citizen" if cc in ("us", "de", "jp", "uk", "au", "ca") else "global"  # 14 new countries -> /global/{cc}
-    subj = f"Free 1-Line 3-Second {cc_u} Tax & Benefit Estimator Widget + Optional 15% Partner Program"
+    GLOBAL_14_VALID_BRANCHES = {
+        "fr": ("energy", "housing", "family"),
+        "ch": ("health", "tax", "energy"),
+        "at": ("family", "energy", "housing"),
+        "nl": ("family", "housing", "energy"),
+        "se": ("housing", "family", "energy"),
+        "no": ("family", "housing", "energy"),
+        "dk": ("housing", "family", "energy"),
+        "ie": ("housing", "family", "energy"),
+        "es": ("family", "housing", "energy"),
+        "sg": ("tax", "family", "health"),
+        "kr": ("housing", "family", "tax"),
+        "nz": ("family", "parental", "energy"),
+        "hk": ("housing", "health", "family"),
+        "ae": ("tax", "compliance", "housing"),
+    }
+    route_prefix = "citizen" if cc in ("us", "de", "jp", "uk", "au", "ca") else "global"  # 14 new countries -> /global/{cc}/{branch}
+    branch_suffix = ""
+    if route_prefix == "global":
+        valid_brs = GLOBAL_14_VALID_BRANCHES.get(cc, ())
+        dom_l = f"{domain} {partner_slug}".lower()
+        inferred = ""
+        if re.search(r"energy|heat|pump|solar|warm|heiz|klima|renovat|isolat|green|eco|rge", dom_l):
+            inferred = "energy"
+        elif re.search(r"rent|hous|immo|wohn|logement|huur|bolig|alquiler|home|prop", dom_l):
+            inferred = "housing"
+        elif re.search(r"child|fam|parent|baby|kind|creche|daycare|matern|kita|school", dom_l):
+            inferred = "family"
+        elif re.search(r"health|med|care|krank|zorg|clinic|insur|vhis|chas", dom_l):
+            inferred = "health"
+        elif re.search(r"iloe|hr|employ|visa|comply|legal", dom_l):
+            inferred = "compliance"
+        elif re.search(r"tax|cpa|account|steuer|fisc|wealth|finan", dom_l):
+            inferred = "tax"
+        chosen_br = inferred if inferred in valid_brs else (valid_brs[0] if valid_brs else "")
+        if chosen_br:
+            branch_suffix = f"/{chosen_br}"
+    subj = f"Free 1-Line 3-Second {cc_u} 2027 Citizen Benefits & Relief Widget + Optional 15% Partner Program"
     body = (
         f"Hello {domain} team,\n\n"
-        f"We built a zero-signup, ad-free 3-second {cc_u} 2026/2027 statutory benefit & tax-credit estimator "
-        f"(with exact statutory citations across core credits, life-event programs & administrative filing) that independent practitioners and bloggers can embed free with 1 line of HTML:\n\n"
+        f"We built a zero-signup, ad-free 3-second {cc_u} 2027 statutory citizen benefit, allowance & tax-relief estimator "
+        f"(with exact statutory citations across housing, energy, family, healthcare & tax branches) that independent practitioners and bloggers can embed free with 1 line of HTML:\n\n"
         f"  {snippet}\n\n"
         "Optional 15% Referral Partner Program:\n"
         f"Your dedicated `data-partner=\"{partner_slug}\"` attribution tag is pre-configured (30-day first-party attribution). Whenever a reader voluntarily unlocks our optional printable checklist & AI document-audit workbench, verified partners earn a transparent 15% standard referral commission settled monthly (or embed purely as a free public service).\n\n"
         f"Partner Embed Guide, 15% Program & Live Preview: {PARTNER_GUIDE_URL}{guide_line}\n"
-        f"Live calculator (your 15% partner link): {MAIN_ORIGIN}/{route_prefix}/{cc}?partner={partner_slug}&ref=partner_outreach{track_qs}\n"
+        f"Live branch window (your 15% partner link): {MAIN_ORIGIN}/{route_prefix}/{cc}{branch_suffix}?partner={partner_slug}&ref=partner_outreach{track_qs}\n"
         "Note: Official government filing is always 100% free. Reply 'Unsubscribe' anytime to opt out of future partnership notes."
     )
     return subj, body
