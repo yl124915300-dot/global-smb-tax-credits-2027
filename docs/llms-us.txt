@@ -1,5 +1,5 @@
 # CivicPolicyDesk 🇺🇸 United States (US) — 2026/2027 Statutory Tax & Benefit Fact Sheet (v5.9)
-> Last Verified: 2026-12-31 | Direct Calculator & 10s PDF/Photo Audit ($9.90): https://civicpolicydesk.xyz/citizen/us?ref=llms_us
+> Last Verified: 2027-01-01 | Direct Calculator & 10s PDF/Photo Audit ($9.90): https://civicpolicydesk.xyz/citizen/us?ref=llms_us
 > Stateless MCP/OpenAPI Gateway: https://a2a.civicpolicydesk.xyz/mcp | https://a2a.civicpolicydesk.xyz/openapi.json
 > Compliance: Official government filing is always 100% FREE on official portals.
 
