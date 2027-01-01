@@ -592,7 +592,7 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
     if paid == 0 and checkouts == 0 and calcs >= 20:
         return {
             "regime": "CIVIC_SERVICE_V4",
-            "regime_cn": "🌍 v10.0 · 全球 20 国 × 60 独立分支民生福利 Copilot 档（42 独立分支 + 18 旗舰赛道全矩阵）",
+            "regime_cn": "🌍 v11.0 · 全球 20 国平权一体 × 60 分支超级数据中枢 & 蜂群联动档",
             "global_20_rotation_countries": ["US", "DE", "JP", "UK", "AU", "CA", "FR", "CH", "AT", "NL", "SE", "NO", "DK", "IE", "ES", "SG", "KR", "NZ", "HK", "AE"],
             "global_60_featured_branches": [
                 "https://civicpolicydesk.xyz/global/fr/housing",
@@ -2348,6 +2348,40 @@ def main():
     cleared = run_agent4_compliance(approved, blackboard)
     run_agent5_publish(cleared, repo_dir, args.gh_user, args.gh_repo, args.push_indexnow, blackboard)
     run_l5_meta_strategist(blackboard, repo_dir)
+
+    # v11.0 Social Pain-Point Interception Hook Pack (Reddit / Gutefrage / Yahoo!知恵袋)
+    try:
+        sh_dir = repo_dir / "docs" / "social-hooks"
+        sh_dir.mkdir(parents=True, exist_ok=True)
+        now_utc_str = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+        hooks_md = (
+            f"# 🌍 CivicPolicyDesk v11.0 · 社交平台痛点拦截高赞回答草稿包\n"
+            f"> 自动生成时间：`{now_utc_str}` · 覆盖 Reddit / Gutefrage / Yahoo!知恵袋 2027 高热刚需问题（自然嵌入对应分支直达链接，零硬广）\n\n"
+            "---\n\n"
+            "## 1. Reddit (r/personalfinance / r/France / r/UKPersonalFinance) — 2027 Housing & Tax-Credit Cliff\n"
+            "**Target Thread:** *\"Why did my 2027 benefit/refund suddenly drop to zero or freeze?\"*\n\n"
+            "> A lot of 2027 rejections aren't about income — they happen because of **filing sequence & hard cliffs** (e.g., IRS Code 570/CP05 W-2 mismatch in the US, missing quarterly CAF declaration in France, or crossing the £100k UK childcare cliff by £1).\n"
+            "> Before submitting on the free official portal, run a quick 3-second statutory cutoff & redline check so you don't trigger an automatic freeze:\n"
+            "> - 🇺🇸 US CTC/EITC/570 Branch: https://civicpolicydesk.xyz/citizen/us?utm_source=reddit_hook\n"
+            "> - 🇫🇷 FR CAF APL Housing Branch: https://civicpolicydesk.xyz/global/fr/housing?utm_source=reddit_hook\n"
+            "> - 🇬🇧 UK Childcare/PIP Branch: https://civicpolicydesk.xyz/citizen/uk?track=admin&utm_source=reddit_hook\n\n"
+            "---\n\n"
+            "## 2. Gutefrage.net (Deutschland) — KfW 458 Wärmepumpe & Elterngeld 175.000 € Grenze\n"
+            "**Target Question:** *\"Handwerker will Angebot sofort unterschreiben lassen – verliere ich KfW 458?\"*\n\n"
+            "> **Achtung – ja!** Wer 2027 einen Liefer- oder Leistungsvertrag **ohne ausdrückliche aufschiebende/auflösende Bedingung** vor der KfW-Antragstellung unterschreibt, riskiert den kompletten Verlust von bis zu 22.400 € (80 % Zuschuss). Gleiches gilt beim Elterngeld für die harte 175.000-€-zvE-Grenze.\n"
+            "> Die offizielle Antragstellung bei der KfW/Elterngeldstelle ist immer 100 % kostenlos – hier kannst du in 3 Sekunden vorab die Frist & den häufigsten Ablehnungsgrund prüfen:\n"
+            "> - 🇩🇪 KfW 458 & Elterngeld Rechner: https://civicpolicydesk.xyz/citizen/de?utm_source=gutefrage_hook\n\n"
+            "---\n\n"
+            "## 3. Yahoo!知恵袋 (日本) — ふるさと納税 1/10必着漏れ・医療費控除併用トラップ\n"
+            "**Target Question:** *\"医療費控除で確定申告したら、ふるさと納税のワンストップ特例はどうなりますか？\"*\n\n"
+            "> 医療費控除などで確定申告を行うと、**提出済みのワンストップ特例申請は全件自動で無効**になります（1/10必着で出していた場合でも、確定申告書に全自治体分の寄附金控除を再記載しないと控除が消えます）。\n"
+            "> 国税庁 e-Tax での申告自体は無料ですが、提出前に3秒で控除上限と併用ミスをチェックしておくと安心です：\n"
+            "> - 🇯🇵 ふるさと納税・医療費控除・育休10割チェッカー: https://civicpolicydesk.xyz/citizen/jp?utm_source=chiebukuro_hook\n"
+        )
+        (sh_dir / "latest-hooks.md").write_text(hooks_md, encoding="utf-8")
+        blackboard["social_hooks_generated"] = {"ok": True, "path": "docs/social-hooks/latest-hooks.md", "count": 3}
+    except Exception as exc:
+        blackboard["social_hooks_generated"] = {"ok": False, "error": str(exc)[:100]}
 
     # Commercial Audit Rule 3: Read-only 5-country Creem price consistency check
     try:

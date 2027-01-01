@@ -531,6 +531,28 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         except Exception:
             live_coupling_issues.append("sitemap_global_branches:fetch_err")
 
+        # 3f. v11.0 Super DB Pulse & Free/Paid Conversion Lock Assertions
+        try:
+            cp_pu = subprocess.run(
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/api/super-db-pulse"],
+                capture_output=True, text=True, timeout=15,
+            )
+            p_body, p_code = cp_pu.stdout.rsplit("\n__HTTP:", 1)
+            p_obj = json.loads(p_body) if p_code.strip() == "200" else {}
+            if p_code.strip() != "200" or not p_obj.get("ok") or int(p_obj.get("total_branches", 0)) != 60:
+                live_coupling_issues.append(f"super_db_pulse_invalid:http={p_code.strip()}")
+        except Exception:
+            live_coupling_issues.append("super_db_pulse:fetch_err")
+        try:
+            cp_fr = subprocess.run(
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/global/fr/housing"],
+                capture_output=True, text=True, timeout=15,
+            )
+            if "v11LockedSteps" not in cp_fr.stdout or "v11ShareBar" not in cp_fr.stdout:
+                live_coupling_issues.append("v11_conversion_lock_or_sharebar_missing_on_fr_housing")
+        except Exception:
+            live_coupling_issues.append("v11_fr_housing_check:fetch_err")
+
     ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
     return {
         "ok": ok,

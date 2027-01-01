@@ -929,13 +929,36 @@ def main():
         ],
     }
 
-    # OODA Step 1B: Six-Country Google Autocomplete Real Pain-Code Probe (graceful timeout)
+    # OODA Step 1B: Six-Country Google Autocomplete Real Pain-Code Probe + v11.0 Super DB Pulse
     ac_pain_data = fetch_google_autocomplete_pain_queries(timeout_per_req=4, max_per_seed=4)
+    super_db_pulse = {"ok": False, "top_branches": [], "by_country": {}}
+    try:
+        cp_p = subprocess.run(
+            ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", "Googlebot/2.1 (+http://www.google.com/bot.html)", "https://civicpolicydesk.xyz/api/super-db-pulse"],
+            capture_output=True, text=True, timeout=15,
+        )
+        if cp_p.returncode == 0 and cp_p.stdout.strip().startswith("{"):
+            super_db_pulse = json.loads(cp_p.stdout)
+    except Exception:
+        pass
+    try:
+        directive = {
+            "version": "v11.0",
+            "generated_at": now_iso,
+            "priority_branches": (super_db_pulse.get("top_branches") or [])[:8],
+            "by_country_demand": super_db_pulse.get("by_country") or {},
+            "directive_note": "Agent-2 content rotation & Agent-9 partner outreach prioritize top_branches demand hotspots.",
+        }
+        (repo_dir / "state" / "swarm_firepower_directive.json").write_text(
+            json.dumps(directive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+    except Exception:
+        pass
 
     sys_prompt = (
-        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v10.0) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "MISSION & IDENTITY (v10.0 GLOBAL 20-COUNTRY × 60-BRANCH WELFARE COPILOT ORCHESTRATOR):\n"
-        "You serve ordinary citizens across 20 jurisdictions & 60 dedicated policy branch windows: 6 flagship countries (US, DE, JP, UK, AU, CA — 18 deep interactive tracks + 5 B2B tracks) + 14 global high-welfare economies (FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE — 42 standalone /global/{cc}/{branch} windows covering housing, energy/heat-pump, childcare/family, health safety nets, pensions, compliance & tax relief).\n"
+        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v11.0) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
+        "MISSION & IDENTITY (v11.0 UNIFIED GLOBAL 20-COUNTRY × 60-BRANCH SUPER POLICY BRAIN):\n"
+        "You serve ordinary citizens across a unified, equal-access 20-country × 60-branch citizen welfare matrix (US, DE, JP, UK, AU, CA, FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE) covering housing, energy/heat-pump, childcare/family, healthcare safety nets, pensions, compliance & tax relief.\n"
         "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, refund guarantees, or hard-sell popups!\n"
         "ALREADY LIVE ON PRODUCTION v10.0 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
         "- v5.8–v7.1 Dual-Viewport Minimalist Workbench, Instant Clear Result, Post-Calc Watermarked Official Sample Card (#v62WatermarkSample), Step 1/12 Preview, 18 GEO Q&A Guides, HuggingFace 60-Row 20-Country Open Dataset, 25 External Motherships, 10s Gemini Multimodal PDF/Photo Audit\n"
@@ -977,6 +1000,7 @@ def main():
             "winning_playbooks_count": len(ledger.get("winning_playbooks") or []),
             "failed_antipatterns": [x.get("hypothesis") for x in (ledger.get("failed_antipatterns") or [])[-8:]],
             "existing_slug_count": len(existing_slugs),
+            "super_db_pulse": super_db_pulse,
             "google_autocomplete_pain_queries": ac_pain_data.get("by_country") or {},
             "truth_registry": truth_brief,
             "instruction": (
