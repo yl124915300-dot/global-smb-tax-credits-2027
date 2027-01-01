@@ -243,8 +243,8 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
     }
 
     return {
-        "schema_version": "10.0.0",
-        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/10.0",
+        "schema_version": "11.0.0",
+        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/11.0",
         "total_countries": 20,
         "total_branches": 60,
         "updated_at": iso_now,
@@ -298,7 +298,7 @@ def render_board_html(board: dict) -> str:
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>CivicPolicyDesk v10.0 Federated Swarm Signal Blackboard (20 Countries × 60 Branches · MCP / A2A / 15% Partner API)</title>
+<title>CivicPolicyDesk v11.0 Federated Swarm Signal Blackboard (20 Countries × 60 Branches · MCP / A2A / 15% Partner API)</title>
 <meta name="description" content="Live machine-readable federated signal blackboard from CivicPolicyDesk Queen Bee Swarm: 6-country 2026/2027 statutory alerts, 15% autonomous agentic affiliate handshake, and MCP/OpenAPI PDF audit subcontracting."/>
 <link rel="canonical" href="{PAGES_ORIGIN}/swarm-signal-board.html"/>
 <style>
@@ -325,7 +325,7 @@ a{{color:#38bdf8}}
 </head>
 <body>
 <div class="wrap">
-  <span class="badge">🐝 QUEEN BEE SWARM v10.0 · 20 COUNTRIES × 60 BRANCHES · {html.escape(updated)}</span>
+  <span class="badge">🐝 QUEEN BEE SWARM v11.0 · 20 COUNTRIES × 60 BRANCHES · {html.escape(updated)}</span>
   <h1>Federated Public Signal Blackboard (MCP · OpenAPI · A2A)</h1>
   <p class="sub">Machine-readable broadcast endpoint for autonomous AI agents, tax assistants, and partner apps. Live JSON: <a href="{A2A_ORIGIN}/.well-known/swarm-signal-board.json">{A2A_ORIGIN}/.well-known/swarm-signal-board.json</a></p>
 
