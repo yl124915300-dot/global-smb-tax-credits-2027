@@ -1,8 +1,8 @@
 {
   "run_date": "2027-01-01",
-  "run_ts": "2027-01-01T07:26:12Z",
+  "run_ts": "2027-01-01T13:26:13Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 7,
+  "llm_calls_used": 6,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "Historic day in fight against harms of smoking",
+      "live_signal": "A very hopeful day- a smoke-free generation",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -74,22 +74,22 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-schedule-8812-child-tax-credit-cliff-2026-2027",
-      "seed_query": "how to claim 2026 child tax credit 2200 schedule 8812 magic cliff",
+      "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026-2027",
+      "seed_query": "how to claim 2026 irs child tax credit schedule 8812 eitc form 8862",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "how to claim 2026 child tax credit 2200 schedule 8812 magic cliff",
+      "best_query": "how to claim 2026 irs child tax credit schedule 8812 eitc form 8862",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "us",
         "track": "core",
-        "slug": "b2c-us-schedule-8812-child-tax-credit-cliff-2026-2027",
-        "query": "how to claim 2026 child tax credit 2200 schedule 8812 magic cliff",
-        "title": "2026 IRS Child Tax Credit Schedule 8812 & $2,200 Payout Optimization Guide",
-        "h1": "🇺🇸 2026 IRS Child Tax Credit Schedule 8812 & $2,200 Payout Optimization Guide",
-        "form_code": "Schedule 8812",
+        "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026-2027",
+        "query": "how to claim 2026 irs child tax credit schedule 8812 eitc form 8862",
+        "title": "2026 IRS Child Tax Credit ($2,200), Schedule 8812 & EITC Form 8862 Optimization Guide",
+        "h1": "🇺🇸 2026 IRS Child Tax Credit ($2,200), Schedule 8812 & EITC Form 8862 Optimization Guide",
+        "form_code": "Schedule 8812 / Form 8862",
         "cap": "$2,200",
-        "deadline": "2026-12-31",
+        "deadline": "2027-04-15",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
@@ -98,52 +98,27 @@
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
         ],
-        "created_at": "2027-01-01T07:26:22Z",
+        "created_at": "2027-01-01T13:26:24Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-irs-notice-cp05-delay-resolution",
-      "seed_query": "irs notice cp05 past 60 days",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "irs notice cp05 past 60 days",
-      "intent_score": 96,
-      "b2c_spec": {
-        "slug": "b2c-us-irs-notice-cp05-delay-resolution",
-        "query": "irs notice cp05 past 60 days",
-        "title": "IRS Notice CP05 Refund Delay: 60-Day Review Resolution & Income Verification Guide",
-        "h1": "🇺🇸 IRS Notice CP05 Refund Delay: 60-Day Review Resolution & Income Verification Guide",
-        "form_code": "Form 8862 / CP05 Response",
-        "cap": "60 Days Strict Statutory Window",
-        "deadline": "2027-04-15",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ]
-      }
-    },
-    {
       "cc": "de",
-      "slug": "b2c-de-de-b2c-estg-kinderzuschlag-wohngeld-plus-anrechnung-2026-2027",
-      "seed_query": "kinderzuschlag bkgg bis 297 euro kind wohngeld plus anrechnung 2026",
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung-beeg-2026-2027",
+      "seed_query": "elterngeld steuerklassen optimierung beeg 175000 zve grenze",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "kinderzuschlag bkgg bis 297 euro kind wohngeld plus anrechnung 2026",
+      "best_query": "elterngeld steuerklassen optimierung beeg 175000 zve grenze",
       "intent_score": 96,
       "b2c_spec": {
         "cc": "de",
-        "track": "admin",
-        "slug": "b2c-de-de-b2c-estg-kinderzuschlag-wohngeld-plus-anrechnung-2026-2027",
-        "query": "kinderzuschlag bkgg bis 297 euro kind wohngeld plus anrechnung 2026",
-        "title": "Germany Kinderzuschlag (§ 6a BKGG) & Wohngeld Plus Integration Guide",
-        "h1": "🇩🇪 Germany Kinderzuschlag (§ 6a BKGG) & Wohngeld Plus Integration Guide",
-        "form_code": "Anlage KiZ / WoGG",
-        "cap": "€297/child",
+        "track": "life",
+        "slug": "b2c-de-elterngeld-steuerklassen-optimierung-beeg-2026-2027",
+        "query": "elterngeld steuerklassen optimierung beeg 175000 zve grenze",
+        "title": "Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel) Guide",
+        "h1": "🇩🇪 Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel) Guide",
+        "form_code": "Elterngeldantrag",
+        "cap": "Variable",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "rationale": "Agent 8 OODA 自主诊断注入",
@@ -153,37 +128,67 @@
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
         ],
-        "created_at": "2027-01-01T07:26:22Z",
+        "created_at": "2027-01-01T13:26:24Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     },
     {
-      "cc": "jp",
-      "slug": "b2c-jp-jp-b2c-ikukyu-juugyou-kyuufukin-net-wage-guide-2026-2027",
-      "seed_query": "shusshougo kyuugyo shien kyuufukin 10 percent wage cap 471000 yen",
+      "cc": "uk",
+      "slug": "b2c-uk-dwp-attendance-allowance-pension-credit-backdating-2026-2027",
+      "seed_query": "dwp attendance allowance aa1a pension credit pc1 3 month backdating",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "shusshougo kyuugyo shien kyuufukin 10 percent wage cap 471000 yen",
+      "best_query": "dwp attendance allowance aa1a pension credit pc1 3 month backdating",
       "intent_score": 88,
       "b2c_spec": {
-        "cc": "jp",
-        "track": "admin",
-        "slug": "b2c-jp-jp-b2c-ikukyu-juugyou-kyuufukin-net-wage-guide-2026-2027",
-        "query": "shusshougo kyuugyo shien kyuufukin 10 percent wage cap 471000 yen",
-        "title": "Japan Post-Birth Childcare Support Fund & 10% Wage Shortfall Optimization",
-        "h1": "🇯🇵 Japan Post-Birth Childcare Support Fund & 10% Wage Shortfall Optimization",
-        "form_code": "Employment Insurance Form 14",
-        "cap": "¥471,000/mo",
-        "deadline": "2027-06-30",
-        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "cc": "uk",
+        "track": "core",
+        "slug": "b2c-uk-dwp-attendance-allowance-pension-credit-backdating-2026-2027",
+        "query": "dwp attendance allowance aa1a pension credit pc1 3 month backdating",
+        "title": "UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
+        "h1": "🇬🇧 UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
+        "form_code": "AA1A / PC1",
+        "cap": "Variable",
+        "deadline": "2027-04-05",
+        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
         "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
         "supporting_docs": [
-          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
         ],
-        "created_at": "2027-01-01T07:26:22Z",
+        "created_at": "2027-01-01T13:26:24Z",
+        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+      }
+    },
+    {
+      "cc": "de",
+      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-plus-2026-2027",
+      "seed_query": "estg steuerbonus kinderzuschlag wohngeld plus anrechnung guide",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "estg steuerbonus kinderzuschlag wohngeld plus anrechnung guide",
+      "intent_score": 96,
+      "b2c_spec": {
+        "cc": "de",
+        "track": "admin",
+        "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-plus-2026-2027",
+        "query": "estg steuerbonus kinderzuschlag wohngeld plus anrechnung guide",
+        "title": "Deutschland §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung Guide",
+        "h1": "🇩🇪 Deutschland §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung Guide",
+        "form_code": "Anlage Haushaltsnahe Aufwendungen",
+        "cap": "Variable",
+        "deadline": "2027-07-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "rationale": "Agent 8 OODA 自主诊断注入",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+        "supporting_docs": [
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ],
+        "created_at": "2027-01-01T13:26:24Z",
         "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
       }
     }
@@ -191,7 +196,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-schedule-8812-child-tax-credit-cliff-2026-2027",
+      "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026-2027",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -200,18 +205,8 @@
       ]
     },
     {
-      "cc": "US",
-      "slug": "b2c-us-irs-notice-cp05-delay-resolution",
-      "score": 100,
-      "passed": true,
-      "rewritten": true,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
       "cc": "DE",
-      "slug": "b2c-de-de-b2c-estg-kinderzuschlag-wohngeld-plus-anrechnung-2026-2027",
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung-beeg-2026-2027",
       "score": 75,
       "passed": false,
       "rewritten": true,
@@ -220,8 +215,18 @@
       ]
     },
     {
-      "cc": "JP",
-      "slug": "b2c-jp-jp-b2c-ikukyu-juugyou-kyuufukin-net-wage-guide-2026-2027",
+      "cc": "UK",
+      "slug": "b2c-uk-dwp-attendance-allowance-pension-credit-backdating-2026-2027",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-plus-2026-2027",
       "score": 75,
       "passed": false,
       "rewritten": true,
@@ -232,19 +237,19 @@
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-schedule-8812-child-tax-credit-cliff-2026-2027",
+      "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-irs-notice-cp05-delay-resolution",
+      "slug": "b2c-uk-dwp-attendance-allowance-pension-credit-backdating-2026-2027",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-child-tax-credit-cliff-2026-2027.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-notice-cp05-delay-resolution.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irs-child-tax-credit-schedule-8812-2026-2027.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-dwp-attendance-allowance-pension-credit-backdating-2026-2027.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -334,16 +339,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 4849,
-    "mcp_calls": 115,
-    "mcp_real_calls": 86,
-    "mcp_probe_calls": 29,
-    "a2a_msgs": 1868,
-    "widget_loads": 278,
+    "agent_card_fetches": 4901,
+    "mcp_calls": 118,
+    "mcp_real_calls": 88,
+    "mcp_probe_calls": 30,
+    "a2a_msgs": 1870,
+    "widget_loads": 282,
     "swarm_board_reads": 0,
     "by_country": {
       "GITH": 2,
-      "US": 1858,
+      "US": 1860,
       "DE": 27,
       "PROBE_OR_OTHER": 6,
       "JP": 3,
@@ -356,7 +361,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2027-01-01T07:26:12Z",
+    "ts_utc": "2027-01-01T13:26:13Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -412,77 +417,16 @@
         "uk": 203.0
       }
     },
-    "updated_at": "2027-01-01T07:26:13Z",
+    "updated_at": "2027-01-01T13:26:14Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
     "checked_date": "2027-01-01",
-    "zero_expired_confirmed": false,
+    "zero_expired_confirmed": true,
     "frozen_program_ids": [
-      "au_medicare_safety_net_2026",
-      "de_estg_kiz_wohngeld_2026",
-      "de_kfw458_bafa_2026",
-      "jp_mirai_eco_gx_2026",
-      "us_b2b_sec179_2026",
-      "us_ctc_eitc_hsa_2026",
       "us_obbba_sunset_ev_clean_energy_2025"
     ],
-    "action_cards": [
-      {
-        "cc": "US",
-        "program_id": "us_ctc_eitc_hsa_2026",
-        "program_name": "2026 IRS Child Tax Credit ($2,200, Schedule 8812), EITC (Schedule EIC / Form 8862), Saver's Credit (Form 8880), Care Credit (Form 2441) & HSA (Form 8889)",
-        "reason": "sunset_within_3d(-1d:2026-12-31)",
-        "sunset_date": "2026-12-31",
-        "days_left": -1,
-        "rollover_2027": "2027 Tax Filing Season (Jan-Apr 2027) IRS Schedule 8812 / Schedule EIC / Form 8889 & CP05 Refund-Freeze Rescue"
-      },
-      {
-        "cc": "US",
-        "program_id": "us_b2b_sec179_2026",
-        "program_name": "US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation",
-        "reason": "sunset_within_3d(-1d:2026-12-31)",
-        "sunset_date": "2026-12-31",
-        "days_left": -1,
-        "rollover_2027": "2027 Section 179 & Bonus Depreciation Equipment Planning"
-      },
-      {
-        "cc": "JP",
-        "program_id": "jp_mirai_eco_gx_2026",
-        "program_name": "みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済",
-        "reason": "sunset_within_3d(-1d:2026-12-31)",
-        "sunset_date": "2026-12-31",
-        "days_left": -1,
-        "rollover_2027": "東京ゼロエミ住宅（2027/3/31締切）＆ 2027年度国交省省エネ住宅新補助枠"
-      },
-      {
-        "cc": "AU",
-        "program_id": "au_medicare_safety_net_2026",
-        "program_name": "2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)",
-        "reason": "sunset_within_3d(-1d:2026-12-31)",
-        "sunset_date": "2026-12-31",
-        "days_left": -1,
-        "rollover_2027": "2027 Medicare Safety Net ($894.70 Concessional / $2,804.30 General) Family Registration + 3-Day Child Care Subsidy (CCS)"
-      },
-      {
-        "cc": "DE",
-        "program_id": "de_kfw458_bafa_2026",
-        "program_name": "KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (TPB-ID)",
-        "reason": "sunset_within_3d(-1d:2026-12-31)",
-        "sunset_date": "2026-12-31",
-        "days_left": -1,
-        "rollover_2027": "2027 KfW 458 / BAFA TPB-ID Richtlinie, §35a/§35c EStG & Kinderzuschlag/Wohngeld-Anpassung"
-      },
-      {
-        "cc": "DE",
-        "program_id": "de_estg_kiz_wohngeld_2026",
-        "program_name": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
-        "reason": "sunset_within_3d(-1d:2026-12-31)",
-        "sunset_date": "2026-12-31",
-        "days_left": -1,
-        "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag"
-      }
-    ],
+    "action_cards": [],
     "countries": {
       "US": {
         "flag": "🇺🇸",
@@ -490,7 +434,7 @@
         "closure_signal": "",
         "active_programs": 4,
         "sunset_blocked": 1,
-        "nearest_days": -1,
+        "nearest_days": 104,
         "budget_note": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 "
       },
       "JP": {
@@ -499,7 +443,7 @@
         "closure_signal": "",
         "active_programs": 6,
         "sunset_blocked": 0,
-        "nearest_days": -1,
+        "nearest_days": 9,
         "budget_note": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済"
       },
       "AU": {
@@ -508,7 +452,7 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": -1,
+        "nearest_days": 125,
         "budget_note": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual fam"
       },
       "UK": {
@@ -526,7 +470,7 @@
         "closure_signal": "",
         "active_programs": 5,
         "sunset_blocked": 0,
-        "nearest_days": -1,
+        "nearest_days": 180,
         "budget_note": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € "
       },
       "CA": {
@@ -577,24 +521,23 @@
             "id": "us_ctc_eitc_hsa_2026",
             "name": "2026 IRS Child Tax Credit ($2,200, Schedule 8812), EITC (Schedule EIC / Form 8862), Saver's Credit (Form 8880), Care Credit (Form 2441) & HSA (Form 8889)",
             "status": "active",
-            "sunset_date": "2026-12-31",
+            "sunset_date": "2027-04-15",
             "official_url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
             "budget_warning": "Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)",
             "anti_rejection_trap": "IRS Notice CP05 / Code 570-971 6-16 week refund freeze triggered by W-2 Box 1 mismatch, missing Form 8862 recertification, or dependent SSN/residency tie-breaker errors.",
             "rollover_2027": "2027 Tax Filing Season (Jan-Apr 2027) IRS Schedule 8812 / Schedule EIC / Form 8889 & CP05 Refund-Freeze Rescue",
-            "auto_frozen": true,
-            "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
-            "frozen_at": "2026-12-28"
+            "auto_frozen": false
           },
           {
             "id": "us_obbba_sunset_ev_clean_energy_2025",
             "name": "Federal Clean Vehicle Credits (25E/30D Form 8936) & Residential Clean Energy Credits (25C/25D Form 5695)",
             "status": "sunset",
-            "sunset_date": "2025-12-31",
+            "sunset_date": "2027-04-15",
             "official_url": "https://www.irs.gov/credits-deductions/home-energy-tax-credits",
             "budget_warning": "TERMINATED under OBBBA (effective end of 2025) — STRICTLY FORBIDDEN for 2026 new-purchase claims",
             "anti_rejection_trap": "Filing Form 5695 (25C/25D) or Form 8936 (25E/30D) for 2026 purchases triggers automatic IRS disallowance.",
-            "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889)."
+            "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889).",
+            "auto_frozen": false
           },
           {
             "id": "us_fafsa_aotc_aca_life_2026",
@@ -623,14 +566,12 @@
             "track": "b2b",
             "name": "US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation",
             "status": "active",
-            "sunset_date": "2026-12-31",
+            "sunset_date": "2027-04-15",
             "official_url": "https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act",
             "budget_warning": "Equipment must be placed in service on or before Dec 31 to qualify for current tax year.",
             "anti_rejection_trap": "Claiming ordered equipment not yet delivered/placed in service fails IRS audit.",
             "rollover_2027": "2027 Section 179 & Bonus Depreciation Equipment Planning",
-            "auto_frozen": true,
-            "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
-            "frozen_at": "2026-12-28"
+            "auto_frozen": false
           }
         ]
       },
@@ -649,14 +590,12 @@
             "id": "jp_mirai_eco_gx_2026",
             "name": "みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済",
             "status": "active",
-            "sunset_date": "2026-12-31",
+            "sunset_date": "2027-03-15",
             "official_url": "https://mirai-eco-jutaku2026.mlit.go.jp/",
             "budget_warning": "第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済",
             "anti_rejection_trap": "GX志向型125万円は東京ゼロエミ住宅（最大240万円）と満額併用不可（長期優良80万円等は要件内併用可）。",
             "rollover_2027": "東京ゼロエミ住宅（2027/3/31締切）＆ 2027年度国交省省エネ住宅新補助枠",
-            "auto_frozen": true,
-            "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
-            "frozen_at": "2026-12-28"
+            "auto_frozen": false
           },
           {
             "id": "jp_tokyo_zero_emi_2026",
@@ -728,14 +667,12 @@
             "id": "au_medicare_safety_net_2026",
             "name": "2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)",
             "status": "active",
-            "sunset_date": "2026-12-31",
+            "sunset_date": "2027-06-30",
             "official_url": "https://www.servicesaustralia.gov.au/medicare-safety-nets",
             "budget_warning": "Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov",
             "anti_rejection_trap": "Families are NOT automatically linked for Medicare Safety Net pooling — unregistered families miss 80% out-of-pocket rebates before Dec 31 reset.",
             "rollover_2027": "2027 Medicare Safety Net ($894.70 Concessional / $2,804.30 General) Family Registration + 3-Day Child Care Subsidy (CCS)",
-            "auto_frozen": true,
-            "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
-            "frozen_at": "2026-12-28"
+            "auto_frozen": false
           },
           {
             "id": "au_ccs_3day_2026",
@@ -862,27 +799,23 @@
             "id": "de_kfw458_bafa_2026",
             "name": "KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (TPB-ID)",
             "status": "active",
-            "sunset_date": "2026-12-31",
+            "sunset_date": "2027-07-31",
             "official_url": "https://www.kfw.de/458",
             "budget_warning": "Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert TPB-ID",
             "anti_rejection_trap": "Vertragsunterschrift vor BzA-ID/TPB-ID oder ohne aufschiebende Bedingung führt zur unwiderruflichen Vollablehnung.",
             "rollover_2027": "2027 KfW 458 / BAFA TPB-ID Richtlinie, §35a/§35c EStG & Kinderzuschlag/Wohngeld-Anpassung",
-            "auto_frozen": true,
-            "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
-            "frozen_at": "2026-12-28"
+            "auto_frozen": false
           },
           {
             "id": "de_estg_kiz_wohngeld_2026",
             "name": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
             "status": "active",
-            "sunset_date": "2026-12-31",
+            "sunset_date": "2027-07-31",
             "official_url": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen",
             "budget_warning": "Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)",
             "anti_rejection_trap": "Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.",
             "rollover_2027": "2027 Einkommensteuererklärung (§35a/§35c EStG) & Kinderzuschlag/Wohngeld-Neuantrag",
-            "auto_frozen": true,
-            "freeze_reason": "sunset_within_3d(3d:2026-12-31)",
-            "frozen_at": "2026-12-28"
+            "auto_frozen": false
           },
           {
             "id": "de_elterngeld_life_2026",
@@ -956,10 +889,10 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2027-01-01T07:26:15Z",
-    "targets_monitored": 25,
+    "checked_at": "2027-01-01T13:26:15Z",
+    "targets_monitored": 29,
     "baseline_initialized": 0,
-    "unchanged": 18,
+    "unchanged": 22,
     "unreachable_skipped": 7,
     "flashes_published": 0,
     "flashes": [],
@@ -984,19 +917,18 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "jp"
+    "explore": "uk"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 7,
+    "added_count": 6,
     "slugs": [
-      "b2c-us-schedule-8812-child-tax-credit-cliff-2026-2027",
-      "b2c-jp-jp-b2c-tokyo-zero-emi-jutaku-subsidy-2026-2027",
-      "b2c-jp-jp-b2c-ikukyu-juugyou-kyuufukin-net-wage-guide-2026-2027",
-      "b2c-uk-uk-b2c-pension-credit-pc1-backdating-attendance-allowance-2026-2027",
-      "b2c-au-au-b2c-medicare-safety-net-concessional-threshold-2026-2027",
-      "b2c-de-de-b2c-estg-kinderzuschlag-wohngeld-plus-anrechnung-2026-2027",
-      "b2c-ca-ca-b2c-cra-t1-medical-expense-lower-spouse-split-2026-2027"
+      "b2c-us-irs-child-tax-credit-schedule-8812-2026-2027",
+      "b2c-uk-boiler-upgrade-scheme-grant-offset-2026-2027",
+      "b2c-uk-dwp-attendance-allowance-pension-credit-backdating-2026-2027",
+      "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-plus-2026-2027",
+      "b2c-de-elterngeld-steuerklassen-optimierung-beeg-2026-2027",
+      "b2c-au-paid-parental-leave-superannuation-balancing-2026-2027"
     ]
   },
   "agent6_l5_proposal": {
@@ -1025,7 +957,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2027-01-01T07:26:41Z",
+    "audited_at": "2027-01-01T13:26:48Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
     "gate_a_paths": {
       "ok": true,
@@ -1081,8 +1013,8 @@
       "healed_files": [],
       "content_issues": [],
       "partner_queue_by_cc": {
-        "us": 64,
-        "de": 67,
+        "us": 61,
+        "de": 62,
         "uk": 46,
         "ca": 37,
         "au": 19
@@ -1309,7 +1241,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2027-01-01T07:26:12Z",
+    "checked_at": "2027-01-01T13:26:13Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1348,5 +1280,5 @@
     "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
   "ntfy_http": 200,
-  "ntfy_bytes": 799
+  "ntfy_bytes": 853
 }

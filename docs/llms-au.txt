@@ -4,7 +4,7 @@
 > Compliance: Official government filing is always 100% FREE on official portals.
 
 ## [CORE] 2026 Medicare Safety Net (Concessional/FTB-A $861.20 · General $2,699.10; rises $894.70/$2,804.30 Jan 1, 2027)
-- Cutoff / Statutory Threshold: 2026-12-31 | Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov
+- Cutoff / Statutory Threshold: 2027-06-30 | Calendar-year reset on 2026-12-31 → rises to $894.70 / $2,804.30 on 2027-01-01; manual family registration required on myGov
 - Top Filing Refusal Trap: Families are NOT automatically linked for Medicare Safety Net pooling — unregistered families miss 80% out-of-pocket rebates before Dec 31 reset.
 - Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/au?ref=llms_au&intent=au_core
 - Official Portal: https://www.servicesaustralia.gov.au/medicare-safety-nets

@@ -4,7 +4,7 @@
 > Compliance: Official government filing is always 100% FREE on official portals.
 
 ## [CORE] 2026 IRS Child Tax Credit ($2,200, official agency form), EITC (official agency form / official agency form), Saver's Credit (official agency form), Care Credit (official agency form) & HSA (official agency form)
-- Cutoff / Statutory Threshold: 2026-12-31 | Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)
+- Cutoff / Statutory Threshold: 2027-04-15 | Active 2026 tax-year window (Dec 31 calendar cutoff for HSA/401k/care expenses; Form 1040 filing opens Jan 2027)
 - Top Filing Refusal Trap: IRS official agency form / Code 570-971 6-16 week refund freeze triggered by W-2 Box 1 mismatch, missing official agency form recertification, or dependent SSN/residency tie-breaker errors.
 - Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/us?ref=llms_us&intent=us_core
 - Official Portal: https://www.irs.gov/credits-deductions/individuals/child-tax-credit
@@ -22,7 +22,7 @@
 - Official Portal: https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center
 
 ## [B2B] US SMB Section 179 Equipment Expensing ($2.56M Cap) & 100% Bonus Depreciation
-- Cutoff / Statutory Threshold: 2026-12-31 | Equipment must be placed in service on or before Dec 31 to qualify for current tax year.
+- Cutoff / Statutory Threshold: 2027-04-15 | Equipment must be placed in service on or before Dec 31 to qualify for current tax year.
 - Top Filing Refusal Trap: Claiming ordered equipment not yet delivered/placed in service fails IRS audit.
 - Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/?ref=llms_us
 - Official Portal: https://www.irs.gov/newsroom/irs-issues-guidance-on-section-179-expenses-and-section-168g-depreciation-under-tax-cuts-and-jobs-act

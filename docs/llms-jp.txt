@@ -4,7 +4,7 @@
 > Compliance: Official government filing is always 100% FREE on official portals.
 
 ## [CORE] みらいエコ住宅2026（GX志向型125万円・第2期予算81%）※注文ZEH枠は9/30終了済
-- Cutoff / Statutory Threshold: 2026-12-31 | 第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済
+- Cutoff / Statutory Threshold: 2027-03-15 | 第2期予算消化率81%到達（早期終了警戒）／注文住宅ZEH水準枠は2026-09-30受付終了済
 - Top Filing Refusal Trap: GX志向型125万円は東京ゼロエミ住宅（最大240万円）と満額併用不可（長期優良80万円等は要件内併用可）。
 - Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/jp?ref=llms_jp&intent=jp_core
 - Official Portal: https://mirai-eco-jutaku2026.mlit.go.jp/

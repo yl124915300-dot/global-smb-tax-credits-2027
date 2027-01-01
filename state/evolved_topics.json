@@ -1,7 +1,133 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01T07:26:22Z",
+  "updated_at": "2027-01-01T13:26:24Z",
   "topics": [
+    {
+      "cc": "us",
+      "track": "core",
+      "slug": "b2c-us-irs-child-tax-credit-schedule-8812-2026-2027",
+      "query": "how to claim 2026 irs child tax credit schedule 8812 eitc form 8862",
+      "title": "2026 IRS Child Tax Credit ($2,200), Schedule 8812 & EITC Form 8862 Optimization Guide",
+      "h1": "🇺🇸 2026 IRS Child Tax Credit ($2,200), Schedule 8812 & EITC Form 8862 Optimization Guide",
+      "form_code": "Schedule 8812 / Form 8862",
+      "cap": "$2,200",
+      "deadline": "2027-04-15",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2027-01-01T13:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-boiler-upgrade-scheme-grant-offset-2026-2027",
+      "query": "uk boiler upgrade scheme 7500 standard 9000 off gas grid boost",
+      "title": "UK Boiler Upgrade Scheme (£7,500 Standard / £9,000 Off-Gas-Grid Grant Optimization Guide)",
+      "h1": "🇬🇧 UK Boiler Upgrade Scheme (£7,500 Standard / £9,000 Off-Gas-Grid Grant Optimization Guide)",
+      "form_code": "BUS Voucher",
+      "cap": "£9,000",
+      "deadline": "2027-03-31",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2027-01-01T13:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-dwp-attendance-allowance-pension-credit-backdating-2026-2027",
+      "query": "dwp attendance allowance aa1a pension credit pc1 3 month backdating",
+      "title": "UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
+      "h1": "🇬🇧 UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
+      "form_code": "AA1A / PC1",
+      "cap": "Variable",
+      "deadline": "2027-04-05",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2027-01-01T13:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "admin",
+      "slug": "b2c-de-estg-steuerbonus-kinderzuschlag-wohngeld-plus-2026-2027",
+      "query": "estg steuerbonus kinderzuschlag wohngeld plus anrechnung guide",
+      "title": "Deutschland §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung Guide",
+      "h1": "🇩🇪 Deutschland §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung Guide",
+      "form_code": "Anlage Haushaltsnahe Aufwendungen",
+      "cap": "Variable",
+      "deadline": "2027-07-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-01T13:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "life",
+      "slug": "b2c-de-elterngeld-steuerklassen-optimierung-beeg-2026-2027",
+      "query": "elterngeld steuerklassen optimierung beeg 175000 zve grenze",
+      "title": "Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel) Guide",
+      "h1": "🇩🇪 Elterngeld & Steuerklassen-Optimierung (BEEG · 175.000 € zvE-Grenze · 7-Monats-Regel) Guide",
+      "form_code": "Elterngeldantrag",
+      "cap": "Variable",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-01T13:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "track": "life",
+      "slug": "b2c-au-paid-parental-leave-superannuation-balancing-2026-2027",
+      "query": "australia 26 week paid parental leave superannuation balancing ftb",
+      "title": "Australia 26-Week Paid Parental Leave (+12% Superannuation) & FTB Balancing Guide",
+      "h1": "🇦🇺 Australia 26-Week Paid Parental Leave (+12% Superannuation) & FTB Balancing Guide",
+      "form_code": "Services Australia PPL",
+      "cap": "26 Weeks + Super",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2027-01-01T13:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "us",
       "track": "core",
@@ -494,112 +620,6 @@
         "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2026-12-31T07:26:04Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "core",
-      "slug": "b2c-de-stmg-35a-35c-estg-steuerbonus-2026-2027",
-      "query": "35a 35c estg steuerbonus handwerkerleistungen haushaltsnahe dienstleistungen",
-      "title": "§35a / §35c EStG Steuerbonus für Handwerker & Dienstleistungen Guide",
-      "h1": "🇩🇪 §35a / §35c EStG Steuerbonus für Handwerker & Dienstleistungen Guide",
-      "form_code": "Einkommensteuererklärung",
-      "cap": "Max. Tax Credit",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-      ],
-      "created_at": "2026-12-31T07:26:04Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "us",
-      "track": "core",
-      "slug": "b2c-us-irs-notice-cp05-delay-resolution-guide",
-      "query": "irs notice cp05 past 60 days",
-      "title": "IRS Notice CP05 Past 60 Days Review & Income Verification Resolution Guide 2027",
-      "h1": "🇺🇸 IRS Notice CP05 Past 60 Days Review & Income Verification Resolution Guide 2027",
-      "form_code": "Notice CP05 / Form 1040",
-      "cap": "Full Refund Hold Release",
-      "deadline": "2027-04-15",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "针对美国IRS CP05长达60天以上审核与收入核对延迟的高频真实痛点，提供合规复核路径与证据清单指引。",
-      "created_at": "2026-12-31T01:47:54Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
-    },
-    {
-      "cc": "de",
-      "track": "life",
-      "slug": "b2c-de-elterngeld-steuerklasse-wechseln-frist-guide",
-      "query": "elterngeld steuerklasse wechseln frist",
-      "title": "Elterngeld Steuerklasse Wechseln Frist & 7-Monats-Regel Optimierung 2027",
-      "h1": "🇩🇪 Elterngeld Steuerklasse Wechseln Frist & 7-Monats-Regel Optimierung 2027",
-      "form_code": "BEEG Elterngeldantrag",
-      "cap": "Max. 1.800 € / Monat",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "精准契合德国父母关于Elterngeld税级变更期限与7个月规则的搜索热点，最大化育儿金基数。",
-      "created_at": "2026-12-31T01:47:54Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
-    },
-    {
-      "cc": "us",
-      "track": "life",
-      "slug": "b2c-us-fafsa-parent-asset-allowance-2027",
-      "query": "fafsa parent asset protection allowance 2025",
-      "title": "2027 FAFSA Parent Asset Protection Allowance & Net Worth Calculation Guide",
-      "h1": "🇺🇸 2027 FAFSA Parent Asset Protection Allowance & Net Worth Calculation Guide",
-      "form_code": "FAFSA-2027",
-      "cap": "Pell Grant $7,395",
-      "deadline": "2027-06-30",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "围绕美国FAFSA父母资产保护额与资产核算高频搜索痛点，精准引流至大学助学金与税收抵免测算模块。",
-      "created_at": "2026-12-30T13:47:52Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
-    },
-    {
-      "cc": "jp",
-      "track": "admin",
-      "slug": "b2c-jp-medical-expense-vs-selfmed-2027",
-      "query": "医療費控除 セルフメディケーション どっち",
-      "title": "2027年確定申告：医療費控除とセルフメディケーション税制の損益分岐点・最適自動判定ガイド",
-      "h1": "🇯🇵 2027年確定申告：医療費控除とセルフメディケーション税制の損益分岐点・最適自動判定ガイド",
-      "form_code": "確定申告書第一表・第二表",
-      "cap": "所得税還付最大200万円",
-      "deadline": "2027-03-15",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "直接解决日本用户关于医疗费控除与自配药税制选择的模糊地带，通过自动算法提升高意向留资。",
-      "created_at": "2026-12-30T13:47:52Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
-    },
-    {
-      "cc": "us",
-      "track": "core",
-      "slug": "b2c-us-schedule-8812-form-2441-2026-2027",
-      "query": "how to claim 2026 child tax credit schedule 8812 and child care credit form 2441",
-      "title": "Maximizing the 2026 IRS Child Tax Credit ($2,200 Schedule 8812) and Form 2441 Care Credit",
-      "h1": "🇺🇸 Maximizing the 2026 IRS Child Tax Credit ($2,200 Schedule 8812) and Form 2441 Care Credit",
-      "form_code": "Schedule 8812 / Form 2441",
-      "cap": "$2,200 per child",
-      "deadline": "2026-12-31",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-      "supporting_docs": [
-        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-      ],
-      "created_at": "2026-12-30T13:26:20Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
     }
   ]

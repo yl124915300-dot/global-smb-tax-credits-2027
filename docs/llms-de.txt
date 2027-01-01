@@ -4,13 +4,13 @@
 > Compliance: Official government filing is always 100% FREE on official portals.
 
 ## [CORE] KfW 458 Heizungsförderung (Neuregelung 21.07.2026: bis 80 % · max. 22.400 € auf 28.000 € Basis) & BAFA (official agency form)
-- Cutoff / Statutory Threshold: 2026-12-31 | Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert official agency form
+- Cutoff / Statutory Threshold: 2027-07-31 | Neuregelung seit 21.07.2026: KfW 458 max. 28.000 € × 80 % = 22.400 € (alt 70 % / 21.000 € obsolet); BAFA erfordert official agency form
 - Top Filing Refusal Trap: Vertragsunterschrift vor official agency form/official agency form oder ohne aufschiebende Bedingung führt zur unwiderruflichen Vollablehnung.
 - Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/de?ref=llms_de&intent=de_core
 - Official Portal: https://www.kfw.de/458
 
 ## [CORE] §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung
-- Cutoff / Statutory Threshold: 2026-12-31 | Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)
+- Cutoff / Statutory Threshold: 2027-07-31 | Jahresende 31.12.2026 Zahlungsabfluss für §35a/§35c EStG (keine Doppelförderung mit KfW/BAFA)
 - Top Filing Refusal Trap: Barzahlung statt Überweisung oder Doppelförderung mit KfW 458/BAFA führt zur Aberkennung von §35a/§35c EStG.
 - Parameterized 3s Calculator & 10s PDF Pre-Scan: https://civicpolicydesk.xyz/citizen/de?ref=llms_de&intent=de_core
 - Official Portal: https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen

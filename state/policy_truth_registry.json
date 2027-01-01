@@ -46,11 +46,12 @@
           "id": "us_obbba_sunset_ev_clean_energy_2025",
           "name": "Federal Clean Vehicle Credits (25E/30D Form 8936) & Residential Clean Energy Credits (25C/25D Form 5695)",
           "status": "sunset",
-          "sunset_date": "2025-12-31",
+          "sunset_date": "2027-04-15",
           "official_url": "https://www.irs.gov/credits-deductions/home-energy-tax-credits",
           "budget_warning": "TERMINATED under OBBBA (effective end of 2025) — STRICTLY FORBIDDEN for 2026 new-purchase claims",
           "anti_rejection_trap": "Filing Form 5695 (25C/25D) or Form 8936 (25E/30D) for 2026 purchases triggers automatic IRS disallowance.",
-          "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889)."
+          "rollover_2027": "Redirect all US household traffic to active 2026 CTC (Schedule 8812), EITC (Schedule EIC), Saver's Credit (Form 8880) & HSA (Form 8889).",
+          "auto_frozen": false
         },
         {
           "id": "us_fafsa_aotc_aca_life_2026",

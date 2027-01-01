@@ -86,7 +86,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **B2C Us Ctc 2200 Income Limit 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-ctc-2200-income-limit-2026?ref=gh_authority) |
 | **B2C Us Irs Code 570 971 Refund Delay** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-irs-code-570-971-refund-delay?ref=gh_authority) |
 | **B2C Us Savers Credit 401K Match Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-savers-credit-401k-match-refund?ref=gh_authority) |
-| **HuggingFace Open Policy Dataset 2027 (US/DE/JP/UK/AU/CA)** | Statutory 2026–2027 Cap | `2026-12-31` | [Check Eligibility →](https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027?ref=gh_authority) |
+| **HuggingFace Open Policy Dataset 2027 (20 Countries · 60 Programs)** | Statutory 2026–2027 Cap | `2026-12-31` | [Check Eligibility →](https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027?ref=gh_authority) |
 
 ## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (19 Programs)
 
