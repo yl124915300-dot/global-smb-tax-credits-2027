@@ -1,27 +1,14 @@
 {
   "ok": true,
-  "checked_at": "2027-01-01T01:26:09Z",
+  "checked_at": "2027-01-01T07:26:15Z",
   "targets_monitored": 25,
   "baseline_initialized": 0,
-  "unchanged": 17,
+  "unchanged": 18,
   "unreachable_skipped": 7,
-  "flashes_published": 1,
-  "flashes": [
-    {
-      "target_id": "de_b2b_bafa_kmu_2027",
-      "cc": "DE",
-      "flag": "🇩🇪",
-      "file": "alerts/flash-de-de-b2b-bafa-kmu-2027-20270101.html",
-      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-de-de-b2b-bafa-kmu-2027-20270101.html",
-      "diff_summary": "Official Date / Cutoff Markers: 01.01.2027, 15.06.2026, 15.10.2026, 30.04.2026 -> 01.01.2027, 15.06.2026, 15.10.2026, 30.04.2026, 31.12.2026"
-    }
-  ],
-  "ntfy_banners": [
-    "【⚡ 捕捉到官方政策动态变动，已自动首发 0h 快讯】🇩🇪DE (Official Date / Cutoff Markers: 01.01.2027, 15.06.2026, 15.10.2026, 30.04.2026 -> 01.01.2027, 15.06.2026, 15.10.2026, 30.04.2026, 31.12.2026) → https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-de-de-b2b-bafa-kmu-2027-20270101.html"
-  ],
+  "flashes_published": 0,
+  "flashes": [],
+  "ntfy_banners": [],
   "indexnow": {
-    "ok": true,
-    "http": 200,
-    "submitted": 1
+    "skipped": true
   }
 }
