@@ -592,7 +592,7 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
     if paid == 0 and checkouts == 0 and calcs >= 20:
         return {
             "regime": "CIVIC_SERVICE_V4",
-            "regime_cn": "🌍 v9.1 · 全球 20 国智能政策库 & 全域协同档（SG/CH/FR/NL 已纳入轮换）",
+            "regime_cn": "🌍 v9.2 · 全球 20 国全生命周期民生福利 Copilot 档（去单一税务化 · SG/CH/FR/NL 轮换）",
             "global_20_rotation_countries": ["US", "DE", "JP", "UK", "AU", "CA", "SG", "CH", "FR", "NL"],
             "card_mode": "civic_service_v4",
             "target_country": top_cc,

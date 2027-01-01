@@ -1,4 +1,4 @@
-# 🌍 CivicPolicyDesk v9.0 · 2027 Edition — Global 20-Country Smart Policy Intelligence DB & Citizen Benefits Hub
+# 🌍 CivicPolicyDesk v9.2 · 2027 Edition — Global 20-Country Citizen Life-Event & Welfare Copilot
 
 > **Auto-Synced Daily (`2027-01-01`)** · **149 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  

@@ -116,9 +116,9 @@ tags:
 pretty_name: Global Citizen Policy & Tax Credit Thresholds 2027 (US/DE/JP/UK/AU/CA)
 ---
 
-# Global 20-Country Citizen Policy & Tax Credit Thresholds 2027 — CivicPolicyDesk v9.0 Smart Policy Intelligence DB
+# Global 20-Country Citizen Life-Event Welfare, Allowances & Tax Relief 2027 — CivicPolicyDesk v9.2
 
-Machine-readable statutory benefit caps, income phase-out cliffs, filing deadlines, and common refusal redlines across **20 major jurisdictions** (6 Deep-Calculator Flagships: US, DE, JP, UK, AU, CA + 14 Global High-Welfare Economies: FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE) for 2027.
+Machine-readable statutory benefit caps, housing/energy/childcare/healthcare allowances, income phase-out cliffs, filing deadlines, and common refusal redlines across **20 major jurisdictions** (61.7% non-tax direct social welfare + tax relief · 60 verified 2027 programs) for 2027.
 
 * **Live 20-Country Smart Search API**: https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump
 
