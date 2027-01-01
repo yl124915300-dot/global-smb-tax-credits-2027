@@ -1,6 +1,6 @@
-# 🌍 CivicPolicyDesk v9.2 · 2027 Edition — Global 20-Country Citizen Life-Event & Welfare Copilot
+# 🌍 CivicPolicyDesk v12.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol
 
-> **Auto-Synced Daily (`2027-01-01`)** · **149 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
+> **Auto-Synced Daily (`2027-01-01`)** · **151 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
 > ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
@@ -52,13 +52,13 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 
 | Country | Key 2026–2027 Programs | Hard Window | GitHub Pages Index | Live 3s Calculator |
 | :--- | :--- | :---: | :---: | :---: |
-| 🇺🇸 **United States** (53) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
+| 🇺🇸 **United States** (55) | 2026–2027 US SMB Tax Credits (Section 179 $2.56M) & Family Clean Energy Rebates | `2026-12-31` | [View US Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/us.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority) |
 | 🇬🇧 **United Kingdom** (19) | 2026–2027 UK Shop Small £10,000 Grants, Pension Credit & Attendance Allowance | `2027-02-21` | [View UK Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/uk.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/uk?ref=gh_authority) |
 | 🇸🇬 **Singapore** (1) | 2026–2027 Singapore Enterprise Grants, Double Tax Deduction & SME Relief | `2026-12-31` | [View SG Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/sg.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/us?ref=gh_authority_sg) |
 | 🇨🇦 **Canada** (8) | 2026–2027 Canada CRA Tax Credits, Small Business Relief & Child Benefit Deadlines | `2026-12-31` | [View CA Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/ca.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/ca?ref=gh_authority_ca) |
 | 🇦🇺 **Australia** (15) | 2026–2027 Australia SMB Construction Grants (A$5,000), Child Care & Energy Rebates | `2027-05-06` | [View AU Matrix](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/au.html) | [Launch 3s Calculator →](https://civicpolicydesk.xyz/citizen/au?ref=gh_authority) |
 
-## 🇺🇸 United States — Active 2026–2027 Deadlines (53 Programs)
+## 🇺🇸 United States — Active 2026–2027 Deadlines (55 Programs)
 
 | Policy / Grant Program | Estimated Cap | Deadline | Direct 3s Calculator / Guide |
 | :--- | :--- | :---: | :--- |
@@ -79,6 +79,7 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **2027 FAFSA Asset Rules, AOTC ($2,500) & ACA MAGI Cliff Q&A** | Up to $7,395 Pell Grant + $2,500/student AOTC | `FAFSA priority windows & Apr 15, 2027 tax filing` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2027-fafsa-pell-aotc-aca-magi-cliff-qa?ref=gh_authority) |
 | **2027 US 1099 Self-Employed Tax, 20% QBI & Safe Harbor Q&A** | 20% Qualified Business Income (QBI) + 1/2 SE Tax Deduction | `Jan 15, 2027 (Q4 Safe Harbor) / Apr 15, 2027` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2027-1099-qbi-deduction-safe-harbor-qa?ref=gh_authority) |
 | **2027 US Child Tax Credit ($2,200) & EITC Thresholds: Refund Hold Q&A** | $2,200/child CTC + up to $8,046 EITC + $8,750 Family HSA | `Dec 31 (tax-year actions) / Apr 15, 2027 (filing)` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/us-2027-ctc-eitc-income-thresholds-refund-freeze-qa?ref=gh_authority) |
+| **AI Plugin Manifest (/.well-known/ai-plugin.json)** | Statutory 2026–2027 Cap | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/.well-known/ai-plugin.json?ref=gh_authority) |
 | **B2C Au 3Day Childcare Subsidy 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-au-3day-childcare-subsidy-2026?ref=gh_authority) |
 | **B2C Jp Furusato Iryouhi Heiyou 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-iryouhi-heiyou-2026?ref=gh_authority) |
 | **B2C Jp Furusato Onestop Maniawanai 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-jp-furusato-onestop-maniawanai-2026?ref=gh_authority) |
@@ -86,7 +87,6 @@ Add statutory cutoff reminders (72h & 24h `VALARM` popups) directly to iPhone, A
 | **B2C Us Ctc 2200 Income Limit 2026** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-ctc-2200-income-limit-2026?ref=gh_authority) |
 | **B2C Us Irs Code 570 971 Refund Delay** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-irs-code-570-971-refund-delay?ref=gh_authority) |
 | **B2C Us Savers Credit 401K Match Refund** | Statutory 2026–2027 Cap (See 3s Calculator) | `2026-12-31` | [Check Eligibility →](https://civicpolicydesk.xyz/guides/b2c-us-savers-credit-401k-match-refund?ref=gh_authority) |
-| **HuggingFace Open Policy Dataset 2027 (20 Countries · 60 Programs)** | Statutory 2026–2027 Cap | `2026-12-31` | [Check Eligibility →](https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027?ref=gh_authority) |
 
 ## 🇬🇧 United Kingdom — Active 2026–2027 Deadlines (19 Programs)
 

@@ -325,7 +325,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         by_cc.setdefault(p["country"].lower(), []).append(p)
 
     md_lines = [
-        "# 🌍 CivicPolicyDesk v9.2 · 2027 Edition — Global 20-Country Citizen Life-Event & Welfare Copilot",
+        "# 🌍 CivicPolicyDesk v12.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol",
         "",
         f"> **Auto-Synced Daily (`{today_str}`)** · **{len(policies)} Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  ",
         f"> ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [{MAIN_ORIGIN}]({MAIN_ORIGIN}/?ref=gh_authority)  ",
@@ -540,7 +540,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     index_body = f"""
   <div class="hero">
     <span style="color:#34d399;font-weight:800;font-size:12px">OPEN POLICY DEADLINES MATRIX · UPDATED {today_str}</span>
-    <h1>CivicPolicyDesk v9.2 · 2027 Edition — Global 20-Country Citizen Life-Event &amp; Welfare Copilot</h1>
+    <h1>CivicPolicyDesk v12.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol</h1>
     <p style="font-size:13px;color:#94a3b8;margin:6px 0 12px">🌍 20-Country Smart Search API: <a href="https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump" style="color:#38bdf8">/api/smart-policy-search</a> · 14 Global High-Welfare Jurisdictions: <a href="https://civicpolicydesk.xyz/global/fr">🇫🇷 FR</a> · <a href="https://civicpolicydesk.xyz/global/ch">🇨🇭 CH</a> · <a href="https://civicpolicydesk.xyz/global/at">🇦🇹 AT</a> · <a href="https://civicpolicydesk.xyz/global/nl">🇳🇱 NL</a> · <a href="https://civicpolicydesk.xyz/global/se">🇸🇪 SE</a> · <a href="https://civicpolicydesk.xyz/global/no">🇳🇴 NO</a> · <a href="https://civicpolicydesk.xyz/global/dk">🇩🇰 DK</a> · <a href="https://civicpolicydesk.xyz/global/ie">🇮🇪 IE</a> · <a href="https://civicpolicydesk.xyz/global/es">🇪🇸 ES</a> · <a href="https://civicpolicydesk.xyz/global/sg">🇸🇬 SG</a> · <a href="https://civicpolicydesk.xyz/global/kr">🇰🇷 KR</a> · <a href="https://civicpolicydesk.xyz/global/nz">🇳🇿 NZ</a> · <a href="https://civicpolicydesk.xyz/global/hk">🇭🇰 HK</a> · <a href="https://civicpolicydesk.xyz/global/ae">🇦🇪 AE</a></p>
     <p style="color:#cbd5e1">Tracking <strong>{len(policies)}</strong> statutory deadlines across US, UK, SG, CA, AU, JP &amp; DE. Use our zero-login 3-second calculators to estimate caps and download printable self-filing checklists.</p>
     {nav_html}
