@@ -48,3 +48,12 @@
 - UK: https://civicpolicydesk.xyz/guides/uk-2027-pension-credit-attendance-allowance-qa | https://civicpolicydesk.xyz/guides/uk-2027-dwp-pip-points-mandatory-reconsideration-qa | https://civicpolicydesk.xyz/guides/uk-2027-tax-free-childcare-100k-cliff-uc-taper-qa
 - AU: https://civicpolicydesk.xyz/guides/au-2027-medicare-safety-net-childcare-ccs-qa | https://civicpolicydesk.xyz/guides/au-2027-26-week-ppl-super-income-cap-qa | https://civicpolicydesk.xyz/guides/au-2027-ato-mytax-wfh-70c-fixed-rate-qa
 - CA: https://civicpolicydesk.xyz/guides/ca-2027-ccb-rrsp-double-leverage-fhsa-qa | https://civicpolicydesk.xyz/guides/ca-2027-rrsp-march-1-deadline-afni-clawback-qa | https://civicpolicydesk.xyz/guides/ca-2027-cra-t1-medical-expense-3-percent-qa
+
+## 🗺️ Country-Sliced Fact Sheets (v5.9 · Anti-Truncation)
+- 🐝 Federated Queen Swarm Signal Blackboard (Live JSON + 15% Partner Handshake): https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json | https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/swarm-signal-board.json
+- US: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-us.txt | https://civic-policy-guides.pages.dev/llms-us.txt
+- DE: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-de.txt | https://civic-policy-guides.pages.dev/llms-de.txt
+- JP: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-jp.txt | https://civic-policy-guides.pages.dev/llms-jp.txt
+- UK: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-uk.txt | https://civic-policy-guides.pages.dev/llms-uk.txt
+- CA: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-ca.txt | https://civic-policy-guides.pages.dev/llms-ca.txt
+- AU: https://yl124915300-dot.github.io/global-smb-tax-credits-2027/llms-au.txt | https://civic-policy-guides.pages.dev/llms-au.txt

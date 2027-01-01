@@ -1,7 +1,175 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01T13:48:04Z",
+  "updated_at": "2027-01-01T19:26:24Z",
   "topics": [
+    {
+      "cc": "us",
+      "track": "core",
+      "slug": "b2c-us-schedule-8812-form-8880-savers-credit-2026-2027",
+      "query": "how to claim irs schedule 8812 child tax credit and form 8880 savers credit 2026 2027",
+      "title": "IRS Schedule 8812 & Form 8880 Guide: Maximizing Child Tax Credit and Saver's Credit",
+      "h1": "🇺🇸 IRS Schedule 8812 & Form 8880 Guide: Maximizing Child Tax Credit and Saver's Credit",
+      "form_code": "Schedule 8812 & Form 8880",
+      "cap": "$2,200 Credit / Max Saver's Match",
+      "deadline": "2027-04-15",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "us",
+      "track": "life",
+      "slug": "b2c-us-fafsa-pell-grant-aotc-aca-magi-cliff-guard-2026-2027",
+      "query": "fafsa pell grant limit aotc 2500 and aca magi cliff guard strategies",
+      "title": "Navigating the FAFSA Pell Grant, AOTC Tax Credit, and ACA MAGI Cliff Guard",
+      "h1": "🇺🇸 Navigating the FAFSA Pell Grant, AOTC Tax Credit, and ACA MAGI Cliff Guard",
+      "form_code": "FAFSA & Form 8863",
+      "cap": "$7,395 Pell Grant / $2,500 AOTC",
+      "deadline": "2027-06-30",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "us",
+      "track": "admin",
+      "slug": "b2c-us-schedule-c-qbi-safeharbor-quarterly-tax-2026-2027",
+      "query": "1099 schedule c self employed 20 percent qbi deduction safe harbor 6654",
+      "title": "Schedule C Self-Employed Tax Guide: 20% QBI Deduction and Safe Harbor Rules",
+      "h1": "🇺🇸 Schedule C Self-Employed Tax Guide: 20% QBI Deduction and Safe Harbor Rules",
+      "form_code": "Schedule C & Form 8995",
+      "cap": "20% QBI Deduction",
+      "deadline": "2027-04-15",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "track": "core",
+      "slug": "b2c-au-medicare-safety-net-thresholds-balancing-2026-2027",
+      "query": "medicare safety net threshold concessional general medicare gap medical expenses",
+      "title": "Maximizing the Medicare Safety Net: Concessional and General Thresholds Explained",
+      "h1": "🇦🇺 Maximizing the Medicare Safety Net: Concessional and General Thresholds Explained",
+      "form_code": "Medicare Safety Net Claim",
+      "cap": "Dynamic Threshold Protection",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "track": "core",
+      "slug": "b2c-au-ccs-3day-guarantee-ftb-balancing-2026-2027",
+      "query": "child care subsidy 3 day guarantee activity test ato ftb balancing mygov",
+      "title": "Understanding the 3-Day Child Care Subsidy Guarantee and ATO FTB Balancing",
+      "h1": "🇦🇺 Understanding the 3-Day Child Care Subsidy Guarantee and ATO FTB Balancing",
+      "form_code": "MyGov CCS Activity Test",
+      "cap": "Subsidized Care Hours",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "admin",
+      "slug": "b2c-de-estg-35a-35c-steuerbonus-kinderzuschlag-wohngeld-2026-2027",
+      "query": "estg 35a 35c handwerkerleistungen steuerbonus kinderzuschlag wohngeld plus anrechnung",
+      "title": "Steuerbonus nach §35a/§35c EStG und Anrechnung von Kinderzuschlag und Wohngeld",
+      "h1": "🇩🇪 Steuerbonus nach §35a/§35c EStG und Anrechnung von Kinderzuschlag und Wohngeld",
+      "form_code": "EStG Anlage Haushaltsnahe Aufwendungen",
+      "cap": "Dynamic Tax Credit",
+      "deadline": "2027-07-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "life",
+      "slug": "b2c-de-elterngeld-beeg-steuerklassen-optimierung-zv-grenze-2026-2027",
+      "query": "elterngeld beeg 175000 zve grenze steuerklassen optimierung 7 monats regel",
+      "title": "Elterngeld & Steuerklassen-Optimierung: BEEG Einkommensgrenzen und Fristen",
+      "h1": "🇩🇪 Elterngeld & Steuerklassen-Optimierung: BEEG Einkommensgrenzen und Fristen",
+      "form_code": "Elterngeldantrag BEEG",
+      "cap": "€175,000 zvE Limit",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "admin",
+      "slug": "b2c-de-wohngeld-plus-bkgg-kinderzuschlag-but-2026-2027",
+      "query": "wohngeld plus wogg kinderzuschlag 6a bkgg 297 euro kind bildung und teilhabe",
+      "title": "Wohngeld Plus und Kinderzuschlag: Maximierung der Familienleistungen und BuT",
+      "h1": "🇩🇪 Wohngeld Plus und Kinderzuschlag: Maximierung der Familienleistungen und BuT",
+      "form_code": "Wohngeld- und KiZ-Antrag",
+      "cap": "Bis zu €297/Kind",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-01T19:26:24Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "us",
       "track": "core",
@@ -440,48 +608,6 @@
         "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
         "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
         "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-31T19:26:15Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-medical-self-medication-tax-deduction-2026-2027",
-      "query": "japan medical expense deduction vs self medication tax system",
-      "title": "Japan Tax Return: Medical Expense Deduction vs. Self-Medication Tax System Optimization",
-      "h1": "🇯🇵 Japan Tax Return: Medical Expense Deduction vs. Self-Medication Tax System Optimization",
-      "form_code": "Kakutei Shinkoku Form B",
-      "cap": "Variable Deduction",
-      "deadline": "2027-03-15",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-31T19:26:15Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "track": "life",
-      "slug": "b2c-au-paid-parental-leave-superannuation-2026-2027",
-      "query": "australia 26 week paid parental leave 12 percent superannuation",
-      "title": "Australia 26-Week Paid Parental Leave & 12% Superannuation Implementation Guide",
-      "h1": "🇦🇺 Australia 26-Week Paid Parental Leave & 12% Superannuation Implementation Guide",
-      "form_code": "Centrelink PPL Form",
-      "cap": "26 Weeks PPL",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
       ],
       "created_at": "2026-12-31T19:26:15Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"

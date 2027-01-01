@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T13:27:54.910064Z",
+  "updated_at": "2027-01-01T19:27:41.015009Z",
   "daily_cap": 60,
-  "sent_today": 24,
+  "sent_today": 32,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,9 +9,9 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 171,
-  "queue_size": 217,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 171 家（今日 24/60 · 待发池 217 家 · 本轮新掘 +0）",
+  "total_contacted": 179,
+  "queue_size": 209,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 179 家（今日 32/60 · 待发池 209 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -21,7 +21,7 @@
     "2026-12-29": 32,
     "2026-12-30": 32,
     "2026-12-31": 32,
-    "2027-01-01": 24
+    "2027-01-01": 32
   },
   "contacted_domains": [
     "3q-law.com",
@@ -45,6 +45,7 @@
     "baumgartner.legal",
     "belfry.bc.ca",
     "bergmannpartner.com",
+    "bertbrechtgymnasium.de",
     "bfs-kaelte-klima.de",
     "bodmanlaw.com",
     "bosch.com",
@@ -63,6 +64,8 @@
     "cov.com",
     "cozen.com",
     "crash2.zhihu.com",
+    "creditplus.de",
+    "creditreform.de",
     "cropenergies.de",
     "crowell.com",
     "cummings.law",
@@ -77,6 +80,7 @@
     "email.com",
     "embracehomeloans.com",
     "energieverbraucher.de",
+    "energy.de",
     "energycorridor.org",
     "energymedicineprofessionalassociation.com",
     "enrolledagent.com",
@@ -114,6 +118,7 @@
     "klimawirtschaft.org",
     "lafamilyforum.org",
     "lambdalegal.org",
+    "lambrecht-pfalz.de",
     "lawa.org",
     "lawandsociety.org",
     "lawrenceacademy.org",
@@ -159,6 +164,7 @@
     "solarcookers.org",
     "solarfuelshub.org",
     "solarservicescompany.com",
+    "solarwinds.com",
     "sperr-notruf.de",
     "stadt-helmbrechts.de",
     "steuerzahler.de",
@@ -183,12 +189,14 @@
     "unofcu.org",
     "urheberrechtsbuendnis.de",
     "usbank.com",
+    "uscpaloma.de",
     "vcparchim.de",
     "veritycu.com",
     "vfb-helmbrechts-98.de",
     "virtu.com",
     "vistracorp.com",
     "wescom.org",
+    "wind-energie.de",
     "wsecu.org",
     "xxx.xxx",
     "yoii.jp",
@@ -197,70 +205,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "de",
-      "domain": "wind-energie.de",
-      "email": "info@wind-energie.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.wind-energie.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "energy.de",
-      "email": "support@energy.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.energy.de/nuernberg",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "us",
-      "domain": "solarwinds.com",
-      "email": "csc-web@solarwinds.com",
-      "source": "wd_p3:us_o800",
-      "source_url": "http://www.solarwinds.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "uscpaloma.de",
-      "email": "u0022webmaster@uscpaloma.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.uscpaloma.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "lambrecht-pfalz.de",
-      "email": "stadt@lambrecht-pfalz.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.lambrecht-pfalz.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "creditreform.de",
-      "email": "kontakt@creditreform.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.creditreform.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "bertbrechtgymnasium.de",
-      "email": "krankmeldung@bertbrechtgymnasium.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.bert-brecht-gymnasium.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "creditplus.de",
-      "email": "info@creditplus.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.creditplus.de",
-      "discovered_at": "2026-12-31"
-    },
     {
       "cc": "de",
       "domain": "bfs-finance.com",
