@@ -553,6 +553,19 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         except Exception:
             live_coupling_issues.append("v11_fr_housing_check:fetch_err")
 
+        # 3g. v11.1 /llms-full.txt 20-Country x 60-Branch Full RAG Corpus Assertion
+        try:
+            cp_lf = subprocess.run(
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/llms-full.txt"],
+                capture_output=True, text=True, timeout=15,
+            )
+            lf_body, lf_code = cp_lf.stdout.rsplit("\n__HTTP:", 1)
+            lf_branches = set(re.findall(r"https://civicpolicydesk\.xyz/(?:global/[a-z]{2}/[a-z0-9_-]+|citizen/[a-z]{2}\?track=[a-z]+)", lf_body))
+            if lf_code.strip() != "200" or len(lf_branches) < 60:
+                live_coupling_issues.append(f"llms_full_txt_invalid:http={lf_code.strip()}_branches={len(lf_branches)}/60")
+        except Exception:
+            live_coupling_issues.append("llms_full_txt:fetch_err")
+
     ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
     return {
         "ok": ok,

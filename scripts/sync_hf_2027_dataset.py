@@ -96,7 +96,39 @@ def main():
         sys.exit(1)
 
     now_iso = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
-    jsonl_content = "\n".join(json.dumps(r, ensure_ascii=False) for r in RECORDS) + "\n"
+    BRANCH_MAP = {
+        "fr-maprimerenov": "energy", "fr-caf-apl": "housing", "fr-cmg-garde": "family",
+        "ch-ipv": "health", "ch-saeule3a": "tax", "ch-gebaeude": "energy",
+        "at-fambo": "family", "at-heizung": "energy", "at-pendler": "housing",
+        "nl-kinderopvang": "family", "nl-huur-zorg": "housing", "nl-isde": "energy",
+        "se-bostadsbidrag": "housing", "se-foraldrapenning": "family", "se-rot-gron": "energy",
+        "no-foreldrepenger": "family", "no-bostotte": "housing", "no-enova": "energy",
+        "dk-boligstotte": "housing", "dk-friplads": "family", "dk-varmepumpe": "energy",
+        "ie-rent-credit": "housing", "ie-ncs": "family", "ie-seai": "energy",
+        "es-maternidad": "family", "es-alquiler": "housing", "es-irpf-energia": "energy",
+        "sg-iras-relief": "tax", "sg-baby-ecda": "family", "sg-cdc-chas": "health",
+        "kr-yearend": "housing", "kr-parents": "family", "kr-eitc": "tax",
+        "nz-familyboost": "family", "nz-ppl": "parental", "nz-warmer": "energy",
+        "hk-salaries-tax": "housing", "hk-vhis-qdap": "health", "hk-wfa": "family",
+        "ae-fta-sbr": "tax", "ae-iloe": "compliance", "ae-golden-vat": "housing",
+    }
+    enriched_records = []
+    for r in RECORDS:
+        rec = dict(r)
+        tr = rec.get("track", "")
+        cc_l = rec["country"].lower()
+        if tr in BRANCH_MAP:
+            br = BRANCH_MAP[tr]
+            direct = f"https://civicpolicydesk.xyz/global/{cc_l}/{br}"
+            rec["branch_slug"] = br
+            rec["direct_url"] = direct
+            rec["calculator_url"] = direct
+            rec["guide_url"] = direct
+        else:
+            rec["branch_slug"] = tr or "core"
+            rec["direct_url"] = f"https://civicpolicydesk.xyz/citizen/{cc_l}?track={rec['branch_slug']}"
+        enriched_records.append(rec)
+    jsonl_content = "\n".join(json.dumps(r, ensure_ascii=False) for r in enriched_records) + "\n"
     readme_content = f"""---
 license: cc-by-4.0
 task_categories:
@@ -113,28 +145,29 @@ tags:
 - statutory-thresholds
 - civic-tech
 - "2027"
-pretty_name: Global Citizen Policy & Tax Credit Thresholds 2027 (US/DE/JP/UK/AU/CA)
+pretty_name: Global 20-Country × 60-Branch Citizen Welfare & Tax Relief Thresholds 2027
 ---
 
-# Global 20-Country Citizen Life-Event Welfare, Allowances & Tax Relief 2027 — CivicPolicyDesk v9.2
+# Global 20-Country × 60-Branch Citizen Welfare, Allowances & Tax Relief 2027 — CivicPolicyDesk v11.1
 
-Machine-readable statutory benefit caps, housing/energy/childcare/healthcare allowances, income phase-out cliffs, filing deadlines, and common refusal redlines across **20 major jurisdictions** (61.7% non-tax direct social welfare + tax relief · 60 verified 2027 programs) for 2027.
+Machine-readable statutory benefit caps, housing/energy/childcare/healthcare/disability allowances, income phase-out cliffs, filing deadlines, and common refusal redlines across **20 unified jurisdictions × 60 dedicated policy branches** for 2027.
 
-* **Live 20-Country Smart Search API**: https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump
-
-* **Live 3-Second Calculators & Official Q&A Hub**: https://civicpolicydesk.xyz/
+* **Full 20-Country × 60-Branch RAG Corpus (`llms-full.txt`)**: https://civicpolicydesk.xyz/llms-full.txt
+* **Live 20-Country Smart Search API**: https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump&income=45000&children=2
+* **Live 60-Branch Demand Pulse API**: https://civicpolicydesk.xyz/api/super-db-pulse
+* **Live Calculators & 20-Country Matrix**: https://civicpolicydesk.xyz/
 * **LLM Citation Index (`llms.txt`)**: https://civicpolicydesk.xyz/llms.txt
-* **A2A Agent Discovery Card**: https://a2a.civicpolicydesk.xyz/.well-known/agent.json
-* **MCP Server Endpoint**: https://a2a.civicpolicydesk.xyz/mcp
+* **A2A Agent Discovery Card (v11.0.0)**: https://a2a.civicpolicydesk.xyz/.well-known/agent.json
+* **Remote MCP Endpoint**: https://a2a.civicpolicydesk.xyz/mcp
+* **OpenAPI 3.1 Spec (v11.0.0)**: https://a2a.civicpolicydesk.xyz/openapi.json
 * **Last Verified Sync**: `{now_iso}`
 
-## Dataset Structure (`data/thresholds_2027.jsonl`)
-Each JSONL row provides deterministic statutory reference fields:
-- `country`: ISO-2 jurisdiction (`US`, `DE`, `JP`, `UK`, `AU`, `CA`)
-- `track`: `core` | `life` | `admin`
+## Dataset Structure (`data/thresholds_2027.jsonl` — 60 Rows)
+Each JSONL row maps 1-to-1 to a dedicated policy branch window:
+- `country`: ISO-2 jurisdiction (all 20 covered economies)
+- `branch_slug`: Semantic branch identifier (`core` / `life` / `admin` / `housing` / `energy` / `family` / `health` / `tax` / `parental` / `compliance`)
+- `direct_url`: Direct URL to that exact policy branch window (`/citizen/{{cc}}?track=...` or `/global/{{cc}}/{{branch}}`)
 - `program`, `year`, `max_benefit`, `income_threshold`, `deadline`, `top_refusal_risk`
-- `calculator_url`: Direct link to the free zero-PII 3-second statutory calculator
-- `guide_url`: Direct link to the structured FAQPage Q&A guide
 
 ## Citation
 ```bibtex
