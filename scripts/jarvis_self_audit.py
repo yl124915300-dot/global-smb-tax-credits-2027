@@ -566,6 +566,29 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         except Exception:
             live_coupling_issues.append("llms_full_txt:fetch_err")
 
+        # 3h. v12.0 Single-Product AI Spec & Agent Card 12.0.0 Sentinel
+        for sp_path in ("/api/product-spec/fr/housing", "/api/product-spec/de/core"):
+            try:
+                cp_sp = subprocess.run(
+                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{sp_path}"],
+                    capture_output=True, text=True, timeout=15,
+                )
+                sp_b, sp_c = cp_sp.stdout.rsplit("\n__HTTP:", 1)
+                sp_o = json.loads(sp_b) if sp_c.strip() == "200" else {}
+                if sp_c.strip() != "200" or sp_o.get("schema_version") != "12.0.0":
+                    live_coupling_issues.append(f"product_spec:{sp_path}:http={sp_c.strip()}_v={sp_o.get('schema_version')}")
+            except Exception:
+                live_coupling_issues.append(f"product_spec:{sp_path}:fetch_err")
+        try:
+            cp_ag = subprocess.run(
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/12.0", "https://a2a.civicpolicydesk.xyz/.well-known/agent.json"],
+                capture_output=True, text=True, timeout=15,
+            )
+            if json.loads(cp_ag.stdout).get("version") != "12.0.0":
+                live_coupling_issues.append("agent_card_not_12_0_0")
+        except Exception:
+            live_coupling_issues.append("agent_card_12_check:fetch_err")
+
     ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
     return {
         "ok": ok,

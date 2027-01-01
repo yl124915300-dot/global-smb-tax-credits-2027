@@ -942,12 +942,34 @@ def main():
     except Exception:
         pass
     try:
+        ai_bots_map = super_db_pulse.get("ai_bots") or {}
+        ai_bots_tot = sum(int(v or 0) for v in ai_bots_map.values())
+        ai_attr = super_db_pulse.get("ai_attribution") or {}
+        mcp_vh = int(((ai_attr.get("mcp_agent") or {}).get("vh", 0)) or 0)
+        gpt_vh = int(((ai_attr.get("gpt_action") or {}).get("vh", 0)) or 0)
+        ai_siphon_index = []
+        for tb in (super_db_pulse.get("top_branches") or [])[:10]:
+            hits = int(tb.get("hits", 0) or 0)
+            cc_u = str(tb.get("country", "")).upper()
+            br_s = str(tb.get("branch", "core")).lower()
+            idx_score = round(hits * 10 + ai_bots_tot * 0.5 + (mcp_vh + gpt_vh) * 5, 1)
+            ai_siphon_index.append({
+                "country": cc_u,
+                "branch": br_s,
+                "hits": hits,
+                "ai_siphon_demand_index": idx_score,
+                "machine_spec_url": f"https://civicpolicydesk.xyz/api/product-spec/{cc_u.lower()}/{br_s}",
+            })
         directive = {
-            "version": "v11.0",
+            "version": "v12.0",
             "generated_at": now_iso,
+            "ai_bots_total": ai_bots_tot,
+            "ai_bots_breakdown": ai_bots_map,
+            "ai_attribution": ai_attr,
+            "ai_siphon_demand_index": ai_siphon_index,
             "priority_branches": (super_db_pulse.get("top_branches") or [])[:8],
             "by_country_demand": super_db_pulse.get("by_country") or {},
-            "directive_note": "Agent-2 content rotation & Agent-9 partner outreach prioritize top_branches demand hotspots.",
+            "directive_note": "v12.0 AI-Siphon Feedback Loop: Agent-2 & Agent-9 prioritize highest ai_siphon_demand_index single products.",
         }
         (repo_dir / "state" / "swarm_firepower_directive.json").write_text(
             json.dumps(directive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -956,8 +978,8 @@ def main():
         pass
 
     sys_prompt = (
-        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v11.0) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "MISSION & IDENTITY (v11.0 UNIFIED GLOBAL 20-COUNTRY × 60-BRANCH SUPER POLICY BRAIN):\n"
+        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v12.0) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
+        "MISSION & IDENTITY (v12.0 GLOBAL 60-PRODUCT AI-NATIVE PROTOCOL & DEMAND-INDEX ORCHESTRATOR):\n"
         "You serve ordinary citizens across a unified, equal-access 20-country × 60-branch citizen welfare matrix (US, DE, JP, UK, AU, CA, FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE) covering housing, energy/heat-pump, childcare/family, healthcare safety nets, pensions, compliance & tax relief.\n"
         "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, refund guarantees, or hard-sell popups!\n"
         "ALREADY LIVE ON PRODUCTION v10.0 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"

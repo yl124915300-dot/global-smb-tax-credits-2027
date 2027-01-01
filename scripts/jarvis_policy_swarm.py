@@ -592,7 +592,7 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
     if paid == 0 and checkouts == 0 and calcs >= 20:
         return {
             "regime": "CIVIC_SERVICE_V4",
-            "regime_cn": "🌍 v11.0 · 全球 20 国平权一体 × 60 分支超级数据中枢 & 蜂群联动档",
+            "regime_cn": "🌍 v12.0 · 全球 60 单品 AI 原生协议 × 蜂王撮合 × AI 热度自进化大脑档",
             "global_20_rotation_countries": ["US", "DE", "JP", "UK", "AU", "CA", "FR", "CH", "AT", "NL", "SE", "NO", "DK", "IE", "ES", "SG", "KR", "NZ", "HK", "AE"],
             "global_60_featured_branches": [
                 "https://civicpolicydesk.xyz/global/fr/housing",
@@ -852,6 +852,7 @@ def build_citizen_draft(cc: str, sniper: dict, blackboard: dict, rewrite_feedbac
         "sample_wording": sample_wording,
         "supporting_docs": supporting_docs,
         "cta_label": f"🔓 Run Free 3-Second {cc.upper()} Citizen Calculator & Unlock Printable PDF Checklist →",
+        "machine_spec_url": f"https://civicpolicydesk.xyz/api/product-spec/{cc}/core",
         "global_branch_crosslinks": [
             {"label": "🇫🇷 FR Housing (CAF APL)", "url": "https://civicpolicydesk.xyz/global/fr/housing"},
             {"label": "🇸🇬 SG Family (Baby Bonus/ECDA)", "url": "https://civicpolicydesk.xyz/global/sg/family"},

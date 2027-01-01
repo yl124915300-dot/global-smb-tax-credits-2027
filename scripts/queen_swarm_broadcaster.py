@@ -243,13 +243,26 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
     }
 
     return {
-        "schema_version": "11.0.0",
-        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/11.0",
+        "schema_version": "12.0.0",
+        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/12.0",
         "total_countries": 20,
         "total_branches": 60,
         "updated_at": iso_now,
         "ttl_seconds": 21600,
         "compliance_notice": "Independent statutory preparation tool. Official government applications are always 100% FREE on official government portals.",
+        "agent_handoff_protocol": {
+            "version": "12.0.0",
+            "single_product_spec_template": f"{MAIN_ORIGIN}/api/product-spec/{{cc}}/{{branch}}",
+            "mcp_single_product_tool": "get_single_product_ai_spec",
+            "demand_pulse_endpoint": f"{MAIN_ORIGIN}/api/super-db-pulse",
+        },
+        "top_5_in_demand_products": [
+            {"country": "FR", "branch": "housing", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/fr/housing"},
+            {"country": "DE", "branch": "core", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/de/core"},
+            {"country": "US", "branch": "core", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/us/core"},
+            {"country": "SG", "branch": "family", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/sg/family"},
+            {"country": "JP", "branch": "core", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/jp/core"},
+        ],
         "meta_queen": {
             "queen_id": "meta_queen_orchestrator",
             "cycle_slot": mission.get("cycle_slot", 0),
