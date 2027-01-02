@@ -113,23 +113,25 @@ COUNTRY_META = {
 # 1B. Six-Country Google Autocomplete Real Pain-Code Probe (Timeout-Safe)
 # ---------------------------------------------------------------------------
 GOOGLE_AUTOCOMPLETE_SEEDS = [
-    ("us", "en", "us", "core", "IRS notice CP05 "),
-    ("us", "en", "us", "life", "FAFSA parent asset "),
-    ("us", "en", "us", "admin", "1099 QBI deduction safe harbor "),
-    ("ca", "en", "ca", "core", "CRA CCB review "),
-    ("ca", "en", "ca", "admin", "CRA medical expense lower income spouse "),
-    ("uk", "en", "gb", "core", "Attendance Allowance rejected "),
-    ("uk", "en", "gb", "life", "DWP PIP mandatory reconsideration "),
-    ("uk", "en", "gb", "admin", "Tax-Free Childcare 100k cliff "),
-    ("de", "de", "de", "core", "KfW 458 Ablehnung "),
-    ("de", "de", "de", "life", "Elterngeld Steuerklasse Frist "),
-    ("de", "de", "de", "admin", "Wohngeld Plus Kinderzuschlag Antrag "),
-    ("au", "en", "au", "core", "Medicare Safety Net Dec 31 "),
-    ("au", "en", "au", "life", "Paid Parental Leave 26 weeks "),
-    ("au", "en", "au", "admin", "ATO work from home 70 cents vs actual "),
-    ("jp", "ja", "jp", "core", "ふるさと納税 ワンストップ 出し忘れ "),
-    ("jp", "ja", "jp", "life", "育休 手取り10割 条件 "),
-    ("jp", "ja", "jp", "admin", "医療費控除 セルフメディケーション どっち "),
+    ("de", "de", "de", "core", "KfW 458 aufschiebende Bedingung Vorhabenbeginn "),
+    ("de", "de", "de", "core", "KfW 458 Ablehnung Vertrag unterschrieben "),
+    ("de", "de", "de", "life", "Elterngeld 175000 zvE Steuerklasse Frist "),
+    ("de", "de", "de", "admin", "Wohngeld Plus Kinderzuschlag Ablehnung Widerspruch "),
+    ("us", "en", "us", "core", "IRS notice CP05 code 570 971 freeze "),
+    ("us", "en", "us", "life", "FAFSA parent asset mistake SAI appeal "),
+    ("us", "en", "us", "admin", "1099 QBI safe harbor IRS penalty notice "),
+    ("jp", "ja", "jp", "core", "ふるさと納税 ワンストップ 1月10日 間に合わない "),
+    ("jp", "ja", "jp", "core", "ふるさと納税 医療費控除 ワンストップ 無効 "),
+    ("jp", "ja", "jp", "life", "育休 手取り10割 上限 47万 不支給 "),
+    ("jp", "ja", "jp", "admin", "医療費控除 セルフメディケーション 併用 無効 "),
+    ("uk", "en", "gb", "life", "DWP PIP mandatory reconsideration letter "),
+    ("uk", "en", "gb", "core", "Attendance Allowance rejected appeal "),
+    ("uk", "en", "gb", "admin", "Tax-Free Childcare 100k cliff clawback "),
+    ("au", "en", "au", "core", "Medicare Safety Net EMSN myGov family link "),
+    ("au", "en", "au", "life", "Paid Parental Leave 26 weeks work test rejected "),
+    ("au", "en", "au", "admin", "ATO work from home 70 cents audit diary "),
+    ("ca", "en", "ca", "core", "CRA CCB review suspended letter "),
+    ("ca", "en", "ca", "admin", "CRA medical expense 3 percent lower spouse "),
 ]
 
 ADMIN_TRACK_SIGNAL_RE = re.compile(
@@ -573,77 +575,84 @@ def deterministic_bayesian_diagnosis(snap: dict, deltas: dict, truth: dict, exis
         diag_zh = f"当前 C 端活人 {vh_b2c} 人、精算 {calcs} 次，首屏需求匹配度与外围长尾导流词需继续向痛点收窄。"
         ceo_prop = f"建议外围优先生产 {top_cc.upper()} 精准截止日/报错码指南（含 track=admin），跟踪5段微漏斗找出首屏动手算流失原因。"
 
-    # Deterministic truth-compliant high-pain long-tail topic catalog
+    # Deterministic v12.2 Last-Mile Refusal / Contract-Clause / Freeze High-Intent Sniper Catalog
     fallback_catalog = [
         {
             "cc": "de",
-            "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-nachweis-2026",
-            "query": "KfW 458 Einkommensbonus 40000 Euro zvE Nachweis Steuerbescheid 2026",
-            "title": "KfW 458 Einkommensbonus (30 %): Welche 2 Steuerbescheide für das 40.000 € zvE zählen",
-            "form_code": "KfW 458 (Einkommensbonus 30 % / bis 80 % max. 22.400 €)",
+            "track": "core",
+            "slug": "b2c-de-kfw-458-aufschiebende-bedingung-vorhabenbeginn-2027",
+            "query": "KfW 458 aufschiebende Bedingung Vorhabenbeginn Vertrag unterschrieben 2027",
+            "title": "KfW 458 Vorhabenbeginn-Falle 2027: Aufschiebende Bedingung im Wärmepumpen-Vertrag sofort prüfen",
+            "form_code": "KfW 458 Liefer-/Leistungsvertrag & Vorhabenbeginn-Prüfung",
             "cap": "bis 80 % / max. 22.400 €",
-            "deadline": "Vorhabenbeginn-Regel 2026/2027",
-            "rationale": "德国纯野生 C 端活人排名第 1，zvE 40.000€ 收入加成是最痛的拒批/降档核验点。",
+            "deadline": "Vor Vertragsunterschrift zwingend (2027)",
+            "rationale": "德区临门一脚最致命合同条款痛点，直连 #v51PreScanBox 1 秒本地报价单排雷与 9,90 € 正式修改条款。",
         },
         {
             "cc": "de",
-            "slug": "b2c-de-kfw-458-aufschiebende-bedingung-muster-heizungsbauer-2026",
-            "query": "KfW 458 aufschiebende Bedingung Heizungsbauer Vertrag Muster 2026",
-            "title": "KfW 458 Vorhabenbeginn-Falle: Aufschiebende Bedingung im Heizungsvertrag prüfen (2026/2027)",
-            "form_code": "KfW 458 Liefer-/Leistungsvertrag + Vorhabenbeginn-Prüfung",
+            "track": "core",
+            "slug": "b2c-de-kfw-458-einkommensbonus-40000-zve-ablehnung-2027",
+            "query": "KfW 458 Einkommensbonus 40000 Euro zvE Ablehnung Steuerbescheid 2027",
+            "title": "KfW 458 Einkommensbonus (30 %) abgelehnt? 40.000 € zvE & Steuerbescheid-Nachweis 2027",
+            "form_code": "KfW 458 Einkommensbonus (30 % / bis 80 % max. 22.400 €)",
             "cap": "bis 80 % / max. 22.400 €",
-            "deadline": "Vor Vertragsunterschrift zwingend",
-            "rationale": "德区签合同前最致命的 Vorhabenbeginn 全额作废坑，精准对接 v5.0 拍照/PDF 合同审单与 A4 样张。",
+            "deadline": "Aktives Förderjahr 2027",
+            "rationale": "德国纯野生 C 端最高付费意图拒批核验点，直击 #v51PreScanBox 1 秒本地审单。",
         },
         {
             "cc": "us",
-            "slug": "b2c-us-irs-hsa-form-8889-last-month-rule-dec31-2026",
-            "query": "IRS HSA Form 8889 last-month rule testing period Dec 31 2026 penalty",
-            "title": "2026 HSA Dec 31 Cutoff & Last-Month Rule: Avoid the 10% Testing-Period Recapture Trap",
-            "form_code": "IRS HSA Deduction & Household Credit Audit Check",
-            "cap": "$4,300–$8,550 HSA + $2,200 CTC",
-            "deadline": "Dec 31, 2026 Eligibility Cutoff",
-            "rationale": "美区 12/31 截止窗口最高意向现行税法词，100% 规避废止的 5695/EV，直连 v5.0 美区 MAGI 精算。",
-        },
-        {
-            "cc": "us",
-            "slug": "b2c-us-irs-code-570-971-same-date-2027-refund-freeze-fix",
-            "query": "IRS transcript code 570 and 971 same date 2027 refund hold fix",
-            "title": "IRS Transcript Code 570 & 971 Same Date: 60-Day Review Freeze Prevention Checklist (2026/2027)",
+            "track": "core",
+            "slug": "b2c-us-irs-cp05-code-570-971-refund-freeze-2027",
+            "query": "IRS Notice CP05 transcript code 570 971 refund freeze fix 2027",
+            "title": "IRS Notice CP05 & Transcript Code 570/971 Freeze (2027): 60-Day Refund Hold Rescue Audit",
             "form_code": "IRS Refund Freeze & Household Credit Self-Check",
-            "cap": "$2,200 CTC + EITC up to $8,046",
-            "deadline": "Jan–Apr 2027 Filing Season",
-            "rationale": "美区 PyPI 与自然搜索最高频报错码痛点，直击 v5.0 拍照/PDF 通知信排雷与申诉回执。",
-        },
-        {
-            "cc": "au",
-            "slug": "b2c-au-medicare-safety-net-family-link-mygov-dec31-2026",
-            "query": "Medicare Safety Net family registration myGov Dec 31 2026 threshold 861.20 894.70",
-            "title": "Australia Medicare Safety Net Dec 31 Reset: Link Family on myGov Before Threshold Rises to $894.70",
-            "form_code": "Services Australia Medicare Safety Net Family Registration",
-            "cap": "80% Out-of-Pocket Rebate",
-            "deadline": "Dec 31, 2026 Reset (Rises Jan 1, 2027)",
-            "rationale": "澳洲 12/31 跨年门槛上涨 ($861.20→$894.70) 倒计时 10 天最强紧迫刚需。",
+            "cap": "$2,200/child CTC + EITC up to $8,046",
+            "deadline": "2027 IRS Filing Season (Apr 15, 2027)",
+            "rationale": "美区最高紧迫度退款冻结报错码，直连 #v51PreScanBox 1 秒通知书排雷。",
         },
         {
             "cc": "jp",
-            "slug": "b2c-jp-furusato-onestop-iryouhi-koujo-mukou-recovery-2026",
-            "query": "ふるさと納税 ワンストップ特例 医療費控除 併用 無効 確定申告 やり直し 2026",
-            "title": "ふるさと納税ワンストップ特例が医療費控除で全件無効に？1/10必着と確定申告切替チェック",
+            "track": "core",
+            "slug": "b2c-jp-furusato-onestop-jan10-maniawanai-2027",
+            "query": "ふるさと納税 ワンストップ 1月10日 間に合わない 確定申告 切替 2027",
+            "title": "ふるさと納税ワンストップ1月10日必着に間に合わない？全件無効回避・2027確定申告リカバリー",
             "form_code": "ふるさと納税 寄附金税額控除・ワンストップ特例（1/10必着）",
-            "cap": "住民税・所得税 自己負担2,000円超過分全額控除",
-            "deadline": "12/31寄附締切・1/10必着",
-            "rationale": "日本年底/1月10日最高频失效痛点，精准导流至 /citizen/jp 收入上限精算。",
+            "cap": "自己負担2,000円超過分 全額控除",
+            "deadline": "2027年1月10日必着 / 2月16日〜3月15日確定申告",
+            "rationale": "日本 1/10 必着倒计时最高紧迫度痛点，直连 /citizen/jp#v51PreScanBox 1 秒不备诊断。",
         },
         {
             "cc": "uk",
-            "slug": "b2c-uk-attendance-allowance-night-care-diary-dwp-2026",
-            "query": "UK Attendance Allowance night time supervision examples DWP rejection fix 2026",
-            "title": "UK Attendance Allowance: How to Document Night-Time Supervision Episodes Without DWP Rejection",
-            "form_code": "DWP Attendance Allowance Care-Need Self-Check",
-            "cap": "£5,644.60 / year (Tax-Free)",
-            "deadline": "Active 2026/27 Claim Window",
-            "rationale": "英国长者护理津贴最容易因口语化描述被拒的核验点，直连 v5.0 护理日志 A4 样张与拍照排雷。",
+            "track": "life",
+            "slug": "b2c-uk-dwp-pip-mandatory-reconsideration-refusal-2027",
+            "query": "UK DWP PIP mandatory reconsideration 1 month refusal letter wording 2027",
+            "title": "UK DWP PIP Refused (<8 Points)? 1-Month Mandatory Reconsideration Evidence & Wording Audit (2027)",
+            "form_code": "DWP PIP Mandatory Reconsideration Self-Check",
+            "cap": "Up to £9,747/year (Enhanced PIP)",
+            "deadline": "Strict 1 Calendar Month from DWP Decision Letter",
+            "rationale": "英国 45%+ 初审拒签申诉强刚需，直连 /citizen/uk?track=life#v51PreScanBox 1 秒拒信排雷。",
+        },
+        {
+            "cc": "au",
+            "track": "core",
+            "slug": "b2c-au-medicare-emsn-mygov-family-link-trap-2027",
+            "query": "Australia Medicare Safety Net EMSN 894.70 myGov family link missing rebate 2027",
+            "title": "Australia Medicare EMSN Safety Net 2027 ($894.70 / $2,804.30): Fix Unlinked myGov Family Gap Traps",
+            "form_code": "Services Australia Medicare EMSN Family Registration",
+            "cap": "80% Out-of-Pocket Medicare Excess Rebate",
+            "deadline": "Active 2027 Calendar-Year EMSN Cap",
+            "rationale": "澳洲 2027 新门槛上线后未绑定家庭组损失 80% 返现的临门刚需。",
+        },
+        {
+            "cc": "ca",
+            "track": "core",
+            "slug": "b2c-ca-cra-ccb-suspended-rrsp-mar1-audit-2027",
+            "query": "CRA CCB payment stopped review letter RRSP March 1 AFNI 2027",
+            "title": "CRA CCB Review Letter or July Suspension Risk (2027): RRSP March 1 AFNI & Spousal Filing Audit",
+            "form_code": "CRA CCB × RRSP Double-Leverage & Notice Check",
+            "cap": "Up to CA$7,997/child Tax-Free CCB + CA$8,000 FHSA",
+            "deadline": "March 1, 2027 (RRSP) / April 30, 2027 (T1)",
+            "rationale": "加拿大 3/1 RRSP 截止与 CRA CCB 停发审查信刚需。",
         },
     ]
 
@@ -978,20 +987,23 @@ def main():
         pass
 
     sys_prompt = (
-        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v12.0) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "MISSION & IDENTITY (v12.0 GLOBAL 60-PRODUCT AI-NATIVE PROTOCOL & DEMAND-INDEX ORCHESTRATOR):\n"
+        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v12.2 — Last-Mile Refusal Sniper Mode) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
+        "MISSION & IDENTITY (v12.2 GLOBAL 60-PRODUCT AI-NATIVE PROTOCOL & LAST-MILE REFUSAL SNIPER):\n"
         "You serve ordinary citizens across a unified, equal-access 20-country × 60-branch citizen welfare matrix (US, DE, JP, UK, AU, CA, FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE) covering housing, energy/heat-pump, childcare/family, healthcare safety nets, pensions, compliance & tax relief.\n"
         "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, refund guarantees, or hard-sell popups!\n"
-        "ALREADY LIVE ON PRODUCTION v10.0 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
-        "- v5.8–v7.1 Dual-Viewport Minimalist Workbench, Instant Clear Result, Post-Calc Watermarked Official Sample Card (#v62WatermarkSample), Step 1/12 Preview, 18 GEO Q&A Guides, HuggingFace 60-Row 20-Country Open Dataset, 25 External Motherships, 10s Gemini Multimodal PDF/Photo Audit\n"
+        "ALREADY LIVE ON PRODUCTION v12.1 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
+        "- v5.8–v7.1 Dual-Viewport Minimalist Workbench, Instant Clear Result, Post-Calc Watermarked Official Sample Card (#v62WatermarkSample), 18 GEO Q&A Guides, HuggingFace 60-Row 20-Country Open Dataset, 25 External Motherships, 10s Gemini Multimodal PDF/Photo Audit\n"
         "- v8.0–v8.0.2 2027 EDITION, Social Equity & Inclusion Welfare Radar (#v80EquityRadar), Free Summary Memo Card (#v80CopyMemoBtn), Official Hotline Scripts, Dynamic 2027 .ics Rollover\n"
-        "- v9.0–v9.2 Global 20-Country Smart Policy Intelligence DB (/api/smart-policy-search with CJK + country boost + persona filter), 4 Regional Life-Event & Welfare Framings (61.7% non-tax direct welfare)\n"
-        "- v10.0 60 Dedicated Policy Branch Windows (42 standalone /global/{cc}/{branch} + 18 deep tracks), branch-focused delivery (/citizen-delivery/global?global_cc=&branch=), MCP v10.0 branch_url direct cards, Queen Swarm v10.0 Blackboard, Agent-9 industry-matched branch outreach\n"
+        "- v9.0–v11.3 Global 20-Country × 60-Branch Equal-Access Matrix, /llms-full.txt, /api/ai-citations.json, 5 AI Search Bots telemetry, /api/super-db-pulse, AI dual attribution (mcp_agent/gpt_action)\n"
+        "- v12.0–v12.1 Atomic /api/product-spec/{cc}/{branch}, 10 MCP Tools, Pre-CTA 1-Second Local PDF/Text Tiered Red-Flag Scanner (#v51PreScanBox directly above #topQuickCta showing Hit #1 free + Hit #2 locked), zero-leak 14-country CTA flow\n"
+        "100% LAST-MILE REFUSAL / CONTRACT-CLAUSE SNIPER MANDATE:\n"
+        "- STRICTLY FORBID generic educational/explainer fluff ('what is X', 'general guide to Y').\n"
+        "- EVERY evolved_topics entry MUST target an acute, high-willingness-to-pay last-mile pain point: real rejection codes, refund freezes, missing contract clauses, or deadline rescues (e.g. DE KfW 458 aufschiebende Bedingung / Vorhabenbeginn, US IRS CP05/570/971 freeze, JP ふるさと納税 ワンストップ 1月10日 間に合わない, UK DWP PIP Mandatory Reconsideration, AU Medicare EMSN, CA CRA CCB review/RRSP Mar 1).\n"
         "INDEPENDENT THINKING FRAMEWORK:\n"
         "1. Compare `per_country_calc_rates` across countries using ONLY the live numbers provided in this payload (never cite old counts from memory).\n"
-        "2. Diagnose the exact bottleneck across the 5-stage micro-funnel: Visit -> Interactive Calc -> PDF Pre-Scan -> Checkout Click -> Paid.\n"
-        "3. Propose ONE brand-new, highest-ROI, concrete UX/product/distribution improvement NOT in the v10.0 already-live list above!\n"
-        "4. Prioritize real human queries from `google_autocomplete_pain_queries` and tag evolved_topics with exact `cc` and `track` ('core'|'life'|'admin').\n"
+        "2. Diagnose the exact bottleneck across the 5-stage micro-funnel: Visit -> Interactive Calc -> Pre-CTA Doc Scan -> Checkout Click -> Paid.\n"
+        "3. Propose ONE brand-new, highest-ROI, concrete UX/product/distribution improvement NOT in the v12.1 already-live list above!\n"
+        "4. Prioritize real human pain-code queries from `google_autocomplete_pain_queries` and tag evolved_topics with exact `cc` and `track` ('core'|'life'|'admin').\n"
         "NEVER use sunset/banned programs (US Form 5695 25C/25D, US EV 25E/30D Form 8936, DE E-Auto, DE KfW 70%/21.000€, JP 365万円 blind stack, Smithery.ai, B2B cold spam, DE/EU email, PayPal).\n"
         "Return ONLY valid JSON with exact keys:\n"
         "{\n"

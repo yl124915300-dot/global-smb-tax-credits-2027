@@ -325,11 +325,12 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         by_cc.setdefault(p["country"].lower(), []).append(p)
 
     md_lines = [
-        "# 🌍 CivicPolicyDesk v12.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol",
+        "# 🌍 CivicPolicyDesk v12.2 · Global 20-Country × 60-Product AI-Native Welfare Protocol",
         "",
-        f"> **Auto-Synced Daily (`{today_str}`)** · **{len(policies)} Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  ",
-        f"> ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [{MAIN_ORIGIN}]({MAIN_ORIGIN}/?ref=gh_authority)  ",
-        f"> 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  ",
+        f"> **Auto-Synced Daily (`{today_str}`)** · **{len(policies)} Active Policy Deadlines** across Global 20 Countries × 60 Statutory Branches.  ",
+        f"> ⚡ **Free 3-Second Online Eligibility Calculators & 1-Sec Local Doc Pre-Scan**: [{MAIN_ORIGIN}]({MAIN_ORIGIN}/?ref=gh_authority)  ",
+        f"> 🐝 **Queen Swarm v12.2 Public Signal Digest (Machine-Readable JSON)**: [`docs/api/queen-swarm-digest.json`](docs/api/queen-swarm-digest.json) · [`swarm-signal-board.json`](docs/.well-known/swarm-signal-board.json) · Atomic Spec: `https://civicpolicydesk.xyz/api/product-spec/{{cc}}/{{branch}}`  ",
+        f"> 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json) · [`docs/ai-directories-status.md`](docs/ai-directories-status.md)  ",
         f"> 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`]({pages_origin}/embed-calculator.html)  ",
         f"> 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`]({pages_origin}/.well-known/agent.json) · [`openapi.json`]({pages_origin}/api/openapi.json) · [`mcp-server/`](mcp-server/)  ",
         f"> 👨‍👩‍👧 **Family / Elder / Spouse Proxy Pre-Check (1-Min Printable Checklist)**: [`guides/family-proxy-precheck-2026.html`]({pages_origin}/guides/family-proxy-precheck-2026.html)",
@@ -537,11 +538,22 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
     </table></div>
   </div>
 """
+    queen_digest_html = ""
+    try:
+        import queen_swarm_broadcaster as _qsb
+        _q_board = _qsb.build_queen_swarm_board(repo_dir)
+        _q_digest = _qsb.build_public_digest_payload(_q_board)
+        (api_dir / "queen-swarm-digest.json").write_text(
+            json.dumps(_q_digest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        queen_digest_html = _qsb.render_public_digest_section_html(_q_digest)
+    except Exception:
+        queen_digest_html = ""
     index_body = f"""
   <div class="hero">
     <span style="color:#34d399;font-weight:800;font-size:12px">OPEN POLICY DEADLINES MATRIX · UPDATED {today_str}</span>
-    <h1>CivicPolicyDesk v12.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol</h1>
-    <p style="font-size:13px;color:#94a3b8;margin:6px 0 12px">🌍 20-Country Smart Search API: <a href="https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump" style="color:#38bdf8">/api/smart-policy-search</a> · 14 Global High-Welfare Jurisdictions: <a href="https://civicpolicydesk.xyz/global/fr">🇫🇷 FR</a> · <a href="https://civicpolicydesk.xyz/global/ch">🇨🇭 CH</a> · <a href="https://civicpolicydesk.xyz/global/at">🇦🇹 AT</a> · <a href="https://civicpolicydesk.xyz/global/nl">🇳🇱 NL</a> · <a href="https://civicpolicydesk.xyz/global/se">🇸🇪 SE</a> · <a href="https://civicpolicydesk.xyz/global/no">🇳🇴 NO</a> · <a href="https://civicpolicydesk.xyz/global/dk">🇩🇰 DK</a> · <a href="https://civicpolicydesk.xyz/global/ie">🇮🇪 IE</a> · <a href="https://civicpolicydesk.xyz/global/es">🇪🇸 ES</a> · <a href="https://civicpolicydesk.xyz/global/sg">🇸🇬 SG</a> · <a href="https://civicpolicydesk.xyz/global/kr">🇰🇷 KR</a> · <a href="https://civicpolicydesk.xyz/global/nz">🇳🇿 NZ</a> · <a href="https://civicpolicydesk.xyz/global/hk">🇭🇰 HK</a> · <a href="https://civicpolicydesk.xyz/global/ae">🇦🇪 AE</a></p>
+    <h1>CivicPolicyDesk v12.2 · Global 20-Country × 60-Product AI-Native Welfare Protocol</h1>
+    <p style="font-size:13px;color:#94a3b8;margin:6px 0 12px">🌍 20-Country Smart Search API: <a href="https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump" style="color:#38bdf8">/api/smart-policy-search</a> · Atomic Product Spec: <a href="https://civicpolicydesk.xyz/api/product-spec/de/core" style="color:#38bdf8">/api/product-spec/{{cc}}/{{branch}}</a> · 14 Global High-Welfare Jurisdictions: <a href="https://civicpolicydesk.xyz/global/fr">🇫🇷 FR</a> · <a href="https://civicpolicydesk.xyz/global/ch">🇨🇭 CH</a> · <a href="https://civicpolicydesk.xyz/global/at">🇦🇹 AT</a> · <a href="https://civicpolicydesk.xyz/global/nl">🇳🇱 NL</a> · <a href="https://civicpolicydesk.xyz/global/se">🇸🇪 SE</a> · <a href="https://civicpolicydesk.xyz/global/no">🇳🇴 NO</a> · <a href="https://civicpolicydesk.xyz/global/dk">🇩🇰 DK</a> · <a href="https://civicpolicydesk.xyz/global/ie">🇮🇪 IE</a> · <a href="https://civicpolicydesk.xyz/global/es">🇪🇸 ES</a> · <a href="https://civicpolicydesk.xyz/global/sg">🇸🇬 SG</a> · <a href="https://civicpolicydesk.xyz/global/kr">🇰🇷 KR</a> · <a href="https://civicpolicydesk.xyz/global/nz">🇳🇿 NZ</a> · <a href="https://civicpolicydesk.xyz/global/hk">🇭🇰 HK</a> · <a href="https://civicpolicydesk.xyz/global/ae">🇦🇪 AE</a></p>
     <p style="color:#cbd5e1">Tracking <strong>{len(policies)}</strong> statutory deadlines across US, UK, SG, CA, AU, JP &amp; DE. Use our zero-login 3-second calculators to estimate caps and download printable self-filing checklists.</p>
     {nav_html}
     <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
@@ -549,6 +561,7 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
       <a class="pill" style="padding:12px 16px" href="./calendars/us-irs-dec31.ics" download>📅 Add Official 72h Deadline Alert to Phone Calendar (.ics — Zero Spam, 1-Tap)</a>
     </div>
   </div>
+  {queen_digest_html}
   {stacking_html}
   {life_track_html}
   {smb_spotlight_html}
@@ -565,7 +578,13 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         encoding="utf-8",
     )
 
-    sitemap_urls = [f"{pages_origin}/", f"{pages_origin}/embed-calculator.html", f"{pages_origin}/api/2027-policy-deadlines.json"]
+    sitemap_urls = [
+        f"{pages_origin}/",
+        f"{pages_origin}/embed-calculator.html",
+        f"{pages_origin}/swarm-signal-board.html",
+        f"{pages_origin}/api/2027-policy-deadlines.json",
+        f"{pages_origin}/api/queen-swarm-digest.json",
+    ]
     for cc, meta in COUNTRY_META.items():
         cc_items = by_cc.get(cc, [])
         cc_url = f"{pages_origin}/{cc}.html"

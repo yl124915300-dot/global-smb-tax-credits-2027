@@ -1,8 +1,9 @@
-# 🌍 CivicPolicyDesk v12.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol
+# 🌍 CivicPolicyDesk v12.2 · Global 20-Country × 60-Product AI-Native Welfare Protocol
 
-> **Auto-Synced Daily (`2027-01-02`)** · **151 Active Policy Deadlines** across US, UK, SG, CA, AU, JP & DE.  
-> ⚡ **Free 3-Second Online Eligibility Calculators & Printable Checklists**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
-> 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json)  
+> **Auto-Synced Daily (`2027-01-02`)** · **151 Active Policy Deadlines** across Global 20 Countries × 60 Statutory Branches.  
+> ⚡ **Free 3-Second Online Eligibility Calculators & 1-Sec Local Doc Pre-Scan**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
+> 🐝 **Queen Swarm v12.2 Public Signal Digest (Machine-Readable JSON)**: [`docs/api/queen-swarm-digest.json`](docs/api/queen-swarm-digest.json) · [`swarm-signal-board.json`](docs/.well-known/swarm-signal-board.json) · Atomic Spec: `https://civicpolicydesk.xyz/api/product-spec/{cc}/{branch}`  
+> 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json) · [`docs/ai-directories-status.md`](docs/ai-directories-status.md)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
 > 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json) · [`openapi.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json) · [`mcp-server/`](mcp-server/)  
 > 👨‍👩‍👧 **Family / Elder / Spouse Proxy Pre-Check (1-Min Printable Checklist)**: [`guides/family-proxy-precheck-2026.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/family-proxy-precheck-2026.html)

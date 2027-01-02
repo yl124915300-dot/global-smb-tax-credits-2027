@@ -712,11 +712,12 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
                 for cc_k, info in (truth.get("countries") or {}).items()
             }
             sys_p = (
-                "Generate 8 brand-new, ultra-specific B2C citizen long-tail SEO guide topics for CivicPolicyDesk "
+                "Generate 8 brand-new, 100% LAST-MILE HIGH-PAIN REFUSAL / CONTRACT-CLAUSE / FREEZE-RESCUE B2C SEO sniper topics for CivicPolicyDesk "
                 f"(focus countries: {winner_cc.upper()}, {runner_cc.upper()}, {explore_cc.upper()}, plus JP/UK/AU).\n"
-                "STRICT RULES:\n"
-                "1. ONLY active 2026/2027 programs from truth_registry (ZERO Form 5695, ZERO 25C/25D/25E/30D EV, ZERO DE E-Auto, ZERO 70%/21.000€, ZERO JP 365万円 blind stack).\n"
-                "2. Slugs MUST be lowercase ASCII hyphenated `b2c-<cc>-...` and NOT in existing_slugs.\n"
+                "STRICT SNIPER RULES (v12.2):\n"
+                "1. ZERO generic explainer/overview fluff ('what is X', 'how does Y work'). EVERY topic MUST target an acute rejection letter, audit/freeze code, missing contract clause, or deadline-recovery trap (e.g. DE KfW 458 aufschiebende Bedingung / Vorhabenbeginn, US IRS CP05/570/971 freeze, JP ふるさと納税 ワンストップ 1月10日 間に合わない, UK DWP PIP Mandatory Reconsideration, AU Medicare EMSN myGov gap, CA CRA CCB suspension).\n"
+                "2. ONLY active 2027 programs from truth_registry (ZERO Form 5695, ZERO 25C/25D/25E/30D EV, ZERO DE E-Auto, ZERO 70%/21.000€, ZERO JP 365万円 blind stack).\n"
+                "3. Slugs MUST be lowercase ASCII hyphenated `b2c-<cc>-...` and NOT in existing_slugs.\n"
                 "Return ONLY valid JSON: {\"topics\": [{\"cc\":\"de|us|jp|uk|au\",\"slug\":\"b2c-cc-...\",\"query\":\"...\",\"title\":\"...\",\"form_code\":\"...\",\"cap\":\"...\",\"deadline\":\"...\"}]}"
             )
             usr_p = json.dumps({
@@ -1177,12 +1178,12 @@ SAMPLE_LOCK_CTA = {
 }
 
 HERO_CTA_COPY = {
-    "us": ("⚡ Calculate Your 2026 MAGI Phase-Out & Preview Custom A4 Action Sheet ($9.90 Optional PDF)", "Official IRS filing is 100% free · Live A4 preview & free email snapshot · No signup"),
-    "jp": ("⚡ 年収別ふるさと納税上限・確定申告判定＆専用A4確認書プレビュー（完全版PDF ¥980）", "※公式窓口の申請自体は無料です · A4実物プレビュー＆無料メール保存対応 · 登録不要"),
-    "de": ("⚡ zvE-Förderquote (50–80 %) exakt berechnen & A4-Vertragsklausel live prüfen (PDF 9,90 €)", "Offizieller Behördenantrag ist kostenlos · Live A4-Vorschau & Gratis-E-Mail-Snapshot"),
-    "uk": ("⚡ Check Care Tier / £9k BUS Grant & Preview Custom A4 Claim Statement (£7.90 Optional PDF)", "Official DWP/GOV.UK filing is 100% free · Live A4 wording preview · No signup"),
-    "au": ("⚡ Calculate Dec 31 Safety Net & CCS Hours + Preview Custom A4 Sheet (A$14.90 Optional PDF)", "Official myGov/Services Australia filing is 100% free · Live A4 preview & free email save"),
-    "ca": ("⚡ Calculate CRA CCB, RRSP Double-Leverage & FHSA + Preview A4 Sheet (CA$13.90 / $9.90 USD PDF)", "Official CRA NETFILE / My Account filing is 100% free · Live A4 preview · No signup"),
+    "us": ("📄 Run 1-Sec Free Local IRS Notice / Quote Pre-Scan & 2027 MAGI Check ($9.90 Full Kit)", "In-browser 0-upload red-flag scan (#v51PreScanBox) · Official IRS filing is 100% free · No signup"),
+    "jp": ("📄 見積書・通知書を1秒無料ローカル診断＆2027上限試算（完全版 ¥980）", "ブラウザ内0アップロード不備診断（#v51PreScanBox）· ※公式窓口申請は無料 · 登録不要"),
+    "de": ("📄 Angebot / Bescheid 1-Sek. gratis vorab prüfen (0 Upload) & KfW-Quote 2027 (Vollpaket 9,90 €)", "Lokal im Browser Vertragsklausel-Risikocheck (#v51PreScanBox) · Offizieller Behördenantrag kostenlos"),
+    "uk": ("📄 1-Sec Free Local DWP Letter / Quote Pre-Scan & 2027 Care/PIP Audit (£7.90 Full Kit)", "In-browser 0-upload refusal-trap pre-scan (#v51PreScanBox) · Official DWP/GOV.UK filing is free"),
+    "au": ("📄 1-Sec Free Local Notice / Quote Pre-Scan & 2027 EMSN / CCS Check (A$14.90 Full Kit)", "In-browser 0-upload red-flag scan (#v51PreScanBox) · Official myGov/Services Australia filing is free"),
+    "ca": ("📄 1-Sec Free Local CRA Notice Pre-Scan & 2027 CCB × RRSP / FHSA Check (CA$13.90 / $9.90 USD)", "In-browser 0-upload red-flag scan (#v51PreScanBox) · Official CRA NETFILE filing is 100% free"),
 }
 
 
@@ -1201,9 +1202,9 @@ def render_swarm_guide_html(d: dict, pages_origin: str, regime: dict = None) -> 
     )
     track_qs = "&track=admin" if is_admin_track else ("&track=life" if is_life_track else "")
     track_qs_html = "&amp;track=admin" if is_admin_track else ("&amp;track=life" if is_life_track else "")
-    cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}{track_qs}"
+    cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=swarm_geo&guide_slug={urllib.parse.quote(d['slug'])}{track_qs}#v51PreScanBox"
     hero_est = HERO_BENCHMARK_EST.get(d['cc'], 2200)
-    hero_cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=guide_hero_cta&est={hero_est}{track_qs}"
+    hero_cta_href = f"{MAIN_ORIGIN}/citizen/{d['cc']}?ref=guide_hero_cta&est={hero_est}{track_qs}#v51PreScanBox"
     hero_btn_label, hero_sub_note = HERO_CTA_COPY.get(d['cc'], HERO_CTA_COPY["us"])
     schema = json.dumps({
         "@context": "https://schema.org",

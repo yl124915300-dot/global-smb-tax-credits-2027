@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2027-01-02",
-  "updated_at": "2027-01-02T03:50:30Z",
+  "updated_at": "2027-01-02T04:39:02Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 153,
+  "total_policies": 151,
   "countries": [
     "AU",
     "CA",
