@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2027-01-02T01:28:13Z",
+  "updated_at": "2027-01-02T07:28:06Z",
   "source_hub": "https://civicpolicydesk.xyz/?ref=agent_mcp",
   "smart_search_api": "https://civicpolicydesk.xyz/api/smart-policy-search",
   "countries_covered": 20,
-  "total_tracked_policies": 153,
+  "total_tracked_policies": 154,
   "swarm_verified_guides_count": 0,
   "compliance_disclaimer": "Official government benefit and tax credit applications are always FREE on official government portals. CivicPolicyDesk is an independent third-party policy self-check, error-prevention checklist, and form-wording template toolkit — not a government agency, law firm, CPA, or licensed tax agent.",
   "countries": {

@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2027-01-02",
-  "updated_at": "2027-01-02T04:39:02Z",
+  "updated_at": "2027-01-02T07:24:00Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 151,
+  "total_policies": 154,
   "countries": [
     "AU",
     "CA",
@@ -15,6 +15,42 @@
     "US"
   ],
   "policies": [
+    {
+      "id": "b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal",
+      "country": "UK",
+      "title": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000) Checklist & Rejection Trap Guide (31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating)",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/uk?ref=swarm_geo",
+      "cap": "£7,500 / £9,000 Grant",
+      "eligibility": "BUS Voucher Application",
+      "deadline": "2027-03-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/uk?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-us-schedule-8812-form-8862-eitc-freeze-rescue",
+      "country": "US",
+      "title": "IRS Audit Notice CP05 & Form 8862 EITC Freeze Release Guide",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-form-8862-eitc-freeze-rescue.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "$2,200 CTC / Max EITC",
+      "eligibility": "Form 8862 / Schedule 8812",
+      "deadline": "2027-04-15",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver",
+      "country": "US",
+      "title": "IRS Form 2210 Underpayment Penalty Waiver: How to Claim Reasonable Cause",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "100%/110% Safe Harbor",
+      "eligibility": "Form 2210 / Schedule AI",
+      "deadline": "2027-04-15",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
     {
       "id": "auqld2027",
       "country": "AU",

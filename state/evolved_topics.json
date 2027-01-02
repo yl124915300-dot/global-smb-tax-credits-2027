@@ -1,7 +1,175 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-02T01:47:45Z",
+  "updated_at": "2027-01-02T07:26:41Z",
   "topics": [
+    {
+      "cc": "us",
+      "track": "core",
+      "slug": "b2c-us-schedule-8812-form-8862-eitc-freeze-rescue",
+      "query": "Form 8862 EITC recapture audit notice CP05 570 freeze release",
+      "title": "IRS Form 8862 EITC Disallowance & Schedule 8812 Child Tax Credit Freeze Rescue",
+      "h1": "🇺🇸 IRS Form 8862 EITC Disallowance & Schedule 8812 Child Tax Credit Freeze Rescue",
+      "form_code": "Form 8862 / Schedule 8812",
+      "cap": "$2,200 CTC / Max EITC",
+      "deadline": "2027-04-15",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "core",
+      "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
+      "query": "KfW 458 vorhabenbeginn schadensersatz liefervertrag aufschiebende bedingung",
+      "title": "KfW 458 Heizungsförderung Ablehnung wegen Vorhabenbeginn: Rettung durch aufschiebende Bedingung im Liefervertrag",
+      "h1": "🇩🇪 KfW 458 Heizungsförderung Ablehnung wegen Vorhabenbeginn: Rettung durch aufschiebende Bedingung im Liefervertrag",
+      "form_code": "KfW 458 Zusage / TPB-ID",
+      "cap": "22.400 € Grant",
+      "deadline": "2027-07-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "track": "life",
+      "slug": "b2c-uk-dwp-pip-mandatory-reconsideration-12-descriptor-gap",
+      "query": "DWP PIP mandatory reconsideration letter 0 points descriptor mismatch appeal",
+      "title": "DWP PIP Mandatory Reconsideration Notice: Closing the 12-Descriptor Scoring Gap",
+      "h1": "🇬🇧 DWP PIP Mandatory Reconsideration Notice: Closing the 12-Descriptor Scoring Gap",
+      "form_code": "PIP1 / MR Form",
+      "cap": "Standard/Enhanced Weekly Rate",
+      "deadline": "2027-06-30",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "au",
+      "track": "core",
+      "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
+      "query": "Medicare Safety Net threshold rejection gap myGov claim reconciliation",
+      "title": "Medicare Safety Net Out-of-Hospital Threshold Rejection & myGov Gap Reconciliation",
+      "h1": "🇦🇺 Medicare Safety Net Out-of-Hospital Threshold Rejection & myGov Gap Reconciliation",
+      "form_code": "Medicare Claim / Safety Net Register",
+      "cap": "$2,699.10 General Threshold",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+      "supporting_docs": [
+        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "jp",
+      "track": "core",
+      "slug": "b2c-jp-furusato-onestop-kakutei-shinkoku-switch-deadline",
+      "query": "ふるさと納税 ワンストップ特例 間に合わない 確定申告 切替 期限",
+      "title": "ふるさと納税ワンストップ特例無効通知・確定申告への切替と寄付金受領証明書不備のリカバリー",
+      "h1": "🇯🇵 ふるさと納税ワンストップ特例無効通知・確定申告への切替と寄付金受領証明書不備のリカバリー",
+      "form_code": "確定申告書付表 / 寄付金受領証明書",
+      "cap": "全額控除枠",
+      "deadline": "2027-03-15",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+      "supporting_docs": [
+        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "life",
+      "slug": "b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung",
+      "query": "Elterngeld Bescheid Ablehnung Einkommensgrenze 175000 zvE 7-Monats-Regel",
+      "title": "Elterngeld-Ablehnung wegen 175.000 € zvE-Grenze: Rettung über die 7-Monats-Regel und Werbungskostenabzug",
+      "h1": "🇩🇪 Elterngeld-Ablehnung wegen 175.000 € zvE-Grenze: Rettung über die 7-Monats-Regel und Werbungskostenabzug",
+      "form_code": "Elterngeldantrag BEEG",
+      "cap": "Max. Elterngeld",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal",
+      "query": "Boiler Upgrade Scheme voucher rejection expired EPC recommendation report",
+      "title": "Boiler Upgrade Scheme Voucher Revocation: Fixing Outstanding EPC Recommendation Report Flaws",
+      "h1": "🇬🇧 Boiler Upgrade Scheme Voucher Revocation: Fixing Outstanding EPC Recommendation Report Flaws",
+      "form_code": "BUS Voucher Application",
+      "cap": "£7,500 / £9,000 Grant",
+      "deadline": "2027-03-31",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "us",
+      "track": "core",
+      "slug": "b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver",
+      "query": "IRS penalty underpayment estimated tax Form 2210 waiver reasonable cause",
+      "title": "IRS Form 2210 Underpayment of Estimated Tax Penalty Waiver via IRC § 6654 Safe Harbor",
+      "h1": "🇺🇸 IRS Form 2210 Underpayment of Estimated Tax Penalty Waiver via IRC § 6654 Safe Harbor",
+      "form_code": "Form 2210 / Schedule AI",
+      "cap": "100%/110% Safe Harbor",
+      "deadline": "2027-04-15",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2027-01-02T07:26:41Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "jp",
       "track": "core",
@@ -442,48 +610,6 @@
         "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
       ],
       "created_at": "2027-01-01T13:26:24Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "track": "life",
-      "slug": "b2c-au-paid-parental-leave-superannuation-balancing-2026-2027",
-      "query": "australia 26 week paid parental leave superannuation balancing ftb",
-      "title": "Australia 26-Week Paid Parental Leave (+12% Superannuation) & FTB Balancing Guide",
-      "h1": "🇦🇺 Australia 26-Week Paid Parental Leave (+12% Superannuation) & FTB Balancing Guide",
-      "form_code": "Services Australia PPL",
-      "cap": "26 Weeks + Super",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2027-01-01T13:26:24Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "us",
-      "track": "core",
-      "slug": "b2c-us-schedule-8812-child-tax-credit-cliff-2026-2027",
-      "query": "how to claim 2026 child tax credit 2200 schedule 8812 magic cliff",
-      "title": "2026 IRS Child Tax Credit Schedule 8812 & $2,200 Payout Optimization Guide",
-      "h1": "🇺🇸 2026 IRS Child Tax Credit Schedule 8812 & $2,200 Payout Optimization Guide",
-      "form_code": "Schedule 8812",
-      "cap": "$2,200",
-      "deadline": "2026-12-31",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
-      "supporting_docs": [
-        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-      ],
-      "created_at": "2027-01-01T07:26:22Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
     }
   ]

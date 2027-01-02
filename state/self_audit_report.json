@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "syndication_alert": true,
-  "audited_at": "2027-01-02T04:43:33Z",
+  "syndication_alert": false,
+  "audited_at": "2027-01-02T07:28:53Z",
   "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
   "gate_a_paths": {
     "ok": true,
@@ -58,7 +58,7 @@
     "content_issues": [],
     "partner_queue_by_cc": {
       "us": 60,
-      "de": 39,
+      "de": 31,
       "uk": 46,
       "ca": 37,
       "au": 19
@@ -69,18 +69,11 @@
     "live_coupling_issues": []
   },
   "syndication_liveness": {
-    "ok": false,
+    "ok": true,
     "skipped": false,
-    "online": 24,
+    "online": 25,
     "total": 25,
-    "down": [
-      {
-        "label": "Zenn-JP-3",
-        "platform": "zenn",
-        "url": "https://zenn.dev/civicpolicy_jp/articles/2026-ikukyu-tedori-10wari-47man-cap",
-        "http": "000"
-      }
-    ],
+    "down": [],
     "details": [
       {
         "label": "Gist-US",
@@ -135,8 +128,8 @@
         "label": "Zenn-JP-3",
         "platform": "zenn",
         "url": "https://zenn.dev/civicpolicy_jp/articles/2026-ikukyu-tedori-10wari-47man-cap",
-        "http": "000",
-        "ok": false
+        "http": "200",
+        "ok": true
       },
       {
         "label": "DevTo-US",
