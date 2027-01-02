@@ -40,6 +40,11 @@ import jarvis_self_audit as self_audit
 
 GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
 COUNTRIES = ("US", "DE", "JP", "UK", "AU", "CA")
+ALL_20_COUNTRIES = (
+    "US", "DE", "JP", "UK", "AU", "CA",
+    "FR", "CH", "AT", "NL", "SE", "NO", "DK", "IE", "ES",
+    "SG", "KR", "NZ", "HK", "AE",
+)
 CHANNELS = (
     "pypi_pkg",
     "agentic_checkout",
@@ -338,7 +343,7 @@ def fetch_live_snapshot(now_iso: str) -> dict:
             "views": 0, "vh": 0, "vh_b2c": 0, "vh_inst": 0,
             "calcs": 0, "quote_leads": 0, "cta_attempts": 0, "checkouts": 0, "paid": 0,
         }
-        for cc in COUNTRIES
+        for cc in ALL_20_COUNTRIES
     }
     by_channel = {
         ch: {"views": 0, "vh": 0, "calcs": 0, "cta_attempts": 0, "checkouts": 0, "paid": 0}
@@ -498,7 +503,7 @@ def compute_deltas(curr: dict, prev: dict | None) -> dict:
             "is_day0": True,
             "hours_elapsed": 0.0,
             "totals": {k: 0 for k in curr["totals"]},
-            "by_country": {cc: {"vh_b2c": 0, "calcs": 0, "quote_leads": 0, "cta_attempts": 0, "paid": 0} for cc in COUNTRIES},
+            "by_country": {cc: {"vh_b2c": 0, "calcs": 0, "quote_leads": 0, "cta_attempts": 0, "paid": 0} for cc in ALL_20_COUNTRIES},
             "by_channel": {ch: {"vh": 0, "calcs": 0} for ch in CHANNELS},
         }
     try:
@@ -510,7 +515,7 @@ def compute_deltas(curr: dict, prev: dict | None) -> dict:
 
     tot_d = {k: int(curr["totals"].get(k, 0)) - int(prev.get("totals", {}).get(k, 0)) for k in curr["totals"]}
     cc_d = {}
-    for cc in COUNTRIES:
+    for cc in ALL_20_COUNTRIES:
         c_row = curr["by_country"].get(cc, {})
         p_row = (prev.get("by_country") or {}).get(cc, {})
         cc_d[cc] = {

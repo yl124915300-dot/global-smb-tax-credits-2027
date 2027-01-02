@@ -1,8 +1,8 @@
-# 🌍 CivicPolicyDesk v13.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol
+# 🌍 CivicPolicyDesk v13.2 · Global 20-Country × 60-Bespoke-Product AI-Native Welfare Protocol
 
-> **Auto-Synced Daily (`2027-01-02`)** · **154 Active Policy Deadlines** across Global 20 Countries × 60 Statutory Branches.  
-> ⚡ **Free 3-Second Online Eligibility Calculators & 1-Sec Local Doc Pre-Scan**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
-> 🐝 **Queen Swarm v13.0 Public Signal Digest (Machine-Readable JSON)**: [`docs/api/queen-swarm-digest.json`](docs/api/queen-swarm-digest.json) · [`swarm-signal-board.json`](docs/.well-known/swarm-signal-board.json) · `npx -y civicpolicydesk-mcp` · `npm i civicpolicydesk-policy-thresholds-2027` · Atomic Spec: `https://civicpolicydesk.xyz/api/product-spec/{cc}/{branch}`  
+> **Auto-Synced Daily (`2027-01-02`)** · **154 Active Policy Deadlines** across Global 20 Countries × 60 Dedicated Bespoke Products (`interactive_bespoke_calculator: true` · `pre_checkout_document_scanner: true`).  
+> ⚡ **Free Local-Currency Bespoke Calculators & 1-Sec Zero-Upload Browser Doc Pre-Scan (60/60 Branches)**: [https://civicpolicydesk.xyz](https://civicpolicydesk.xyz/?ref=gh_authority)  
+> 🐝 **Queen Swarm v13.2 Public Signal Digest (Machine-Readable JSON)**: [`docs/api/queen-swarm-digest.json`](docs/api/queen-swarm-digest.json) · [`swarm-signal-board.json`](docs/.well-known/swarm-signal-board.json) · `npx -y civicpolicydesk-mcp` · `npm i civicpolicydesk-policy-thresholds-2027` · Atomic Spec: `https://civicpolicydesk.xyz/api/product-spec/{cc}/{branch}`  
 > 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json) · [`docs/ai-directories-status.md`](docs/ai-directories-status.md)  
 > 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/embed-calculator.html)  
 > 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json) · [`openapi.json`](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json) · [`mcp-server/`](mcp-server/)  

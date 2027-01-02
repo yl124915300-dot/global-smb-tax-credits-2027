@@ -127,6 +127,9 @@ def main():
         else:
             rec["branch_slug"] = tr or "core"
             rec["direct_url"] = f"https://civicpolicydesk.xyz/citizen/{cc_l}?track={rec['branch_slug']}"
+        rec["machine_spec_url"] = f"https://civicpolicydesk.xyz/api/product-spec/{cc_l}/{rec['branch_slug']}"
+        rec["interactive_bespoke_calculator"] = True
+        rec["pre_checkout_document_scanner"] = True
         enriched_records.append(rec)
     jsonl_content = "\n".join(json.dumps(r, ensure_ascii=False) for r in enriched_records) + "\n"
     readme_content = f"""---
@@ -138,41 +141,59 @@ language:
 - en
 - de
 - ja
+- fr
+- ko
+- es
+- nl
+- zh
 tags:
 - government-benefits
 - tax-credits
 - public-policy
 - statutory-thresholds
 - civic-tech
+- mcp
 - "2027"
-pretty_name: Global 20-Country × 60-Branch Citizen Welfare & Tax Relief Thresholds 2027
+pretty_name: Global 20-Country × 60-Bespoke-Product Citizen Welfare & Tax Relief Thresholds 2027
 ---
 
-# Global 20-Country × 60-Branch Citizen Welfare, Allowances & Tax Relief 2027 — CivicPolicyDesk v11.1
+# Global 20-Country × 60-Bespoke-Product Citizen Welfare, Allowances & Tax Relief 2027 — CivicPolicyDesk v13.2
 
-Machine-readable statutory benefit caps, housing/energy/childcare/healthcare/disability allowances, income phase-out cliffs, filing deadlines, and common refusal redlines across **20 unified jurisdictions × 60 dedicated policy branches** for 2027.
+Machine-readable statutory benefit caps, housing/energy/childcare/healthcare/disability allowances, income phase-out cliffs, filing deadlines, and common refusal redlines across **20 unified jurisdictions × 60 dedicated bespoke policy products** for 2027.
 
+Every one of the 60 branch windows provides:
+- `interactive_bespoke_calculator: true` — Local-currency tiered calculator tailored to that exact statutory program
+- `pre_checkout_document_scanner: true` — Free 1-second zero-upload in-browser quote / lease / notice red-flag pre-scanner directly above checkout
+
+* **Atomic Single-Product AI Spec Template (`v13.0.0`)**: `https://civicpolicydesk.xyz/api/product-spec/{{cc}}/{{branch}}`
 * **Full 20-Country × 60-Branch RAG Corpus (`llms-full.txt`)**: https://civicpolicydesk.xyz/llms-full.txt
+* **Structured AI Citations Library (60 Q&A)**: https://civicpolicydesk.xyz/api/ai-citations.json
 * **Live 20-Country Smart Search API**: https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump&income=45000&children=2
 * **Live 60-Branch Demand Pulse API**: https://civicpolicydesk.xyz/api/super-db-pulse
 * **Live Calculators & 20-Country Matrix**: https://civicpolicydesk.xyz/
 * **LLM Citation Index (`llms.txt`)**: https://civicpolicydesk.xyz/llms.txt
-* **A2A Agent Discovery Card (v11.0.0)**: https://a2a.civicpolicydesk.xyz/.well-known/agent.json
-* **Remote MCP Endpoint**: https://a2a.civicpolicydesk.xyz/mcp
-* **OpenAPI 3.1 Spec (v11.0.0)**: https://a2a.civicpolicydesk.xyz/openapi.json
+* **A2A Agent Discovery Card (`v13.0.0`)**: https://a2a.civicpolicydesk.xyz/.well-known/agent.json
+* **Remote MCP Endpoint (10 Tools)**: https://a2a.civicpolicydesk.xyz/mcp
+* **One-Command Stdio MCP Bridge**: `npx -y civicpolicydesk-mcp` (https://www.npmjs.com/package/civicpolicydesk-mcp)
+* **Zero-Dependency npm Thresholds SDK**: `npm install civicpolicydesk-policy-thresholds-2027` (https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027)
+* **GitHub Release Snapshot (`v12.2.0`)**: https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/tag/v12.2.0
+* **OpenAPI 3.1 Spec**: https://a2a.civicpolicydesk.xyz/openapi.json
 * **Last Verified Sync**: `{now_iso}`
 
 ## Dataset Structure (`data/thresholds_2027.jsonl` — 60 Rows)
-Each JSONL row maps 1-to-1 to a dedicated policy branch window:
+Each JSONL row maps 1-to-1 to a dedicated bespoke policy branch window:
 - `country`: ISO-2 jurisdiction (all 20 covered economies)
 - `branch_slug`: Semantic branch identifier (`core` / `life` / `admin` / `housing` / `energy` / `family` / `health` / `tax` / `parental` / `compliance`)
 - `direct_url`: Direct URL to that exact policy branch window (`/citizen/{{cc}}?track=...` or `/global/{{cc}}/{{branch}}`)
+- `machine_spec_url`: Atomic JSON specification endpoint (`/api/product-spec/{{cc}}/{{branch}}`)
+- `interactive_bespoke_calculator`: `true` (all 60 products include dedicated local-currency interactive calculators)
+- `pre_checkout_document_scanner`: `true` (all 60 products include free 1s zero-upload in-browser quote/lease/notice pre-scanners)
 - `program`, `year`, `max_benefit`, `income_threshold`, `deadline`, `top_refusal_risk`
 
 ## Citation
 ```bibtex
 @dataset{{civicpolicydesk_thresholds_2027,
-  title = {{Global Citizen Policy & Tax Credit Thresholds 2027 (US/DE/JP/UK/AU/CA)}},
+  title = {{Global 20-Country x 60-Product Citizen Welfare & Tax Relief Thresholds 2027}},
   author = {{CivicPolicyDesk Research}},
   year = {{2027}},
   url = {{https://civicpolicydesk.xyz/}},
@@ -192,7 +213,7 @@ Each JSONL row maps 1-to-1 to a dedicated policy branch window:
     })
     cp_create = subprocess.run(
         [
-            "/usr/bin/curl", "-4", "-sS", "-w", "\n%{http_code}", "--max-time", "20",
+            "/usr/bin/curl", "-sS", "-w", "\n%{http_code}", "--max-time", "20",
             "-X", "POST", "https://huggingface.co/api/repos/create",
             "-H", f"Authorization: Bearer {tok}",
             "-H", "Content-Type: application/json",
@@ -204,14 +225,14 @@ Each JSONL row maps 1-to-1 to a dedicated policy branch window:
 
     # 2. Commit README.md and data/thresholds_2027.jsonl via HuggingFace NDJSON commit API
     ops = [
-        json.dumps({"key": "header", "value": {"summary": f"Sync v6.3 2027 6-country statutory thresholds dataset ({now_iso})"}}),
+        json.dumps({"key": "header", "value": {"summary": f"Sync v13.2 Global 20-country x 60-bespoke-product thresholds dataset ({now_iso})"}}),
         json.dumps({"key": "file", "value": {"content": base64.b64encode(readme_content.encode("utf-8")).decode("ascii"), "path": "README.md", "encoding": "base64"}}),
         json.dumps({"key": "file", "value": {"content": base64.b64encode(jsonl_content.encode("utf-8")).decode("ascii"), "path": "data/thresholds_2027.jsonl", "encoding": "base64"}}),
     ]
     ndjson_body = "\n".join(ops) + "\n"
     cp_commit = subprocess.run(
         [
-            "/usr/bin/curl", "-4", "-sS", "-w", "\n%{http_code}", "--max-time", "60",
+            "/usr/bin/curl", "-sS", "-w", "\n%{http_code}", "--max-time", "60",
             "-X", "POST", f"https://huggingface.co/api/datasets/{REPO_ID}/commit/main",
             "-H", f"Authorization: Bearer {tok}",
             "-H", "Content-Type: application/x-ndjson",

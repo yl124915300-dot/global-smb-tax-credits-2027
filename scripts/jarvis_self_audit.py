@@ -146,7 +146,7 @@ def run_syndication_liveness_check(repo_dir: Path, skip_live: bool = False) -> d
         try:
             cp = subprocess.run(
                 [
-                    "/usr/bin/curl", "-4", "-sS", "-L", "--max-time", "18",
+                    "/usr/bin/curl", "-sS", "-L", "--max-time", "18",
                     "-A", SYNDICATION_UA, "-o", "/dev/null", "-w", "%{http_code}", url,
                 ],
                 capture_output=True, text=True, timeout=22,
@@ -334,7 +334,7 @@ def run_gate_c_live(skip_live: bool = False) -> dict:
     for cc, (price, banned) in LIVE_PRICES.items():
         url = f"{MAIN_ORIGIN}/citizen/{cc}"
         cp = subprocess.run(
-            ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", url],
+            ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", url],
             capture_output=True, text=True, timeout=15,
         )
         if cp.returncode != 0 or "__HTTP:" not in cp.stdout:
@@ -433,7 +433,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         try:
             pl = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "check_citizen_benefit_eligibility", "arguments": {"country": "DE", "income": 38000, "household_size": 3}}})
             cp_m = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-X", "POST", "-H", "Content-Type: application/json", "-A", "CivicPolicyDesk-DeployVerify/7.1", "-d", pl, "https://a2a.civicpolicydesk.xyz/mcp"],
+                ["/usr/bin/curl", "-sS", "--max-time", "12", "-X", "POST", "-H", "Content-Type: application/json", "-A", "CivicPolicyDesk-DeployVerify/7.1", "-d", pl, "https://a2a.civicpolicydesk.xyz/mcp"],
                 capture_output=True, text=True, timeout=15,
             )
             mc = (json.loads(cp_m.stdout).get("result") or {}).get("content") or []
@@ -450,7 +450,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         for cc in ("us", "de", "jp", "uk", "au", "ca"):
             try:
                 cp = subprocess.run(
-                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/citizen/{cc}"],
+                    ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/citizen/{cc}"],
                     capture_output=True, text=True, timeout=15,
                 )
                 html = cp.stdout
@@ -479,7 +479,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         ):
             try:
                 cp = subprocess.run(
-                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{b2b_path}"],
+                    ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{b2b_path}"],
                     capture_output=True, text=True, timeout=15,
                 )
                 body, code_s = cp.stdout.rsplit("\n__HTTP:", 1)
@@ -498,7 +498,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         for cc in ("us", "de", "jp", "uk", "au", "ca"):
             try:
                 cp = subprocess.run(
-                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/api/calendar/{cc}.ics"],
+                    ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/api/calendar/{cc}.ics"],
                     capture_output=True, text=True, timeout=15,
                 )
                 body, code_s = cp.stdout.rsplit("\n__HTTP:", 1)
@@ -513,7 +513,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         for br_path in ("/global/fr/housing", "/global/sg/family", "/global/ch/health", "/global/nl/family"):
             try:
                 cp_b = subprocess.run(
-                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-o", "/dev/null", "-w", "%{http_code}", f"{MAIN_ORIGIN}{br_path}"],
+                    ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-o", "/dev/null", "-w", "%{http_code}", f"{MAIN_ORIGIN}{br_path}"],
                     capture_output=True, text=True, timeout=15,
                 )
                 if cp_b.stdout.strip() != "200":
@@ -522,7 +522,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
                 live_coupling_issues.append(f"global_branch:{br_path}:fetch_err")
         try:
             cp_sm = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "15", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/sitemap.xml"],
+                ["/usr/bin/curl", "-sS", "--max-time", "15", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/sitemap.xml"],
                 capture_output=True, text=True, timeout=18,
             )
             br_urls = re.findall(r"<loc>https://civicpolicydesk\.xyz/global/[a-z]{2}/[a-z0-9_-]+</loc>", cp_sm.stdout)
@@ -534,7 +534,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         # 3f. v13.0 Super DB Pulse (13.0.0 + npm_pkg attribution) & Free/Paid Conversion Lock Assertions
         try:
             cp_pu = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/api/super-db-pulse"],
+                ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/api/super-db-pulse"],
                 capture_output=True, text=True, timeout=15,
             )
             p_body, p_code = cp_pu.stdout.rsplit("\n__HTTP:", 1)
@@ -551,7 +551,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
             live_coupling_issues.append("super_db_pulse:fetch_err")
         try:
             cp_fr = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/global/fr/housing"],
+                ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, f"{MAIN_ORIGIN}/global/fr/housing"],
                 capture_output=True, text=True, timeout=15,
             )
             if "v11LockedSteps" not in cp_fr.stdout or "v11ShareBar" not in cp_fr.stdout:
@@ -562,7 +562,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         # 3g. v11.1 /llms-full.txt 20-Country x 60-Branch Full RAG Corpus Assertion
         try:
             cp_lf = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/llms-full.txt"],
+                ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/llms-full.txt"],
                 capture_output=True, text=True, timeout=15,
             )
             lf_body, lf_code = cp_lf.stdout.rsplit("\n__HTTP:", 1)
@@ -572,22 +572,29 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         except Exception:
             live_coupling_issues.append("llms_full_txt:fetch_err")
 
-        # 3h. v13.0 Single-Product AI Spec, Agent Card 13.0.0 & Swarm Blackboard Ecosystem Sentinel
+        # 3h. v13.2 Single-Product AI Spec (with bespoke capability flags), Agent Card 13.0.0 & Swarm Blackboard Ecosystem Sentinel
         for sp_path in ("/api/product-spec/fr/housing", "/api/product-spec/de/core"):
             try:
                 cp_sp = subprocess.run(
-                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{sp_path}"],
+                    ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{sp_path}"],
                     capture_output=True, text=True, timeout=15,
                 )
                 sp_b, sp_c = cp_sp.stdout.rsplit("\n__HTTP:", 1)
                 sp_o = json.loads(sp_b) if sp_c.strip() == "200" else {}
-                if sp_c.strip() != "200" or sp_o.get("schema_version") != "13.0.0":
-                    live_coupling_issues.append(f"product_spec:{sp_path}:http={sp_c.strip()}_v={sp_o.get('schema_version')}")
+                if (
+                    sp_c.strip() != "200"
+                    or sp_o.get("schema_version") != "13.0.0"
+                    or sp_o.get("interactive_bespoke_calculator") is not True
+                    or sp_o.get("pre_checkout_document_scanner") is not True
+                ):
+                    live_coupling_issues.append(
+                        f"product_spec:{sp_path}:http={sp_c.strip()}_v={sp_o.get('schema_version')}_calc={sp_o.get('interactive_bespoke_calculator')}_scan={sp_o.get('pre_checkout_document_scanner')}"
+                    )
             except Exception:
                 live_coupling_issues.append(f"product_spec:{sp_path}:fetch_err")
         try:
             cp_ag = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/13.0", "https://a2a.civicpolicydesk.xyz/.well-known/agent.json"],
+                ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/13.0", "https://a2a.civicpolicydesk.xyz/.well-known/agent.json"],
                 capture_output=True, text=True, timeout=15,
             )
             ag_o = json.loads(cp_ag.stdout)
@@ -597,7 +604,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
             live_coupling_issues.append("agent_card_13_check:fetch_err")
         try:
             cp_sb = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/13.0", "https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json"],
+                ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/13.0", "https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json"],
                 capture_output=True, text=True, timeout=15,
             )
             sb_o = json.loads(cp_sb.stdout)
@@ -607,14 +614,14 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         except Exception:
             live_coupling_issues.append("swarm_board_13_check:fetch_err")
 
-        # 3i. v13.0 14-Country Delivery Workbench Bespoke Playbook Sentinel (Official Portal Path + Evidence + Rebuttal)
+        # 3i. v13.2 14-Country Delivery Workbench Bespoke Playbook + Carried-Over Calculation Sentinel
         for deliv_path, must_tokens in (
-            ("/citizen-delivery/global?global_cc=fr&branch=housing", ["v13-bespoke-playbook", "Official Portal Filing Path", "Mandatory Evidence Checklist", "Rejection Rebuttal", "FranceConnect"]),
-            ("/citizen-delivery/global?global_cc=sg&branch=family", ["v13-bespoke-playbook", "Official Portal Filing Path", "Mandatory Evidence Checklist", "Rejection Rebuttal", "LifeSG"]),
+            ("/citizen-delivery/global?global_cc=fr&branch=housing&est=236&income=1450", ["v132DelivPersonalSummary", "236 €/mois", "1,450", "v13-bespoke-playbook", "Official Portal Filing Path", "Mandatory Evidence Checklist", "Rejection Rebuttal", "FranceConnect"]),
+            ("/citizen-delivery/global?global_cc=sg&branch=family&est=26004&income=8000", ["v132DelivPersonalSummary", "S$26,004", "S$8,000", "v13-bespoke-playbook", "Official Portal Filing Path", "Mandatory Evidence Checklist", "Rejection Rebuttal", "LifeSG"]),
         ):
             try:
                 cp_dl = subprocess.run(
-                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{deliv_path}"],
+                    ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{deliv_path}"],
                     capture_output=True, text=True, timeout=15,
                 )
                 dl_b, dl_c = cp_dl.stdout.rsplit("\n__HTTP:", 1)
@@ -632,7 +639,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         ):
             try:
                 cp_b3 = subprocess.run(
-                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{b_path}"],
+                    ["/usr/bin/curl", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{b_path}"],
                     capture_output=True, text=True, timeout=15,
                 )
                 b3_body, b3_code = cp_b3.stdout.rsplit("\n__HTTP:", 1)

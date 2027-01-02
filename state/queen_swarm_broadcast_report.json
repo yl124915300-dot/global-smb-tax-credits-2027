@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02T13:29:20Z",
+  "updated_at": "2027-01-02T15:30:01Z",
   "policy_alerts": 10,
   "bounty_commission_pct": 15,
   "mcp_tools_advertised": 10,
-  "json_bytes": 14344,
+  "json_bytes": 14979,
   "html_bytes": 12180,
-  "digest_json_bytes": 10025,
+  "digest_json_bytes": 11584,
   "docs_index_injected": true
 }

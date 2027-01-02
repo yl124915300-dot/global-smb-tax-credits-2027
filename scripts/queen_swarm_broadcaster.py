@@ -286,6 +286,12 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
         "updated_at": iso_now,
         "ttl_seconds": 21600,
         "compliance_notice": "Independent statutory preparation tool. Official government applications are always 100% FREE on official government portals.",
+        "product_capabilities": {
+            "interactive_bespoke_calculator": True,
+            "pre_checkout_document_scanner": True,
+            "zero_upload_browser_prescan": True,
+            "total_bespoke_products": 60,
+        },
         "ecosystem_distribution": ECOSYSTEM_DISTRIBUTION_V13,
         "agent_handoff_protocol": {
             "version": "13.0.0",
@@ -294,11 +300,11 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
             "demand_pulse_endpoint": f"{MAIN_ORIGIN}/api/super-db-pulse",
         },
         "top_5_in_demand_products": [
-            {"country": "FR", "branch": "housing", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/fr/housing"},
-            {"country": "DE", "branch": "core", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/de/core"},
-            {"country": "US", "branch": "core", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/us/core"},
-            {"country": "SG", "branch": "family", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/sg/family"},
-            {"country": "JP", "branch": "core", "spec_url": f"{MAIN_ORIGIN}/api/product-spec/jp/core"},
+            {"country": "FR", "branch": "housing", "interactive_bespoke_calculator": True, "pre_checkout_document_scanner": True, "spec_url": f"{MAIN_ORIGIN}/api/product-spec/fr/housing"},
+            {"country": "DE", "branch": "core", "interactive_bespoke_calculator": True, "pre_checkout_document_scanner": True, "spec_url": f"{MAIN_ORIGIN}/api/product-spec/de/core"},
+            {"country": "US", "branch": "core", "interactive_bespoke_calculator": True, "pre_checkout_document_scanner": True, "spec_url": f"{MAIN_ORIGIN}/api/product-spec/us/core"},
+            {"country": "SG", "branch": "family", "interactive_bespoke_calculator": True, "pre_checkout_document_scanner": True, "spec_url": f"{MAIN_ORIGIN}/api/product-spec/sg/family"},
+            {"country": "JP", "branch": "core", "interactive_bespoke_calculator": True, "pre_checkout_document_scanner": True, "spec_url": f"{MAIN_ORIGIN}/api/product-spec/jp/core"},
         ],
         "meta_queen": {
             "queen_id": "meta_queen_orchestrator",
@@ -425,6 +431,12 @@ def build_public_digest_payload(board: dict) -> dict:
         "updated_at": board["updated_at"],
         "total_countries": board.get("total_countries", 20),
         "total_branches": board.get("total_branches", 60),
+        "product_capabilities": board.get("product_capabilities") or {
+            "interactive_bespoke_calculator": True,
+            "pre_checkout_document_scanner": True,
+            "zero_upload_browser_prescan": True,
+            "total_bespoke_products": 60,
+        },
         "ecosystem_distribution": board.get("ecosystem_distribution") or ECOSYSTEM_DISTRIBUTION_V13,
         "product_spec_template": f"{MAIN_ORIGIN}/api/product-spec/{{cc}}/{{branch}}",
         "mcp_endpoint": f"{A2A_ORIGIN}/mcp",
@@ -444,6 +456,8 @@ def build_public_digest_payload(board: dict) -> dict:
                 "hard_cap": a["hard_cap"],
                 "refusal_trigger": a["at_risk_trigger"],
                 "product_spec_url": f"{MAIN_ORIGIN}/api/product-spec/{a['country'].lower()}/{a['track']}",
+                "interactive_bespoke_calculator": True,
+                "pre_checkout_document_scanner": True,
                 "branch_url": a["branch_url"],
                 "action_url": a["action_url"],
             }
@@ -471,7 +485,7 @@ def render_public_digest_section_html(digest: dict) -> str:
     return (
         "<!-- QUEEN_SWARM_DIGEST_START -->\n"
         f'<section id="v122QueenSwarmDigest" class="hero" style="border-color:#a855f7;margin-top:14px">\n'
-        f'  <span style="color:#d8b4fe;font-weight:800;font-size:12px">🐝 QUEEN SWARM v13.0 PUBLIC SIGNAL DIGEST · UPDATED {html.escape(digest["updated_at"])} · 20 COUNTRIES × 60 BRANCHES</span>\n'
+        f'  <span style="color:#d8b4fe;font-weight:800;font-size:12px">🐝 QUEEN SWARM v13.2 PUBLIC SIGNAL DIGEST · UPDATED {html.escape(digest["updated_at"])} · 20 COUNTRIES × 60 BESPOKE CALCULATORS + 1s PRE-SCANNERS</span>\n'
         f'  <h2 style="margin:6px 0 8px;font-size:18px">Live 2027 Urgent Policy Alerts &amp; Atomic <code>/api/product-spec/{{cc}}/{{branch}}</code> Protocol</h2>\n'
         f'  <p style="font-size:12.5px;color:#cbd5e1;margin:0 0 10px">Machine-readable broadcast mirrored directly into this hub so AI crawlers, RAG pipelines &amp; coding agents can ingest live 2027 refusal alerts and single-product specs without separate gateway discovery: '
         f'<a href="./api/queen-swarm-digest.json" style="color:#38bdf8">queen-swarm-digest.json</a> · '

@@ -78,9 +78,9 @@ def fetch_text(url: str, timeout: int = 20) -> str:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return resp.read().decode("utf-8", "replace")
     except Exception:
-        # Fallback to curl -4 for environments with IPv6 hiccups
+        # Fallback to dual-stack curl
         cp = subprocess.run(
-            ["/usr/bin/curl", "-4", "-sSL", "--max-time", str(timeout), url],
+            ["/usr/bin/curl", "-sSL", "--max-time", str(timeout), url],
             capture_output=True,
             text=True,
         )
@@ -325,11 +325,11 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         by_cc.setdefault(p["country"].lower(), []).append(p)
 
     md_lines = [
-        "# 🌍 CivicPolicyDesk v13.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol",
+        "# 🌍 CivicPolicyDesk v13.2 · Global 20-Country × 60-Bespoke-Product AI-Native Welfare Protocol",
         "",
-        f"> **Auto-Synced Daily (`{today_str}`)** · **{len(policies)} Active Policy Deadlines** across Global 20 Countries × 60 Statutory Branches.  ",
-        f"> ⚡ **Free 3-Second Online Eligibility Calculators & 1-Sec Local Doc Pre-Scan**: [{MAIN_ORIGIN}]({MAIN_ORIGIN}/?ref=gh_authority)  ",
-        f"> 🐝 **Queen Swarm v13.0 Public Signal Digest (Machine-Readable JSON)**: [`docs/api/queen-swarm-digest.json`](docs/api/queen-swarm-digest.json) · [`swarm-signal-board.json`](docs/.well-known/swarm-signal-board.json) · `npx -y civicpolicydesk-mcp` · `npm i civicpolicydesk-policy-thresholds-2027` · Atomic Spec: `https://civicpolicydesk.xyz/api/product-spec/{{cc}}/{{branch}}`  ",
+        f"> **Auto-Synced Daily (`{today_str}`)** · **{len(policies)} Active Policy Deadlines** across Global 20 Countries × 60 Dedicated Bespoke Products (`interactive_bespoke_calculator: true` · `pre_checkout_document_scanner: true`).  ",
+        f"> ⚡ **Free Local-Currency Bespoke Calculators & 1-Sec Zero-Upload Browser Doc Pre-Scan (60/60 Branches)**: [{MAIN_ORIGIN}]({MAIN_ORIGIN}/?ref=gh_authority)  ",
+        f"> 🐝 **Queen Swarm v13.2 Public Signal Digest (Machine-Readable JSON)**: [`docs/api/queen-swarm-digest.json`](docs/api/queen-swarm-digest.json) · [`swarm-signal-board.json`](docs/.well-known/swarm-signal-board.json) · `npx -y civicpolicydesk-mcp` · `npm i civicpolicydesk-policy-thresholds-2027` · Atomic Spec: `https://civicpolicydesk.xyz/api/product-spec/{{cc}}/{{branch}}`  ",
         f"> 📊 **Open JSON Dataset (`CC-BY-4.0`)**: [`docs/api/2027-policy-deadlines.json`](docs/api/2027-policy-deadlines.json) · [`datapackage.json`](datapackage.json) · [`docs/ai-directories-status.md`](docs/ai-directories-status.md)  ",
         f"> 🧩 **Free Embeddable Calculator Widget for CPAs & Blogs**: [`docs/embed-calculator.html`]({pages_origin}/embed-calculator.html)  ",
         f"> 🤖 **AI Agent Ready (MCP / A2A / OpenAPI 3.1)**: [`agent.json`]({pages_origin}/.well-known/agent.json) · [`openapi.json`]({pages_origin}/api/openapi.json) · [`mcp-server/`](mcp-server/)  ",
@@ -551,8 +551,8 @@ def build_repo_assets(repo_dir: Path, policies: list, gh_user: str, gh_repo: str
         queen_digest_html = ""
     index_body = f"""
   <div class="hero">
-    <span style="color:#34d399;font-weight:800;font-size:12px">OPEN POLICY DEADLINES MATRIX · UPDATED {today_str}</span>
-    <h1>CivicPolicyDesk v13.0 · Global 20-Country × 60-Product AI-Native Welfare Protocol</h1>
+    <span style="color:#34d399;font-weight:800;font-size:12px">OPEN POLICY DEADLINES MATRIX · UPDATED {today_str} · 60 BESPOKE CALCULATORS + 1s ZERO-UPLOAD DOC PRE-SCANNERS</span>
+    <h1>CivicPolicyDesk v13.2 · Global 20-Country × 60-Bespoke-Product AI-Native Welfare Protocol</h1>
     <p style="font-size:13px;color:#94a3b8;margin:6px 0 12px">🌍 20-Country Smart Search API: <a href="https://civicpolicydesk.xyz/api/smart-policy-search?q=heat+pump" style="color:#38bdf8">/api/smart-policy-search</a> · Atomic Product Spec: <a href="https://civicpolicydesk.xyz/api/product-spec/de/core" style="color:#38bdf8">/api/product-spec/{{cc}}/{{branch}}</a> · 14 Global High-Welfare Jurisdictions: <a href="https://civicpolicydesk.xyz/global/fr">🇫🇷 FR</a> · <a href="https://civicpolicydesk.xyz/global/ch">🇨🇭 CH</a> · <a href="https://civicpolicydesk.xyz/global/at">🇦🇹 AT</a> · <a href="https://civicpolicydesk.xyz/global/nl">🇳🇱 NL</a> · <a href="https://civicpolicydesk.xyz/global/se">🇸🇪 SE</a> · <a href="https://civicpolicydesk.xyz/global/no">🇳🇴 NO</a> · <a href="https://civicpolicydesk.xyz/global/dk">🇩🇰 DK</a> · <a href="https://civicpolicydesk.xyz/global/ie">🇮🇪 IE</a> · <a href="https://civicpolicydesk.xyz/global/es">🇪🇸 ES</a> · <a href="https://civicpolicydesk.xyz/global/sg">🇸🇬 SG</a> · <a href="https://civicpolicydesk.xyz/global/kr">🇰🇷 KR</a> · <a href="https://civicpolicydesk.xyz/global/nz">🇳🇿 NZ</a> · <a href="https://civicpolicydesk.xyz/global/hk">🇭🇰 HK</a> · <a href="https://civicpolicydesk.xyz/global/ae">🇦🇪 AE</a></p>
     <p style="color:#cbd5e1">Tracking <strong>{len(policies)}</strong> statutory deadlines across US, UK, SG, CA, AU, JP &amp; DE. Use our zero-login 3-second calculators to estimate caps and download printable self-filing checklists.</p>
     {nav_html}

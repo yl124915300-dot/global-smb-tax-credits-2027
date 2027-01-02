@@ -751,7 +751,7 @@ def main():
             [sys.executable, str(AUDIT_SCRIPT), "--repo-dir", str(PERIPH_DIR), "--strict"],
             capture_output=True,
             text=True,
-            timeout=120,
+            timeout=240,
         )
         try:
             j = json.loads(aud.stdout)

@@ -51,6 +51,8 @@ MAIN_SITE_CORE_URLS = [
     "https://civicpolicydesk.xyz/p/uk-shop-small-grant-2027",
     "https://civicpolicydesk.xyz/p/au-qld-construction-grant-2027",
     "https://civicpolicydesk.xyz/llms.txt",
+    "https://civicpolicydesk.xyz/llms-full.txt",
+    "https://civicpolicydesk.xyz/api/ai-citations.json",
     "https://civicpolicydesk.xyz/sitemap.xml",
 ]
 
@@ -117,8 +119,13 @@ def collect_whitehat_batch(repo_dir: Path, pages_origin: str, batch_size: int = 
         if len(batch) >= batch_size:
             break
 
-    # Always include hub homepage, GEO benchmark page & sitemap
-    for core_u in (f"{pages_origin}/", f"{pages_origin}/geo-statutory-benchmarks-2027.html", f"{pages_origin}/sitemap.xml"):
+    # Always include hub homepage, GEO benchmark page, Queen Swarm signal board & sitemap
+    for core_u in (
+        f"{pages_origin}/",
+        f"{pages_origin}/geo-statutory-benchmarks-2027.html",
+        f"{pages_origin}/swarm-signal-board.html",
+        f"{pages_origin}/sitemap.xml",
+    ):
         if core_u not in batch:
             batch.append(core_u)
 
@@ -145,7 +152,7 @@ def collect_main_site_sitemap_urls() -> list[str]:
     except Exception:
         try:
             xml = subprocess.check_output(
-                ["curl", "-4", "-sS", "--max-time", "15", "-A", ua, f"https://{MAIN_SITE_HOST}/sitemap.xml"],
+                ["curl", "-sS", "--max-time", "15", "-A", ua, f"https://{MAIN_SITE_HOST}/sitemap.xml"],
                 text=True, timeout=20,
             )
         except Exception:
