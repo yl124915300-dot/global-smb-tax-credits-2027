@@ -1,9 +1,38 @@
 {
-  "schema_version": "12.0.0",
-  "protocol": "CivicPolicyDesk-Queen-Swarm-Public-Digest/12.2",
-  "updated_at": "2027-01-02T07:28:06Z",
+  "schema_version": "13.0.0",
+  "protocol": "CivicPolicyDesk-Queen-Swarm-Public-Digest/13.0",
+  "updated_at": "2027-01-02T09:12:43Z",
   "total_countries": 20,
   "total_branches": 60,
+  "ecosystem_distribution": {
+    "mcp_npx_bridge": {
+      "command": "npx -y civicpolicydesk-mcp",
+      "package": "civicpolicydesk-mcp",
+      "version": "12.2.0",
+      "registry_url": "https://www.npmjs.com/package/civicpolicydesk-mcp",
+      "transport": "stdio-to-streamable-http",
+      "tools_exposed": 10
+    },
+    "npm_thresholds_sdk": {
+      "command": "npm install civicpolicydesk-policy-thresholds-2027",
+      "package": "civicpolicydesk-policy-thresholds-2027",
+      "version": "12.1.0",
+      "registry_url": "https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027",
+      "coverage": "20 countries x 60 branches (zero dependencies)"
+    },
+    "github_release_snapshot": {
+      "tag": "v12.2.0",
+      "release_url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/tag/v12.2.0",
+      "asset_json_url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/download/v12.2.0/global-20-countries-60-branches-2027.json"
+    },
+    "pypi_package": {
+      "command": "pip install civic-policy-deadlines",
+      "registry_url": "https://pypi.org/project/civic-policy-deadlines/"
+    },
+    "huggingface_dataset": {
+      "dataset_url": "https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027"
+    }
+  },
   "product_spec_template": "https://civicpolicydesk.xyz/api/product-spec/{cc}/{branch}",
   "mcp_endpoint": "https://a2a.civicpolicydesk.xyz/mcp",
   "a2a_agent_card": "https://a2a.civicpolicydesk.xyz/.well-known/agent.json",

@@ -531,7 +531,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         except Exception:
             live_coupling_issues.append("sitemap_global_branches:fetch_err")
 
-        # 3f. v11.0 Super DB Pulse & Free/Paid Conversion Lock Assertions
+        # 3f. v13.0 Super DB Pulse (13.0.0 + npm_pkg attribution) & Free/Paid Conversion Lock Assertions
         try:
             cp_pu = subprocess.run(
                 ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}/api/super-db-pulse"],
@@ -539,8 +539,14 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
             )
             p_body, p_code = cp_pu.stdout.rsplit("\n__HTTP:", 1)
             p_obj = json.loads(p_body) if p_code.strip() == "200" else {}
-            if p_code.strip() != "200" or not p_obj.get("ok") or int(p_obj.get("total_branches", 0)) != 60:
-                live_coupling_issues.append(f"super_db_pulse_invalid:http={p_code.strip()}")
+            if (
+                p_code.strip() != "200"
+                or not p_obj.get("ok")
+                or p_obj.get("schema_version") != "13.0.0"
+                or int(p_obj.get("total_branches", 0)) != 60
+                or "npm_pkg" not in (p_obj.get("ai_attribution") or {})
+            ):
+                live_coupling_issues.append(f"super_db_pulse_v13_invalid:http={p_code.strip()}_sv={p_obj.get('schema_version')}")
         except Exception:
             live_coupling_issues.append("super_db_pulse:fetch_err")
         try:
@@ -566,7 +572,7 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
         except Exception:
             live_coupling_issues.append("llms_full_txt:fetch_err")
 
-        # 3h. v12.0 Single-Product AI Spec & Agent Card 12.0.0 Sentinel
+        # 3h. v13.0 Single-Product AI Spec, Agent Card 13.0.0 & Swarm Blackboard Ecosystem Sentinel
         for sp_path in ("/api/product-spec/fr/housing", "/api/product-spec/de/core"):
             try:
                 cp_sp = subprocess.run(
@@ -575,19 +581,48 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
                 )
                 sp_b, sp_c = cp_sp.stdout.rsplit("\n__HTTP:", 1)
                 sp_o = json.loads(sp_b) if sp_c.strip() == "200" else {}
-                if sp_c.strip() != "200" or sp_o.get("schema_version") != "12.0.0":
+                if sp_c.strip() != "200" or sp_o.get("schema_version") != "13.0.0":
                     live_coupling_issues.append(f"product_spec:{sp_path}:http={sp_c.strip()}_v={sp_o.get('schema_version')}")
             except Exception:
                 live_coupling_issues.append(f"product_spec:{sp_path}:fetch_err")
         try:
             cp_ag = subprocess.run(
-                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/12.0", "https://a2a.civicpolicydesk.xyz/.well-known/agent.json"],
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/13.0", "https://a2a.civicpolicydesk.xyz/.well-known/agent.json"],
                 capture_output=True, text=True, timeout=15,
             )
-            if json.loads(cp_ag.stdout).get("version") != "12.0.0":
-                live_coupling_issues.append("agent_card_not_12_0_0")
+            ag_o = json.loads(cp_ag.stdout)
+            if ag_o.get("version") != "13.0.0" or "ecosystem_distribution" not in ag_o:
+                live_coupling_issues.append(f"agent_card_not_13_0_0:v={ag_o.get('version')}")
         except Exception:
-            live_coupling_issues.append("agent_card_12_check:fetch_err")
+            live_coupling_issues.append("agent_card_13_check:fetch_err")
+        try:
+            cp_sb = subprocess.run(
+                ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", "CivicPolicyDesk-DeployVerify/13.0", "https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json"],
+                capture_output=True, text=True, timeout=15,
+            )
+            sb_o = json.loads(cp_sb.stdout)
+            eco = sb_o.get("ecosystem_distribution") or {}
+            if sb_o.get("schema_version") != "13.0.0" or (eco.get("mcp_npx_bridge") or {}).get("command") != "npx -y civicpolicydesk-mcp":
+                live_coupling_issues.append(f"swarm_board_v13_invalid:sv={sb_o.get('schema_version')}")
+        except Exception:
+            live_coupling_issues.append("swarm_board_13_check:fetch_err")
+
+        # 3i. v13.0 14-Country Delivery Workbench Bespoke Playbook Sentinel (Official Portal Path + Evidence + Rebuttal)
+        for deliv_path, must_tokens in (
+            ("/citizen-delivery/global?global_cc=fr&branch=housing", ["v13-bespoke-playbook", "Official Portal Filing Path", "Mandatory Evidence Checklist", "Rejection Rebuttal", "FranceConnect"]),
+            ("/citizen-delivery/global?global_cc=sg&branch=family", ["v13-bespoke-playbook", "Official Portal Filing Path", "Mandatory Evidence Checklist", "Rejection Rebuttal", "LifeSG"]),
+        ):
+            try:
+                cp_dl = subprocess.run(
+                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{deliv_path}"],
+                    capture_output=True, text=True, timeout=15,
+                )
+                dl_b, dl_c = cp_dl.stdout.rsplit("\n__HTTP:", 1)
+                miss_tok = [t for t in must_tokens if t not in dl_b]
+                if dl_c.strip() != "200" or miss_tok or "Step 2 (Redline Audit):" in dl_b:
+                    live_coupling_issues.append(f"global14_delivery:{deliv_path}:http={dl_c.strip()}_miss={','.join(miss_tok)}")
+            except Exception:
+                live_coupling_issues.append(f"global14_delivery:{deliv_path}:fetch_err")
 
     ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
     return {

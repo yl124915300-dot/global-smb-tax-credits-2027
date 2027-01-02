@@ -592,7 +592,7 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
     if paid == 0 and checkouts == 0 and calcs >= 20:
         return {
             "regime": "CIVIC_SERVICE_V4",
-            "regime_cn": "🌍 v12.0 · 全球 60 单品 AI 原生协议 × 蜂王撮合 × AI 热度自进化大脑档",
+            "regime_cn": "🏛️ v13.0 · 全栈生态大一统 × 60单品落地交付 × AI虹吸自进化终极封顶档",
             "global_20_rotation_countries": ["US", "DE", "JP", "UK", "AU", "CA", "FR", "CH", "AT", "NL", "SE", "NO", "DK", "IE", "ES", "SG", "KR", "NZ", "HK", "AE"],
             "global_60_featured_branches": [
                 "https://civicpolicydesk.xyz/global/fr/housing",
@@ -608,7 +608,7 @@ def evaluate_market_regime(funnel_snap: dict, a2a_snap: dict) -> dict:
             "saturated": False,
             "top_share": round(top_share, 3),
             "price_test_recommended": False,
-            "boss_explain": f"v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 {calcs} 次），优先补齐高频办理步骤与官方变动快讯",
+            "boss_explain": f"v13.0 全球20国×60单品与npx/npm/Release生态已大一统封顶（累计测算 {calcs} 次），AI虹吸需求指数正自动引导Agent-2/9倾斜火力",
             "metrics": {"paid": paid, "checkouts": checkouts, "calcs": calcs, "vh": vh, "heat": heat},
             "updated_at": now_iso,
         }
@@ -654,6 +654,21 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
     except Exception:
         pass
 
+    # v13.0: Fold Jarvis Brain AI-Siphon Demand Index (mcp_agent + gpt_action + npm_pkg) into Agent-2 country prioritization
+    ai_siphon_loaded = False
+    try:
+        dir_p = (repo_dir / "state" / "swarm_firepower_directive.json") if repo_dir else (Path(__file__).resolve().parent.parent / "state" / "swarm_firepower_directive.json")
+        if dir_p.exists():
+            dir_obj = json.loads(dir_p.read_text(encoding="utf-8"))
+            for item in (dir_obj.get("ai_siphon_demand_index") or [])[:12]:
+                cc_s = str(item.get("country") or "").lower()
+                idx_v = float(item.get("ai_siphon_demand_index") or 0.0)
+                if cc_s in scores and idx_v > 0:
+                    scores[cc_s] += min(15.0, round(idx_v * 0.15, 2))
+                    ai_siphon_loaded = True
+    except Exception:
+        pass
+
     ranked = sorted(scores.keys(), key=lambda c: (-scores[c], c))
     winner_cc = ranked[0]
     runner_cc = ranked[1]
@@ -667,7 +682,8 @@ def run_agent2_sniper(blackboard: dict, repo_dir: Path = None):
         winner_cc = regime["target_country"]
 
     blackboard["winner_takes_all"] = {
-        "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
+        "formula": "vh_b2c*10 + calcs*1 + ai_siphon_index_boost(v13.0: mcp+gpt+npm)",
+        "ai_siphon_directive_loaded": ai_siphon_loaded,
         "regime": regime_code,
         "scores": {k: round(v, 1) for k, v in scores.items()},
         "top2": [winner_cc] if regime_code == "WINNER_SCALE" else [winner_cc, runner_cc],
@@ -2050,7 +2066,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     elif checkouts > 0 or total_cta > 0:
         sig2_txt = f"🔥 结账破冰（跳收银 {checkouts} 次 / 点击 {total_cta} 次 · 实付 {paid} 笔）"
     else:
-        sig2_txt = "⏳ 待破冰（结账 0 / 点击 0 · 观测 v12.1 单据排雷前置转化）"
+        sig2_txt = "⏳ 待破冰（结账 0 / 点击 0 · 观测 v13.0 排雷前置与60单品生态转化）"
     cap_badge = f"✅ 60/日翻倍配额生效（今日 {a9_today}/{a9_cap}）" if a9_cap >= 60 else f"今日 {a9_today}/{a9_cap}"
     radar_3_lines = [
         "🎯【业务三信号雷达】",

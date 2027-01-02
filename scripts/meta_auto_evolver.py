@@ -954,31 +954,49 @@ def main():
         ai_bots_map = super_db_pulse.get("ai_bots") or {}
         ai_bots_tot = sum(int(v or 0) for v in ai_bots_map.values())
         ai_attr = super_db_pulse.get("ai_attribution") or {}
-        mcp_vh = int(((ai_attr.get("mcp_agent") or {}).get("vh", 0)) or 0)
-        gpt_vh = int(((ai_attr.get("gpt_action") or {}).get("vh", 0)) or 0)
+        mcp_b = ai_attr.get("mcp_agent") or {}
+        gpt_b = ai_attr.get("gpt_action") or {}
+        npm_b = ai_attr.get("npm_pkg") or {}
+        mcp_vh = int(mcp_b.get("vh", 0) or 0)
+        gpt_vh = int(gpt_b.get("vh", 0) or 0)
+        npm_vh = int(npm_b.get("vh", 0) or 0)
+        ai_attr_calcs = int(mcp_b.get("calcs", 0) or 0) + int(gpt_b.get("calcs", 0) or 0) + int(npm_b.get("calcs", 0) or 0)
+        ai_attr_checkouts = int(mcp_b.get("checkouts", 0) or 0) + int(gpt_b.get("checkouts", 0) or 0) + int(npm_b.get("checkouts", 0) or 0)
+        ai_siphon_channel_weight = (mcp_vh + gpt_vh + npm_vh) * 5 + ai_attr_calcs * 8 + ai_attr_checkouts * 20
         ai_siphon_index = []
-        for tb in (super_db_pulse.get("top_branches") or [])[:10]:
+        cc_siphon_totals = {}
+        for tb in (super_db_pulse.get("top_branches") or [])[:12]:
             hits = int(tb.get("hits", 0) or 0)
             cc_u = str(tb.get("country", "")).upper()
             br_s = str(tb.get("branch", "core")).lower()
-            idx_score = round(hits * 10 + ai_bots_tot * 0.5 + (mcp_vh + gpt_vh) * 5, 1)
+            idx_score = round(hits * 10 + ai_bots_tot * 0.5 + ai_siphon_channel_weight, 1)
             ai_siphon_index.append({
                 "country": cc_u,
                 "branch": br_s,
                 "hits": hits,
                 "ai_siphon_demand_index": idx_score,
+                "attribution_boost": ai_siphon_channel_weight,
                 "machine_spec_url": f"https://civicpolicydesk.xyz/api/product-spec/{cc_u.lower()}/{br_s}",
             })
+            if cc_u:
+                cc_siphon_totals[cc_u.lower()] = round(cc_siphon_totals.get(cc_u.lower(), 0.0) + idx_score, 1)
+        priority_countries_ranked = [
+            k for k, _ in sorted(cc_siphon_totals.items(), key=lambda kv: (-kv[1], kv[0]))
+        ]
         directive = {
-            "version": "v12.0",
+            "schema_version": "13.0.0",
+            "version": "v13.0",
             "generated_at": now_iso,
             "ai_bots_total": ai_bots_tot,
             "ai_bots_breakdown": ai_bots_map,
             "ai_attribution": ai_attr,
+            "ai_attribution_channels_vh": {"mcp_agent": mcp_vh, "gpt_action": gpt_vh, "npm_pkg": npm_vh},
+            "ai_siphon_channel_weight": ai_siphon_channel_weight,
             "ai_siphon_demand_index": ai_siphon_index,
+            "priority_countries_ranked": priority_countries_ranked[:8],
             "priority_branches": (super_db_pulse.get("top_branches") or [])[:8],
             "by_country_demand": super_db_pulse.get("by_country") or {},
-            "directive_note": "v12.0 AI-Siphon Feedback Loop: Agent-2 & Agent-9 prioritize highest ai_siphon_demand_index single products.",
+            "directive_note": "v13.0 Unified AI-Siphon Feedback Loop (mcp_agent + gpt_action + npm_pkg): Agent-2 & Agent-9 tilt firepower toward highest ai_siphon_demand_index products.",
         }
         (repo_dir / "state" / "swarm_firepower_directive.json").write_text(
             json.dumps(directive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -987,15 +1005,15 @@ def main():
         pass
 
     sys_prompt = (
-        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v12.2 — Last-Mile Refusal Sniper Mode) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
-        "MISSION & IDENTITY (v12.2 GLOBAL 60-PRODUCT AI-NATIVE PROTOCOL & LAST-MILE REFUSAL SNIPER):\n"
+        "You are Agent 8 (Jarvis Independent Commercial & UX Evolution Brain v13.0 — Unified Ecosystem & Last-Mile Sniper Mode) for CivicPolicyDesk (civicpolicydesk.xyz).\n"
+        "MISSION & IDENTITY (v13.0 GLOBAL 60-PRODUCT AI-NATIVE PROTOCOL & UNIFIED ECOSYSTEM):\n"
         "You serve ordinary citizens across a unified, equal-access 20-country × 60-branch citizen welfare matrix (US, DE, JP, UK, AU, CA, FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE) covering housing, energy/heat-pump, childcare/family, healthcare safety nets, pensions, compliance & tax relief.\n"
         "STRICT CIVIC SERVICE ETHOS: NEVER propose fake urgency, countdown scare tactics, discount coupons, refund guarantees, or hard-sell popups!\n"
-        "ALREADY LIVE ON PRODUCTION v12.1 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
+        "ALREADY LIVE ON PRODUCTION v13.0 (STRICTLY FORBIDDEN to re-propose ANY of these!):\n"
         "- v5.8–v7.1 Dual-Viewport Minimalist Workbench, Instant Clear Result, Post-Calc Watermarked Official Sample Card (#v62WatermarkSample), 18 GEO Q&A Guides, HuggingFace 60-Row 20-Country Open Dataset, 25 External Motherships, 10s Gemini Multimodal PDF/Photo Audit\n"
         "- v8.0–v8.0.2 2027 EDITION, Social Equity & Inclusion Welfare Radar (#v80EquityRadar), Free Summary Memo Card (#v80CopyMemoBtn), Official Hotline Scripts, Dynamic 2027 .ics Rollover\n"
-        "- v9.0–v11.3 Global 20-Country × 60-Branch Equal-Access Matrix, /llms-full.txt, /api/ai-citations.json, 5 AI Search Bots telemetry, /api/super-db-pulse, AI dual attribution (mcp_agent/gpt_action)\n"
-        "- v12.0–v12.1 Atomic /api/product-spec/{cc}/{branch}, 10 MCP Tools, Pre-CTA 1-Second Local PDF/Text Tiered Red-Flag Scanner (#v51PreScanBox directly above #topQuickCta showing Hit #1 free + Hit #2 locked), zero-leak 14-country CTA flow\n"
+        "- v9.0–v11.3 Global 20-Country × 60-Branch Equal-Access Matrix, /llms-full.txt, /api/ai-citations.json, 5 AI Search Bots telemetry, /api/super-db-pulse, AI attribution (mcp_agent/gpt_action/npm_pkg)\n"
+        "- v12.0–v13.0 Atomic /api/product-spec/{cc}/{branch} (13.0.0), 10 MCP Tools, Pre-CTA 1s Local PDF/Text Tiered Red-Flag Scanner (#v51PreScanBox directly above #topQuickCta), 42 bespoke 14-country delivery playbooks (official portal path + evidence checklist + rejection rebuttal), npx -y civicpolicydesk-mcp, npm install civicpolicydesk-policy-thresholds-2027, GitHub Release v12.2.0\n"
         "100% LAST-MILE REFUSAL / CONTRACT-CLAUSE SNIPER MANDATE:\n"
         "- STRICTLY FORBID generic educational/explainer fluff ('what is X', 'general guide to Y').\n"
         "- EVERY evolved_topics entry MUST target an acute, high-willingness-to-pay last-mile pain point: real rejection codes, refund freezes, missing contract clauses, or deadline rescues (e.g. DE KfW 458 aufschiebende Bedingung / Vorhabenbeginn, US IRS CP05/570/971 freeze, JP ふるさと納税 ワンストップ 1月10日 間に合わない, UK DWP PIP Mandatory Reconsideration, AU Medicare EMSN, CA CRA CCB review/RRSP Mar 1).\n"

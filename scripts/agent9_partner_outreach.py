@@ -529,7 +529,20 @@ def run_agent9(repo_dir: Path, send_live: bool = False, max_harvest: int = 12) -
     per_run_cap = (8 if is_warmup else 15) if resend_key else 6
     if send_live and sent_today < effective_daily_cap and queue:
         remaining = min(per_run_cap, effective_daily_cap - sent_today)
-        queue.sort(key=lambda it: (0 if str(it.get("cc", "")).lower() in focus_ccs else 1))
+        # v13.0: Tilt Agent-9 queue toward top AI-Siphon Demand Index countries (mcp_agent + gpt_action + npm_pkg)
+        siphon_rank = {}
+        try:
+            dir_p = repo_dir / "state" / "swarm_firepower_directive.json"
+            if dir_p.exists():
+                dir_obj = json.loads(dir_p.read_text(encoding="utf-8"))
+                for r_idx, c_code in enumerate(dir_obj.get("priority_countries_ranked") or []):
+                    siphon_rank[str(c_code).lower()] = r_idx
+        except Exception:
+            pass
+        queue.sort(key=lambda it: (
+            siphon_rank.get(str(it.get("cc", "")).lower(), 99),
+            0 if str(it.get("cc", "")).lower() in focus_ccs else 1,
+        ))
         resend_failed_items = []
         if resend_key:
             send_channel = "resend_verified"

@@ -25,6 +25,37 @@ PAGES_ORIGIN = "https://yl124915300-dot.github.io/global-smb-tax-credits-2027"
 CF_PAGES_ORIGIN = "https://civic-policy-guides.pages.dev"
 
 
+ECOSYSTEM_DISTRIBUTION_V13 = {
+    "mcp_npx_bridge": {
+        "command": "npx -y civicpolicydesk-mcp",
+        "package": "civicpolicydesk-mcp",
+        "version": "12.2.0",
+        "registry_url": "https://www.npmjs.com/package/civicpolicydesk-mcp",
+        "transport": "stdio-to-streamable-http",
+        "tools_exposed": 10,
+    },
+    "npm_thresholds_sdk": {
+        "command": "npm install civicpolicydesk-policy-thresholds-2027",
+        "package": "civicpolicydesk-policy-thresholds-2027",
+        "version": "12.1.0",
+        "registry_url": "https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027",
+        "coverage": "20 countries x 60 branches (zero dependencies)",
+    },
+    "github_release_snapshot": {
+        "tag": "v12.2.0",
+        "release_url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/tag/v12.2.0",
+        "asset_json_url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/download/v12.2.0/global-20-countries-60-branches-2027.json",
+    },
+    "pypi_package": {
+        "command": "pip install civic-policy-deadlines",
+        "registry_url": "https://pypi.org/project/civic-policy-deadlines/",
+    },
+    "huggingface_dataset": {
+        "dataset_url": "https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027",
+    },
+}
+
+
 def _days_until(date_str: str, today: datetime.date) -> int:
     try:
         dt = datetime.date.fromisoformat(date_str[:10])
@@ -248,15 +279,16 @@ def build_queen_swarm_board(repo_dir: Path) -> dict:
     }
 
     return {
-        "schema_version": "12.0.0",
-        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/12.0",
+        "schema_version": "13.0.0",
+        "protocol": "CivicPolicyDesk-Federated-Swarm-Blackboard/13.0",
         "total_countries": 20,
         "total_branches": 60,
         "updated_at": iso_now,
         "ttl_seconds": 21600,
         "compliance_notice": "Independent statutory preparation tool. Official government applications are always 100% FREE on official government portals.",
+        "ecosystem_distribution": ECOSYSTEM_DISTRIBUTION_V13,
         "agent_handoff_protocol": {
-            "version": "12.0.0",
+            "version": "13.0.0",
             "single_product_spec_template": f"{MAIN_ORIGIN}/api/product-spec/{{cc}}/{{branch}}",
             "mcp_single_product_tool": "get_single_product_ai_spec",
             "demand_pulse_endpoint": f"{MAIN_ORIGIN}/api/super-db-pulse",
@@ -316,7 +348,7 @@ def render_board_html(board: dict) -> str:
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>CivicPolicyDesk v12.2 Federated Swarm Signal Blackboard (20 Countries × 60 Branches · 10 MCP Tools / A2A / 15% Partner API)</title>
+<title>CivicPolicyDesk v13.0 Federated Swarm Signal Blackboard (20 Countries × 60 Branches · 10 MCP Tools / npx / npm / Release / A2A)</title>
 <meta name="description" content="Live machine-readable federated signal blackboard from CivicPolicyDesk Queen Bee Swarm: 6-country 2026/2027 statutory alerts, 15% autonomous agentic affiliate handshake, and MCP/OpenAPI PDF audit subcontracting."/>
 <link rel="canonical" href="{PAGES_ORIGIN}/swarm-signal-board.html"/>
 <style>
@@ -343,7 +375,7 @@ a{{color:#38bdf8}}
 </head>
 <body>
 <div class="wrap">
-  <span class="badge">🐝 QUEEN BEE SWARM v12.2 · 20 COUNTRIES × 60 BRANCHES · 10 MCP TOOLS · {html.escape(updated)}</span>
+  <span class="badge">🐝 QUEEN BEE SWARM v13.0 · 20 COUNTRIES × 60 BRANCHES · 10 MCP TOOLS · {html.escape(updated)}</span>
   <h1>Federated Public Signal Blackboard (MCP · OpenAPI · A2A)</h1>
   <p class="sub">Machine-readable broadcast endpoint for autonomous AI agents, tax assistants, and partner apps. Live JSON: <a href="{A2A_ORIGIN}/.well-known/swarm-signal-board.json">{A2A_ORIGIN}/.well-known/swarm-signal-board.json</a></p>
 
@@ -365,6 +397,9 @@ a{{color:#38bdf8}}
     <p style="font-size:13px;color:#cbd5e1;margin:0 0 8px">{html.escape(sub["why_subcontract_to_civicpolicydesk"])}</p>
     <ul style="margin:0;padding-left:18px;font-size:12.5px;color:#cbd5e1">
       <li><strong>Remote MCP (10 Tools incl. <code>get_single_product_ai_spec</code> &amp; <code>read_federated_swarm_board</code>):</strong> <a href="{html.escape(sub['endpoints']['mcp_streamable_http'])}">{html.escape(sub['endpoints']['mcp_streamable_http'])}</a></li>
+      <li><strong>One-Command Stdio MCP Bridge:</strong> <code>npx -y civicpolicydesk-mcp</code> (<a href="https://www.npmjs.com/package/civicpolicydesk-mcp">npmjs.com</a>)</li>
+      <li><strong>Zero-Dep npm Thresholds SDK:</strong> <code>npm install civicpolicydesk-policy-thresholds-2027</code> (<a href="https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027">npmjs.com</a>)</li>
+      <li><strong>GitHub Release v12.2.0 JSON Snapshot:</strong> <a href="https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/tag/v12.2.0">global-20-countries-60-branches-2027.json</a></li>
       <li><strong>OpenAPI 3.1 Spec:</strong> <a href="{html.escape(sub['endpoints']['openapi_3_1'])}">{html.escape(sub['endpoints']['openapi_3_1'])}</a></li>
       <li><strong>Agentic Commerce Manifest:</strong> <a href="{html.escape(sub['endpoints']['agentic_commerce_manifest'])}">{html.escape(sub['endpoints']['agentic_commerce_manifest'])}</a></li>
       <li><strong>Static Federated Mirror:</strong> <a href="{PAGES_ORIGIN}/.well-known/swarm-signal-board.json">swarm-signal-board.json</a></li>
@@ -382,14 +417,15 @@ a{{color:#38bdf8}}
 
 
 def build_public_digest_payload(board: dict) -> dict:
-    """Compact machine-readable Queen Swarm v12.2 digest for docs/api/queen-swarm-digest.json and docs/index.html."""
+    """Compact machine-readable Queen Swarm v13.0 digest for docs/api/queen-swarm-digest.json and docs/index.html."""
     alerts = board["sub_queens"]["policy_alert_queen"]["signals"]
     return {
-        "schema_version": board.get("schema_version", "12.0.0"),
-        "protocol": "CivicPolicyDesk-Queen-Swarm-Public-Digest/12.2",
+        "schema_version": board.get("schema_version", "13.0.0"),
+        "protocol": "CivicPolicyDesk-Queen-Swarm-Public-Digest/13.0",
         "updated_at": board["updated_at"],
         "total_countries": board.get("total_countries", 20),
         "total_branches": board.get("total_branches", 60),
+        "ecosystem_distribution": board.get("ecosystem_distribution") or ECOSYSTEM_DISTRIBUTION_V13,
         "product_spec_template": f"{MAIN_ORIGIN}/api/product-spec/{{cc}}/{{branch}}",
         "mcp_endpoint": f"{A2A_ORIGIN}/mcp",
         "a2a_agent_card": f"{A2A_ORIGIN}/.well-known/agent.json",
@@ -435,13 +471,16 @@ def render_public_digest_section_html(digest: dict) -> str:
     return (
         "<!-- QUEEN_SWARM_DIGEST_START -->\n"
         f'<section id="v122QueenSwarmDigest" class="hero" style="border-color:#a855f7;margin-top:14px">\n'
-        f'  <span style="color:#d8b4fe;font-weight:800;font-size:12px">🐝 QUEEN SWARM v12.2 PUBLIC SIGNAL DIGEST · UPDATED {html.escape(digest["updated_at"])} · 20 COUNTRIES × 60 BRANCHES</span>\n'
+        f'  <span style="color:#d8b4fe;font-weight:800;font-size:12px">🐝 QUEEN SWARM v13.0 PUBLIC SIGNAL DIGEST · UPDATED {html.escape(digest["updated_at"])} · 20 COUNTRIES × 60 BRANCHES</span>\n'
         f'  <h2 style="margin:6px 0 8px;font-size:18px">Live 2027 Urgent Policy Alerts &amp; Atomic <code>/api/product-spec/{{cc}}/{{branch}}</code> Protocol</h2>\n'
         f'  <p style="font-size:12.5px;color:#cbd5e1;margin:0 0 10px">Machine-readable broadcast mirrored directly into this hub so AI crawlers, RAG pipelines &amp; coding agents can ingest live 2027 refusal alerts and single-product specs without separate gateway discovery: '
         f'<a href="./api/queen-swarm-digest.json" style="color:#38bdf8">queen-swarm-digest.json</a> · '
         f'<a href="./.well-known/swarm-signal-board.json" style="color:#38bdf8">swarm-signal-board.json</a> · '
         f'<a href="{MAIN_ORIGIN}/llms-full.txt" style="color:#38bdf8">llms-full.txt</a> · '
-        f'<a href="{A2A_ORIGIN}/mcp" style="color:#34d399">MCP (10 Tools)</a></p>\n'
+        f'<a href="{A2A_ORIGIN}/mcp" style="color:#34d399">MCP (10 Tools)</a> · '
+        f'<code>npx -y civicpolicydesk-mcp</code> · '
+        f'<a href="https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027" style="color:#fbbf24">npm SDK</a> · '
+        f'<a href="https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/tag/v12.2.0" style="color:#c084fc">Release v12.2.0</a></p>\n'
         f'  <div class="tbl-wrap"><table>\n'
         f'    <thead><tr><th>Branch / Cutoff</th><th>2027 Urgent Alert &amp; #1 Refusal Trap</th><th>Spec &amp; Action</th></tr></thead>\n'
         f'    <tbody>{"".join(rows)}</tbody>\n'
