@@ -1942,7 +1942,7 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         if not isinstance(m, dict):
             continue
         cc_u = str(code).upper()
-        if cc_u not in ("US", "AU", "UK", "GB", "DE", "JP", "CA", "SG"):
+        if cc_u not in ("US", "AU", "UK", "GB", "DE", "JP", "CA", "FR", "CH", "AT", "NL", "SE", "NO", "DK", "IE", "ES", "SG", "KR", "NZ", "HK", "AE"):
             continue
         vh_c = int(m.get("vh_b2c", m.get("vh", 0)) or 0)
         cal_c = int(m.get("calcs", 0) or 0)
@@ -2262,12 +2262,12 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
         c_vh = int(m.get("vh_b2c", m.get("vh", 0)) or 0)
         c_cal = int(m.get("calcs", 0) or 0)
         c_pulse = int(pulse_by_cc.get(code, pulse_by_cc.get(code.lower(), 0)) or 0)
-        score = c_vh * 10 + c_cal * 5 + c_pulse
-        if score > 0 or code in ("US", "DE", "AU", "JP", "UK", "CA"):
-            tag = f"{fl}{c_vh}/{c_cal}" + (f"+{c_pulse}" if c_pulse > 0 and c_vh == 0 else "")
+        score = c_vh * 10 + c_cal * 5 + c_pulse * 0.1
+        if c_vh > 0 or c_cal > 0 or c_pulse > 0 or code in ("US", "DE", "AU", "JP", "UK", "CA"):
+            tag = f"{fl}{c_vh}/{c_cal}"
             ranked_20.append((score, tag))
     ranked_20.sort(key=lambda x: x[0], reverse=True)
-    out.append("🌐 20国实况: " + " ".join(t for _, t in ranked_20[:10]))
+    out.append("🌐 20国实况(活/算): " + " ".join(t for _, t in ranked_20[:10]))
 
     # 6. External syndication assets (dynamic 17/17)
     syn_vh = f_snap.get("syndication_vh") or {}

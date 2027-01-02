@@ -624,6 +624,24 @@ def run_gate_d_business_sentinel(repo_dir: Path, auto_heal: bool = False, skip_l
             except Exception:
                 live_coupling_issues.append(f"global14_delivery:{deliv_path}:fetch_err")
 
+        # 3j. v13.1 Bespoke 60-Product Interactive Calculator & Pre-CTA Scanner Sentinel
+        for b_path, must_toks in (
+            ("/global/fr/housing", ["v131BespokeCalc", "v51PreScanBox", "topQuickCta", "Loyer mensuel hors charges"]),
+            ("/global/fr/energy", ["v131BespokeCalc", "v51PreScanBox", "topQuickCta", "Barème ANAH"]),
+            ("/global/sg/family", ["v131BespokeCalc", "v51PreScanBox", "topQuickCta", "Child Birth Order"]),
+        ):
+            try:
+                cp_b3 = subprocess.run(
+                    ["/usr/bin/curl", "-4", "-sS", "--max-time", "12", "-A", GOOGLEBOT_UA, "-w", "\n__HTTP:%{http_code}", f"{MAIN_ORIGIN}{b_path}"],
+                    capture_output=True, text=True, timeout=15,
+                )
+                b3_body, b3_code = cp_b3.stdout.rsplit("\n__HTTP:", 1)
+                miss_b3 = [t for t in must_toks if t not in b3_body]
+                if b3_code.strip() != "200" or miss_b3:
+                    live_coupling_issues.append(f"v131_bespoke:{b_path}:http={b3_code.strip()}_miss={','.join(miss_b3)}")
+            except Exception:
+                live_coupling_issues.append(f"v131_bespoke:{b_path}:fetch_err")
+
     ok = len(content_issues) == 0 and len(live_coupling_issues) == 0
     return {
         "ok": ok,
