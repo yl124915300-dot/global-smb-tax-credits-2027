@@ -130,7 +130,7 @@ def parse_main_site_policies(llms_txt: str, sitemap_xml: str):
             "cap": cap_m.group(1).strip() if cap_m else "Statutory 2026–2027 Cap",
             "eligibility": elig_m.group(1).strip() if elig_m else "Verify via 3-second rules engine",
             "deadline": dl_m.group(1).strip() if dl_m else "2026-12-31",
-            "calculator_url": (calc_m.group(1).strip() if calc_m else f"{MAIN_ORIGIN}/citizen/{cc if cc in ('us','uk','au','jp','de') else 'us'}") + "?ref=gh_authority",
+            "calculator_url": (lambda _u: f"{_u}{'&' if '?' in _u else '?'}ref=gh_authority")(calc_m.group(1).strip() if calc_m else f"{MAIN_ORIGIN}/citizen/{cc if cc in ('us','uk','au','jp','de') else 'us'}"),
             "category": "SMB Grants & Tax Credits" if ("/p/" in url or any(k in title.lower() for k in ["smb", "business", "sec179", "section 179", "grant", "deduction", "kmu"])) else "Household Benefits & Tax Credits",
         }
 
@@ -149,7 +149,7 @@ def parse_main_site_policies(llms_txt: str, sitemap_xml: str):
             "country": cc.upper(),
             "title": clean_title,
             "url": url,
-            "url_with_ref": f"{url}?ref=gh_authority",
+            "url_with_ref": f"{url}{'&' if '?' in url else '?'}ref=gh_authority",
             "cap": "Statutory 2026–2027 Cap (See 3s Calculator)",
             "eligibility": "Income / residency / SMB criteria verified in 3 seconds",
             "deadline": "2026-12-31",
