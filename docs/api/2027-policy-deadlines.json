@@ -1,10 +1,10 @@
 {
   "name": "global-smb-tax-credits-2027",
   "version": "2027-01-02",
-  "updated_at": "2027-01-02T15:29:24Z",
+  "updated_at": "2027-01-02T19:24:05Z",
   "license": "CC-BY-4.0",
   "authoritative_calculator_hub": "https://civicpolicydesk.xyz/?ref=gh_dataset",
-  "total_policies": 154,
+  "total_policies": 157,
   "countries": [
     "AU",
     "CA",
@@ -15,6 +15,42 @@
     "US"
   ],
   "policies": [
+    {
+      "id": "b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung",
+      "country": "DE",
+      "title": "Elterngeld-Ablehnung wegen 175.000 € zvE-Grenze: Rettung über die 7-Monats-Regel und Werbungskostenabzug",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "Max. Elterngeld",
+      "eligibility": "Elterngeldantrag BEEG",
+      "deadline": "2027-06-30",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs",
+      "country": "DE",
+      "title": "KfW 458: Vorhabenbeginn & aufschiebende Bedingung rechtssicher regeln",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "cap": "max. 22.400 € Zuschuss",
+      "eligibility": "KfW 458 (Zuschussportal)",
+      "deadline": "2027-07-31",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/de?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
+    {
+      "id": "b2c-us-us-irs-cp05-570-971-refund-freeze-fix",
+      "country": "US",
+      "title": "美国IRS收到CP05/570/971退税冻结通知：工资与W-2核对滞后期的催办文书与合规破局",
+      "url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-us-irs-cp05-570-971-refund-freeze-fix.html",
+      "url_with_ref": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "cap": "Full Tax Refund Release",
+      "eligibility": "IRS Notice CP05 / Form 843",
+      "deadline": "2027-04-15",
+      "calculator_url": "https://civicpolicydesk.xyz/citizen/us?ref=swarm_geo",
+      "category": "Swarm Verified Citizen Guide (Red-Team >=85)"
+    },
     {
       "id": "auqld2027",
       "country": "AU",

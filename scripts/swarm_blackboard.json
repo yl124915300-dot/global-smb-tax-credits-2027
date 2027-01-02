@@ -1,6 +1,6 @@
 {
   "run_date": "2027-01-02",
-  "run_ts": "2027-01-02T13:26:20Z",
+  "run_ts": "2027-01-02T19:26:35Z",
   "llm_budget_cap": 8,
   "llm_calls_used": 5,
   "agent1_scouts": [
@@ -19,7 +19,7 @@
       "cc": "ca",
       "country": "Canada",
       "agency": "Canada Revenue Agency (CRA)",
-      "feed_http": 200,
+      "feed_http": 0,
       "live_signal": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31) (Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff))",
       "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
       "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "Middle East crisis updates",
+      "live_signal": "Joint Leaders Statement on the Middle East: 2 January 2027",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -74,19 +74,19 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
-      "seed_query": "irs notice cp05 past 60 days",
+      "slug": "b2c-us-us-irs-cp05-570-971-refund-freeze-fix",
+      "seed_query": "IRS CP05 notice 570 971 refund freeze how long to wait",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "irs notice cp05 past 60 days",
+      "best_query": "IRS CP05 notice 570 971 refund freeze how long to wait",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
-        "query": "irs notice cp05 past 60 days",
-        "title": "IRS Notice CP05 Past 60 Days: Resolution Steps & Form 4442 Expedited Inquiry Guide 2027",
-        "h1": "🇺🇸 IRS Notice CP05 Past 60 Days: Resolution Steps & Form 4442 Expedited Inquiry Guide 2027",
-        "form_code": "Form 4442 / CP05 Response",
-        "cap": "Standard IRS Review Window (60-120 Days)",
+        "slug": "b2c-us-us-irs-cp05-570-971-refund-freeze-fix",
+        "query": "IRS CP05 notice 570 971 refund freeze how long to wait",
+        "title": "美国IRS收到CP05/570/971退税冻结通知：工资与W-2核对滞后期的催办文书与合规破局",
+        "h1": "🇺🇸 美国IRS收到CP05/570/971退税冻结通知：工资与W-2核对滞后期的催办文书与合规破局",
+        "form_code": "IRS Notice CP05 / Form 843",
+        "cap": "Full Tax Refund Release",
         "deadline": "2027-04-15",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
@@ -99,19 +99,19 @@
     },
     {
       "cc": "de",
-      "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
-      "seed_query": "KfW 458 vorhabenbeginn schadensersatz liefervertrag aufschiebende bedingung",
+      "slug": "b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs",
+      "seed_query": "KfW 458 vorhabenbeginn bindend aufschiebende bedingung ablehnung",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "KfW 458 vorhabenbeginn schadensersatz liefervertrag aufschiebende bedingung",
+      "best_query": "KfW 458 vorhabenbeginn bindend aufschiebende bedingung ablehnung",
       "intent_score": 96,
       "b2c_spec": {
-        "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
-        "query": "KfW 458 vorhabenbeginn schadensersatz liefervertrag aufschiebende bedingung",
-        "title": "KfW 458 Heizungsförderung Ablehnung wegen Vorhabenbeginn: Rettung durch aufschiebende Bedingung im Liefervertrag",
-        "h1": "🇩🇪 KfW 458 Heizungsförderung Ablehnung wegen Vorhabenbeginn: Rettung durch aufschiebende Bedingung im Liefervertrag",
-        "form_code": "KfW 458 Zusage / TPB-ID",
-        "cap": "22.400 € Grant",
+        "slug": "b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs",
+        "query": "KfW 458 vorhabenbeginn bindend aufschiebende bedingung ablehnung",
+        "title": "德国KfW 458因“未获批前已开工(Vorhabenbeginn)”遭拒签：14天异议申诉与补救指引",
+        "h1": "🇩🇪 德国KfW 458因“未获批前已开工(Vorhabenbeginn)”遭拒签：14天异议申诉与补救指引",
+        "form_code": "KfW 458 (Zuschussportal)",
+        "cap": "max. 22.400 € Zuschuss",
         "deadline": "2027-07-31",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
@@ -123,27 +123,27 @@
       }
     },
     {
-      "cc": "au",
-      "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
-      "seed_query": "Medicare Safety Net threshold rejection gap myGov claim reconciliation",
+      "cc": "jp",
+      "slug": "b2c-jp-furusato-onestop-kakutei-shinkoku-switch-deadline",
+      "seed_query": "ふるさと納税 ワンストップ特例 間に合わない 確定申告 切替 期限",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Medicare Safety Net threshold rejection gap myGov claim reconciliation",
+      "best_query": "ふるさと納税 ワンストップ特例 間に合わない 確定申告 切替 期限",
       "intent_score": 88,
       "b2c_spec": {
-        "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
-        "query": "Medicare Safety Net threshold rejection gap myGov claim reconciliation",
-        "title": "Medicare Safety Net Out-of-Hospital Threshold Rejection & myGov Gap Reconciliation",
-        "h1": "🇦🇺 Medicare Safety Net Out-of-Hospital Threshold Rejection & myGov Gap Reconciliation",
-        "form_code": "Medicare Claim / Safety Net Register",
-        "cap": "$2,699.10 General Threshold",
-        "deadline": "2027-06-30",
-        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "slug": "b2c-jp-furusato-onestop-kakutei-shinkoku-switch-deadline",
+        "query": "ふるさと納税 ワンストップ特例 間に合わない 確定申告 切替 期限",
+        "title": "ふるさと納税ワンストップ特例無効通知・確定申告への切替と寄付金受領証明書不備のリカバリー",
+        "h1": "🇯🇵 ふるさと納税ワンストップ特例無効通知・確定申告への切替と寄付金受領証明書不備のリカバリー",
+        "form_code": "確定申告書付表 / 寄付金受領証明書",
+        "cap": "全額控除枠",
+        "deadline": "2027-03-15",
+        "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+        "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
         "supporting_docs": [
-          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+          "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+          "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+          "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
         ]
       }
     },
@@ -176,7 +176,7 @@
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
+      "slug": "b2c-us-us-irs-cp05-570-971-refund-freeze-fix",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -186,7 +186,7 @@
     },
     {
       "cc": "DE",
-      "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
+      "slug": "b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -195,47 +195,47 @@
       ]
     },
     {
-      "cc": "AU",
-      "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
-      "score": 100,
-      "passed": true,
-      "rewritten": false,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
-    },
-    {
-      "cc": "DE",
-      "slug": "b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung",
+      "cc": "JP",
+      "slug": "b2c-jp-furusato-onestop-kakutei-shinkoku-switch-deadline",
       "score": 75,
       "passed": false,
       "rewritten": true,
       "notes": [
         "MISSING(+25): Exact official form code in headline/title"
       ]
+    },
+    {
+      "cc": "DE",
+      "slug": "b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
+      "slug": "b2c-us-us-irs-cp05-570-971-refund-freeze-fix",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
+      "slug": "b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
+      "slug": "b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-b2c-cc-irs-notice-cp05-past-60-days.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-us-irs-cp05-570-971-refund-freeze-fix.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -244,7 +244,7 @@
     "submitted": 3
   },
   "_funnel_snap": {
-    "views": 1059,
+    "views": 1063,
     "vh": 185,
     "vh_b2c": 132,
     "vh_inst": 53,
@@ -268,7 +268,7 @@
     "paid": 0,
     "by_country": {
       "US": {
-        "views": 403,
+        "views": 405,
         "vh": 87,
         "vh_b2c": 46,
         "vh_inst": 41,
@@ -277,7 +277,7 @@
         "paid": 0
       },
       "DE": {
-        "views": 158,
+        "views": 159,
         "vh": 41,
         "vh_b2c": 41,
         "vh_inst": 0,
@@ -304,7 +304,7 @@
         "paid": 0
       },
       "UK": {
-        "views": 170,
+        "views": 171,
         "vh": 20,
         "vh_b2c": 20,
         "vh_inst": 0,
@@ -325,16 +325,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 5140,
-    "mcp_calls": 134,
-    "mcp_real_calls": 103,
-    "mcp_probe_calls": 31,
-    "a2a_msgs": 1888,
-    "widget_loads": 302,
+    "agent_card_fetches": 5171,
+    "mcp_calls": 137,
+    "mcp_real_calls": 105,
+    "mcp_probe_calls": 32,
+    "a2a_msgs": 1902,
+    "widget_loads": 310,
     "swarm_board_reads": 1,
     "by_country": {
       "GITH": 2,
-      "US": 1878,
+      "US": 1892,
       "DE": 27,
       "PROBE_OR_OTHER": 10,
       "JP": 3,
@@ -347,7 +347,7 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2027-01-02T13:26:20Z",
+    "ts_utc": "2027-01-02T19:26:35Z",
     "is_baseline": false
   },
   "market_regime": {
@@ -403,7 +403,7 @@
         "uk": 203.0
       }
     },
-    "updated_at": "2027-01-02T13:26:20Z",
+    "updated_at": "2027-01-02T19:26:35Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -461,7 +461,7 @@
       },
       "CA": {
         "flag": "🇨🇦",
-        "http": 200,
+        "http": 0,
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
@@ -875,7 +875,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2027-01-02T13:26:22Z",
+    "checked_at": "2027-01-02T19:26:37Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
     "unchanged": 22,
@@ -904,16 +904,17 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "au"
+    "explore": "jp"
   },
   "topic_fission": {
     "triggered": true,
-    "error": "name 'time' is not defined"
+    "added_count": 0,
+    "slugs": []
   },
   "agent6_l5_proposal": {
-    "title": "在计算结果页直接渲染官方申报表带有官方防伪水印的免登录A4结构化样张预览卡片，彻底消除隐私顾虑并打通付费转斯。",
-    "pain_point_insight": "全站访客126人中产生35次精算(calc率27.8%)，但留资/结账全为0；JP calc率最高(66.7%)而US(17.4%)和UK(15.0%)偏低，转化断层明显。",
-    "breakthrough_play": "正在盘点各国真实搜索高痛点与各渠道转化漏斗，锁定零留资堵点并生成最新长尾落地页草案。",
+    "title": "在计算结果页直接植入零隐私免登录的官方报税/申请表关键字段遮罩样张预览卡片，消除用户盲区并打通付购断层。",
+    "pain_point_insight": "累积浏览132次、精算39次(转化率29.5%)，但留资与付费仍为零。DE(31.7%)与US(21.7%)交互活跃但缺乏转化下发闭环。",
+    "breakthrough_play": "正在盘点20国真实法规节点，对JP、DE、US等高活国补全精准合规拒绝代码与截止期长尾预警方案。",
     "conversion_lift_logic": "SQLite v2.1 进化脑 (gemini-3.5-flash-lite)",
     "countdowns": {
       "dec25": -8,
@@ -936,7 +937,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2027-01-02T13:27:43Z",
+    "audited_at": "2027-01-02T19:27:01Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
     "gate_a_paths": {
       "ok": true,
@@ -993,7 +994,7 @@
       "content_issues": [],
       "partner_queue_by_cc": {
         "us": 60,
-        "de": 31,
+        "de": 23,
         "uk": 46,
         "ca": 37,
         "au": 19
@@ -1204,29 +1205,81 @@
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
     "queue_before": 9,
-    "added_today": 1,
+    "added_today": 5,
     "by_country": {
       "US": 0,
-      "UK": 1,
-      "AU": 0,
+      "UK": 3,
+      "AU": 2,
       "CA": 0
     },
-    "queue_after": 10,
+    "queue_after": 14,
     "kv_written": true,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +1: UK+1 · 日限≤25封)",
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 14 个社区/图书馆节点 (今日新筛 +5: UK+3 / AU+2 · 日限≤25封)",
     "sample_added": [
       {
         "country": "UK",
-        "org_name": "Space Community Centre",
-        "domain": "space.org.uk",
-        "email": "info@space.org.uk",
+        "org_name": "Gxca Community Centre",
+        "domain": "gxca.org.uk",
+        "email": "office@gxca.org.uk",
         "category": "uk_disability_pip_charity",
         "has_resource_page_signal": false,
         "channel": "b2c_community_resource",
         "daily_cap_policy": 25,
         "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?track=life&ref=community_resource_uk",
         "mx_verified": true,
-        "captured_at": "2027-01-02T13:28:27Z"
+        "captured_at": "2027-01-02T19:28:23Z"
+      },
+      {
+        "country": "UK",
+        "org_name": "Supportinghumanity Community Centre",
+        "domain": "supportinghumanity.org",
+        "email": "info@supportinghumanity.org",
+        "category": "uk_disability_pip_charity",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?track=life&ref=community_resource_uk",
+        "mx_verified": true,
+        "captured_at": "2027-01-02T19:28:24Z"
+      },
+      {
+        "country": "UK",
+        "org_name": "Toynbeehall Community Centre",
+        "domain": "toynbeehall.org.uk",
+        "email": "info@toynbeehall.org.uk",
+        "category": "uk_disability_pip_charity",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?track=life&ref=community_resource_uk",
+        "mx_verified": true,
+        "captured_at": "2027-01-02T19:28:25Z"
+      },
+      {
+        "country": "AU",
+        "org_name": "Victoriaplains Public Library",
+        "domain": "victoriaplains.wa.gov.au",
+        "email": "reception@victoriaplains.wa.gov.au",
+        "category": "au_neighbourhood_centre",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/au?ref=community_resource_au",
+        "mx_verified": true,
+        "captured_at": "2027-01-02T19:28:28Z"
+      },
+      {
+        "country": "AU",
+        "org_name": "Canadabay Public Library",
+        "domain": "canadabay.nsw.gov.au",
+        "email": "contactus@canadabay.nsw.gov.au",
+        "category": "au_neighbourhood_centre",
+        "has_resource_page_signal": true,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/au?ref=community_resource_au",
+        "mx_verified": true,
+        "captured_at": "2027-01-02T19:28:32Z"
       }
     ]
   },
@@ -1234,7 +1287,7 @@
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2027-01-02T13:26:20Z",
+    "checked_at": "2027-01-02T19:26:35Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1272,6 +1325,6 @@
     "failed_summary": "",
     "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
-  "ntfy_http": 200,
-  "ntfy_bytes": 909
+  "ntfy_http": 429,
+  "ntfy_bytes": 908
 }

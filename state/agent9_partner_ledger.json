@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T13:29:09.414012Z",
+  "updated_at": "2027-01-02T19:28:53.566215Z",
   "daily_cap": 60,
-  "sent_today": 24,
+  "sent_today": 32,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,9 +9,9 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 203,
-  "queue_size": 185,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 203 家（今日 24/60 · 待发池 185 家 · 本轮新掘 +0）",
+  "total_contacted": 211,
+  "queue_size": 177,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 211 家（今日 32/60 · 待发池 177 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -22,7 +22,7 @@
     "2026-12-30": 32,
     "2026-12-31": 32,
     "2027-01-01": 32,
-    "2027-01-02": 24
+    "2027-01-02": 32
   },
   "contacted_domains": [
     "3q-law.com",
@@ -52,6 +52,7 @@
     "bodmanlaw.com",
     "bosch.com",
     "bs-energy.de",
+    "bv-lebensrecht.de",
     "camusocpa.com",
     "capitolbenefits.com",
     "capserv.com",
@@ -76,6 +77,7 @@
     "davispolk.com",
     "delawareestuary.org",
     "der-rechte-rand.de",
+    "deutsche-klimastiftung.de",
     "deweyleboeuf.com",
     "dgo.legal",
     "digit.business",
@@ -129,9 +131,13 @@
     "ithinkfi.org",
     "janestreet.com",
     "keyenergy.com",
+    "kinderrechte-afrika.org",
+    "klima-allianz.de",
     "klima-konsortium.de",
     "klimahaus-bremerhaven.de",
+    "klimaschutz.de",
     "klimawirtschaft.org",
+    "kse-energie.de",
     "lafamilyforum.org",
     "lambdalegal.org",
     "lambrecht-pfalz.de",
@@ -145,6 +151,7 @@
     "legalseafoods.com",
     "lendup.com",
     "lfcu.org",
+    "lfu.bayern.de",
     "lw.com",
     "mavencostseg.com",
     "maxfeld.legal",
@@ -169,6 +176,7 @@
     "primepartners.com.au",
     "priwatt.de",
     "rechtenstein.de",
+    "rechtschreibrat.com",
     "riveredgeadvisors.com",
     "rsfsocialfinance.org",
     "rwellslaw.com",
@@ -230,70 +238,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "de",
-      "domain": "klimaschutz.de",
-      "email": "agentur@klimaschutz.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.klimaschutz.de/de",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "kse-energie.de",
-      "email": "kundenbetreuung@kse-energie.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.kse-energie.de",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "kinderrechte-afrika.org",
-      "email": "info@kinderrechte-afrika.org",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.kinderrechte-afrika.org",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "bv-lebensrecht.de",
-      "email": "berlin@bv-lebensrecht.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.bundesverband-lebensrecht.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "deutsche-klimastiftung.de",
-      "email": "info@deutsche-klimastiftung.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.deutsche-klimastiftung.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "klima-allianz.de",
-      "email": "info@klima-allianz.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.klima-allianz.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "lfu.bayern.de",
-      "email": "lawinenwarnzentrale@lfu.bayern.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://lawinenwarndienst.bayern.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "rechtschreibrat.com",
-      "email": "info@rechtschreibrat.com",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.rechtschreibrat.com/",
-      "discovered_at": "2026-12-31"
-    },
     {
       "cc": "de",
       "domain": "klimabuendnis.org",
