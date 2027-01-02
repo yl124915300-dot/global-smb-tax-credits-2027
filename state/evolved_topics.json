@@ -1,7 +1,39 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-02T01:26:38Z",
+  "updated_at": "2027-01-02T01:47:45Z",
   "topics": [
+    {
+      "cc": "jp",
+      "track": "core",
+      "slug": "b2c-jp-furusato-onestop-missing",
+      "query": "ふるさと納税 ワンストップ 出し忘れ",
+      "title": "ふるさと納税ワンストップ特例申請の出し忘れ・期限切れ時の確定申告による取り戻し手順",
+      "h1": "🇯🇵 ふるさと納税ワンストップ特例申請の出し忘れ・期限切れ時の確定申告による取り戻し手順",
+      "form_code": "確定申告書B / 寄附金控除証明書",
+      "cap": "全額控除（住民税免除）",
+      "deadline": "2027-03-15",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "针对日本年末至次年3月高频出现的ワンストップ特例漏交痛点，帮助用户通过修正申告一键生成合规申报样张。",
+      "created_at": "2027-01-02T01:47:45Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
+    {
+      "cc": "uk",
+      "track": "life",
+      "slug": "b2c-uk-attendance-allowance-rejected",
+      "query": "attendance allowance rejected",
+      "title": "UK DWP Attendance Allowance Rejected Appeal & Mandatory Reconsideration Guide",
+      "h1": "🇬🇧 UK DWP Attendance Allowance Rejected Appeal & Mandatory Reconsideration Guide",
+      "form_code": "AA1A / CRMR1",
+      "cap": "Up to £101.75 / week",
+      "deadline": "2027-06-30",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "直接回应英国残障老人津贴被拒后的复议诉求，提供精准的12项日常生活描述得分计算与复议信样张生成。",
+      "created_at": "2027-01-02T01:47:45Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "consumed": false
+    },
     {
       "cc": "us",
       "track": "core",
@@ -453,164 +485,6 @@
       ],
       "created_at": "2027-01-01T07:26:22Z",
       "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-jp-b2c-tokyo-zero-emi-jutaku-subsidy-2026-2027",
-      "query": "tokyo zero emi jutaku subsidy max 2400000 deadline 2027",
-      "title": "Tokyo Zero-Emission Housing Guide: Maximize Your ¥2,400,000 Grant Before Deadline",
-      "h1": "🇯🇵 Tokyo Zero-Emission Housing Guide: Maximize Your ¥2,400,000 Grant Before Deadline",
-      "form_code": "Tokyo Zero-Emi Form",
-      "cap": "¥2,400,000",
-      "deadline": "2027-03-31",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2027-01-01T07:26:22Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "admin",
-      "slug": "b2c-jp-jp-b2c-ikukyu-juugyou-kyuufukin-net-wage-guide-2026-2027",
-      "query": "shusshougo kyuugyo shien kyuufukin 10 percent wage cap 471000 yen",
-      "title": "Japan Post-Birth Childcare Support Fund & 10% Wage Shortfall Optimization",
-      "h1": "🇯🇵 Japan Post-Birth Childcare Support Fund & 10% Wage Shortfall Optimization",
-      "form_code": "Employment Insurance Form 14",
-      "cap": "¥471,000/mo",
-      "deadline": "2027-06-30",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2027-01-01T07:26:22Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "uk",
-      "track": "core",
-      "slug": "b2c-uk-uk-b2c-pension-credit-pc1-backdating-attendance-allowance-2026-2027",
-      "query": "dwp pension credit pc1 3 month backdating attendance allowance aa1a",
-      "title": "UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
-      "h1": "🇬🇧 UK DWP Attendance Allowance (AA1A) & Pension Credit (PC1) 3-Month Backdating Guide",
-      "form_code": "AA1A / PC1",
-      "cap": "Variable",
-      "deadline": "2027-04-05",
-      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
-      "supporting_docs": [
-        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-      ],
-      "created_at": "2027-01-01T07:26:22Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "track": "core",
-      "slug": "b2c-au-au-b2c-medicare-safety-net-concessional-threshold-2026-2027",
-      "query": "medicare safety net concessional 861 20 general 2699 10 threshold 2026",
-      "title": "Australia Medicare Safety Net Concessional & General Threshold Optimization 2026-2027",
-      "h1": "🇦🇺 Australia Medicare Safety Net Concessional & General Threshold Optimization 2026-2027",
-      "form_code": "Medicare Claim Form",
-      "cap": "Variable",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2027-01-01T07:26:22Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "admin",
-      "slug": "b2c-de-de-b2c-estg-kinderzuschlag-wohngeld-plus-anrechnung-2026-2027",
-      "query": "kinderzuschlag bkgg bis 297 euro kind wohngeld plus anrechnung 2026",
-      "title": "Germany Kinderzuschlag (§ 6a BKGG) & Wohngeld Plus Integration Guide",
-      "h1": "🇩🇪 Germany Kinderzuschlag (§ 6a BKGG) & Wohngeld Plus Integration Guide",
-      "form_code": "Anlage KiZ / WoGG",
-      "cap": "€297/child",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-      ],
-      "created_at": "2027-01-01T07:26:22Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "ca",
-      "track": "core",
-      "slug": "b2c-ca-ca-b2c-cra-t1-medical-expense-lower-spouse-split-2026-2027",
-      "query": "canada cra t1 medical expense tax credit ita s 118 2 lower spouse split",
-      "title": "Canada CRA T1 Medical Expense Tax Credit (ITA s. 118.2) Lower-Spouse Split Guide",
-      "h1": "🇨🇦 Canada CRA T1 Medical Expense Tax Credit (ITA s. 118.2) Lower-Spouse Split Guide",
-      "form_code": "Schedule 1 / Form RC62",
-      "cap": "Variable",
-      "deadline": "2027-04-30",
-      "fatal_trap": "Failing to open an FHSA before Dec 31 permanently forfeits CA$8,000 in 2026 room; missing either spouse's tax return halts July CCB payments.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "CRA Household Pre-Filing Check (Opening Hook): \"1. Open qualifying FHSA before Dec 31 to lock CA$8,000 room & verify both spouses file on time... [██████████ — exact CRA schedule numbers, AFNI-to-CCB double-leverage table & review response templates unlock in A4 preview]\"",
-      "supporting_docs": [
-        "Latest CRA Notice of Assessment (NOA) verifying RRSP deduction limit and FHSA carryforward room",
-        "RRSP contribution receipts (first 60 days through March 1, 2027) and FHSA opening confirmation",
-        "Both spouses' T1 income slips & primary-caregiver proof (school/daycare letter or lease) for CCB continuity"
-      ],
-      "created_at": "2027-01-01T07:26:22Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "us",
-      "track": "core",
-      "slug": "b2c-us-irs-notice-cp05-delay-resolution",
-      "query": "irs notice cp05 past 60 days",
-      "title": "IRS Notice CP05 Refund Delay: 60-Day Review Resolution & Income Verification Guide",
-      "h1": "🇺🇸 IRS Notice CP05 Refund Delay: 60-Day Review Resolution & Income Verification Guide",
-      "form_code": "Form 8862 / CP05 Response",
-      "cap": "60 Days Strict Statutory Window",
-      "deadline": "2027-04-15",
-      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-      "rationale": "针对美国IRS CP05税号审核及退税拖延高频痛点，提供合规应对与材料补交核算。",
-      "created_at": "2027-01-01T01:47:45Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
-    },
-    {
-      "cc": "uk",
-      "track": "life",
-      "slug": "b2c-uk-pip-mandatory-reconsideration-guide",
-      "query": "dwp pip mandatory reconsideration address",
-      "title": "DWP PIP Mandatory Reconsideration & 12-Descriptor Scoring Appeal Guide",
-      "h1": "🇬🇧 DWP PIP Mandatory Reconsideration & 12-Descriptor Scoring Appeal Guide",
-      "form_code": "PIP MR Form / CRMR1",
-      "cap": "29-Day Appeal Window",
-      "deadline": "2027-06-30",
-      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-      "rationale": "针对英国DWP PIP津贴拒签复议高频搜索需求，提供12项描述符得分精算与申诉信生成。",
-      "created_at": "2027-01-01T01:47:45Z",
-      "engine_used": "gemini-3.5-flash-lite",
-      "consumed": false
     }
   ]
 }

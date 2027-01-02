@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2027-01-01T13:48:04Z",
+  "updated_at": "2027-01-02T01:47:45Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -4567,32 +4567,275 @@
         "a2a_rpc_messages": 1871,
         "widget_loads": 283
       }
-    }
-  ],
-  "active_experiments": [
+    },
     {
-      "exp_id": "exp-2027-01-01-us",
-      "started_at": "2027-01-01T01:47:45Z",
-      "hypothesis": "在US与UK计算结果页直出免登录的官方申报表核心字段遮罩样张，可有效打通从免费精算到付费交付的断层。",
-      "target_country": "US",
-      "target_channel": "seo",
-      "expected_metric": "checkout_conversion_rate",
-      "injected_slugs": [
-        "b2c-us-irs-notice-cp05-delay-resolution",
-        "b2c-uk-pip-mandatory-reconsideration-guide"
-      ],
-      "baseline_totals": {
-        "views": 1005,
+      "ts": "2027-01-02T01:47:45Z",
+      "kv_live": true,
+      "totals": {
+        "views": 1040,
         "vh": 179,
         "vh_b2c": 126,
         "vh_inst": 53,
-        "calcs": 32,
+        "calcs": 35,
         "quote_leads": 0,
         "cta_attempts": 0,
         "checkouts": 0,
         "paid": 0
       },
-      "status": "observing (12.0h/24h)"
+      "by_country": {
+        "US": {
+          "views": 400,
+          "vh": 87,
+          "vh_b2c": 46,
+          "vh_inst": 41,
+          "calcs": 8,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 148,
+          "vh": 35,
+          "vh_b2c": 35,
+          "vh_inst": 0,
+          "calcs": 11,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 203,
+          "vh": 9,
+          "vh_b2c": 9,
+          "vh_inst": 0,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 169,
+          "vh": 20,
+          "vh_b2c": 20,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 108,
+          "vh": 27,
+          "vh_b2c": 15,
+          "vh_inst": 12,
+          "calcs": 7,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "CA": {
+          "views": 12,
+          "vh": 1,
+          "vh_b2c": 1,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 18,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "agentic_checkout": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "geo_benchmark": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "ai_agent_pdf_hook": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "npm_pkg": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "openai_gpt_store": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gh_release": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 13,
+          "vh": 1,
+          "calcs": 16,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 10,
+          "vh": 53,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 999,
+          "vh": 121,
+          "calcs": 9,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 5026,
+        "mcp_tool_calls": 266,
+        "a2a_rpc_messages": 1885,
+        "widget_loads": 293
+      }
+    }
+  ],
+  "active_experiments": [
+    {
+      "exp_id": "exp-2027-01-02-de",
+      "started_at": "2027-01-02T01:47:45Z",
+      "hypothesis": "在JP与DE计算结果页增加零隐私样张实时预览卡片与法规截止倒计时，可有效打通从交互精算到付购的转化断层",
+      "target_country": "DE",
+      "target_channel": "seo",
+      "expected_metric": "calc_to_lead_conversion_rate >= 3.5%",
+      "injected_slugs": [
+        "b2c-jp-furusato-onestop-missing",
+        "b2c-uk-attendance-allowance-rejected"
+      ],
+      "baseline_totals": {
+        "views": 1040,
+        "vh": 179,
+        "vh_b2c": 126,
+        "vh_inst": 53,
+        "calcs": 35,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "status": "observing (0.0h/24h)"
     }
   ],
   "winning_playbooks": [
@@ -4820,6 +5063,21 @@
       "result_delta": {
         "vh_b2c": 2,
         "calcs": 2,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "paid": 0
+      },
+      "verdict": "FAILED_ANTIPATTERN"
+    },
+    {
+      "exp_id": "exp-2027-01-01-us",
+      "evaluated_at": "2027-01-02T01:47:45Z",
+      "hypothesis": "在US与UK计算结果页直出免登录的官方申报表核心字段遮罩样张，可有效打通从免费精算到付费交付的断层。",
+      "target_country": "US",
+      "target_channel": "seo",
+      "result_delta": {
+        "vh_b2c": 0,
+        "calcs": 3,
         "quote_leads": 0,
         "cta_attempts": 0,
         "paid": 0
@@ -5127,6 +5385,20 @@
       "rejected_topics": [],
       "exp_reviews": [
         "实验 exp-2027-01-01-us 仍在24h观察窗(12.0h)，暂不提前下结论"
+      ]
+    },
+    {
+      "ts": "2027-01-02T01:47:45Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
+      "diagnosis_zh": "全站访客126人中产生35次精算(calc率27.8%)，但留资/结账全为0；JP calc率最高(66.7%)而US(17.4%)和UK(15.0%)偏低，转化断层明显。",
+      "accepted_slugs": [
+        "b2c-jp-furusato-onestop-missing",
+        "b2c-uk-attendance-allowance-rejected"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "❌ 实验 exp-2027-01-01-us 24h无显著提升(Δ活人+0/Δ精算+3)，已打入避坑清单"
       ]
     }
   ]
