@@ -1,7 +1,112 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01T19:26:24Z",
+  "updated_at": "2027-01-02T01:26:38Z",
   "topics": [
+    {
+      "cc": "us",
+      "track": "core",
+      "slug": "b2c-us-child-tax-credit-schedule-8812-savers-2026-2027",
+      "query": "how to claim 2026 child tax credit schedule 8812 and savers credit form 8880",
+      "title": "2026 IRS Child Tax Credit Schedule 8812 & Saver's Credit Form 8880 Guide",
+      "h1": "🇺🇸 2026 IRS Child Tax Credit Schedule 8812 & Saver's Credit Form 8880 Guide",
+      "form_code": "Schedule 8812 / Form 8880",
+      "cap": "$2,200 per child",
+      "deadline": "2027-04-15",
+      "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
+        "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
+        "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
+      ],
+      "created_at": "2027-01-02T01:26:38Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "jp",
+      "track": "admin",
+      "slug": "b2c-jp-ikukyu-childcare-leave-support-benefit-2026-2027",
+      "query": "birth childcare leave support benefit net 100 percent wage cap 2026",
+      "title": "Japan Post-Birth Childcare Leave Support Benefit & Short-Time Work Guide",
+      "h1": "🇯🇵 Japan Post-Birth Childcare Leave Support Benefit & Short-Time Work Guide",
+      "form_code": "Employment Insurance Form",
+      "cap": "¥471,000 monthly cap",
+      "deadline": "2027-06-30",
+      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
+      "supporting_docs": [
+        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
+        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
+        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
+      ],
+      "created_at": "2027-01-02T01:26:38Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "admin",
+      "slug": "b2c-de-st-35a-35c-estg-steuerbonus-kinderzuschlag-2026-2027",
+      "query": "paragraph 35a estg handwerkerleistungen steuerbonus wohngeld plus anrechnung 2026",
+      "title": "§35a/§35c EStG Tax Bonus & Kinderzuschlag Wohngeld Plus Integration Guide",
+      "h1": "🇩🇪 §35a/§35c EStG Tax Bonus & Kinderzuschlag Wohngeld Plus Integration Guide",
+      "form_code": "Anlage Haushaltsnahe Aufwendungen",
+      "cap": "Variable Tax Credit",
+      "deadline": "2027-07-31",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-02T01:26:38Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "de",
+      "track": "life",
+      "slug": "b2c-de-elterngeld-beeg-zv-grenze-optimierung-2026-2027",
+      "query": "beeg elterngeld 175000 euro income threshold optimization 7 month rule",
+      "title": "Germany Elterngeld & Tax Class Optimization Guide (BEEG 175.000 € Cap)",
+      "h1": "🇩🇪 Germany Elterngeld & Tax Class Optimization Guide (BEEG 175.000 € Cap)",
+      "form_code": "Elterngeldantrag",
+      "cap": "Statutory Maximum",
+      "deadline": "2027-06-30",
+      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
+      "supporting_docs": [
+        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+      ],
+      "created_at": "2027-01-02T01:26:38Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
+    {
+      "cc": "uk",
+      "track": "core",
+      "slug": "b2c-uk-boiler-upgrade-scheme-grant-standard-boost-2026-2027",
+      "query": "uk boiler upgrade scheme 7500 grant off gas grid 9000 boost 2026 2027",
+      "title": "UK Boiler Upgrade Scheme Heat Pump Grant Guide (£7,500 / £9,000 Boost)",
+      "h1": "🇬🇧 UK Boiler Upgrade Scheme Heat Pump Grant Guide (£7,500 / £9,000 Boost)",
+      "form_code": "BUS Voucher Application",
+      "cap": "£9,000",
+      "deadline": "2027-03-31",
+      "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
+      "rationale": "Agent 8 OODA 自主诊断注入",
+      "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
+      "supporting_docs": [
+        "7-day care & supervision frequency log documenting both daytime and night-time assistance",
+        "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
+        "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
+      ],
+      "created_at": "2027-01-02T01:26:38Z",
+      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+    },
     {
       "cc": "us",
       "track": "core",
@@ -506,111 +611,6 @@
       "created_at": "2027-01-01T01:47:45Z",
       "engine_used": "gemini-3.5-flash-lite",
       "consumed": false
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-jp-mirai-eco-housing-gx-subsidy-2026",
-      "query": "みらいエコ住宅 2026 gx志向型 125万円 申請",
-      "title": "みらいエコ住宅2026（GX志向型125万円・第2期予算枠）完全攻略ガイド",
-      "h1": "🇯🇵 みらいエコ住宅2026（GX志向型125万円・第2期予算枠）完全攻略ガイド",
-      "form_code": "みらいエコ住宅申請様式第1号",
-      "cap": "125万円",
-      "deadline": "2026-12-31",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2027-01-01T01:26:17Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-jp-tokyo-zero-emi-housing-subsidy-2027",
-      "query": "東京ゼロエミ住宅 最大240万円 2027 申請",
-      "title": "東京ゼロエミ住宅（最大240万円・2027年3月31日締切）申請マニュアル",
-      "h1": "🇯🇵 東京ゼロエミ住宅（最大240万円・2027年3月31日締切）申請マニュアル",
-      "form_code": "ゼロエミ住宅助成金交付申請書",
-      "cap": "240万円",
-      "deadline": "2027-03-31",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2027-01-01T01:26:17Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "au",
-      "track": "core",
-      "slug": "b2c-au-3day-child-care-subsidy-ftb-balancing-2026-2027",
-      "query": "3 day child care subsidy ccs guarantee ato ftb balancing",
-      "title": "3-Day Child Care Subsidy (CCS) Guarantee & ATO FTB Balancing Guide",
-      "h1": "🇦🇺 3-Day Child Care Subsidy (CCS) Guarantee & ATO FTB Balancing Guide",
-      "form_code": "Centrelink / ATO FTB Form",
-      "cap": "Subsidized Child Care Hours",
-      "deadline": "2027-06-30",
-      "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
-      "supporting_docs": [
-        "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
-        "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
-        "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
-      ],
-      "created_at": "2027-01-01T01:26:17Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "de",
-      "track": "admin",
-      "slug": "b2c-de-estg-kiz-wohngeld-bonus-2026",
-      "query": "35a 35c estg steuerbonus kinderzuschlag wohngeld plus",
-      "title": "§35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
-      "h1": "🇩🇪 §35a/§35c EStG Steuerbonus & Kinderzuschlag / Wohngeld Plus Anrechnung",
-      "form_code": "Anlage Haushaltsnahe Aufwendungen",
-      "cap": "Variable Tax Relief",
-      "deadline": "2026-12-31",
-      "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
-      "supporting_docs": [
-        "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
-        "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
-        "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-      ],
-      "created_at": "2027-01-01T01:26:17Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-    },
-    {
-      "cc": "jp",
-      "track": "core",
-      "slug": "b2c-jp-tokyo-zero-emi-housing-subsidy-2026-2027",
-      "query": "tokyo zero emi housing grant maximum 2400000 yen application",
-      "title": "Tokyo Zero-Emission Housing Subsidy Guide: Claiming Up to ¥2,400,000",
-      "h1": "🇯🇵 Tokyo Zero-Emission Housing Subsidy Guide: Claiming Up to ¥2,400,000",
-      "form_code": "Zero-Emi App Form",
-      "cap": "¥2,400,000",
-      "deadline": "2027-03-31",
-      "fatal_trap": "みらいエコ住宅GX125万円と東京ゼロエミ240万円の満額併用不可トラップ、および確定申告併用によるワンストップ特例全件自動無効化。",
-      "rationale": "Agent 8 OODA 自主诊断注入",
-      "sample_wording": "提出前チェック・併用判定サンプル（冒頭プレビュー）：「1. 医療費控除・住宅ローン初年度との併用可否と年末12/31決済基準を確認… [██████████ — 全自治体再転記チェック欄・GX×東京ゼロエミ有利判定表の全文はA4プレビューで即時確認]」",
-      "supporting_docs": [
-        "みらいエコ住宅2026（GX・長期優良）と東京ゼロエミ住宅の併用可否確認書＆着工前設計確認書",
-        "寄附金税額控除に係る申告特例申請書（1月10日必着）＋マイナンバーカード両面写し",
-        "住宅取得資金贈与の非課税適用時（12/31締切）の登記事項証明書・請負契約書写し"
-      ],
-      "created_at": "2026-12-31T19:26:15Z",
-      "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
     }
   ]
 }

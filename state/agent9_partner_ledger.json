@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T19:27:41.015009Z",
+  "updated_at": "2027-01-02T01:28:01.418120Z",
   "daily_cap": 60,
-  "sent_today": 32,
+  "sent_today": 8,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,9 +9,9 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 179,
-  "queue_size": 209,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 179 家（今日 32/60 · 待发池 209 家 · 本轮新掘 +0）",
+  "total_contacted": 187,
+  "queue_size": 201,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 187 家（今日 8/60 · 待发池 201 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -21,7 +21,8 @@
     "2026-12-29": 32,
     "2026-12-30": 32,
     "2026-12-31": 32,
-    "2027-01-01": 32
+    "2027-01-01": 32,
+    "2027-01-02": 8
   },
   "contacted_domains": [
     "3q-law.com",
@@ -46,6 +47,7 @@
     "belfry.bc.ca",
     "bergmannpartner.com",
     "bertbrechtgymnasium.de",
+    "bfs-finance.com",
     "bfs-kaelte-klima.de",
     "bodmanlaw.com",
     "bosch.com",
@@ -64,6 +66,7 @@
     "cov.com",
     "cozen.com",
     "crash2.zhihu.com",
+    "creditlife.de",
     "creditplus.de",
     "creditreform.de",
     "cropenergies.de",
@@ -79,6 +82,7 @@
     "ecopowersourceusa.com",
     "email.com",
     "embracehomeloans.com",
+    "energiekontor.de",
     "energieverbraucher.de",
     "energy.de",
     "energycorridor.org",
@@ -114,6 +118,7 @@
     "ithinkfi.org",
     "janestreet.com",
     "keyenergy.com",
+    "klima-konsortium.de",
     "klimahaus-bremerhaven.de",
     "klimawirtschaft.org",
     "lafamilyforum.org",
@@ -151,12 +156,14 @@
     "polarispartners.com",
     "primepartners.com.au",
     "priwatt.de",
+    "rechtenstein.de",
     "riveredgeadvisors.com",
     "rsfsocialfinance.org",
     "rwellslaw.com",
     "s-d-r.org",
     "sandhursttrustees.com.au",
     "sbs-legal.de",
+    "schloss-albrechtsberg.de",
     "simongraeser.law",
     "smartbroker-finance.de",
     "smtg.jp",
@@ -164,6 +171,7 @@
     "solarcookers.org",
     "solarfuelshub.org",
     "solarservicescompany.com",
+    "solarwatt.com",
     "solarwinds.com",
     "sperr-notruf.de",
     "stadt-helmbrechts.de",
@@ -184,6 +192,7 @@
     "townsquaremedia.com",
     "uhcu.org",
     "umcu.org",
+    "umwelt.bremen.de",
     "unendlich-viel-energie.de",
     "uniformlaws.org",
     "unofcu.org",
@@ -205,70 +214,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "de",
-      "domain": "bfs-finance.com",
-      "email": "info@bfs-finance.com",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.bfs-finance.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "creditlife.de",
-      "email": "info-it@creditlife.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.creditlife.net",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "schloss-albrechtsberg.de",
-      "email": "info@schloss-albrechtsberg.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.schloss-albrechtsberg.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "rechtenstein.de",
-      "email": "gemeinde@rechtenstein.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.rechtenstein.de",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "energiekontor.de",
-      "email": "info@energiekontor.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.energiekontor.de",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "klima-konsortium.de",
-      "email": "info@klima-konsortium.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.deutsches-klima-konsortium.de/en/startseite.html",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "umwelt.bremen.de",
-      "email": "lawa@umwelt.bremen.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.lawa.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "solarwatt.com",
-      "email": "info@solarwatt.com",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.solarwatt.de/",
-      "discovered_at": "2026-12-31"
-    },
     {
       "cc": "de",
       "domain": "dmb-rechtsschutz.de",
@@ -1062,6 +1007,374 @@
       "discovered_at": "2026-12-29"
     },
     {
+      "cc": "uk",
+      "domain": "iflaworld.org",
+      "email": "congress@iflaworld.org",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.iflaworld.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "bcpartners.com",
+      "email": "investor.relations@bcpartners.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.bcpartners.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "taxjustice.net",
+      "email": "info@taxjustice.net",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://taxjustice.net",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "binfieldheath.org.uk",
+      "email": "clerk@binfieldheath.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.binfieldheath.org.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "rcpath.org",
+      "email": "business.administration@rcpath.org",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.rcpath.org/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "firmusenergy.co.uk",
+      "email": "furtherinfo@firmusenergy.co.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.firmusenergy.co.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heathcote.waltham.sch.uk",
+      "email": "heathcote.school@heathcote.waltham.sch.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.heathcoteschool.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "genelenergy.com",
+      "email": "info@genelenergy.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.genelenergy.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heathside.surrey.sch.uk",
+      "email": "info@heathside.surrey.sch.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.heathside.surrey.sch.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heatherslawlightrailway.co.uk",
+      "email": "info@heatherslawlightrailway.co.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.heatherslawlightrailway.co.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "heatmag.com",
+      "email": "heat@heatmag.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.heatworld.com/TV/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "holyfamilyhighschool.co.uk",
+      "email": "send@holyfamilyhighschool.co.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.holyfamilyhighschool.co.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "greenergy.com",
+      "email": "mail@greenergy.com",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.greenergy.com",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "alerts.freethought.uk",
+      "email": "cpanel@alerts.freethought.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.leedscitycreditunion.co.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "littleheath.org.uk",
+      "email": "office@littleheath.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.littleheath.org.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "lordlawson.academy",
+      "email": "info@lordlawson.academy",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://lordlawson.academy/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "legalombudsman.org.uk",
+      "email": "enquiries@legalombudsman.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "https://www.legalombudsman.org.uk/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "theathenaeum.org.uk",
+      "email": "reception@theathenaeum.org.uk",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://theathenaeum.org.uk",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "lheath.net",
+      "email": "school@lheath.net",
+      "source": "wd_rx:uk_o0",
+      "source_url": "http://www.lheath.net",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "uk",
+      "domain": "socialfinance.org.uk",
+      "email": "info@socialfinance.org.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.socialfinance.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "bio-nano-consulting.com",
+      "email": "info@bio-nano-consulting.com",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.bio-nano-consulting.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "plantlife.org.uk",
+      "email": "membership@plantlife.org.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.plantlife.org.uk",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "energycomparison.co.uk",
+      "email": "info@energycomparison.co.uk",
+      "source": "wikidata_p5:uk",
+      "source_url": "https://robinhoodenergy.co.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "socialfinance.org",
+      "email": "partnerships@socialfinance.org",
+      "source": "wikidata_p5:uk",
+      "source_url": "http://www.socialfinance.org/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "familyhistoryfederation.com",
+      "email": "info@familyhistoryfederation.com",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "http://www.ffhs.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "ataxia.org.uk",
+      "email": "help@ataxia.org.uk",
+      "source": "wikidata_p3:uk_q2",
+      "source_url": "https://www.ataxia.org.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "ddcreditunion.com",
+      "email": "office@ddcreditunion.com",
+      "source": "wikidata:uk_b1",
+      "source_url": "https://ddcreditunion.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "bellemaisonmortgages.com",
+      "email": "hello@bellemaisonmortgages.com",
+      "source": "wikidata:uk_b1",
+      "source_url": "https://www.bellemaisonmortgages.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "thecpa.co.uk",
+      "email": "info@thecpa.co.uk",
+      "source": "wikidata:uk_b2",
+      "source_url": "https://www.thecpa.co.uk/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "westmillenergy.coop",
+      "email": "info@westmillenergy.coop",
+      "source": "wikidata:uk_b2",
+      "source_url": "http://westmillsolar.coop/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "uk",
+      "domain": "thompsons.law",
+      "email": "enquiries@thompsons.law",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://www.thompsons.law/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "hirose-financial.com",
+      "email": "sales@hirose-financial.com",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://hiroseuk.com/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "gryd.energy",
+      "email": "hello@gryd.energy",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://gryd.energy",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "private.law",
+      "email": "info@private.law",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://private.law",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "dynastylawsolicitors.co.uk",
+      "email": "info@dynastylawsolicitors.co.uk",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://dynastylawsolicitors.co.uk/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "globalcitizensolutions.com",
+      "email": "info@globalcitizensolutions.com",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://www.globalcitizensolutions.com/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "wealthclub.co.uk",
+      "email": "enquiries@wealthclub.co.uk",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://www.wealthclub.co.uk/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "financehealthgroup.com",
+      "email": "info@financehealthgroup.com",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://www.financehealthgroup.com/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "nucleusfinancial.com",
+      "email": "ask@nucleusfinancial.com",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://www.jameshay.co.uk/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "capitalcreditunion.com",
+      "email": "contactus@capitalcreditunion.com",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://www.capitalcreditunion.com/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "apexaccountants.tax",
+      "email": "info@apexaccountants.tax",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://apexaccountants.tax",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "cashbookfinance.co.uk",
+      "email": "info@cashbookfinance.co.uk",
+      "source": "wikidata:uk_vertical",
+      "source_url": "https://www.cashbookfinance.co.uk",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "corporatefinanceinstitute.com",
+      "email": "support@corporatefinanceinstitute.com",
+      "source": "bing:uk_bookkeep",
+      "source_url": "https://corporatefinanceinstitute.com/resources/accounting/bookkeeping-definition/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "eccoaccountants.com",
+      "email": "office@eccoaccountants.com",
+      "source": "wikidata:uk_tax_fin",
+      "source_url": "https://eccoaccountants.com/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "auditconsultinggroup.co.uk",
+      "email": "info@auditconsultinggroup.co.uk",
+      "source": "wikidata",
+      "source_url": "https://auditconsultinggroup.co.uk/",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "cc": "uk",
+      "domain": "globaladvisoryexperts.com",
+      "email": "office@globaladvisoryexperts.com",
+      "source": "wikidata",
+      "source_url": "https://globaladvisoryexperts.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
       "cc": "au",
       "domain": "family.org.au",
       "email": "info@family.org.au",
@@ -1508,374 +1821,6 @@
       "source": "wikidata",
       "source_url": "https://accountor.ca",
       "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "iflaworld.org",
-      "email": "congress@iflaworld.org",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.iflaworld.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "bcpartners.com",
-      "email": "investor.relations@bcpartners.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.bcpartners.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "taxjustice.net",
-      "email": "info@taxjustice.net",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://taxjustice.net",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "binfieldheath.org.uk",
-      "email": "clerk@binfieldheath.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.binfieldheath.org.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "rcpath.org",
-      "email": "business.administration@rcpath.org",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.rcpath.org/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "firmusenergy.co.uk",
-      "email": "furtherinfo@firmusenergy.co.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.firmusenergy.co.uk/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heathcote.waltham.sch.uk",
-      "email": "heathcote.school@heathcote.waltham.sch.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.heathcoteschool.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "genelenergy.com",
-      "email": "info@genelenergy.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.genelenergy.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heathside.surrey.sch.uk",
-      "email": "info@heathside.surrey.sch.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.heathside.surrey.sch.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heatherslawlightrailway.co.uk",
-      "email": "info@heatherslawlightrailway.co.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.heatherslawlightrailway.co.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "heatmag.com",
-      "email": "heat@heatmag.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.heatworld.com/TV/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "holyfamilyhighschool.co.uk",
-      "email": "send@holyfamilyhighschool.co.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.holyfamilyhighschool.co.uk/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "greenergy.com",
-      "email": "mail@greenergy.com",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.greenergy.com",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "alerts.freethought.uk",
-      "email": "cpanel@alerts.freethought.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.leedscitycreditunion.co.uk/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "littleheath.org.uk",
-      "email": "office@littleheath.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.littleheath.org.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "lordlawson.academy",
-      "email": "info@lordlawson.academy",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://lordlawson.academy/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "legalombudsman.org.uk",
-      "email": "enquiries@legalombudsman.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "https://www.legalombudsman.org.uk/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "theathenaeum.org.uk",
-      "email": "reception@theathenaeum.org.uk",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://theathenaeum.org.uk",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "lheath.net",
-      "email": "school@lheath.net",
-      "source": "wd_rx:uk_o0",
-      "source_url": "http://www.lheath.net",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "uk",
-      "domain": "socialfinance.org.uk",
-      "email": "info@socialfinance.org.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.socialfinance.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "bio-nano-consulting.com",
-      "email": "info@bio-nano-consulting.com",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.bio-nano-consulting.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "plantlife.org.uk",
-      "email": "membership@plantlife.org.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.plantlife.org.uk",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "energycomparison.co.uk",
-      "email": "info@energycomparison.co.uk",
-      "source": "wikidata_p5:uk",
-      "source_url": "https://robinhoodenergy.co.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "socialfinance.org",
-      "email": "partnerships@socialfinance.org",
-      "source": "wikidata_p5:uk",
-      "source_url": "http://www.socialfinance.org/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "familyhistoryfederation.com",
-      "email": "info@familyhistoryfederation.com",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "http://www.ffhs.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "ataxia.org.uk",
-      "email": "help@ataxia.org.uk",
-      "source": "wikidata_p3:uk_q2",
-      "source_url": "https://www.ataxia.org.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "ddcreditunion.com",
-      "email": "office@ddcreditunion.com",
-      "source": "wikidata:uk_b1",
-      "source_url": "https://ddcreditunion.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "bellemaisonmortgages.com",
-      "email": "hello@bellemaisonmortgages.com",
-      "source": "wikidata:uk_b1",
-      "source_url": "https://www.bellemaisonmortgages.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "thecpa.co.uk",
-      "email": "info@thecpa.co.uk",
-      "source": "wikidata:uk_b2",
-      "source_url": "https://www.thecpa.co.uk/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "westmillenergy.coop",
-      "email": "info@westmillenergy.coop",
-      "source": "wikidata:uk_b2",
-      "source_url": "http://westmillsolar.coop/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "uk",
-      "domain": "thompsons.law",
-      "email": "enquiries@thompsons.law",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://www.thompsons.law/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "hirose-financial.com",
-      "email": "sales@hirose-financial.com",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://hiroseuk.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "gryd.energy",
-      "email": "hello@gryd.energy",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://gryd.energy",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "private.law",
-      "email": "info@private.law",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://private.law",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "dynastylawsolicitors.co.uk",
-      "email": "info@dynastylawsolicitors.co.uk",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://dynastylawsolicitors.co.uk/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "globalcitizensolutions.com",
-      "email": "info@globalcitizensolutions.com",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://www.globalcitizensolutions.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "wealthclub.co.uk",
-      "email": "enquiries@wealthclub.co.uk",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://www.wealthclub.co.uk/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "financehealthgroup.com",
-      "email": "info@financehealthgroup.com",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://www.financehealthgroup.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "nucleusfinancial.com",
-      "email": "ask@nucleusfinancial.com",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://www.jameshay.co.uk/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "capitalcreditunion.com",
-      "email": "contactus@capitalcreditunion.com",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://www.capitalcreditunion.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "apexaccountants.tax",
-      "email": "info@apexaccountants.tax",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://apexaccountants.tax",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "cashbookfinance.co.uk",
-      "email": "info@cashbookfinance.co.uk",
-      "source": "wikidata:uk_vertical",
-      "source_url": "https://www.cashbookfinance.co.uk",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "corporatefinanceinstitute.com",
-      "email": "support@corporatefinanceinstitute.com",
-      "source": "bing:uk_bookkeep",
-      "source_url": "https://corporatefinanceinstitute.com/resources/accounting/bookkeeping-definition/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "eccoaccountants.com",
-      "email": "office@eccoaccountants.com",
-      "source": "wikidata:uk_tax_fin",
-      "source_url": "https://eccoaccountants.com/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "auditconsultinggroup.co.uk",
-      "email": "info@auditconsultinggroup.co.uk",
-      "source": "wikidata",
-      "source_url": "https://auditconsultinggroup.co.uk/",
-      "discovered_at": "2026-12-29"
-    },
-    {
-      "cc": "uk",
-      "domain": "globaladvisoryexperts.com",
-      "email": "office@globaladvisoryexperts.com",
-      "source": "wikidata",
-      "source_url": "https://globaladvisoryexperts.com/",
-      "discovered_at": "2026-12-30"
     }
   ]
 }

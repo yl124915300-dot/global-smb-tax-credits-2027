@@ -4,7 +4,7 @@
   "name": "CivicPolicyDesk 2026/2027 6-Country × 17-Track Statutory Benefit Cliffs & Refusal Red-Flag Benchmarks",
   "description": "Deterministic 2026/2027 statutory eligibility cliffs, honest zero-eligibility boundaries, legal citations, and top refusal triggers across US, DE, JP, CA, UK, and AU.",
   "version": "5.2.0",
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {
     "@type": "Organization",
@@ -261,7 +261,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark",
       "anonymized_country_demand": {
-        "views": 107,
+        "views": 108,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
@@ -277,7 +277,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=life",
       "anonymized_country_demand": {
-        "views": 107,
+        "views": 108,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
@@ -293,7 +293,7 @@
       "optional_pdf_audit_kit_price": "A$14.90",
       "verify_and_pdf_prescan_url": "https://civicpolicydesk.xyz/citizen/au?ref=geo_benchmark&track=admin",
       "anonymized_country_demand": {
-        "views": 107,
+        "views": 108,
         "vh_b2c": 15,
         "calcs": 7,
         "interaction_rate": 0.467
