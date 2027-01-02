@@ -2028,13 +2028,34 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
 
     # Read Agent 9 B2B2C practitioner widget outreach ledger
     a9_line = ""
+    a9_tot, a9_today, a9_cap, a9_q = 0, 0, 60, 0
     a9_path = Path(__file__).resolve().parent.parent / "state" / "agent9_partner_ledger.json"
     if a9_path.exists():
         try:
             a9_obj = json.loads(a9_path.read_text(encoding="utf-8"))
             a9_line = str(a9_obj.get("ntfy_line") or "").strip()
+            a9_tot = int(a9_obj.get("total_contacted", 0) or 0)
+            a9_today = int(a9_obj.get("sent_today", 0) or 0)
+            a9_cap = int(a9_obj.get("daily_cap", 60) or 60)
+            a9_q = int(a9_obj.get("queue_size", 0) or 0)
         except Exception:
             a9_line = ""
+
+    # Business 3-Signal Radar (v12.1): ① Real Human Calc Ramp ② First Checkout Icebreak ③ Advisor Replies & Doubled Daily Send Cap
+    calc_rate_pct = (main_calcs / vh_b2c * 100.0) if vh_b2c > 0 else 0.0
+    if paid > 0:
+        sig2_txt = f"🎉 已成交破冰（实付 {paid} 笔 / 结账 {checkouts} 次 / 点击 {total_cta} 次）"
+    elif checkouts > 0 or total_cta > 0:
+        sig2_txt = f"🔥 结账破冰（跳收银 {checkouts} 次 / 点击 {total_cta} 次 · 实付 {paid} 笔）"
+    else:
+        sig2_txt = "⏳ 待破冰（结账 0 / 点击 0 · 观测 v12.1 单据排雷前置转化）"
+    cap_badge = f"✅ 60/日翻倍配额生效（今日 {a9_today}/{a9_cap}）" if a9_cap >= 60 else f"今日 {a9_today}/{a9_cap}"
+    radar_3_lines = [
+        "🎯【业务三信号雷达】",
+        f"  ① 真人精算爬坡：累计 {main_calcs} 次（本班 +{delta_calcs} · 散户精算率 {calc_rate_pct:.1f}%）",
+        f"  ② 首笔结账破冰：{sig2_txt}",
+        f"  ③ 顾问回信与发信翻倍：{cap_badge} ｜ 累计触达 {a9_tot} 家 ｜ 待发弹药池 {a9_q} 家（回信监测中）",
+    ]
 
     # Read Agent 8 latest commercial evolution proposal for the boss brief
     brain_line = ""
@@ -2056,6 +2077,8 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
         f"📌【3秒老板结论】{boss_3sec_summary}",
         regime_line,
         *([self_audit_line] if self_audit_line else []),
+        "",
+        *radar_3_lines,
         "",
         f"💰 营收与结账：真实成交 {paid} 笔 | 触发结账 {checkouts} 次 | 📩 留资锁客：{int(f_snap.get('quote_leads_total', 0) or 0)} 人",
         *([v21_delta_line] if v21_delta_line else []),
@@ -2151,7 +2174,7 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     else:
         out.append(f"🛡 封条: ✅5/5全绿(375px/交互/税法/302/{syn_tot}船)")
 
-    # 3. Core revenue & conversion hard numbers
+    # 3. Business 3-Signal Radar (v12.1) + core conversion hard numbers
     vh_b2c = int(f_snap.get("vh_b2c", 0) or 0)
     vh_inst = int(f_snap.get("vh_inst", 0) or 0)
     main_calcs = int(f_snap.get("calcs", 0) or 0)
@@ -2159,6 +2182,24 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     checkouts = int(f_snap.get("checkouts", 0) or 0)
     paid = int(f_snap.get("paid", 0) or 0)
     leads = int(f_snap.get("quote_leads_total", 0) or 0)
+    a7 = blackboard.get("agent7_lead_replenisher") or {}
+    a7_add = int(a7.get("added_today", 0) or 0)
+    a7_q = int(a7.get("queue_after", a7.get("queue_before", 0)) or 0)
+    a9_tot, a9_today, a9_cap, a9_q = 0, 0, 60, 0
+    a9_path = repo_root / "state" / "agent9_partner_ledger.json"
+    if a9_path.exists():
+        try:
+            a9 = json.loads(a9_path.read_text(encoding="utf-8"))
+            a9_tot = int(a9.get("total_contacted", 0) or 0)
+            a9_today = int(a9.get("sent_today", 0) or 0)
+            a9_cap = int(a9.get("daily_cap", 60) or 60)
+            a9_q = int(a9.get("queue_size", 0) or 0)
+        except Exception:
+            pass
+    _calc_rate = (main_calcs / vh_b2c * 100.0) if vh_b2c > 0 else 0.0
+    _ice_tag = f"🎉破冰({paid}付/{checkouts}结)" if paid > 0 else (f"🔥结账破冰({checkouts}结/{total_cta}点)" if (checkouts > 0 or total_cta > 0) else "⏳0结账待破冰")
+    _cap_tag = f"翻倍{a9_today}/{a9_cap}" if a9_cap >= 60 else f"{a9_today}/{a9_cap}"
+    out.append(f"🎯 三信号: ①精算{main_calcs}({_calc_rate:.1f}%) ②{_ice_tag} ③顾问{_cap_tag}(总{a9_tot}·池{a9_q})")
     out.append(f"💰 成交{paid} | 结账{checkouts} | 点击{total_cta} | 精算{main_calcs} | 留资{leads}")
 
     # 4. Active humans & v4.2 ($9.90) pure increment sample progress (0/15 -> 15/15, baseline vh_b2c=75)
@@ -2230,22 +2271,8 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     idx_http = (blackboard.get("indexnow_result") or {}).get("http", "-")
     out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/挂件{w_l}/AI蛛{ai_bots_tot}/归因M{m_vh}G{g_vh} | 新发{len(urls)}·Idx{idx_http}")
 
-    # 8. Agent-7 (libraries) + Agent-9 (B2B2C partners, read fresh post-Corps-D ledger)
-    a7 = blackboard.get("agent7_lead_replenisher") or {}
-    a7_add = int(a7.get("added_today", 0) or 0)
-    a7_q = int(a7.get("queue_after", a7.get("queue_before", 0)) or 0)
-    a9_tot, a9_today, a9_cap, a9_q = 0, 0, 15, 0
-    a9_path = repo_root / "state" / "agent9_partner_ledger.json"
-    if a9_path.exists():
-        try:
-            a9 = json.loads(a9_path.read_text(encoding="utf-8"))
-            a9_tot = int(a9.get("total_contacted", 0) or 0)
-            a9_today = int(a9.get("sent_today", 0) or 0)
-            a9_cap = int(a9.get("daily_cap", 15) or 15)
-            a9_q = int(a9.get("queue_size", 0) or 0)
-        except Exception:
-            pass
-    out.append(f"📬 外联: 馆员+{a7_add}(池{a7_q}) | 顾问触达{a9_tot}(今{a9_today}/{a9_cap}·池{a9_q})")
+    # 8. Agent-7 (libraries) compact status (Agent-9 already highlighted in 3-Signal Radar)
+    out.append(f"📬 馆员外联: +{a7_add}(池{a7_q}) | 顾问回信哨兵就绪")
 
     # 9. Agent-8 1-sentence conclusion fitted cleanly into remaining byte budget (<=1,100B total, zero ugly tail)
     ceo_path = repo_root / "state" / "latest_ceo_proposal.json"

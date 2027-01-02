@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yl124915300-dot/civic-policy-benefit-checker-mcp",
-  "description": "6-country (US/DE/JP/CA/UK/AU) x 17-track 2026/2027 deterministic tax credit, parental leave & benefit verifier (7 MCP tools incl. Agentic Commerce create_statutory_audit_checkout + 10s PDF/photo red-flag audit).",
+  "description": "Global 20-Country x 60-Branch 2027 deterministic citizen welfare, housing, energy, family & tax-credit verifier (10 MCP tools incl. query_global_20_smart_policy_db, get_single_product_ai_spec, read_federated_swarm_board & 10s AI PDF/photo audit).",
   "repository": {
     "url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
     "source": "github",
     "subfolder": "mcp-server"
   },
-  "version": "5.3.0",
+  "version": "12.1.0",
   "remotes": [
     {
       "type": "streamable-http",

@@ -4,7 +4,7 @@
     "yl124915300-dot"
   ],
   "name": "civic-policy-benefit-checker-mcp",
-  "description": "Zero-dependency remote Streamable-HTTP MCP & Agentic Commerce server for US, DE, JP, CA, UK, and AU (6 countries x 17 citizen tracks, 2026/2027 statutory rules): honest zero-eligibility boundaries, #1 refusal red flags, RFC 5545 .ics deadline alerts, 10s multimodal PDF/photo audit links, and native create_statutory_audit_checkout. Official government filing is always 100% free.",
+  "description": "Zero-auth remote Streamable-HTTP MCP & A2A server covering Global 20 Countries x 60 Statutory Policy Branches (2027 welfare, housing, energy, family & tax credits): deterministic caps, #1 refusal redlines, RFC 5545 .ics deadline alerts, atomic /api/product-spec/{cc}/{branch} specs, and 10s AI contract/rejection-letter audit links. Official government filing is always 100% free.",
   "repository": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027",
   "homepage": "https://civicpolicydesk.xyz",
   "dockerfile": "mcp-server/Dockerfile",
@@ -21,6 +21,9 @@
     "get_instant_toolkit_unlock_link",
     "get_express_fiat_checkout",
     "create_statutory_audit_checkout",
-    "redeem_unlocked_filing_kit"
+    "redeem_unlocked_filing_kit",
+    "read_federated_swarm_board",
+    "query_global_20_smart_policy_db",
+    "get_single_product_ai_spec"
   ]
 }

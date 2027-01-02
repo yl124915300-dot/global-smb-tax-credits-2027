@@ -1,7 +1,7 @@
 {
   "name": "civicpolicydesk-policy-thresholds-2027",
-  "version": "1.0.0",
-  "description": "Zero-dependency 2026-2027 statutory benefit caps, income phase-out cliffs, filing deadlines & refusal redlines across 6 countries (US, DE, JP, UK, AU, CA) x 18 citizen tracks.",
+  "version": "12.1.0",
+  "description": "Zero-dependency 2027 Global 20-Country x 60-Branch statutory citizen welfare, housing, energy, family & tax-credit thresholds, filing deadlines & refusal redlines (AI-Native Protocol v12.1).",
   "main": "index.js",
   "types": "index.d.ts",
   "keywords": [
@@ -9,7 +9,10 @@
     "government-benefits",
     "public-policy",
     "civic-tech",
+    "welfare-copilot",
     "statutory-thresholds",
+    "mcp",
+    "a2a",
     "irs",
     "kfw-458",
     "elterngeld",
@@ -17,6 +20,9 @@
     "dwp-pip",
     "cra-ccb",
     "medicare-safety-net",
+    "maprimerenov",
+    "caf-apl",
+    "iras",
     "2027"
   ],
   "homepage": "https://civicpolicydesk.xyz/",

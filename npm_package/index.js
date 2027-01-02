@@ -3,63 +3,85 @@
 const THRESHOLDS = require("./data.json");
 
 /**
- * Return all 18 statutory threshold entries across US, DE, JP, UK, AU, CA.
+ * Return all 60 statutory threshold entries across 20 countries x 60 branches (v12.1).
  */
 function listAll() {
   return THRESHOLDS.slice();
 }
 
 /**
- * Query statutory thresholds by ISO-2 country code and optional track ("core" | "life" | "admin").
- * @param {string} country - US | DE | JP | UK | AU | CA
- * @param {string} [track] - core | life | admin
+ * Return sorted ISO-2 list of all 20 covered countries.
  */
-function getThresholds(country, track) {
+function listCountries() {
+  return Array.from(new Set(THRESHOLDS.map((x) => x.country))).sort();
+}
+
+/**
+ * Query statutory thresholds by ISO-2 country code and optional track/branch slug.
+ * @param {string} [country] - ISO-2 code (US, DE, JP, UK, AU, CA, FR, CH, AT, NL, SE, NO, DK, IE, ES, SG, KR, NZ, HK, AE)
+ * @param {string} [branchOrTrack] - core | life | admin | housing | energy | family | health | tax | compliance | parental
+ */
+function getThresholds(country, branchOrTrack) {
   const cc = String(country || "").trim().toUpperCase();
-  const tr = track ? String(track).trim().toLowerCase() : "";
+  const br = branchOrTrack ? String(branchOrTrack).trim().toLowerCase() : "";
   return THRESHOLDS.filter(
     (item) =>
       (!cc || item.country === cc) &&
-      (!tr || item.track === tr)
+      (!br || item.branch === br || item.track === br)
   );
 }
 
 /**
- * Return the official free 3-second calculator & Q&A guide links for a country and track.
+ * Return direct calculator / branch window & product-spec links for a country and branch.
  * @param {string} country
- * @param {string} [track="core"]
+ * @param {string} [branchOrTrack]
  */
-function getCalculatorLink(country, track = "core") {
-  const matches = getThresholds(country, track);
+function getCalculatorLink(country, branchOrTrack) {
+  const matches = getThresholds(country, branchOrTrack);
   if (matches.length > 0) {
+    const m = matches[0];
     return {
-      country: matches[0].country,
-      track: matches[0].track,
-      program: matches[0].program,
-      calculator_url: matches[0].calculator_url,
-      guide_url: matches[0].guide_url,
+      country: m.country,
+      track: m.track,
+      branch: m.branch,
+      program: m.program,
+      calculator_url: m.calculator_url,
+      branch_url: m.branch_url,
+      guide_url: m.guide_url,
+      official_portal: m.official_portal,
+      product_spec_url: m.product_spec_url,
     };
   }
   return {
     country: String(country || "GLOBAL").toUpperCase(),
-    track: String(track || "core").toLowerCase(),
-    program: "CivicPolicyDesk Global Citizen Hub",
-    calculator_url: "https://civicpolicydesk.xyz/",
-    guide_url: "https://civicpolicydesk.xyz/llms.txt",
+    track: String(branchOrTrack || "core").toLowerCase(),
+    branch: String(branchOrTrack || "core").toLowerCase(),
+    program: "CivicPolicyDesk Global 20-Country Welfare Copilot",
+    calculator_url: "https://civicpolicydesk.xyz/?utm_source=npm_pkg",
+    branch_url: "https://civicpolicydesk.xyz/",
+    guide_url: "https://civicpolicydesk.xyz/llms-full.txt",
+    official_portal: "https://civicpolicydesk.xyz/",
+    product_spec_url: "https://civicpolicydesk.xyz/api/ai-citations.json",
   };
 }
 
 module.exports = {
+  VERSION: "12.1.0",
   THRESHOLDS,
   listAll,
+  listCountries,
   getThresholds,
   getCalculatorLink,
   ENDPOINTS: {
     portal: "https://civicpolicydesk.xyz/",
     llmsTxt: "https://civicpolicydesk.xyz/llms.txt",
+    llmsFullTxt: "https://civicpolicydesk.xyz/llms-full.txt",
+    aiCitations: "https://civicpolicydesk.xyz/api/ai-citations.json",
+    smartSearch: "https://civicpolicydesk.xyz/api/smart-policy-search",
     sitemapXml: "https://civicpolicydesk.xyz/sitemap.xml",
     huggingfaceDataset: "https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027",
     mcpServer: "https://a2a.civicpolicydesk.xyz/mcp",
     a2aAgentCard: "https://a2a.civicpolicydesk.xyz/.well-known/agent.json",
+    swarmBoard: "https://a2a.civicpolicydesk.xyz/.well-known/swarm-signal-board.json",
   },
 };
