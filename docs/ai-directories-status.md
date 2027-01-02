@@ -50,7 +50,7 @@
 | **PyPI (Python)** | `civic-policy-deadlines` | ✅ **LIVE HTTP 200** | https://pypi.org/project/civic-policy-deadlines/ |
 | **HuggingFace Dataset** | `civicpolicydesk/global-citizen-policy-thresholds-2027` | ✅ **LIVE HTTP 200 (60 rows)** | https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027 |
 | **HuggingFace Space** | `civicpolicydesk/global-tax-benefit-calculator-2026` | ✅ **LIVE HTTP 200** | https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026 |
-| **npm (Node.js)** | `civicpolicydesk-policy-thresholds-2027@12.1.0` | 📦 **PACKED & READY** | Pending `NPM_TOKEN` — run `NPM_TOKEN=npm_xxx bash npm_package/publish_npm.sh` |
+| **npm (Node.js)** | `civicpolicydesk-policy-thresholds-2027@12.1.0` | ✅ **LIVE HTTP 200 (20 Countries × 60 Branches)** | https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027 |
 
 ---
 

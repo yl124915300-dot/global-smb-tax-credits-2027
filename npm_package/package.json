@@ -28,7 +28,7 @@
   "homepage": "https://civicpolicydesk.xyz/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yl124915300-dot/global-smb-tax-credits-2027.git",
+    "url": "git+https://github.com/yl124915300-dot/global-smb-tax-credits-2027.git",
     "directory": "npm_package"
   },
   "license": "CC-BY-4.0",
