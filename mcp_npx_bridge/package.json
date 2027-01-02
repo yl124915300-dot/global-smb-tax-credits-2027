@@ -1,0 +1,34 @@
+{
+  "name": "civicpolicydesk-mcp",
+  "version": "12.2.0",
+  "description": "Zero-dependency npx stdio-to-HTTP remote MCP bridge for CivicPolicyDesk Global 20-Country x 60-Branch 2027 Citizen Welfare & Tax Credit Verifier (10 live MCP tools).",
+  "bin": {
+    "civicpolicydesk-mcp": "bin/civicpolicydesk-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-desktop",
+    "cursor",
+    "civic-tech",
+    "government-benefits",
+    "tax-credits",
+    "welfare-copilot",
+    "2027"
+  ],
+  "homepage": "https://civicpolicydesk.xyz/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yl124915300-dot/global-smb-tax-credits-2027.git",
+    "directory": "mcp_npx_bridge"
+  },
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

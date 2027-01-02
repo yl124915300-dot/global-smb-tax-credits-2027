@@ -50,18 +50,33 @@
 | **PyPI (Python)** | `civic-policy-deadlines` | ✅ **LIVE HTTP 200** | https://pypi.org/project/civic-policy-deadlines/ |
 | **HuggingFace Dataset** | `civicpolicydesk/global-citizen-policy-thresholds-2027` | ✅ **LIVE HTTP 200 (60 rows)** | https://huggingface.co/datasets/civicpolicydesk/global-citizen-policy-thresholds-2027 |
 | **HuggingFace Space** | `civicpolicydesk/global-tax-benefit-calculator-2026` | ✅ **LIVE HTTP 200** | https://huggingface.co/spaces/civicpolicydesk/global-tax-benefit-calculator-2026 |
-| **npm (Node.js)** | `civicpolicydesk-policy-thresholds-2027@12.1.0` | ✅ **LIVE HTTP 200 (20 Countries × 60 Branches)** | https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027 |
+| **npm (Node.js Dataset)** | `civicpolicydesk-policy-thresholds-2027@12.1.0` | ✅ **LIVE HTTP 200 (20 Countries × 60 Branches)** | https://www.npmjs.com/package/civicpolicydesk-policy-thresholds-2027 |
+| **npm (`npx` MCP Bridge)** | `civicpolicydesk-mcp@12.2.0` | ✅ **LIVE HTTP 200 (`npx -y civicpolicydesk-mcp`)** | https://www.npmjs.com/package/civicpolicydesk-mcp |
+| **GitHub Release & Topics** | `v12.2.0` (`global-20-countries-60-branches-2027.json`) | ✅ **PUBLISHED (8 Topics + 60-Branch JSON)** | https://github.com/yl124915300-dot/global-smb-tax-credits-2027/releases/tag/v12.2.0 |
 
 ---
 
-## 4. Universal Zero-Auth Remote MCP Config (Claude / Cursor / Windsurf / VS Code)
+## 4. Universal Zero-Auth MCP Config (Claude Desktop / Cursor / Windsurf / VS Code)
 
+**Option A — Native Remote Streamable-HTTP:**
 ```json
 {
   "mcpServers": {
     "civic-policy-benefit-checker": {
       "url": "https://a2a.civicpolicydesk.xyz/mcp",
       "transport": "streamable-http"
+    }
+  }
+}
+```
+
+**Option B — 1-Line `npx` Stdio Bridge (Universal Claude Desktop / Cursor Compatibility):**
+```json
+{
+  "mcpServers": {
+    "civicpolicydesk": {
+      "command": "npx",
+      "args": ["-y", "civicpolicydesk-mcp"]
     }
   }
 }

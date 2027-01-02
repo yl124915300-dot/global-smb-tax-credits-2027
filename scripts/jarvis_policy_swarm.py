@@ -2016,11 +2016,12 @@ def render_boss_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_snap:
     d_vh = int(syn_vh.get("devto", 0) or 0)
     p_vh = int(syn_vh.get("pdf", 0) or 0)
     pypi_vh = int(syn_vh.get("pypi", 0) or 0)
+    npm_vh = int(syn_vh.get("npm", 0) or 0)
     hf_vh = int(syn_vh.get("hf", 0) or 0)
     hfs_vh = int(syn_vh.get("hf_space", 0) or 0)
     o_vh = int(syn_vh.get("oss", 0) or 0)
-    other_oss = max(0, o_vh - pypi_vh - hf_vh - hfs_vh)
-    oss_tail = f" · PyPI {pypi_vh}人 · HF {hf_vh}人 · Space {hfs_vh}人" + (f" · 其余开源 {other_oss}人" if other_oss > 0 else "")
+    other_oss = max(0, o_vh - pypi_vh - npm_vh - hf_vh - hfs_vh)
+    oss_tail = f" · PyPI {pypi_vh}人 · npm {npm_vh}人 · HF {hf_vh}人 · Space {hfs_vh}人" + (f" · 其余开源 {other_oss}人" if other_oss > 0 else "")
     if syn_down:
         down_labels = "、".join(f"{x.get('label')}(HTTP {x.get('http')})" for x in syn_down[:4])
         syn_line = f"🚢 借船截流：🚨 {syn_online}/{syn_total} 在线（异常：{down_labels}）｜ 来客：Gist {g_vh}人 · Zenn {z_vh}人 · Dev.to {d_vh}人 · PDF {p_vh}人{oss_tail}"
@@ -2256,7 +2257,7 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     syn_vh = f_snap.get("syndication_vh") or {}
     syn_tag = f"🚨{syn_on}/{syn_tot}" if syn_down else f"{syn_on}/{syn_tot}在线"
     out.append(
-        f"🚢 借船: {syn_tag}(PyPI{int(syn_vh.get('pypi', 0) or 0)}·Gist{int(syn_vh.get('gist', 0) or 0)}·HF{int(syn_vh.get('hf', 0) or 0)}·Space{int(syn_vh.get('hf_space', 0) or 0)})"
+        f"🚢 借船: {syn_tag}(PyPI{int(syn_vh.get('pypi', 0) or 0)}·npm{int(syn_vh.get('npm', 0) or 0)}·Gist{int(syn_vh.get('gist', 0) or 0)}·HF{int(syn_vh.get('hf', 0) or 0)})"
     )
 
     # 7. AI discovery / tool calls / widget + published guides & IndexNow
@@ -2268,9 +2269,10 @@ def render_mobile_ntfy_brief(blackboard: dict, funnel_snap: dict = None, a2a_sna
     ai_bots_tot = sum(int(v or 0) for v in (pulse_ai_bots or {}).values())
     m_vh = int(((pulse_ai_attr.get("mcp_agent") or {}).get("vh", 0)) or 0)
     g_vh = int(((pulse_ai_attr.get("gpt_action") or {}).get("vh", 0)) or 0)
+    n_vh = int(((pulse_ai_attr.get("npm_pkg") or {}).get("vh", 0)) or 0)
     urls = blackboard.get("agent5_published_pages") or []
     idx_http = (blackboard.get("indexnow_result") or {}).get("http", "-")
-    out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/挂件{w_l}/AI蛛{ai_bots_tot}/归因M{m_vh}G{g_vh} | 新发{len(urls)}·Idx{idx_http}")
+    out.append(f"🤖 AI: 发现{card_f}/工具{mcp_c}/挂件{w_l}/AI蛛{ai_bots_tot}/归因M{m_vh}G{g_vh}N{n_vh} | 新发{len(urls)}·Idx{idx_http}")
 
     # 8. Agent-7 (libraries) compact status (Agent-9 already highlighted in 3-Signal Radar)
     out.append(f"📬 馆员外联: +{a7_add}(池{a7_q}) | 顾问回信哨兵就绪")
