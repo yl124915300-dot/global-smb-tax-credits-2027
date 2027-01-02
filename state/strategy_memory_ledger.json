@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "created_at": "2026-12-21T11:12:47Z",
-  "updated_at": "2027-01-02T01:47:45Z",
+  "updated_at": "2027-01-02T13:47:44Z",
   "day0_baseline": {
     "ts": "2026-12-21T11:12:47Z",
     "kv_live": true,
@@ -4810,6 +4810,249 @@
         "a2a_rpc_messages": 1885,
         "widget_loads": 293
       }
+    },
+    {
+      "ts": "2027-01-02T13:47:44Z",
+      "kv_live": true,
+      "totals": {
+        "views": 1059,
+        "vh": 185,
+        "vh_b2c": 132,
+        "vh_inst": 53,
+        "calcs": 39,
+        "quote_leads": 0,
+        "cta_attempts": 0,
+        "checkouts": 0,
+        "paid": 0
+      },
+      "by_country": {
+        "US": {
+          "views": 403,
+          "vh": 87,
+          "vh_b2c": 46,
+          "vh_inst": 41,
+          "calcs": 10,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "DE": {
+          "views": 158,
+          "vh": 41,
+          "vh_b2c": 41,
+          "vh_inst": 0,
+          "calcs": 13,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "JP": {
+          "views": 207,
+          "vh": 9,
+          "vh_b2c": 9,
+          "vh_inst": 0,
+          "calcs": 6,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "UK": {
+          "views": 170,
+          "vh": 20,
+          "vh_b2c": 20,
+          "vh_inst": 0,
+          "calcs": 3,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "AU": {
+          "views": 109,
+          "vh": 27,
+          "vh_b2c": 15,
+          "vh_inst": 12,
+          "calcs": 7,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "CA": {
+          "views": 12,
+          "vh": 1,
+          "vh_b2c": 1,
+          "vh_inst": 0,
+          "calcs": 0,
+          "quote_leads": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "by_channel": {
+        "pypi_pkg": {
+          "views": 18,
+          "vh": 4,
+          "calcs": 10,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "agentic_checkout": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "geo_benchmark": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "ai_agent_pdf_hook": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "npm_pkg": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "openai_gpt_store": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_space_app": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "hf_dataset": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gh_release": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "gist_cheatsheet": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "zenn_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "devto_article": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "pdf_seo_organic": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "email_quote_recall": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "policy_diff_flash": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "seo": {
+          "views": 13,
+          "vh": 1,
+          "calcs": 17,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "library": {
+          "views": 10,
+          "vh": 53,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "mcp_a2a": {
+          "views": 0,
+          "vh": 0,
+          "calcs": 0,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        },
+        "direct_other": {
+          "views": 1018,
+          "vh": 127,
+          "calcs": 12,
+          "cta_attempts": 0,
+          "checkouts": 0,
+          "paid": 0
+        }
+      },
+      "a2a_mcp": {
+        "agent_card_fetches": 5141,
+        "mcp_tool_calls": 268,
+        "a2a_rpc_messages": 1889,
+        "widget_loads": 303
+      }
     }
   ],
   "active_experiments": [
@@ -4835,7 +5078,7 @@
         "checkouts": 0,
         "paid": 0
       },
-      "status": "observing (0.0h/24h)"
+      "status": "observing (12.0h/24h)"
     }
   ],
   "winning_playbooks": [
@@ -5399,6 +5642,20 @@
       "rejected_topics": [],
       "exp_reviews": [
         "❌ 实验 exp-2027-01-01-us 24h无显著提升(Δ活人+0/Δ精算+3)，已打入避坑清单"
+      ]
+    },
+    {
+      "ts": "2027-01-02T13:47:44Z",
+      "engine_used": "gemini-3.5-flash-lite",
+      "diagnosis_code": "LEAD_TO_PAID_GAP",
+      "diagnosis_zh": "累积浏览132次、精算39次(转化率29.5%)，但留资与付费仍为零。DE(31.7%)与US(21.7%)交互活跃但缺乏转化下发闭环。",
+      "accepted_slugs": [
+        "b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs",
+        "b2c-us-us-irs-cp05-570-971-refund-freeze-fix"
+      ],
+      "rejected_topics": [],
+      "exp_reviews": [
+        "实验 exp-2027-01-02-de 仍在24h观察窗(12.0h)，暂不提前下结论"
       ]
     }
   ]

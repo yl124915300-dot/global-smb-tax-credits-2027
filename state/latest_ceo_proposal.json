@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2027-01-02T01:47:45Z",
+  "generated_at": "2027-01-02T13:47:44Z",
   "engine_used": "gemini-3.5-flash-lite",
   "is_day0_baseline": false,
-  "diagnosis_code": "HIGH_CALC_ZERO_CLICK_ZERO_LEAD",
-  "diagnosis_zh": "全站访客126人中产生35次精算(calc率27.8%)，但留资/结账全为0；JP calc率最高(66.7%)而US(17.4%)和UK(15.0%)偏低，转化断层明显。",
-  "autonomous_action_zh": "正在盘点各国真实搜索高痛点与各渠道转化漏斗，锁定零留资堵点并生成最新长尾落地页草案。",
-  "main_site_ceo_proposal_zh": "在计算结果页直接渲染官方申报表带有官方防伪水印的免登录A4结构化样张预览卡片，彻底消除隐私顾虑并打通付费转斯。",
+  "diagnosis_code": "LEAD_TO_PAID_GAP",
+  "diagnosis_zh": "累积浏览132次、精算39次(转化率29.5%)，但留资与付费仍为零。DE(31.7%)与US(21.7%)交互活跃但缺乏转化下发闭环。",
+  "autonomous_action_zh": "正在盘点20国真实法规节点，对JP、DE、US等高活国补全精准合规拒绝代码与截止期长尾预警方案。",
+  "main_site_ceo_proposal_zh": "在计算结果页直接植入零隐私免登录的官方报税/申请表关键字段遮罩样张预览卡片，消除用户盲区并打通付购断层。",
   "injected_topics": [
     {
-      "cc": "jp",
-      "slug": "b2c-jp-furusato-onestop-missing",
-      "title": "ふるさと納税ワンストップ特例申請の出し忘れ・期限切れ時の確定申告による取り戻し手順"
+      "cc": "de",
+      "slug": "b2c-de-de-kfw458-vorhabenbeginn-ablehnung-reurs",
+      "title": "德国KfW 458因“未获批前已开工(Vorhabenbeginn)”遭拒签：14天异议申诉与补救指引"
     },
     {
-      "cc": "uk",
-      "slug": "b2c-uk-attendance-allowance-rejected",
-      "title": "UK DWP Attendance Allowance Rejected Appeal & Mandatory Reconsideration Guide"
+      "cc": "us",
+      "slug": "b2c-us-us-irs-cp05-570-971-refund-freeze-fix",
+      "title": "美国IRS收到CP05/570/971退税冻结通知：工资与W-2核对滞后期的催办文书与合规破局"
     }
   ],
   "rejected_topics": [],
   "exp_reviews": [
-    "❌ 实验 exp-2027-01-01-us 24h无显著提升(Δ活人+0/Δ精算+3)，已打入避坑清单"
+    "实验 exp-2027-01-02-de 仍在24h观察窗(12.0h)，暂不提前下结论"
   ],
-  "ntfy_one_liner": "全站访客126人中产生35次精算(calc率27.8%)，但留资/结账全为0；JP calc率最高(66.7%)而US(17.4%)和UK(15.0%)偏低，转化断层明显。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页直接渲染官方申报表带有官方防伪水印的免登录A4结构化样张预览卡片，彻底消除隐私顾虑并打通付费转斯。"
+  "ntfy_one_liner": "累积浏览132次、精算39次(转化率29.5%)，但留资与付费仍为零。DE(31.7%)与US(21.7%)交互活跃但缺乏转化下发闭环。｜已自主注入2个高痛点长尾词；主站建议：在计算结果页直接植入零隐私免登录的官方报税/申请表关键字段遮罩样张预览卡片，消除用户盲区并打通付购断层。"
 }
