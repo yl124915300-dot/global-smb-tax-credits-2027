@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T07:27:55.962956Z",
+  "updated_at": "2027-01-02T13:29:09.414012Z",
   "daily_cap": 60,
-  "sent_today": 16,
+  "sent_today": 24,
   "sent_this_run": 8,
   "newly_queued": 0,
   "source_hits": {
@@ -9,9 +9,9 @@
     "bing": 0,
     "ddg": 0
   },
-  "total_contacted": 195,
-  "queue_size": 193,
-  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 195 家（今日 16/60 · 待发池 193 家 · 本轮新掘 +0）",
+  "total_contacted": 203,
+  "queue_size": 185,
+  "ntfy_line": "🤝 B2B2C 行业伙伴渗透：累计触达 203 家（今日 24/60 · 待发池 185 家 · 本轮新掘 +0）",
   "send_channel": "resend_verified",
   "daily_sent": {
     "2026-12-25": 1,
@@ -22,7 +22,7 @@
     "2026-12-30": 32,
     "2026-12-31": 32,
     "2027-01-01": 32,
-    "2027-01-02": 16
+    "2027-01-02": 24
   },
   "contacted_domains": [
     "3q-law.com",
@@ -75,12 +75,14 @@
     "cwan.com",
     "davispolk.com",
     "delawareestuary.org",
+    "der-rechte-rand.de",
     "deweyleboeuf.com",
     "dgo.legal",
     "digit.business",
     "diodav.org",
     "dmb-rechtsschutz.de",
     "ecopowersourceusa.com",
+    "eike-klima-energie.eu",
     "email.com",
     "embracehomeloans.com",
     "energie-bkk.de",
@@ -90,13 +92,16 @@
     "energy.de",
     "energycorridor.org",
     "energymedicineprofessionalassociation.com",
+    "energywatchgroup.org",
     "enrolledagent.com",
     "ernstings-family.com",
+    "europeanfinanceforum.de",
     "financemadesimple.de",
     "firstcitizens.com",
     "firstmarkcu.org",
     "fitchsolutions.com",
     "foleyhoag.com",
+    "forum-menschenrechte.de",
     "fsforum.com",
     "gemeinde-lambrechtshagen.de",
     "genworth.com",
@@ -104,11 +109,13 @@
     "gibsondunn.com",
     "goro.law",
     "grandbayfinancial.com",
+    "green-planet-energy.de",
     "grsm.com",
     "guggenheimpartners.com",
     "gw-strafrecht.de",
     "hasnerlaw.com",
     "haug.law",
+    "herbrechtingen.de",
     "hinshawlaw.com",
     "hokugin.co.jp",
     "holyfamilyacademy.org",
@@ -169,6 +176,7 @@
     "sandhursttrustees.com.au",
     "sbs-legal.de",
     "schloss-albrechtsberg.de",
+    "sefe-energy.de",
     "simongraeser.law",
     "smartbroker-finance.de",
     "smtg.jp",
@@ -222,70 +230,6 @@
     "zionsbancorp.com"
   ],
   "queue": [
-    {
-      "cc": "de",
-      "domain": "europeanfinanceforum.de",
-      "email": "office@europeanfinanceforum.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.europeanfinanceforum.org/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "sefe-energy.de",
-      "email": "info@sefe-energy.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.sefe-energy.eu/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "energywatchgroup.org",
-      "email": "office@energywatchgroup.org",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://energywatchgroup.org/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "herbrechtingen.de",
-      "email": "redaktion-br@herbrechtingen.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.herbrechtingen.de",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "forum-menschenrechte.de",
-      "email": "kontakt@forum-menschenrechte.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.forum-menschenrechte.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "eike-klima-energie.eu",
-      "email": "info@eike-klima-energie.eu",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://www.eike-klima-energie.eu/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "der-rechte-rand.de",
-      "email": "abo@der-rechte-rand.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "http://www.der-rechte-rand.de/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "de",
-      "domain": "green-planet-energy.de",
-      "email": "info@green-planet-energy.de",
-      "source": "wd_p3:de_o0",
-      "source_url": "https://green-planet-energy.de/",
-      "discovered_at": "2026-12-31"
-    },
     {
       "cc": "de",
       "domain": "klimaschutz.de",
@@ -951,6 +895,158 @@
       "discovered_at": "2026-12-29"
     },
     {
+      "cc": "au",
+      "domain": "family.org.au",
+      "email": "info@family.org.au",
+      "source": "wd_rx:au_o0",
+      "source_url": "http://www.family.org.au",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "edlenergy.com",
+      "email": "cullerinwindfarm@edlenergy.com",
+      "source": "wd_rx:au_o0",
+      "source_url": "https://edlenergy.com/project/cullerin-range/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "cpaaustralia.com.au",
+      "email": "no_reply@cpaaustralia.com.au",
+      "source": "wd_rx:au_o0",
+      "source_url": "https://www.cpaaustralia.com.au/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "kingstonheath.melbourne",
+      "email": "info@kingstonheath.melbourne",
+      "source": "wd_rx:au_o0",
+      "source_url": "http://www.kingstonheath.com.au",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "coleamballysolarfarm.com.au",
+      "email": "contact@coleamballysolarfarm.com.au",
+      "source": "wd_rx:au_o0",
+      "source_url": "https://coleamballysolarfarm.com.au/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "energystoragerights.com",
+      "email": "info@energystoragerights.com",
+      "source": "wd_rx:au_o0",
+      "source_url": "http://www.energystoragerights.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "bossenergy.com",
+      "email": "boss@bossenergy.com",
+      "source": "wd_rx:au_o0",
+      "source_url": "https://bossenergy.com/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "goyderenergy.com.au",
+      "email": "contact@goyderenergy.com.au",
+      "source": "wd_rx:au_o0",
+      "source_url": "https://goyderenergy.com.au/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "mortgagebrokermelbourne.net.au",
+      "email": "info@mortgagebrokermelbourne.net.au",
+      "source": "wd_rx:au_o0",
+      "source_url": "https://mortgagebrokermelbourne.net.au/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "switchboardfinance.com.au",
+      "email": "hello@switchboardfinance.com.au",
+      "source": "wd_p0:au_o0_q0",
+      "source_url": "https://www.switchboardfinance.com.au",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "financfy.com.au",
+      "email": "approvals@financfy.com.au",
+      "source": "wd_p0:au_o0_q0",
+      "source_url": "https://financfy.com.au/",
+      "discovered_at": "2026-12-31"
+    },
+    {
+      "cc": "au",
+      "domain": "thesmithfamily.com.au",
+      "email": "tsfmktg@thesmithfamily.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.thesmithfamily.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "taxinstitute.com.au",
+      "email": "tti@taxinstitute.com.au",
+      "source": "wikidata_p3:au_q2",
+      "source_url": "https://www.taxinstitute.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "palisadepartners.com.au",
+      "email": "enquiries@palisadepartners.com.au",
+      "source": "wikidata:au_b1",
+      "source_url": "https://palisadepartners.com.au/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "suncoastgreenenergyau.com",
+      "email": "info@suncoastgreenenergyau.com",
+      "source": "wikidata:au_b1",
+      "source_url": "https://suncoastgreenenergyau.com/",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "solarbatterygroup.com.au",
+      "email": "hello@solarbatterygroup.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://solarbatterygroup.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "choiceenergy.com.au",
+      "email": "info@choiceenergy.com.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.choiceenergy.com.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "academyoflaw.org.au",
+      "email": "aalsecretariat@academyoflaw.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://www.academyoflaw.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
+      "cc": "au",
+      "domain": "smartenergy.org.au",
+      "email": "info@smartenergy.org.au",
+      "source": "wikidata:au_b2",
+      "source_url": "https://smartenergy.org.au",
+      "discovered_at": "2026-12-30"
+    },
+    {
       "cc": "ca",
       "domain": "toronto.ca",
       "email": "stlawrencemarket@toronto.ca",
@@ -1612,158 +1708,6 @@
       "email": "office@globaladvisoryexperts.com",
       "source": "wikidata",
       "source_url": "https://globaladvisoryexperts.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "family.org.au",
-      "email": "info@family.org.au",
-      "source": "wd_rx:au_o0",
-      "source_url": "http://www.family.org.au",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "edlenergy.com",
-      "email": "cullerinwindfarm@edlenergy.com",
-      "source": "wd_rx:au_o0",
-      "source_url": "https://edlenergy.com/project/cullerin-range/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "cpaaustralia.com.au",
-      "email": "no_reply@cpaaustralia.com.au",
-      "source": "wd_rx:au_o0",
-      "source_url": "https://www.cpaaustralia.com.au/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "kingstonheath.melbourne",
-      "email": "info@kingstonheath.melbourne",
-      "source": "wd_rx:au_o0",
-      "source_url": "http://www.kingstonheath.com.au",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "coleamballysolarfarm.com.au",
-      "email": "contact@coleamballysolarfarm.com.au",
-      "source": "wd_rx:au_o0",
-      "source_url": "https://coleamballysolarfarm.com.au/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "energystoragerights.com",
-      "email": "info@energystoragerights.com",
-      "source": "wd_rx:au_o0",
-      "source_url": "http://www.energystoragerights.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "bossenergy.com",
-      "email": "boss@bossenergy.com",
-      "source": "wd_rx:au_o0",
-      "source_url": "https://bossenergy.com/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "goyderenergy.com.au",
-      "email": "contact@goyderenergy.com.au",
-      "source": "wd_rx:au_o0",
-      "source_url": "https://goyderenergy.com.au/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "mortgagebrokermelbourne.net.au",
-      "email": "info@mortgagebrokermelbourne.net.au",
-      "source": "wd_rx:au_o0",
-      "source_url": "https://mortgagebrokermelbourne.net.au/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "switchboardfinance.com.au",
-      "email": "hello@switchboardfinance.com.au",
-      "source": "wd_p0:au_o0_q0",
-      "source_url": "https://www.switchboardfinance.com.au",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "financfy.com.au",
-      "email": "approvals@financfy.com.au",
-      "source": "wd_p0:au_o0_q0",
-      "source_url": "https://financfy.com.au/",
-      "discovered_at": "2026-12-31"
-    },
-    {
-      "cc": "au",
-      "domain": "thesmithfamily.com.au",
-      "email": "tsfmktg@thesmithfamily.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.thesmithfamily.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "taxinstitute.com.au",
-      "email": "tti@taxinstitute.com.au",
-      "source": "wikidata_p3:au_q2",
-      "source_url": "https://www.taxinstitute.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "palisadepartners.com.au",
-      "email": "enquiries@palisadepartners.com.au",
-      "source": "wikidata:au_b1",
-      "source_url": "https://palisadepartners.com.au/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "suncoastgreenenergyau.com",
-      "email": "info@suncoastgreenenergyau.com",
-      "source": "wikidata:au_b1",
-      "source_url": "https://suncoastgreenenergyau.com/",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "solarbatterygroup.com.au",
-      "email": "hello@solarbatterygroup.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://solarbatterygroup.com.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "choiceenergy.com.au",
-      "email": "info@choiceenergy.com.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.choiceenergy.com.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "academyoflaw.org.au",
-      "email": "aalsecretariat@academyoflaw.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://www.academyoflaw.org.au",
-      "discovered_at": "2026-12-30"
-    },
-    {
-      "cc": "au",
-      "domain": "smartenergy.org.au",
-      "email": "info@smartenergy.org.au",
-      "source": "wikidata:au_b2",
-      "source_url": "https://smartenergy.org.au",
       "discovered_at": "2026-12-30"
     }
   ]

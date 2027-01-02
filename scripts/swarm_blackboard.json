@@ -1,8 +1,8 @@
 {
   "run_date": "2027-01-02",
-  "run_ts": "2027-01-02T07:26:32Z",
+  "run_ts": "2027-01-02T13:26:20Z",
   "llm_budget_cap": 8,
-  "llm_calls_used": 6,
+  "llm_calls_used": 5,
   "agent1_scouts": [
     {
       "cc": "au",
@@ -19,7 +19,7 @@
       "cc": "ca",
       "country": "Canada",
       "agency": "Canada Revenue Agency (CRA)",
-      "feed_http": 0,
+      "feed_http": 200,
       "live_signal": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31) (Dec 31, 2026 (FHSA Account Opening) · Mar 1, 2027 (RRSP Cutoff))",
       "form_code": "CRA Canada Child Benefit (CCB) · RRSP Double-Leverage (Mar 1) · FHSA (CA$8,000 Dec 31)",
       "cap": "Tax-Free CCB (up to CA$7,997 under 6 / CA$6,748 ages 6–17) + RRSP AFNI-to-CCB Double-Leverage + CA$8,000/yr FHSA",
@@ -53,7 +53,7 @@
       "country": "United Kingdom",
       "agency": "DWP / HMRC / DESNZ (GOV.UK)",
       "feed_http": 200,
-      "live_signal": "PM call with President Trump of the United States: 1 January 2027",
+      "live_signal": "Middle East crisis updates",
       "form_code": "DWP Form AA1A & Form PC1 · HMRC HICBC · Boiler Upgrade Scheme (£7,500 / £9,000)",
       "cap": "£238–£363/wk Pension Credit + £300 Winter Fuel + £114.60/wk AA1A + £7,500/£9,000 Boiler Upgrade Scheme (to 31 Mar 2027)",
       "deadline": "31 March 2027 (BUS £9,000 Boost) / 3-Month Rolling DWP Backdating",
@@ -74,62 +74,77 @@
   "agent2_snipers": [
     {
       "cc": "us",
-      "slug": "b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver",
-      "seed_query": "IRS penalty underpayment estimated tax Form 2210 waiver reasonable cause",
+      "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
+      "seed_query": "irs notice cp05 past 60 days",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "IRS penalty underpayment estimated tax Form 2210 waiver reasonable cause",
+      "best_query": "irs notice cp05 past 60 days",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "track": "core",
-        "slug": "b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver",
-        "query": "IRS penalty underpayment estimated tax Form 2210 waiver reasonable cause",
-        "title": "IRS Form 2210 Underpayment of Estimated Tax Penalty Waiver via IRC § 6654 Safe Harbor",
-        "h1": "🇺🇸 IRS Form 2210 Underpayment of Estimated Tax Penalty Waiver via IRC § 6654 Safe Harbor",
-        "form_code": "Form 2210 / Schedule AI",
-        "cap": "100%/110% Safe Harbor",
+        "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
+        "query": "irs notice cp05 past 60 days",
+        "title": "IRS Notice CP05 Past 60 Days: Resolution Steps & Form 4442 Expedited Inquiry Guide 2027",
+        "h1": "🇺🇸 IRS Notice CP05 Past 60 Days: Resolution Steps & Form 4442 Expedited Inquiry Guide 2027",
+        "form_code": "Form 4442 / CP05 Response",
+        "cap": "Standard IRS Review Window (60-120 Days)",
         "deadline": "2027-04-15",
         "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
         "supporting_docs": [
           "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
           "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
           "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2027-01-02T07:26:41Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     },
     {
-      "cc": "us",
-      "slug": "b2c-us-schedule-8812-form-8862-eitc-freeze-rescue",
-      "seed_query": "Form 8862 EITC recapture audit notice CP05 570 freeze release",
+      "cc": "de",
+      "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
+      "seed_query": "KfW 458 vorhabenbeginn schadensersatz liefervertrag aufschiebende bedingung",
       "suggest_http": 200,
       "suggestions_count": 1,
-      "best_query": "Form 8862 EITC recapture audit notice CP05 570 freeze release",
+      "best_query": "KfW 458 vorhabenbeginn schadensersatz liefervertrag aufschiebende bedingung",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "us",
-        "track": "core",
-        "slug": "b2c-us-schedule-8812-form-8862-eitc-freeze-rescue",
-        "query": "Form 8862 EITC recapture audit notice CP05 570 freeze release",
-        "title": "IRS Form 8862 EITC Disallowance & Schedule 8812 Child Tax Credit Freeze Rescue",
-        "h1": "🇺🇸 IRS Form 8862 EITC Disallowance & Schedule 8812 Child Tax Credit Freeze Rescue",
-        "form_code": "Form 8862 / Schedule 8812",
-        "cap": "$2,200 CTC / Max EITC",
-        "deadline": "2027-04-15",
-        "fatal_trap": "IRS Notice CP05 / Code 570-971 6–16 week refund freeze from W-2 Box 1 mismatch, missing prior-year recertification, or dependent residency tie-breaker errors.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "IRS Household Credit & Refund-Freeze Audit Sample (Preview): '1. Dependent SSN & Residency Tie-Breaker verified against MAGI phase-out... [██████████ — exact multi-schedule filing order, W-2 reconciliation & freeze-response wording locked in A4 live preview]'",
+        "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
+        "query": "KfW 458 vorhabenbeginn schadensersatz liefervertrag aufschiebende bedingung",
+        "title": "KfW 458 Heizungsförderung Ablehnung wegen Vorhabenbeginn: Rettung durch aufschiebende Bedingung im Liefervertrag",
+        "h1": "🇩🇪 KfW 458 Heizungsförderung Ablehnung wegen Vorhabenbeginn: Rettung durch aufschiebende Bedingung im Liefervertrag",
+        "form_code": "KfW 458 Zusage / TPB-ID",
+        "cap": "22.400 € Grant",
+        "deadline": "2027-07-31",
+        "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
+        "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
-          "Work-authorized child SSN cards & 6+ month residency proof (school/medical records) for Schedule 8812 & Schedule EIC",
-          "2026 W-2 Box 1/2 & Form 1099 statements cross-checked against IRS Wage & Income Transcript",
-          "Form 8889 HSA contribution summary & Form 2441 care provider EIN / Form 8880 retirement contribution statements"
-        ],
-        "created_at": "2027-01-02T07:26:41Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+          "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
+          "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
+          "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
+        ]
+      }
+    },
+    {
+      "cc": "au",
+      "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
+      "seed_query": "Medicare Safety Net threshold rejection gap myGov claim reconciliation",
+      "suggest_http": 200,
+      "suggestions_count": 1,
+      "best_query": "Medicare Safety Net threshold rejection gap myGov claim reconciliation",
+      "intent_score": 88,
+      "b2c_spec": {
+        "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
+        "query": "Medicare Safety Net threshold rejection gap myGov claim reconciliation",
+        "title": "Medicare Safety Net Out-of-Hospital Threshold Rejection & myGov Gap Reconciliation",
+        "h1": "🇦🇺 Medicare Safety Net Out-of-Hospital Threshold Rejection & myGov Gap Reconciliation",
+        "form_code": "Medicare Claim / Safety Net Register",
+        "cap": "$2,699.10 General Threshold",
+        "deadline": "2027-06-30",
+        "fatal_trap": "Unregistered Medicare Safety Net family pooling before Dec 31 calendar-year reset loses 80% out-of-pocket rebates; PPL 26-week + 12% Super requires 10-of-13-month work test.",
+        "sample_wording": "myGov Medicare Safety Net & CCS Audit Sample (Preview): '1. Manual Family Safety Net Pooling verified on myGov before calendar reset... [██████████ — exact threshold formula & 100h CCS Activity Hours declaration lines locked in A4 live preview]'",
+        "supporting_docs": [
+          "myGov Medicare Safety Net Family registration confirmation (MS016) to pool out-of-pocket costs before Dec 31",
+          "Fortnightly CCS recognised activity hours breakdown (payslips, study enrolment, travel time log)",
+          "Updated 2026–2027 combined family adjusted taxable income (ATI) estimate & bank details in myGov"
+        ]
       }
     },
     {
@@ -141,8 +156,6 @@
       "best_query": "Elterngeld Bescheid Ablehnung Einkommensgrenze 175000 zvE 7-Monats-Regel",
       "intent_score": 96,
       "b2c_spec": {
-        "cc": "de",
-        "track": "life",
         "slug": "b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung",
         "query": "Elterngeld Bescheid Ablehnung Einkommensgrenze 175000 zvE 7-Monats-Regel",
         "title": "Elterngeld-Ablehnung wegen 175.000 € zvE-Grenze: Rettung über die 7-Monats-Regel und Werbungskostenabzug",
@@ -151,52 +164,19 @@
         "cap": "Max. Elterngeld",
         "deadline": "2027-06-30",
         "fatal_trap": "Vorhabenbeginn-Falle: Ein Handwerkervertrag ohne aufschiebende Bedingung oder ohne vorab beantragte ID führt zur unwiderruflichen Totalablehnung.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
         "sample_wording": "KfW 458 Pflicht-Klausel (Vorschau): „Die Wirksamkeit dieses Liefer- und Leistungsvertrages steht unter der aufschiebenden Bedingung [██████████ — vollständiger rechtssicherer Wortlaut, Vorhabenbeginn-Sperrklausel & individuelle Förderquote (50–80 %) im A4-Generator]“",
         "supporting_docs": [
           "Bestätigung zum Antrag (BzA-ID für KfW 458) bzw. gültige TPB-ID (für BAFA seit 21.07.2026) vom zertifizierten EEE",
           "Liefer- und Leistungsvertrag inkl. aufschiebender/auflösender Bedingungsklausel (keine Doppelförderung mit §35c EStG)",
           "Einkommensteuerbescheide der letzten 2 Jahre + Kinderzuschlag/Wohngeld-Anrechnungsnachweise"
-        ],
-        "created_at": "2027-01-02T07:26:41Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
-      }
-    },
-    {
-      "cc": "uk",
-      "slug": "b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal",
-      "seed_query": "Boiler Upgrade Scheme voucher rejection expired EPC recommendation report",
-      "suggest_http": 200,
-      "suggestions_count": 1,
-      "best_query": "Boiler Upgrade Scheme voucher rejection expired EPC recommendation report",
-      "intent_score": 88,
-      "b2c_spec": {
-        "cc": "uk",
-        "track": "core",
-        "slug": "b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal",
-        "query": "Boiler Upgrade Scheme voucher rejection expired EPC recommendation report",
-        "title": "Boiler Upgrade Scheme Voucher Revocation: Fixing Outstanding EPC Recommendation Report Flaws",
-        "h1": "🇬🇧 Boiler Upgrade Scheme Voucher Revocation: Fixing Outstanding EPC Recommendation Report Flaws",
-        "form_code": "BUS Voucher Application",
-        "cap": "£7,500 / £9,000 Grant",
-        "deadline": "2027-03-31",
-        "fatal_trap": "DWP Attendance Allowance care-diary rejection from vague wording instead of night-time safety/supervision episodes, or missed Pension Credit 3-month backdating.",
-        "rationale": "Agent 8 OODA 自主诊断注入",
-        "sample_wording": "DWP Care-Frequency & BUS Wording Sample (Preview): 'Due to [condition], requires physical steadying and safety supervision during day/night routines... [██████████ — full tribunal-tested phrasing structure, night-care log & 3-month backdating wording locked in A4 live preview]'",
-        "supporting_docs": [
-          "7-day care & supervision frequency log documenting both daytime and night-time assistance",
-          "Latest State Pension letter, private pension statements & 3-month backdating note for Form PC1",
-          "MCS-certified installer quote & EPC certificate for Boiler Upgrade Scheme (£7,500 standard / £9,000 off-gas-grid)"
-        ],
-        "created_at": "2027-01-02T07:26:41Z",
-        "engine_used": "swarm_fission(gemini-3.5-flash-lite)"
+        ]
       }
     }
   ],
   "agent3_critic_reviews": [
     {
       "cc": "US",
-      "slug": "b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver",
+      "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -205,8 +185,18 @@
       ]
     },
     {
-      "cc": "US",
-      "slug": "b2c-us-schedule-8812-form-8862-eitc-freeze-rescue",
+      "cc": "DE",
+      "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
+      "score": 100,
+      "passed": true,
+      "rewritten": false,
+      "notes": [
+        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
+      ]
+    },
+    {
+      "cc": "AU",
+      "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
       "score": 100,
       "passed": true,
       "rewritten": false,
@@ -223,39 +213,29 @@
       "notes": [
         "MISSING(+25): Exact official form code in headline/title"
       ]
-    },
-    {
-      "cc": "UK",
-      "slug": "b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal",
-      "score": 100,
-      "passed": true,
-      "rewritten": true,
-      "notes": [
-        "PASSED: Exact form code + fatal trap + sample wording + zero link-selling"
-      ]
     }
   ],
   "agent4_compliance_verdicts": [
     {
-      "slug": "b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver",
+      "slug": "b2c-us-b2c-cc-irs-notice-cp05-past-60-days",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-us-schedule-8812-form-8862-eitc-freeze-rescue",
+      "slug": "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     },
     {
-      "slug": "b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal",
+      "slug": "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
       "vetoed": false,
       "reason": "COMPLIANT_PASS"
     }
   ],
   "agent5_published_pages": [
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-schedule-8812-form-8862-eitc-freeze-rescue.html",
-    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal.html"
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-us-b2c-cc-irs-notice-cp05-past-60-days.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung.html",
+    "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/guides/b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation.html"
   ],
   "indexnow_result": {
     "ok": true,
@@ -264,9 +244,9 @@
     "submitted": 3
   },
   "_funnel_snap": {
-    "views": 1055,
-    "vh": 181,
-    "vh_b2c": 128,
+    "views": 1059,
+    "vh": 185,
+    "vh_b2c": 132,
     "vh_inst": 53,
     "ai_human_clicks": 0,
     "syndication_vh": {
@@ -282,7 +262,7 @@
       "hf_space": 0,
       "oss": 4
     },
-    "calcs": 38,
+    "calcs": 39,
     "cta_attempts": 0,
     "checkouts": 0,
     "paid": 0,
@@ -297,16 +277,16 @@
         "paid": 0
       },
       "DE": {
-        "views": 156,
-        "vh": 37,
-        "vh_b2c": 37,
+        "views": 158,
+        "vh": 41,
+        "vh_b2c": 41,
         "vh_inst": 0,
-        "calcs": 12,
+        "calcs": 13,
         "checkouts": 0,
         "paid": 0
       },
       "JP": {
-        "views": 206,
+        "views": 207,
         "vh": 9,
         "vh_b2c": 9,
         "vh_inst": 0,
@@ -315,7 +295,7 @@
         "paid": 0
       },
       "AU": {
-        "views": 108,
+        "views": 109,
         "vh": 27,
         "vh_b2c": 15,
         "vh_inst": 12,
@@ -345,16 +325,16 @@
     "quote_leads_total": 0
   },
   "_a2a_snap": {
-    "agent_card_fetches": 5085,
-    "mcp_calls": 133,
+    "agent_card_fetches": 5140,
+    "mcp_calls": 134,
     "mcp_real_calls": 103,
-    "mcp_probe_calls": 30,
-    "a2a_msgs": 1886,
-    "widget_loads": 294,
+    "mcp_probe_calls": 31,
+    "a2a_msgs": 1888,
+    "widget_loads": 302,
     "swarm_board_reads": 1,
     "by_country": {
       "GITH": 2,
-      "US": 1876,
+      "US": 1878,
       "DE": 27,
       "PROBE_OR_OTHER": 10,
       "JP": 3,
@@ -367,12 +347,12 @@
   "analytics_db_ingest": {
     "ok": true,
     "inserted": true,
-    "ts_utc": "2027-01-02T07:26:32Z",
+    "ts_utc": "2027-01-02T13:26:20Z",
     "is_baseline": false
   },
   "market_regime": {
     "regime": "CIVIC_SERVICE_V4",
-    "regime_cn": "🌍 v12.0 · 全球 60 单品 AI 原生协议 × 蜂王撮合 × AI 热度自进化大脑档",
+    "regime_cn": "🏛️ v13.0 · 全栈生态大一统 × 60单品落地交付 × AI虹吸自进化终极封顶档",
     "global_20_rotation_countries": [
       "US",
       "DE",
@@ -407,23 +387,23 @@
     "target_country": "us",
     "slot_allocation": "70/30",
     "saturated": false,
-    "top_share": 0.359,
+    "top_share": 0.348,
     "price_test_recommended": false,
-    "boss_explain": "v4.0 六国17专案已统一为冷静专业政务准备标准（累计测算 38 次），优先补齐高频办理步骤与官方变动快讯",
+    "boss_explain": "v13.0 全球20国×60单品与npx/npm/Release生态已大一统封顶（累计测算 39 次），AI虹吸需求指数正自动引导Agent-2/9倾斜火力",
     "metrics": {
       "paid": 0,
       "checkouts": 0,
-      "calcs": 38,
-      "vh": 128,
+      "calcs": 39,
+      "vh": 132,
       "heat": {
-        "de": 382.0,
+        "de": 423.0,
         "us": 470.0,
         "au": 157.0,
         "jp": 96.0,
         "uk": 203.0
       }
     },
-    "updated_at": "2027-01-02T07:26:32Z",
+    "updated_at": "2027-01-02T13:26:20Z",
     "kv_persisted": true
   },
   "live_policy_watcher": {
@@ -481,7 +461,7 @@
       },
       "CA": {
         "flag": "🇨🇦",
-        "http": 0,
+        "http": 200,
         "closure_signal": "",
         "active_programs": 2,
         "sunset_blocked": 0,
@@ -895,7 +875,7 @@
   },
   "policy_diff_flash": {
     "ok": true,
-    "checked_at": "2027-01-02T07:26:35Z",
+    "checked_at": "2027-01-02T13:26:22Z",
     "targets_monitored": 29,
     "baseline_initialized": 0,
     "unchanged": 22,
@@ -908,10 +888,11 @@
     }
   },
   "winner_takes_all": {
-    "formula": "vh_b2c*10 + calcs*1 (excludes ref_community_library & directory bots)",
+    "formula": "vh_b2c*10 + calcs*1 + ai_siphon_index_boost(v13.0: mcp+gpt+npm)",
+    "ai_siphon_directive_loaded": false,
     "regime": "CIVIC_SERVICE_V4",
     "scores": {
-      "de": 382.1,
+      "de": 423.1,
       "us": 470.1,
       "au": 157.1,
       "jp": 96.1,
@@ -923,21 +904,11 @@
     ],
     "winner": "us",
     "runner_up": "de",
-    "explore": "uk"
+    "explore": "au"
   },
   "topic_fission": {
     "triggered": true,
-    "added_count": 8,
-    "slugs": [
-      "b2c-us-schedule-8812-form-8862-eitc-freeze-rescue",
-      "b2c-de-kfw-458-vorhabenbeginn-liefervertrag-aufschiebende-bedingung",
-      "b2c-uk-dwp-pip-mandatory-reconsideration-12-descriptor-gap",
-      "b2c-au-medicare-safety-net-threshold-gap-mygov-reconciliation",
-      "b2c-jp-furusato-onestop-kakutei-shinkoku-switch-deadline",
-      "b2c-de-elterngeld-zve-175k-grenze-7-monats-regel-ablehnung",
-      "b2c-uk-boiler-upgrade-scheme-epc-recommendation-report-refusal",
-      "b2c-us-irc-6654-quarterly-safe-harbor-underpayment-penalty-waiver"
-    ]
+    "error": "name 'time' is not defined"
   },
   "agent6_l5_proposal": {
     "title": "在计算结果页直接渲染官方申报表带有官方防伪水印的免登录A4结构化样张预览卡片，彻底消除隐私顾虑并打通付费转斯。",
@@ -965,7 +936,7 @@
   "self_audit_gate": {
     "ok": true,
     "syndication_alert": false,
-    "audited_at": "2027-01-02T07:26:56Z",
+    "audited_at": "2027-01-02T13:27:43Z",
     "ntfy_line": "🛡 贾维斯自检门禁：✅ A/B/C/D 四门禁全绿（路径/真值/12份PDF/六国防扒 6/6 · 业务咬合 & MCP 100% 正常）",
     "gate_a_paths": {
       "ok": true,
@@ -1022,7 +993,7 @@
       "content_issues": [],
       "partner_queue_by_cc": {
         "us": 60,
-        "de": 39,
+        "de": 31,
         "uk": 46,
         "ca": 37,
         "au": 19
@@ -1229,27 +1200,41 @@
   },
   "agent7_lead_replenisher": {
     "ok": true,
-    "status": "NO_NEW_VERIFIED",
+    "status": "REPLENISHED",
     "kv_key": "cloud_queue:b2c_community_resources",
     "daily_cap_policy": 25,
     "queue_before": 9,
-    "added_today": 0,
+    "added_today": 1,
     "by_country": {
       "US": 0,
-      "UK": 0,
+      "UK": 1,
       "AU": 0,
       "CA": 0
     },
-    "queue_after": 9,
-    "kv_written": false,
-    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 9 个社区/图书馆节点 (今日新筛 +0: 无新增 · 日限≤25封)",
-    "sample_added": []
+    "queue_after": 10,
+    "kv_written": true,
+    "ntfy_line": "🎯 Agent-7 市民便民资源库: 待推荐 10 个社区/图书馆节点 (今日新筛 +1: UK+1 · 日限≤25封)",
+    "sample_added": [
+      {
+        "country": "UK",
+        "org_name": "Space Community Centre",
+        "domain": "space.org.uk",
+        "email": "info@space.org.uk",
+        "category": "uk_disability_pip_charity",
+        "has_resource_page_signal": false,
+        "channel": "b2c_community_resource",
+        "daily_cap_policy": 25,
+        "recommended_free_tool": "https://civicpolicydesk.xyz/citizen/uk?track=life&ref=community_resource_uk",
+        "mx_verified": true,
+        "captured_at": "2027-01-02T13:28:27Z"
+      }
+    ]
   },
   "gold_seal_report": {
     "ok": true,
     "passed_count": 5,
     "total_count": 5,
-    "checked_at": "2027-01-02T07:26:32Z",
+    "checked_at": "2027-01-02T13:26:20Z",
     "runner": "github_actions",
     "chrome_bin": "/usr/bin/google-chrome",
     "laws": [
@@ -1288,5 +1273,5 @@
     "ntfy_badge": "🛡 黄金封条(真Chrome): ✅ 5/5全绿 (375px/交互/税法/302/16船)"
   },
   "ntfy_http": 200,
-  "ntfy_bytes": 908
+  "ntfy_bytes": 909
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "registry_version": "2026-12-25.4",
-  "updated_at": "2027-01-02T07:26:35Z",
+  "updated_at": "2027-01-02T13:26:22Z",
   "targets_monitored": 29,
   "targets": {
     "us_ctc_eitc_hsa_2026": {
@@ -26,7 +26,7 @@
         "business_hash": "5fc285cd704b6d555793"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "us-watcher-hub": {
@@ -48,7 +48,7 @@
         "business_hash": "c61824db6b529c1fb686"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": "2026-12-30T19:26:09Z",
       "last_flash_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-us-us-watcher-hub-20261230.html"
     },
@@ -70,7 +70,7 @@
         "business_hash": "b38b3964085ed462b60c"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "uk_bus_2026_2027": {
@@ -88,7 +88,7 @@
         "business_hash": "2741b2840285f97ba9a0"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "uk_dwp_aa1a_pc1_hicbc_2026": {
@@ -109,7 +109,7 @@
         "business_hash": "f3fb7fa3a1e872ad7723"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "de_kfw458_bafa_2026": {
@@ -151,7 +151,7 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -170,7 +170,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "de-watcher-hub": {
@@ -212,7 +212,7 @@
         "business_hash": "87620514d67cb13414ca"
       },
       "first_seen_at": "2026-12-21T05:48:16Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -231,7 +231,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null,
       "last_probe_http": 403
     },
@@ -252,7 +252,7 @@
         "business_hash": "afb773b85b9fefb2dd2c"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "us_b2b_sec179_2026": {
@@ -274,7 +274,7 @@
         "business_hash": "d97e3366faa1903665ce"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "jp_ikukyu_10wari_life_2026": {
@@ -292,7 +292,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "jp_medical_selfmed_admin_2026": {
@@ -314,7 +314,7 @@
         "business_hash": "ae6bc464c7d7a1f665cc"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "jp_b2b_shokei_2027": {
@@ -332,7 +332,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "au_b2b_qld_construction_2027": {
@@ -354,7 +354,7 @@
         "business_hash": "5d03e2992d3909e96a72"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": "2026-12-28T01:26:02Z",
       "last_flash_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-au-au-b2b-qld-construction-2027-20261228.html"
     },
@@ -373,7 +373,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "uk_uc_tfc_admin_2026": {
@@ -401,7 +401,7 @@
         "business_hash": "d9cbcf2b26d898679561"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "uk_b2b_shop_small_2027": {
@@ -425,7 +425,7 @@
         "business_hash": "74c70a026142e0828ec3"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "de_elterngeld_life_2026": {
@@ -443,7 +443,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     },
     "de_b2b_bafa_kmu_2027": {
@@ -467,7 +467,7 @@
         "business_hash": "097c96ae77fa721f1a8c"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": "2027-01-01T01:26:09Z",
       "last_flash_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-de-de-b2b-bafa-kmu-2027-20270101.html"
     },
@@ -486,7 +486,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -516,7 +516,7 @@
         "business_hash": "832c019224d40fa69b87"
       },
       "first_seen_at": "2026-12-25T15:39:39Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null,
       "last_probe_http": 0
     },
@@ -538,7 +538,7 @@
         "business_hash": "101f511c3625c7e662b6"
       },
       "first_seen_at": "2026-12-25T16:13:33Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": "2026-12-28T13:26:08Z",
       "last_flash_url": "https://yl124915300-dot.github.io/global-smb-tax-credits-2027/alerts/flash-jp-jp-tokyo-zero-emi-2026-20261228.html"
     },
@@ -557,7 +557,7 @@
         "business_hash": "e861d5876aaa3e4555a6"
       },
       "first_seen_at": "2026-12-25T16:13:33Z",
-      "last_checked_at": "2027-01-02T07:26:35Z",
+      "last_checked_at": "2027-01-02T13:26:22Z",
       "last_changed_at": null
     }
   }
